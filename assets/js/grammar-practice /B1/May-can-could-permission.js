@@ -331,20 +331,20 @@ window.grammarExercises['modals']['may-can-could-permission-page2'] = {
             incorrectFeedbackRu: "Замечательная мысль! **'May' почитает наших старших**, используя наиболее уважительную и традиционную форму вежливости. Старшие поколения часто ценят формальную учтивость, и 'may' показывает понимание важности проявления должного уважения. 'Can' и 'could' работают, но менее формальны, а 'should' даёт советы, а не просит разрешения!"
         },
         {
-            question: "Choose the correct modal for asking permission in an emergency:",
-            questionRu: "Выберите правильный модальный глагол для просьбы разрешения в экстренной ситуации:",
-            sentence: "_____ I use your phone? There's been an accident!",
+            question: "Choose the correct modal for asking permission to leave work early:",
+            questionRu: "Выберите правильный модальный глагол для просьбы разрешения уйти с работы раньше:",
+            sentence: "_____ I leave an hour early today? I have a family matter to attend to.",
             options: [
+                "Could",
                 "Can",
                 "May",
-                "Could",
-                "Will"
+                "Would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Can' is direct and urgent while still being polite in emergency situations.",
-            correctFeedbackRu: "Отлично! 'Can' прямо и срочно, оставаясь при этом вежливым в экстренных ситуациях.",
-            incorrectFeedback: "Excellent choice! **'Can' balances urgency with politeness** in emergencies. When time is critical, you need to be direct and clear while still showing respect. 'Can' gets your message across quickly without wasting precious time on overly formal language. 'May' and 'could' might be too formal for urgent situations, and 'will' doesn't ask for permission!",
-            incorrectFeedbackRu: "Отличный выбор! **'Can' балансирует срочность с вежливостью** в экстренных ситуациях. Когда время критично, нужно быть прямым и ясным, продолжая проявлять уважение. 'Can' быстро передаёт сообщение, не тратя драгоценное время на чрезмерно формальный язык. 'May' и 'could' могут быть слишком формальными для срочных ситуаций, а 'will' не просит разрешения!"
+            correctFeedback: "Excellent! 'Could' is professional and respectful for workplace time-off requests.",
+            correctFeedbackRu: "Отлично! 'Could' профессионально и уважительно для рабочих просьб об отгуле.",
+            incorrectFeedback: "Great thinking! **'Could' fits workplace requests perfectly** because it's respectful and professional without being overly formal. Asking to leave early is a common workplace situation, and 'could' shows consideration for your employer while clearly stating your need. 'Can' might seem too casual for a manager, and 'may' can feel unnecessarily formal in a modern office!",
+            incorrectFeedbackRu: "Отличная мысль! **'Could' идеально подходит для рабочих просьб**, потому что это уважительно и профессионально, не будучи чрезмерно формальным. Просьба уйти раньше - обычная рабочая ситуация, и 'could' показывает внимание к работодателю, ясно излагая вашу потребность. 'Can' может показаться слишком неформальным для руководителя, а 'may' может ощущаться излишне формально в современном офисе!"
         }
     ]
 };

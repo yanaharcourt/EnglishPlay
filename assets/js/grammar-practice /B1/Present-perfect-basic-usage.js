@@ -3020,107 +3020,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
 Page 2: Professional Development and Career
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] = {
-    title: "Present Perfect - Professional Development and Career",
+    title: "Present Perfect - Work and Jobs",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "attended", "international", "business", "conferences", "regularly"],
-            correctAnswer: "I have attended international business conferences regularly.",
-            correctFeedback: "Excellent! 'I have attended international business conferences regularly' is correct. Great professional networking!",
-            correctFeedbackRu: "Отлично! 'I have attended international business conferences regularly' верно. Отличное профессиональное общение!",
-            incorrectFeedback: "Try again. Remember: I + have + attended + international business conferences + regularly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + attended + international business conferences + regularly."
+            words: ["I", "have", "worked", "at", "this", "company", "for", "three", "years"],
+            correctAnswer: "I have worked at this company for three years.",
+            correctFeedback: "Excellent! 'I have worked at this company for three years' is correct. Great job stability!",
+            correctFeedbackRu: "Отлично! 'I have worked at this company for three years' верно. Отличная стабильность на работе!",
+            incorrectFeedback: "Try again. Remember: I + have + worked + at this company + for three years.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + worked + at this company + for three years."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "mentored", "junior", "colleagues", "throughout", "her", "career"],
-            correctAnswer: "She has mentored junior colleagues throughout her career.",
-            correctFeedback: "Perfect! 'She has mentored junior colleagues throughout her career' is correct. Excellent leadership development!",
-            correctFeedbackRu: "Идеально! 'She has mentored junior colleagues throughout her career' верно. Отличное развитие лидерства!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + mentored + junior colleagues + throughout her career.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + mentored + junior colleagues + throughout her career."
+            words: ["She", "has", "helped", "new", "employees", "learn", "their", "jobs"],
+            correctAnswer: "She has helped new employees learn their jobs.",
+            correctFeedback: "Perfect! 'She has helped new employees learn their jobs' is correct. Kind and helpful colleague!",
+            correctFeedbackRu: "Идеально! 'She has helped new employees learn their jobs' верно. Добрая и отзывчивая коллега!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + helped + new employees + learn their jobs.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + helped + new employees + learn their jobs."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "implemented", "innovative", "solutions", "for", "complex", "problems"],
-            correctAnswer: "We have implemented innovative solutions for complex problems.",
-            correctFeedback: "Great job! 'We have implemented innovative solutions for complex problems' is correct. Perfect problem-solving approach!",
-            correctFeedbackRu: "Отличная работа! 'We have implemented innovative solutions for complex problems' верно. Идеальный подход к решению проблем!",
-            incorrectFeedback: "Try again. Remember: We + have + implemented + innovative solutions + for complex problems.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + implemented + innovative solutions + for complex problems."
+            words: ["We", "have", "solved", "several", "problems", "at", "work", "together"],
+            correctAnswer: "We have solved several problems at work together.",
+            correctFeedback: "Great job! 'We have solved several problems at work together' is correct. Nice teamwork!",
+            correctFeedbackRu: "Отличная работа! 'We have solved several problems at work together' верно. Хорошая командная работа!",
+            incorrectFeedback: "Try again. Remember: We + have + solved + several problems + at work + together.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + solved + several problems + at work + together."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "negotiated", "successful", "partnerships", "with", "global", "companies"],
-            correctAnswer: "They have negotiated successful partnerships with global companies.",
-            correctFeedback: "Excellent! 'They have negotiated successful partnerships with global companies' is correct. Outstanding business diplomacy!",
-            correctFeedbackRu: "Отлично! 'They have negotiated successful partnerships with global companies' верно. Выдающаяся бизнес-дипломатия!",
-            incorrectFeedback: "Not correct. The right order is: They + have + negotiated + successful partnerships + with global companies.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + negotiated + successful partnerships + with global companies."
+            words: ["They", "have", "signed", "a", "deal", "with", "a", "new", "supplier"],
+            correctAnswer: "They have signed a deal with a new supplier.",
+            correctFeedback: "Excellent! 'They have signed a deal with a new supplier' is correct. Good business news!",
+            correctFeedbackRu: "Отлично! 'They have signed a deal with a new supplier' верно. Хорошие новости для бизнеса!",
+            incorrectFeedback: "Not correct. The right order is: They + have + signed + a deal + with a new supplier.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + signed + a deal + with a new supplier."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "specialized", "in", "renewable", "energy", "technologies"],
-            correctAnswer: "He has specialized in renewable energy technologies.",
-            correctFeedback: "Perfect! 'He has specialized in renewable energy technologies' is correct. Excellent environmental focus!",
-            correctFeedbackRu: "Идеально! 'He has specialized in renewable energy technologies' верно. Отличный экологический фокус!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + specialized + in renewable energy technologies.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + specialized + in renewable energy technologies."
+            words: ["He", "has", "studied", "computer", "skills", "in", "evening", "classes"],
+            correctAnswer: "He has studied computer skills in evening classes.",
+            correctFeedback: "Perfect! 'He has studied computer skills in evening classes' is correct. Great effort to learn!",
+            correctFeedbackRu: "Идеально! 'He has studied computer skills in evening classes' верно. Отличное старание в учёбе!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + studied + computer skills + in evening classes.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + studied + computer skills + in evening classes."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "transformed", "traditional", "workflows", "through", "automation"],
-            correctAnswer: "You have transformed traditional workflows through automation.",
-            correctFeedback: "Great! 'You have transformed traditional workflows through automation' is correct. Impressive digital innovation!",
-            correctFeedbackRu: "Отлично! 'You have transformed traditional workflows through automation' верно. Впечатляющие цифровые инновации!",
-            incorrectFeedback: "Not right. Remember: You + have + transformed + traditional workflows + through automation.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + transformed + traditional workflows + through automation."
+            words: ["You", "have", "changed", "your", "daily", "tasks", "at", "work"],
+            correctAnswer: "You have changed your daily tasks at work.",
+            correctFeedback: "Great! 'You have changed your daily tasks at work' is correct. Nice flexibility!",
+            correctFeedbackRu: "Отлично! 'You have changed your daily tasks at work' верно. Хорошая гибкость!",
+            incorrectFeedback: "Not right. Remember: You + have + changed + your daily tasks + at work.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + changed + your daily tasks + at work."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "collaborated", "with", "teams", "across", "different", "continents"],
-            correctAnswer: "I have collaborated with teams across different continents.",
-            correctFeedback: "Excellent! 'I have collaborated with teams across different continents' is correct. Amazing global teamwork!",
-            correctFeedbackRu: "Отлично! 'I have collaborated with teams across different continents' верно. Удивительная глобальная командная работа!",
-            incorrectFeedback: "Try again. The correct order is: I + have + collaborated + with teams + across different continents.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + collaborated + with teams + across different continents."
+            words: ["I", "have", "talked", "to", "colleagues", "in", "other", "countries"],
+            correctAnswer: "I have talked to colleagues in other countries.",
+            correctFeedback: "Excellent! 'I have talked to colleagues in other countries' is correct. Great international contact!",
+            correctFeedbackRu: "Отлично! 'I have talked to colleagues in other countries' верно. Отличный международный контакт!",
+            incorrectFeedback: "Try again. The correct order is: I + have + talked + to colleagues + in other countries.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + talked + to colleagues + in other countries."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "pioneered", "new", "research", "methodologies", "in", "her", "field"],
-            correctAnswer: "She has pioneered new research methodologies in her field.",
-            correctFeedback: "Perfect! 'She has pioneered new research methodologies in her field' is correct. Groundbreaking academic contribution!",
-            correctFeedbackRu: "Идеально! 'She has pioneered new research methodologies in her field' верно. Новаторский академический вклад!",
-            incorrectFeedback: "Not quite. Remember: She + has + pioneered + new research methodologies + in her field.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + pioneered + new research methodologies + in her field."
+            words: ["She", "has", "started", "a", "new", "project", "at", "her", "job"],
+            correctAnswer: "She has started a new project at her job.",
+            correctFeedback: "Perfect! 'She has started a new project at her job' is correct. Exciting new challenge!",
+            correctFeedbackRu: "Идеально! 'She has started a new project at her job' верно. Интересная новая задача!",
+            incorrectFeedback: "Not quite. Remember: She + has + started + a new project + at her job.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + started + a new project + at her job."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "established", "strategic", "alliances", "with", "industry", "leaders"],
-            correctAnswer: "We have established strategic alliances with industry leaders.",
-            correctFeedback: "Great job! 'We have established strategic alliances with industry leaders' is correct. Excellent strategic positioning!",
-            correctFeedbackRu: "Отличная работа! 'We have established strategic alliances with industry leaders' верно. Отличное стратегическое позиционирование!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + established + strategic alliances + with industry leaders.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + established + strategic alliances + with industry leaders."
+            words: ["We", "have", "made", "an", "agreement", "with", "a", "local", "shop"],
+            correctAnswer: "We have made an agreement with a local shop.",
+            correctFeedback: "Great job! 'We have made an agreement with a local shop' is correct. Good local partnership!",
+            correctFeedbackRu: "Отличная работа! 'We have made an agreement with a local shop' верно. Хорошее партнёрство с местным магазином!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + made + an agreement + with a local shop.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + made + an agreement + with a local shop."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "revolutionized", "customer", "service", "through", "AI", "integration"],
-            correctAnswer: "They have revolutionized customer service through AI integration.",
-            correctFeedback: "Excellent! 'They have revolutionized customer service through AI integration' is correct. Cutting-edge technological advancement!",
-            correctFeedbackRu: "Отлично! 'They have revolutionized customer service through AI integration' верно. Передовые технологические достижения!",
-            incorrectFeedback: "Not correct. The right order is: They + have + revolutionized + customer service + through AI integration.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + revolutionized + customer service + through AI integration."
+            words: ["They", "have", "improved", "customer", "service", "by", "answering", "emails", "faster"],
+            correctAnswer: "They have improved customer service by answering emails faster.",
+            correctFeedback: "Excellent! 'They have improved customer service by answering emails faster' is correct. Better and faster service!",
+            correctFeedbackRu: "Отлично! 'They have improved customer service by answering emails faster' верно. Более быстрое и качественное обслуживание!",
+            incorrectFeedback: "Not correct. The right order is: They + have + improved + customer service + by answering emails + faster.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + improved + customer service + by answering emails + faster."
         }
     ]
 };
@@ -3134,102 +3134,102 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "developed", "emotional", "intelligence", "through", "mindfulness", "practice"],
-            correctAnswer: "I have developed emotional intelligence through mindfulness practice.",
-            correctFeedback: "Excellent! 'I have developed emotional intelligence through mindfulness practice' is correct. Beautiful personal development!",
-            correctFeedbackRu: "Отлично! 'I have developed emotional intelligence through mindfulness practice' верно. Прекрасное личностное развитие!",
-            incorrectFeedback: "Try again. Remember: I + have + developed + emotional intelligence + through mindfulness practice.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + developed + emotional intelligence + through mindfulness practice."
+            words: ["I", "have", "become", "calmer", "through", "daily", "yoga", "practice"],
+            correctAnswer: "I have become calmer through daily yoga practice.",
+            correctFeedback: "Excellent! 'I have become calmer through daily yoga practice' is correct. Beautiful personal growth!",
+            correctFeedbackRu: "Отлично! 'I have become calmer through daily yoga practice' верно. Прекрасный личный рост!",
+            incorrectFeedback: "Try again. Remember: I + have + become + calmer + through daily yoga practice.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + become + calmer + through daily yoga practice."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "overcome", "public", "speaking", "anxiety", "gradually"],
-            correctAnswer: "She has overcome public speaking anxiety gradually.",
-            correctFeedback: "Perfect! 'She has overcome public speaking anxiety gradually' is correct. Inspiring personal triumph!",
-            correctFeedbackRu: "Идеально! 'She has overcome public speaking anxiety gradually' верно. Вдохновляющий личный триумф!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + overcome + public speaking anxiety + gradually.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + overcome + public speaking anxiety + gradually."
+            words: ["She", "has", "overcome", "her", "fear", "of", "speaking", "in", "public"],
+            correctAnswer: "She has overcome her fear of speaking in public.",
+            correctFeedback: "Perfect! 'She has overcome her fear of speaking in public' is correct. Inspiring personal triumph!",
+            correctFeedbackRu: "Идеально! 'She has overcome her fear of speaking in public' верно. Вдохновляющий личный триумф!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + overcome + her fear + of speaking in public.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + overcome + her fear + of speaking in public."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "cultivated", "deeper", "relationships", "with", "family", "members"],
-            correctAnswer: "We have cultivated deeper relationships with family members.",
-            correctFeedback: "Great job! 'We have cultivated deeper relationships with family members' is correct. Wonderful family bonding!",
-            correctFeedbackRu: "Отличная работа! 'We have cultivated deeper relationships with family members' верно. Замечательная семейная связь!",
-            incorrectFeedback: "Try again. Remember: We + have + cultivated + deeper relationships + with family members.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + cultivated + deeper relationships + with family members."
+            words: ["We", "have", "become", "closer", "to", "our", "family", "members"],
+            correctAnswer: "We have become closer to our family members.",
+            correctFeedback: "Great job! 'We have become closer to our family members' is correct. Wonderful family bonding!",
+            correctFeedbackRu: "Отличная работа! 'We have become closer to our family members' верно. Замечательная семейная связь!",
+            incorrectFeedback: "Try again. Remember: We + have + become + closer + to our family members.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + become + closer + to our family members."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "embraced", "minimalist", "lifestyle", "choices", "consciously"],
-            correctAnswer: "They have embraced minimalist lifestyle choices consciously.",
-            correctFeedback: "Excellent! 'They have embraced minimalist lifestyle choices consciously' is correct. Thoughtful life philosophy!",
-            correctFeedbackRu: "Отлично! 'They have embraced minimalist lifestyle choices consciously' верно. Продуманная жизненная философия!",
-            incorrectFeedback: "Not correct. The right order is: They + have + embraced + minimalist lifestyle choices + consciously.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + embraced + minimalist lifestyle choices + consciously."
+            words: ["They", "have", "chosen", "to", "own", "fewer", "things", "this", "year"],
+            correctAnswer: "They have chosen to own fewer things this year.",
+            correctFeedback: "Excellent! 'They have chosen to own fewer things this year' is correct. Thoughtful choice!",
+            correctFeedbackRu: "Отлично! 'They have chosen to own fewer things this year' верно. Продуманное решение!",
+            incorrectFeedback: "Not correct. The right order is: They + have + chosen + to own fewer things + this year.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + chosen + to own fewer things + this year."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "discovered", "passion", "for", "creative", "writing", "recently"],
-            correctAnswer: "He has discovered passion for creative writing recently.",
-            correctFeedback: "Perfect! 'He has discovered passion for creative writing recently' is correct. Exciting artistic awakening!",
-            correctFeedbackRu: "Идеально! 'He has discovered passion for creative writing recently' верно. Волнующее художественное пробуждение!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + discovered + passion for creative writing + recently.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + discovered + passion for creative writing + recently."
+            words: ["He", "has", "discovered", "a", "passion", "for", "writing", "stories"],
+            correctAnswer: "He has discovered a passion for writing stories.",
+            correctFeedback: "Perfect! 'He has discovered a passion for writing stories' is correct. Exciting new hobby!",
+            correctFeedbackRu: "Идеально! 'He has discovered a passion for writing stories' верно. Интересное новое увлечение!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + discovered + a passion + for writing stories.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + discovered + a passion + for writing stories."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "strengthened", "mental", "resilience", "through", "challenging", "experiences"],
-            correctAnswer: "You have strengthened mental resilience through challenging experiences.",
-            correctFeedback: "Great! 'You have strengthened mental resilience through challenging experiences' is correct. Powerful psychological growth!",
-            correctFeedbackRu: "Отлично! 'You have strengthened mental resilience through challenging experiences' верно. Мощный психологический рост!",
-            incorrectFeedback: "Not right. Remember: You + have + strengthened + mental resilience + through challenging experiences.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + strengthened + mental resilience + through challenging experiences."
+            words: ["You", "have", "become", "stronger", "after", "some", "difficult", "months"],
+            correctAnswer: "You have become stronger after some difficult months.",
+            correctFeedback: "Great! 'You have become stronger after some difficult months' is correct. Powerful personal growth!",
+            correctFeedbackRu: "Отлично! 'You have become stronger after some difficult months' верно. Мощный личный рост!",
+            incorrectFeedback: "Not right. Remember: You + have + become + stronger + after some difficult months.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + become + stronger + after some difficult months."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "adopted", "sustainable", "habits", "for", "environmental", "consciousness"],
-            correctAnswer: "I have adopted sustainable habits for environmental consciousness.",
-            correctFeedback: "Excellent! 'I have adopted sustainable habits for environmental consciousness' is correct. Admirable ecological commitment!",
-            correctFeedbackRu: "Отлично! 'I have adopted sustainable habits for environmental consciousness' верно. Восхитительная экологическая приверженность!",
-            incorrectFeedback: "Try again. The correct order is: I + have + adopted + sustainable habits + for environmental consciousness.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + adopted + sustainable habits + for environmental consciousness."
+            words: ["I", "have", "started", "new", "habits", "to", "protect", "the", "environment"],
+            correctAnswer: "I have started new habits to protect the environment.",
+            correctFeedback: "Excellent! 'I have started new habits to protect the environment' is correct. Admirable commitment!",
+            correctFeedbackRu: "Отлично! 'I have started new habits to protect the environment' верно. Восхитительная приверженность!",
+            incorrectFeedback: "Try again. The correct order is: I + have + started + new habits + to protect the environment.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + started + new habits + to protect the environment."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "learned", "conflict", "resolution", "skills", "through", "mediation", "training"],
-            correctAnswer: "She has learned conflict resolution skills through mediation training.",
-            correctFeedback: "Perfect! 'She has learned conflict resolution skills through mediation training' is correct. Valuable interpersonal development!",
-            correctFeedbackRu: "Идеально! 'She has learned conflict resolution skills through mediation training' верно. Ценное межличностное развитие!",
-            incorrectFeedback: "Not quite. Remember: She + has + learned + conflict resolution skills + through mediation training.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + learned + conflict resolution skills + through mediation training."
+            words: ["She", "has", "learned", "to", "solve", "arguments", "more", "calmly"],
+            correctAnswer: "She has learned to solve arguments more calmly.",
+            correctFeedback: "Perfect! 'She has learned to solve arguments more calmly' is correct. Valuable life skill!",
+            correctFeedbackRu: "Идеально! 'She has learned to solve arguments more calmly' верно. Ценный жизненный навык!",
+            incorrectFeedback: "Not quite. Remember: She + has + learned + to solve arguments + more calmly.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + learned + to solve arguments + more calmly."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "integrated", "wellness", "practices", "into", "daily", "routines"],
-            correctAnswer: "We have integrated wellness practices into daily routines.",
-            correctFeedback: "Great job! 'We have integrated wellness practices into daily routines' is correct. Excellent holistic health approach!",
-            correctFeedbackRu: "Отличная работа! 'We have integrated wellness practices into daily routines' верно. Отличный холистический подход к здоровью!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + integrated + wellness practices + into daily routines.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + integrated + wellness practices + into daily routines."
+            words: ["We", "have", "added", "healthy", "habits", "to", "our", "daily", "routine"],
+            correctAnswer: "We have added healthy habits to our daily routine.",
+            correctFeedback: "Great job! 'We have added healthy habits to our daily routine' is correct. Excellent health approach!",
+            correctFeedbackRu: "Отличная работа! 'We have added healthy habits to our daily routine' верно. Отличный подход к здоровью!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + added + healthy habits + to our daily routine.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + added + healthy habits + to our daily routine."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "transformed", "limiting", "beliefs", "into", "empowering", "perspectives"],
-            correctAnswer: "They have transformed limiting beliefs into empowering perspectives.",
-            correctFeedback: "Excellent! 'They have transformed limiting beliefs into empowering perspectives' is correct. Profound mindset evolution!",
-            correctFeedbackRu: "Отлично! 'They have transformed limiting beliefs into empowering perspectives' верно. Глубокая эволюция мышления!",
-            incorrectFeedback: "Not correct. The right order is: They + have + transformed + limiting beliefs + into empowering perspectives.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + transformed + limiting beliefs + into empowering perspectives."
+            words: ["They", "have", "changed", "negative", "thoughts", "into", "positive", "ones"],
+            correctAnswer: "They have changed negative thoughts into positive ones.",
+            correctFeedback: "Excellent! 'They have changed negative thoughts into positive ones' is correct. Wonderful mindset change!",
+            correctFeedbackRu: "Отлично! 'They have changed negative thoughts into positive ones' верно. Прекрасное изменение мышления!",
+            incorrectFeedback: "Not correct. The right order is: They + have + changed + negative thoughts + into positive ones.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + changed + negative thoughts + into positive ones."
         }
     ]
 };
@@ -3238,107 +3238,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
 Page 4: Creative Arts and Cultural Experiences
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] = {
-    title: "Present Perfect - Creative Arts and Cultural Experiences",
+    title: "Present Perfect - Hobbies and Free Time",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "composed", "original", "music", "for", "theater", "productions"],
-            correctAnswer: "I have composed original music for theater productions.",
-            correctFeedback: "Excellent! 'I have composed original music for theater productions' is correct. Brilliant creative collaboration!",
-            correctFeedbackRu: "Отлично! 'I have composed original music for theater productions' верно. Блестящее творческое сотрудничество!",
-            incorrectFeedback: "Try again. Remember: I + have + composed + original music + for theater productions.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + composed + original music + for theater productions."
+            words: ["I", "have", "written", "a", "few", "songs", "for", "my", "guitar"],
+            correctAnswer: "I have written a few songs for my guitar.",
+            correctFeedback: "Excellent! 'I have written a few songs for my guitar' is correct. Nice creative hobby!",
+            correctFeedbackRu: "Отлично! 'I have written a few songs for my guitar' верно. Приятное творческое хобби!",
+            incorrectFeedback: "Try again. Remember: I + have + written + a few songs + for my guitar.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + written + a few songs + for my guitar."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "exhibited", "paintings", "in", "prestigious", "art", "galleries"],
-            correctAnswer: "She has exhibited paintings in prestigious art galleries.",
-            correctFeedback: "Perfect! 'She has exhibited paintings in prestigious art galleries' is correct. Outstanding artistic recognition!",
-            correctFeedbackRu: "Идеально! 'She has exhibited paintings in prestigious art galleries' верно. Выдающееся художественное признание!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + exhibited + paintings + in prestigious art galleries.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + exhibited + paintings + in prestigious art galleries."
+            words: ["She", "has", "shown", "her", "paintings", "at", "the", "local", "gallery"],
+            correctAnswer: "She has shown her paintings at the local gallery.",
+            correctFeedback: "Perfect! 'She has shown her paintings at the local gallery' is correct. Outstanding hobby achievement!",
+            correctFeedbackRu: "Идеально! 'She has shown her paintings at the local gallery' верно. Отличное достижение в хобби!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + shown + her paintings + at the local gallery.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + shown + her paintings + at the local gallery."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "performed", "traditional", "dances", "from", "various", "cultures"],
-            correctAnswer: "We have performed traditional dances from various cultures.",
-            correctFeedback: "Great job! 'We have performed traditional dances from various cultures' is correct. Beautiful cultural celebration!",
-            correctFeedbackRu: "Отличная работа! 'We have performed traditional dances from various cultures' верно. Прекрасное культурное празднование!",
-            incorrectFeedback: "Try again. Remember: We + have + performed + traditional dances + from various cultures.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + performed + traditional dances + from various cultures."
+            words: ["We", "have", "danced", "at", "several", "family", "weddings"],
+            correctAnswer: "We have danced at several family weddings.",
+            correctFeedback: "Great job! 'We have danced at several family weddings' is correct. Beautiful family memories!",
+            correctFeedbackRu: "Отличная работа! 'We have danced at several family weddings' верно. Прекрасные семейные воспоминания!",
+            incorrectFeedback: "Try again. Remember: We + have + danced + at several family weddings.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + danced + at several family weddings."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "created", "documentary", "films", "about", "social", "issues"],
-            correctAnswer: "They have created documentary films about social issues.",
-            correctFeedback: "Excellent! 'They have created documentary films about social issues' is correct. Powerful storytelling for change!",
-            correctFeedbackRu: "Отлично! 'They have created documentary films about social issues' верно. Мощное повествование для изменений!",
-            incorrectFeedback: "Not correct. The right order is: They + have + created + documentary films + about social issues.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + created + documentary films + about social issues."
+            words: ["They", "have", "made", "short", "videos", "about", "their", "trips"],
+            correctAnswer: "They have made short videos about their trips.",
+            correctFeedback: "Excellent! 'They have made short videos about their trips' is correct. Fun way to remember travels!",
+            correctFeedbackRu: "Отлично! 'They have made short videos about their trips' верно. Весёлый способ вспомнить путешествия!",
+            incorrectFeedback: "Not correct. The right order is: They + have + made + short videos + about their trips.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + made + short videos + about their trips."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "sculpted", "magnificent", "statues", "from", "recycled", "materials"],
-            correctAnswer: "He has sculpted magnificent statues from recycled materials.",
-            correctFeedback: "Perfect! 'He has sculpted magnificent statues from recycled materials' is correct. Innovative eco-art creation!",
-            correctFeedbackRu: "Идеально! 'He has sculpted magnificent statues from recycled materials' верно. Инновационное эко-творчество!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + sculpted + magnificent statues + from recycled materials.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + sculpted + magnificent statues + from recycled materials."
+            words: ["He", "has", "made", "small", "statues", "from", "old", "wood"],
+            correctAnswer: "He has made small statues from old wood.",
+            correctFeedback: "Perfect! 'He has made small statues from old wood' is correct. Creative and eco-friendly hobby!",
+            correctFeedbackRu: "Идеально! 'He has made small statues from old wood' верно. Творческое и экологичное хобби!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + made + small statues + from old wood.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + made + small statues + from old wood."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "written", "poetry", "inspired", "by", "nature's", "beauty"],
-            correctAnswer: "You have written poetry inspired by nature's beauty.",
-            correctFeedback: "Great! 'You have written poetry inspired by nature's beauty' is correct. Lyrical connection with nature!",
-            correctFeedbackRu: "Отлично! 'You have written poetry inspired by nature's beauty' верно. Лирическая связь с природой!",
-            incorrectFeedback: "Not right. Remember: You + have + written + poetry + inspired by nature's beauty.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + written + poetry + inspired by nature's beauty."
+            words: ["You", "have", "written", "poems", "about", "the", "beauty", "of", "nature"],
+            correctAnswer: "You have written poems about the beauty of nature.",
+            correctFeedback: "Great! 'You have written poems about the beauty of nature' is correct. Lovely connection with nature!",
+            correctFeedbackRu: "Отлично! 'You have written poems about the beauty of nature' верно. Прекрасная связь с природой!",
+            incorrectFeedback: "Not right. Remember: You + have + written + poems + about the beauty of nature.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + written + poems + about the beauty of nature."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "learned", "calligraphy", "techniques", "from", "master", "artists"],
-            correctAnswer: "I have learned calligraphy techniques from master artists.",
-            correctFeedback: "Excellent! 'I have learned calligraphy techniques from master artists' is correct. Beautiful traditional art mastery!",
-            correctFeedbackRu: "Отлично! 'I have learned calligraphy techniques from master artists' верно. Прекрасное мастерство традиционного искусства!",
-            incorrectFeedback: "Try again. The correct order is: I + have + learned + calligraphy techniques + from master artists.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + learned + calligraphy techniques + from master artists."
+            words: ["I", "have", "learned", "some", "drawing", "tips", "from", "an", "online", "video"],
+            correctAnswer: "I have learned some drawing tips from an online video.",
+            correctFeedback: "Excellent! 'I have learned some drawing tips from an online video' is correct. Nice new skill!",
+            correctFeedbackRu: "Отлично! 'I have learned some drawing tips from an online video' верно. Приятный новый навык!",
+            incorrectFeedback: "Try again. The correct order is: I + have + learned + some drawing tips + from an online video.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + learned + some drawing tips + from an online video."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "directed", "experimental", "theater", "performances", "downtown"],
-            correctAnswer: "She has directed experimental theater performances downtown.",
-            correctFeedback: "Perfect! 'She has directed experimental theater performances downtown' is correct. Cutting-edge artistic leadership!",
-            correctFeedbackRu: "Идеально! 'She has directed experimental theater performances downtown' верно. Передовое художественное руководство!",
-            incorrectFeedback: "Not quite. Remember: She + has + directed + experimental theater performances + downtown.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + directed + experimental theater performances + downtown."
+            words: ["She", "has", "directed", "a", "small", "play", "at", "school"],
+            correctAnswer: "She has directed a small play at school.",
+            correctFeedback: "Perfect! 'She has directed a small play at school' is correct. Impressive achievement!",
+            correctFeedbackRu: "Идеально! 'She has directed a small play at school' верно. Впечатляющее достижение!",
+            incorrectFeedback: "Not quite. Remember: She + has + directed + a small play + at school.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + directed + a small play + at school."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "organized", "multicultural", "festivals", "in", "our", "community"],
-            correctAnswer: "We have organized multicultural festivals in our community.",
-            correctFeedback: "Great job! 'We have organized multicultural festivals in our community' is correct. Wonderful cultural bridge-building!",
-            correctFeedbackRu: "Отличная работа! 'We have organized multicultural festivals in our community' верно. Замечательное построение культурных мостов!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + organized + multicultural festivals + in our community.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + organized + multicultural festivals + in our community."
+            words: ["We", "have", "organized", "a", "small", "festival", "in", "our", "street"],
+            correctAnswer: "We have organized a small festival in our street.",
+            correctFeedback: "Great job! 'We have organized a small festival in our street' is correct. Wonderful community fun!",
+            correctFeedbackRu: "Отличная работа! 'We have organized a small festival in our street' верно. Замечательное веселье для района!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + organized + a small festival + in our street.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + organized + a small festival + in our street."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "preserved", "ancient", "storytelling", "traditions", "through", "recordings"],
-            correctAnswer: "They have preserved ancient storytelling traditions through recordings.",
-            correctFeedback: "Excellent! 'They have preserved ancient storytelling traditions through recordings' is correct. Invaluable cultural preservation! You've completed page 4 of Present Perfect Sentence Building!",
-            correctFeedbackRu: "Отлично! 'They have preserved ancient storytelling traditions through recordings' верно. Бесценное сохранение культуры! Вы завершили страницу 4 Present Perfect Sentence Building!",
-            incorrectFeedback: "Not correct. The right order is: They + have + preserved + ancient storytelling traditions + through recordings.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + preserved + ancient storytelling traditions + through recordings."
+            words: ["They", "have", "recorded", "old", "family", "stories", "on", "video"],
+            correctAnswer: "They have recorded old family stories on video.",
+            correctFeedback: "Excellent! 'They have recorded old family stories on video' is correct. Wonderful family memory! You've completed page 4 of Present Perfect Sentence Building!",
+            correctFeedbackRu: "Отлично! 'They have recorded old family stories on video' верно. Замечательная семейная память! Вы завершили страницу 4 Present Perfect Sentence Building!",
+            incorrectFeedback: "Not correct. The right order is: They + have + recorded + old family stories + on video.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + recorded + old family stories + on video."
         }
     ]
 };
@@ -3347,107 +3347,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
 Page 5: Technology and Innovation Experiences
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] = {
-    title: "Present Perfect - Technology and Innovation Experiences",
+    title: "Present Perfect - Shopping and Technology",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "programmed", "artificial", "intelligence", "applications", "for", "healthcare"],
-            correctAnswer: "I have programmed artificial intelligence applications for healthcare.",
-            correctFeedback: "Excellent! 'I have programmed artificial intelligence applications for healthcare' is correct. Revolutionary medical technology!",
-            correctFeedbackRu: "Отлично! 'I have programmed artificial intelligence applications for healthcare' верно. Революционная медицинская технология!",
-            incorrectFeedback: "Try again. Remember: I + have + programmed + artificial intelligence applications + for healthcare.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + programmed + artificial intelligence applications + for healthcare."
+            words: ["I", "have", "bought", "a", "new", "phone", "for", "my", "family"],
+            correctAnswer: "I have bought a new phone for my family.",
+            correctFeedback: "Excellent! 'I have bought a new phone for my family' is correct. Great shopping choice!",
+            correctFeedbackRu: "Отлично! 'I have bought a new phone for my family' верно. Отличный выбор покупки!",
+            incorrectFeedback: "Try again. Remember: I + have + bought + a new phone + for my family.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + bought + a new phone + for my family."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "designed", "sustainable", "smart", "home", "systems"],
-            correctAnswer: "She has designed sustainable smart home systems.",
-            correctFeedback: "Perfect! 'She has designed sustainable smart home systems' is correct. Brilliant eco-tech innovation!",
-            correctFeedbackRu: "Идеально! 'She has designed sustainable smart home systems' верно. Блестящие эко-технологические инновации!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + designed + sustainable smart home systems.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + designed + sustainable smart home systems."
+            words: ["She", "has", "set", "up", "a", "smart", "speaker", "in", "her", "kitchen"],
+            correctAnswer: "She has set up a smart speaker in her kitchen.",
+            correctFeedback: "Perfect! 'She has set up a smart speaker in her kitchen' is correct. Handy home upgrade!",
+            correctFeedbackRu: "Идеально! 'She has set up a smart speaker in her kitchen' верно. Полезное обновление дома!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + set up + a smart speaker + in her kitchen.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + set up + a smart speaker + in her kitchen."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "developed", "blockchain", "solutions", "for", "secure", "transactions"],
-            correctAnswer: "We have developed blockchain solutions for secure transactions.",
-            correctFeedback: "Great job! 'We have developed blockchain solutions for secure transactions' is correct. Cutting-edge financial security!",
-            correctFeedbackRu: "Отличная работа! 'We have developed blockchain solutions for secure transactions' верно. Передовая финансовая безопасность!",
-            incorrectFeedback: "Try again. Remember: We + have + developed + blockchain solutions + for secure transactions.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + developed + blockchain solutions + for secure transactions."
+            words: ["We", "have", "found", "a", "safe", "app", "for", "online", "payments"],
+            correctAnswer: "We have found a safe app for online payments.",
+            correctFeedback: "Great job! 'We have found a safe app for online payments' is correct. Smart and safe choice!",
+            correctFeedbackRu: "Отличная работа! 'We have found a safe app for online payments' верно. Умный и безопасный выбор!",
+            incorrectFeedback: "Try again. Remember: We + have + found + a safe app + for online payments.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + found + a safe app + for online payments."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "launched", "mobile", "apps", "for", "mental", "health", "support"],
-            correctAnswer: "They have launched mobile apps for mental health support.",
-            correctFeedback: "Excellent! 'They have launched mobile apps for mental health support' is correct. Compassionate digital wellness!",
-            correctFeedbackRu: "Отлично! 'They have launched mobile apps for mental health support' верно. Сострадательное цифровое благополучие!",
-            incorrectFeedback: "Not correct. The right order is: They + have + launched + mobile apps + for mental health support.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + launched + mobile apps + for mental health support."
+            words: ["They", "have", "opened", "a", "new", "app", "for", "booking", "taxis"],
+            correctAnswer: "They have opened a new app for booking taxis.",
+            correctFeedback: "Excellent! 'They have opened a new app for booking taxis' is correct. Useful new service!",
+            correctFeedbackRu: "Отлично! 'They have opened a new app for booking taxis' верно. Полезный новый сервис!",
+            incorrectFeedback: "Not correct. The right order is: They + have + opened + a new app + for booking taxis.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + opened + a new app + for booking taxis."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "created", "virtual", "reality", "educational", "experiences"],
-            correctAnswer: "He has created virtual reality educational experiences.",
-            correctFeedback: "Perfect! 'He has created virtual reality educational experiences' is correct. Immersive learning innovation!",
-            correctFeedbackRu: "Идеально! 'He has created virtual reality educational experiences' верно. Инновации погружающего обучения!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + created + virtual reality educational experiences.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + created + virtual reality educational experiences."
+            words: ["He", "has", "made", "a", "video", "lesson", "for", "his", "students"],
+            correctAnswer: "He has made a video lesson for his students.",
+            correctFeedback: "Perfect! 'He has made a video lesson for his students' is correct. Helpful teaching tool!",
+            correctFeedbackRu: "Идеально! 'He has made a video lesson for his students' верно. Полезный учебный инструмент!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + made + a video lesson + for his students.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + made + a video lesson + for his students."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "optimized", "renewable", "energy", "systems", "through", "machine", "learning"],
-            correctAnswer: "You have optimized renewable energy systems through machine learning.",
-            correctFeedback: "Great! 'You have optimized renewable energy systems through machine learning' is correct. Smart environmental solutions!",
-            correctFeedbackRu: "Отлично! 'You have optimized renewable energy systems through machine learning' верно. Умные экологические решения!",
-            incorrectFeedback: "Not right. Remember: You + have + optimized + renewable energy systems + through machine learning.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + optimized + renewable energy systems + through machine learning."
+            words: ["You", "have", "saved", "money", "on", "electricity", "with", "new", "light", "bulbs"],
+            correctAnswer: "You have saved money on electricity with new light bulbs.",
+            correctFeedback: "Great! 'You have saved money on electricity with new light bulbs' is correct. Smart money-saving idea!",
+            correctFeedbackRu: "Отлично! 'You have saved money on electricity with new light bulbs' верно. Умная идея для экономии денег!",
+            incorrectFeedback: "Not right. Remember: You + have + saved + money + on electricity + with new light bulbs.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + saved + money + on electricity + with new light bulbs."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "automated", "complex", "data", "analysis", "processes"],
-            correctAnswer: "I have automated complex data analysis processes.",
-            correctFeedback: "Excellent! 'I have automated complex data analysis processes' is correct. Efficient workflow transformation!",
-            correctFeedbackRu: "Отлично! 'I have automated complex data analysis processes' верно. Эффективная трансформация рабочего процесса!",
-            incorrectFeedback: "Try again. The correct order is: I + have + automated + complex data analysis processes.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + automated + complex data analysis processes."
+            words: ["I", "have", "organized", "my", "photos", "on", "my", "computer"],
+            correctAnswer: "I have organized my photos on my computer.",
+            correctFeedback: "Excellent! 'I have organized my photos on my computer' is correct. Efficient and tidy work!",
+            correctFeedbackRu: "Отлично! 'I have organized my photos on my computer' верно. Аккуратная и эффективная работа!",
+            incorrectFeedback: "Try again. The correct order is: I + have + organized + my photos + on my computer.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + organized + my photos + on my computer."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "pioneered", "3D", "printing", "techniques", "for", "medical", "devices"],
-            correctAnswer: "She has pioneered 3D printing techniques for medical devices.",
-            correctFeedback: "Perfect! 'She has pioneered 3D printing techniques for medical devices' is correct. Groundbreaking medical manufacturing!",
-            correctFeedbackRu: "Идеально! 'She has pioneered 3D printing techniques for medical devices' верно. Новаторское медицинское производство!",
-            incorrectFeedback: "Not quite. Remember: She + has + pioneered + 3D printing techniques + for medical devices.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + pioneered + 3D printing techniques + for medical devices."
+            words: ["She", "has", "printed", "a", "toy", "for", "her", "little", "brother"],
+            correctAnswer: "She has printed a toy for her little brother.",
+            correctFeedback: "Perfect! 'She has printed a toy for her little brother' is correct. Sweet family gift!",
+            correctFeedbackRu: "Идеально! 'She has printed a toy for her little brother' верно. Милый подарок для семьи!",
+            incorrectFeedback: "Not quite. Remember: She + has + printed + a toy + for her little brother.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + printed + a toy + for her little brother."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "integrated", "IoT", "sensors", "into", "urban", "infrastructure"],
-            correctAnswer: "We have integrated IoT sensors into urban infrastructure.",
-            correctFeedback: "Great job! 'We have integrated IoT sensors into urban infrastructure' is correct. Smart city advancement!",
-            correctFeedbackRu: "Отличная работа! 'We have integrated IoT sensors into urban infrastructure' верно. Развитие умного города!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + integrated + IoT sensors + into urban infrastructure.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + integrated + IoT sensors + into urban infrastructure."
+            words: ["We", "have", "put", "cameras", "outside", "our", "house", "for", "safety"],
+            correctAnswer: "We have put cameras outside our house for safety.",
+            correctFeedback: "Great job! 'We have put cameras outside our house for safety' is correct. Sensible safety choice!",
+            correctFeedbackRu: "Отличная работа! 'We have put cameras outside our house for safety' верно. Разумный выбор безопасности!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + put + cameras + outside our house + for safety.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + put + cameras + outside our house + for safety."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "revolutionized", "online", "learning", "through", "adaptive", "algorithms"],
-            correctAnswer: "They have revolutionized online learning through adaptive algorithms.",
-            correctFeedback: "Excellent! 'They have revolutionized online learning through adaptive algorithms' is correct. Personalized education transformation!",
-            correctFeedbackRu: "Отлично! 'They have revolutionized online learning through adaptive algorithms' верно. Трансформация персонализированного образования!",
-            incorrectFeedback: "Not correct. The right order is: They + have + revolutionized + online learning + through adaptive algorithms.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + revolutionized + online learning + through adaptive algorithms."
+            words: ["They", "have", "changed", "online", "learning", "with", "a", "helpful", "app"],
+            correctAnswer: "They have changed online learning with a helpful app.",
+            correctFeedback: "Excellent! 'They have changed online learning with a helpful app' is correct. Useful new tool for students!",
+            correctFeedbackRu: "Отлично! 'They have changed online learning with a helpful app' верно. Полезный новый инструмент для студентов!",
+            incorrectFeedback: "Not correct. The right order is: They + have + changed + online learning + with a helpful app.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + changed + online learning + with a helpful app."
         }
     ]
 };
@@ -3456,107 +3456,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
 Page 6: Community Service and Social Impact
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] = {
-    title: "Present Perfect - Community Service and Social Impact",
+    title: "Present Perfect - Helping Others",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "volunteered", "at", "homeless", "shelters", "every", "weekend"],
-            correctAnswer: "I have volunteered at homeless shelters every weekend.",
-            correctFeedback: "Excellent! 'I have volunteered at homeless shelters every weekend' is correct. Compassionate community service!",
-            correctFeedbackRu: "Отлично! 'I have volunteered at homeless shelters every weekend' верно. Сострадательная общественная служба!",
-            incorrectFeedback: "Try again. Remember: I + have + volunteered + at homeless shelters + every weekend.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + volunteered + at homeless shelters + every weekend."
+            words: ["I", "have", "helped", "at", "the", "food", "bank", "every", "weekend"],
+            correctAnswer: "I have helped at the food bank every weekend.",
+            correctFeedback: "Excellent! 'I have helped at the food bank every weekend' is correct. Kind community service!",
+            correctFeedbackRu: "Отлично! 'I have helped at the food bank every weekend' верно. Доброе служение сообществу!",
+            incorrectFeedback: "Try again. Remember: I + have + helped + at the food bank + every weekend.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + helped + at the food bank + every weekend."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "organized", "fundraising", "events", "for", "local", "charities"],
-            correctAnswer: "She has organized fundraising events for local charities.",
-            correctFeedback: "Perfect! 'She has organized fundraising events for local charities' is correct. Inspiring philanthropic leadership!",
-            correctFeedbackRu: "Идеально! 'She has organized fundraising events for local charities' верно. Вдохновляющее филантропическое лидерство!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + organized + fundraising events + for local charities.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + organized + fundraising events + for local charities."
+            words: ["She", "has", "organized", "a", "few", "events", "for", "local", "charities"],
+            correctAnswer: "She has organized a few events for local charities.",
+            correctFeedback: "Perfect! 'She has organized a few events for local charities' is correct. Inspiring leadership!",
+            correctFeedbackRu: "Идеально! 'She has organized a few events for local charities' верно. Вдохновляющее лидерство!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + organized + a few events + for local charities.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + organized + a few events + for local charities."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "established", "mentorship", "programs", "for", "underprivileged", "youth"],
-            correctAnswer: "We have established mentorship programs for underprivileged youth.",
-            correctFeedback: "Great job! 'We have established mentorship programs for underprivileged youth' is correct. Transformative youth empowerment!",
-            correctFeedbackRu: "Отличная работа! 'We have established mentorship programs for underprivileged youth' верно. Преобразующее расширение возможностей молодежи!",
-            incorrectFeedback: "Try again. Remember: We + have + established + mentorship programs + for underprivileged youth.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + established + mentorship programs + for underprivileged youth."
+            words: ["We", "have", "started", "a", "small", "club", "for", "young", "people"],
+            correctAnswer: "We have started a small club for young people.",
+            correctFeedback: "Great job! 'We have started a small club for young people' is correct. Wonderful youth support!",
+            correctFeedbackRu: "Отличная работа! 'We have started a small club for young people' верно. Замечательная поддержка молодёжи!",
+            incorrectFeedback: "Try again. Remember: We + have + started + a small club + for young people.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + started + a small club + for young people."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "provided", "free", "meals", "to", "senior", "citizens"],
-            correctAnswer: "They have provided free meals to senior citizens.",
-            correctFeedback: "Excellent! 'They have provided free meals to senior citizens' is correct. Caring elder support!",
-            correctFeedbackRu: "Отлично! 'They have provided free meals to senior citizens' верно. Заботливая поддержка пожилых!",
-            incorrectFeedback: "Not correct. The right order is: They + have + provided + free meals + to senior citizens.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + provided + free meals + to senior citizens."
+            words: ["They", "have", "given", "free", "meals", "to", "elderly", "neighbors"],
+            correctAnswer: "They have given free meals to elderly neighbors.",
+            correctFeedback: "Excellent! 'They have given free meals to elderly neighbors' is correct. Caring support for neighbors!",
+            correctFeedbackRu: "Отлично! 'They have given free meals to elderly neighbors' верно. Заботливая поддержка соседей!",
+            incorrectFeedback: "Not correct. The right order is: They + have + given + free meals + to elderly neighbors.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + given + free meals + to elderly neighbors."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "taught", "literacy", "classes", "in", "underserved", "communities"],
-            correctAnswer: "He has taught literacy classes in underserved communities.",
-            correctFeedback: "Perfect! 'He has taught literacy classes in underserved communities' is correct. Educational equity advancement!",
-            correctFeedbackRu: "Идеально! 'He has taught literacy classes in underserved communities' верно. Продвижение образовательного равенства!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + taught + literacy classes + in underserved communities.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + taught + literacy classes + in underserved communities."
+            words: ["He", "has", "taught", "reading", "classes", "at", "the", "local", "library"],
+            correctAnswer: "He has taught reading classes at the local library.",
+            correctFeedback: "Perfect! 'He has taught reading classes at the local library' is correct. Helpful teaching work!",
+            correctFeedbackRu: "Идеально! 'He has taught reading classes at the local library' верно. Полезная преподавательская работа!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + taught + reading classes + at the local library.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + taught + reading classes + at the local library."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "coordinated", "disaster", "relief", "efforts", "effectively"],
-            correctAnswer: "You have coordinated disaster relief efforts effectively.",
-            correctFeedback: "Great! 'You have coordinated disaster relief efforts effectively' is correct. Vital emergency response leadership!",
-            correctFeedbackRu: "Отлично! 'You have coordinated disaster relief efforts effectively' верно. Жизненно важное лидерство в чрезвычайных ситуациях!",
-            incorrectFeedback: "Not right. Remember: You + have + coordinated + disaster relief efforts + effectively.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + coordinated + disaster relief efforts + effectively."
+            words: ["You", "have", "organized", "help", "for", "families", "after", "the", "storm"],
+            correctAnswer: "You have organized help for families after the storm.",
+            correctFeedback: "Great! 'You have organized help for families after the storm' is correct. Important emergency support!",
+            correctFeedbackRu: "Отлично! 'You have organized help for families after the storm' верно. Важная помощь в чрезвычайной ситуации!",
+            incorrectFeedback: "Not right. Remember: You + have + organized + help + for families + after the storm.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + organized + help + for families + after the storm."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "advocated", "for", "environmental", "protection", "policies"],
-            correctAnswer: "I have advocated for environmental protection policies.",
-            correctFeedback: "Excellent! 'I have advocated for environmental protection policies' is correct. Important ecological activism!",
-            correctFeedbackRu: "Отлично! 'I have advocated for environmental protection policies' верно. Важная экологическая активность!",
-            incorrectFeedback: "Try again. The correct order is: I + have + advocated + for environmental protection policies.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + advocated + for environmental protection policies."
+            words: ["I", "have", "asked", "the", "city", "for", "cleaner", "parks"],
+            correctAnswer: "I have asked the city for cleaner parks.",
+            correctFeedback: "Excellent! 'I have asked the city for cleaner parks' is correct. Great local action!",
+            correctFeedbackRu: "Отлично! 'I have asked the city for cleaner parks' верно. Отличное местное действие!",
+            incorrectFeedback: "Try again. The correct order is: I + have + asked + the city + for cleaner parks.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + asked + the city + for cleaner parks."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "counseled", "families", "through", "difficult", "times"],
-            correctAnswer: "She has counseled families through difficult times.",
-            correctFeedback: "Perfect! 'She has counseled families through difficult times' is correct. Compassionate family support!",
-            correctFeedbackRu: "Идеально! 'She has counseled families through difficult times' верно. Сострадательная семейная поддержка!",
-            incorrectFeedback: "Not quite. Remember: She + has + counseled + families + through difficult times.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + counseled + families + through difficult times."
+            words: ["She", "has", "supported", "families", "through", "difficult", "times"],
+            correctAnswer: "She has supported families through difficult times.",
+            correctFeedback: "Perfect! 'She has supported families through difficult times' is correct. Compassionate support!",
+            correctFeedbackRu: "Идеально! 'She has supported families through difficult times' верно. Сострадательная поддержка!",
+            incorrectFeedback: "Not quite. Remember: She + has + supported + families + through difficult times.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + supported + families + through difficult times."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "built", "accessible", "playgrounds", "for", "disabled", "children"],
-            correctAnswer: "We have built accessible playgrounds for disabled children.",
-            correctFeedback: "Great job! 'We have built accessible playgrounds for disabled children' is correct. Inclusive community development!",
-            correctFeedbackRu: "Отличная работа! 'We have built accessible playgrounds for disabled children' верно. Инклюзивное развитие сообщества!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + built + accessible playgrounds + for disabled children.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + built + accessible playgrounds + for disabled children."
+            words: ["We", "have", "built", "a", "new", "playground", "for", "the", "children"],
+            correctAnswer: "We have built a new playground for the children.",
+            correctFeedback: "Great job! 'We have built a new playground for the children' is correct. Wonderful community project!",
+            correctFeedbackRu: "Отличная работа! 'We have built a new playground for the children' верно. Замечательный проект для района!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + built + a new playground + for the children.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + built + a new playground + for the children."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "initiated", "community", "gardens", "in", "urban", "neighborhoods"],
-            correctAnswer: "They have initiated community gardens in urban neighborhoods.",
-            correctFeedback: "Excellent! 'They have initiated community gardens in urban neighborhoods' is correct. Green urban transformation!",
-            correctFeedbackRu: "Отлично! 'They have initiated community gardens in urban neighborhoods' верно. Зеленая городская трансформация!",
-            incorrectFeedback: "Not correct. The right order is: They + have + initiated + community gardens + in urban neighborhoods.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + initiated + community gardens + in urban neighborhoods."
+            words: ["They", "have", "started", "a", "garden", "in", "our", "neighborhood"],
+            correctAnswer: "They have started a garden in our neighborhood.",
+            correctFeedback: "Excellent! 'They have started a garden in our neighborhood' is correct. Nice green project!",
+            correctFeedbackRu: "Отлично! 'They have started a garden in our neighborhood' верно. Приятный зелёный проект!",
+            incorrectFeedback: "Not correct. The right order is: They + have + started + a garden + in our neighborhood.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + started + a garden + in our neighborhood."
         }
     ]
 };
@@ -3565,107 +3565,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
 Page 7: Health and Wellness Achievements
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] = {
-    title: "Present Perfect - Health and Wellness Achievements",
+    title: "Present Perfect - Health and Wellness",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "maintained", "regular", "exercise", "routine", "for", "five", "years"],
-            correctAnswer: "I have maintained regular exercise routine for five years.",
-            correctFeedback: "Excellent! 'I have maintained regular exercise routine for five years' is correct. Consistent fitness dedication!",
-            correctFeedbackRu: "Отлично! 'I have maintained regular exercise routine for five years' верно. Последовательная преданность фитнесу!",
-            incorrectFeedback: "Try again. Remember: I + have + maintained + regular exercise routine + for five years.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + maintained + regular exercise routine + for five years."
+            words: ["I", "have", "gone", "to", "the", "gym", "three", "times", "this", "week"],
+            correctAnswer: "I have gone to the gym three times this week.",
+            correctFeedback: "Excellent! 'I have gone to the gym three times this week' is correct. Consistent fitness habit!",
+            correctFeedbackRu: "Отлично! 'I have gone to the gym three times this week' верно. Последовательная привычка к фитнесу!",
+            incorrectFeedback: "Try again. Remember: I + have + gone + to the gym + three times this week.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + gone + to the gym + three times this week."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "completed", "marathon", "races", "on", "different", "continents"],
-            correctAnswer: "She has completed marathon races on different continents.",
-            correctFeedback: "Perfect! 'She has completed marathon races on different continents' is correct. Global running achievement!",
-            correctFeedbackRu: "Идеально! 'She has completed marathon races on different continents' верно. Глобальное беговое достижение!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + completed + marathon races + on different continents.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + completed + marathon races + on different continents."
+            words: ["She", "has", "run", "in", "races", "in", "two", "different", "cities"],
+            correctAnswer: "She has run in races in two different cities.",
+            correctFeedback: "Perfect! 'She has run in races in two different cities' is correct. Great running achievement!",
+            correctFeedbackRu: "Идеально! 'She has run in races in two different cities' верно. Отличное беговое достижение!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + run + in races + in two different cities.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + run + in races + in two different cities."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "practiced", "meditation", "together", "daily", "this", "year"],
-            correctAnswer: "We have practiced meditation together daily this year.",
-            correctFeedback: "Great job! 'We have practiced meditation together daily this year' is correct. Mindful partnership journey!",
-            correctFeedbackRu: "Отличная работа! 'We have practiced meditation together daily this year' верно. Осознанное партнерское путешествие!",
-            incorrectFeedback: "Try again. Remember: We + have + practiced + meditation together + daily this year.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + practiced + meditation together + daily this year."
+            words: ["We", "have", "practiced", "yoga", "together", "every", "morning", "this", "month"],
+            correctAnswer: "We have practiced yoga together every morning this month.",
+            correctFeedback: "Great job! 'We have practiced yoga together every morning this month' is correct. Nice shared habit!",
+            correctFeedbackRu: "Отличная работа! 'We have practiced yoga together every morning this month' верно. Приятная общая привычка!",
+            incorrectFeedback: "Try again. Remember: We + have + practiced + yoga together + every morning this month.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + practiced + yoga together + every morning this month."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "eliminated", "processed", "foods", "from", "their", "diet"],
-            correctAnswer: "They have eliminated processed foods from their diet.",
-            correctFeedback: "Excellent! 'They have eliminated processed foods from their diet' is correct. Healthy nutrition transformation!",
-            correctFeedbackRu: "Отлично! 'They have eliminated processed foods from their diet' верно. Здоровая трансформация питания!",
-            incorrectFeedback: "Not correct. The right order is: They + have + eliminated + processed foods + from their diet.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + eliminated + processed foods + from their diet."
+            words: ["They", "have", "stopped", "eating", "fast", "food", "this", "year"],
+            correctAnswer: "They have stopped eating fast food this year.",
+            correctFeedback: "Excellent! 'They have stopped eating fast food this year' is correct. Healthy food choice!",
+            correctFeedbackRu: "Отлично! 'They have stopped eating fast food this year' верно. Здоровый выбор питания!",
+            incorrectFeedback: "Not correct. The right order is: They + have + stopped + eating fast food + this year.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + stopped + eating fast food + this year."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "improved", "mental", "health", "through", "therapy", "sessions"],
-            correctAnswer: "He has improved mental health through therapy sessions.",
-            correctFeedback: "Perfect! 'He has improved mental health through therapy sessions' is correct. Brave psychological wellness journey!",
-            correctFeedbackRu: "Идеально! 'He has improved mental health through therapy sessions' верно. Смелое путешествие психологического благополучия!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + improved + mental health + through therapy sessions.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + improved + mental health + through therapy sessions."
+            words: ["He", "has", "felt", "better", "after", "talking", "to", "a", "doctor"],
+            correctAnswer: "He has felt better after talking to a doctor.",
+            correctFeedback: "Perfect! 'He has felt better after talking to a doctor' is correct. Great step for his health!",
+            correctFeedbackRu: "Идеально! 'He has felt better after talking to a doctor' верно. Отличный шаг для здоровья!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + felt + better + after talking to a doctor.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + felt + better + after talking to a doctor."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "achieved", "work-life", "balance", "through", "boundary", "setting"],
-            correctAnswer: "You have achieved work-life balance through boundary setting.",
-            correctFeedback: "Great! 'You have achieved work-life balance through boundary setting' is correct. Wise lifestyle management!",
-            correctFeedbackRu: "Отлично! 'You have achieved work-life balance through boundary setting' верно. Мудрое управление образом жизни!",
-            incorrectFeedback: "Not right. Remember: You + have + achieved + work-life balance + through boundary setting.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + achieved + work-life balance + through boundary setting."
+            words: ["You", "have", "found", "more", "free", "time", "for", "your", "family"],
+            correctAnswer: "You have found more free time for your family.",
+            correctFeedback: "Great! 'You have found more free time for your family' is correct. Wise use of time!",
+            correctFeedbackRu: "Отлично! 'You have found more free time for your family' верно. Мудрое использование времени!",
+            incorrectFeedback: "Not right. Remember: You + have + found + more free time + for your family.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + found + more free time + for your family."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "reduced", "stress", "levels", "significantly", "this", "semester"],
-            correctAnswer: "I have reduced stress levels significantly this semester.",
-            correctFeedback: "Excellent! 'I have reduced stress levels significantly this semester' is correct. Effective stress management!",
-            correctFeedbackRu: "Отлично! 'I have reduced stress levels significantly this semester' верно. Эффективное управление стрессом!",
-            incorrectFeedback: "Try again. The correct order is: I + have + reduced + stress levels + significantly this semester.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + reduced + stress levels + significantly this semester."
+            words: ["I", "have", "felt", "less", "stressed", "this", "semester"],
+            correctAnswer: "I have felt less stressed this semester.",
+            correctFeedback: "Excellent! 'I have felt less stressed this semester' is correct. Effective stress management!",
+            correctFeedbackRu: "Отлично! 'I have felt less stressed this semester' верно. Эффективное управление стрессом!",
+            incorrectFeedback: "Try again. The correct order is: I + have + felt + less stressed + this semester.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + felt + less stressed + this semester."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "recovered", "from", "injury", "through", "physical", "therapy"],
-            correctAnswer: "She has recovered from injury through physical therapy.",
-            correctFeedback: "Perfect! 'She has recovered from injury through physical therapy' is correct. Inspiring rehabilitation success!",
-            correctFeedbackRu: "Идеально! 'She has recovered from injury through physical therapy' верно. Вдохновляющий успех реабилитации!",
-            incorrectFeedback: "Not quite. Remember: She + has + recovered + from injury + through physical therapy.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + recovered + from injury + through physical therapy."
+            words: ["She", "has", "recovered", "well", "after", "her", "knee", "injury"],
+            correctAnswer: "She has recovered well after her knee injury.",
+            correctFeedback: "Perfect! 'She has recovered well after her knee injury' is correct. Inspiring recovery!",
+            correctFeedbackRu: "Идеально! 'She has recovered well after her knee injury' верно. Вдохновляющее выздоровление!",
+            incorrectFeedback: "Not quite. Remember: She + has + recovered + well + after her knee injury.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + recovered + well + after her knee injury."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "established", "healthy", "sleep", "patterns", "recently"],
-            correctAnswer: "We have established healthy sleep patterns recently.",
-            correctFeedback: "Great job! 'We have established healthy sleep patterns recently' is correct. Important rest optimization!",
-            correctFeedbackRu: "Отличная работа! 'We have established healthy sleep patterns recently' верно. Важная оптимизация отдыха!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + established + healthy sleep patterns + recently.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + established + healthy sleep patterns + recently."
+            words: ["We", "have", "started", "going", "to", "bed", "earlier", "recently"],
+            correctAnswer: "We have started going to bed earlier recently.",
+            correctFeedback: "Great job! 'We have started going to bed earlier recently' is correct. Important healthy habit!",
+            correctFeedbackRu: "Отличная работа! 'We have started going to bed earlier recently' верно. Важная здоровая привычка!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + started + going to bed + earlier recently.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + started + going to bed + earlier recently."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "incorporated", "mindfulness", "into", "workplace", "culture"],
-            correctAnswer: "They have incorporated mindfulness into workplace culture.",
-            correctFeedback: "Excellent! 'They have incorporated mindfulness into workplace culture' is correct. Progressive wellness integration! You've completed page 7 of Present Perfect Sentence Building!",
-            correctFeedbackRu: "Отлично! 'They have incorporated mindfulness into workplace culture' верно. Прогрессивная интеграция благополучия! Вы завершили страницу 7 Present Perfect Sentence Building!",
-            incorrectFeedback: "Not correct. The right order is: They + have + incorporated + mindfulness + into workplace culture.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + incorporated + mindfulness + into workplace culture."
+            words: ["They", "have", "added", "short", "walks", "to", "their", "work", "day"],
+            correctAnswer: "They have added short walks to their work day.",
+            correctFeedback: "Excellent! 'They have added short walks to their work day' is correct. Healthy new habit! You've completed page 7 of Present Perfect Sentence Building!",
+            correctFeedbackRu: "Отлично! 'They have added short walks to their work day' верно. Здоровая новая привычка! Вы завершили страницу 7 Present Perfect Sentence Building!",
+            incorrectFeedback: "Not correct. The right order is: They + have + added + short walks + to their work day.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + added + short walks + to their work day."
         }
     ]
 };
@@ -3674,107 +3674,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
 Page 8: Environmental and Sustainability Actions
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] = {
-    title: "Present Perfect - Environmental and Sustainability Actions",
+    title: "Present Perfect - Nature and the Environment",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "planted", "native", "trees", "in", "deforested", "areas"],
-            correctAnswer: "I have planted native trees in deforested areas.",
-            correctFeedback: "Excellent! 'I have planted native trees in deforested areas' is correct. Important reforestation contribution!",
-            correctFeedbackRu: "Отлично! 'I have planted native trees in deforested areas' верно. Важный вклад в лесовосстановление!",
-            incorrectFeedback: "Try again. Remember: I + have + planted + native trees + in deforested areas.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + planted + native trees + in deforested areas."
+            words: ["I", "have", "planted", "trees", "in", "our", "local", "park"],
+            correctAnswer: "I have planted trees in our local park.",
+            correctFeedback: "Excellent! 'I have planted trees in our local park' is correct. Nice contribution to nature!",
+            correctFeedbackRu: "Отлично! 'I have planted trees in our local park' верно. Приятный вклад в природу!",
+            incorrectFeedback: "Try again. Remember: I + have + planted + trees + in our local park.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + planted + trees + in our local park."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "converted", "her", "home", "to", "solar", "energy"],
-            correctAnswer: "She has converted her home to solar energy.",
-            correctFeedback: "Perfect! 'She has converted her home to solar energy' is correct. Clean energy transformation!",
-            correctFeedbackRu: "Идеально! 'She has converted her home to solar energy' верно. Трансформация чистой энергии!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + converted + her home + to solar energy.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + converted + her home + to solar energy."
+            words: ["She", "has", "put", "solar", "panels", "on", "her", "roof"],
+            correctAnswer: "She has put solar panels on her roof.",
+            correctFeedback: "Perfect! 'She has put solar panels on her roof' is correct. Smart energy choice!",
+            correctFeedbackRu: "Идеально! 'She has put solar panels on her roof' верно. Умный выбор энергии!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + put + solar panels + on her roof.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + put + solar panels + on her roof."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "eliminated", "single-use", "plastics", "from", "our", "office"],
-            correctAnswer: "We have eliminated single-use plastics from our office.",
-            correctFeedback: "Great job! 'We have eliminated single-use plastics from our office' is correct. Workplace sustainability leadership!",
-            correctFeedbackRu: "Отличная работа! 'We have eliminated single-use plastics from our office' верно. Лидерство в устойчивости рабочего места!",
-            incorrectFeedback: "Try again. Remember: We + have + eliminated + single-use plastics + from our office.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + eliminated + single-use plastics + from our office."
+            words: ["We", "have", "stopped", "using", "plastic", "bags", "at", "the", "office"],
+            correctAnswer: "We have stopped using plastic bags at the office.",
+            correctFeedback: "Great job! 'We have stopped using plastic bags at the office' is correct. Good workplace habit!",
+            correctFeedbackRu: "Отличная работа! 'We have stopped using plastic bags at the office' верно. Хорошая привычка на работе!",
+            incorrectFeedback: "Try again. Remember: We + have + stopped + using plastic bags + at the office.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + stopped + using plastic bags + at the office."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "implemented", "zero-waste", "policies", "in", "their", "restaurant"],
-            correctAnswer: "They have implemented zero-waste policies in their restaurant.",
-            correctFeedback: "Excellent! 'They have implemented zero-waste policies in their restaurant' is correct. Circular economy innovation!",
-            correctFeedbackRu: "Отлично! 'They have implemented zero-waste policies in their restaurant' верно. Инновации циркулярной экономики!",
-            incorrectFeedback: "Not correct. The right order is: They + have + implemented + zero-waste policies + in their restaurant.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + implemented + zero-waste policies + in their restaurant."
+            words: ["They", "have", "started", "recycling", "rules", "in", "their", "restaurant"],
+            correctAnswer: "They have started recycling rules in their restaurant.",
+            correctFeedback: "Excellent! 'They have started recycling rules in their restaurant' is correct. Responsible business choice!",
+            correctFeedbackRu: "Отлично! 'They have started recycling rules in their restaurant' верно. Ответственный выбор для бизнеса!",
+            incorrectFeedback: "Not correct. The right order is: They + have + started + recycling rules + in their restaurant.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + started + recycling rules + in their restaurant."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "restored", "wetland", "ecosystems", "through", "conservation", "work"],
-            correctAnswer: "He has restored wetland ecosystems through conservation work.",
-            correctFeedback: "Perfect! 'He has restored wetland ecosystems through conservation work' is correct. Vital biodiversity protection!",
-            correctFeedbackRu: "Идеально! 'He has restored wetland ecosystems through conservation work' верно. Жизненно важная защита биоразнообразия!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + restored + wetland ecosystems + through conservation work.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + restored + wetland ecosystems + through conservation work."
+            words: ["He", "has", "cleaned", "the", "river", "near", "his", "town"],
+            correctAnswer: "He has cleaned the river near his town.",
+            correctFeedback: "Perfect! 'He has cleaned the river near his town' is correct. Great local action!",
+            correctFeedbackRu: "Идеально! 'He has cleaned the river near his town' верно. Отличное местное действие!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + cleaned + the river + near his town.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + cleaned + the river + near his town."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "promoted", "sustainable", "transportation", "in", "your", "community"],
-            correctAnswer: "You have promoted sustainable transportation in your community.",
-            correctFeedback: "Great! 'You have promoted sustainable transportation in your community' is correct. Green mobility advocacy!",
-            correctFeedbackRu: "Отлично! 'You have promoted sustainable transportation in your community' верно. Адвокация зеленой мобильности!",
-            incorrectFeedback: "Not right. Remember: You + have + promoted + sustainable transportation + in your community.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + promoted + sustainable transportation + in your community."
+            words: ["You", "have", "ridden", "your", "bike", "to", "work", "this", "week"],
+            correctAnswer: "You have ridden your bike to work this week.",
+            correctFeedback: "Great! 'You have ridden your bike to work this week' is correct. Healthy and green choice!",
+            correctFeedbackRu: "Отлично! 'You have ridden your bike to work this week' верно. Здоровый и экологичный выбор!",
+            incorrectFeedback: "Not right. Remember: You + have + ridden + your bike + to work + this week.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + ridden + your bike + to work + this week."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "reduced", "carbon", "footprint", "through", "lifestyle", "changes"],
-            correctAnswer: "I have reduced carbon footprint through lifestyle changes.",
-            correctFeedback: "Excellent! 'I have reduced carbon footprint through lifestyle changes' is correct. Personal climate action!",
-            correctFeedbackRu: "Отлично! 'I have reduced carbon footprint through lifestyle changes' верно. Личное климатическое действие!",
-            incorrectFeedback: "Try again. The correct order is: I + have + reduced + carbon footprint + through lifestyle changes.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + reduced + carbon footprint + through lifestyle changes."
+            words: ["I", "have", "used", "less", "plastic", "this", "month"],
+            correctAnswer: "I have used less plastic this month.",
+            correctFeedback: "Excellent! 'I have used less plastic this month' is correct. Simple everyday action!",
+            correctFeedbackRu: "Отлично! 'I have used less plastic this month' верно. Простое повседневное действие!",
+            incorrectFeedback: "Try again. The correct order is: I + have + used + less plastic + this month.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + used + less plastic + this month."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "educated", "children", "about", "ocean", "conservation"],
-            correctAnswer: "She has educated children about ocean conservation.",
-            correctFeedback: "Perfect! 'She has educated children about ocean conservation' is correct. Marine awareness building!",
-            correctFeedbackRu: "Идеально! 'She has educated children about ocean conservation' верно. Построение морского сознания!",
-            incorrectFeedback: "Not quite. Remember: She + has + educated + children + about ocean conservation.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + educated + children + about ocean conservation."
+            words: ["She", "has", "taught", "children", "about", "keeping", "the", "beach", "clean"],
+            correctAnswer: "She has taught children about keeping the beach clean.",
+            correctFeedback: "Perfect! 'She has taught children about keeping the beach clean' is correct. Great awareness building!",
+            correctFeedbackRu: "Идеально! 'She has taught children about keeping the beach clean' верно. Отличное повышение осведомлённости!",
+            incorrectFeedback: "Not quite. Remember: She + has + taught + children + about keeping the beach clean.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + taught + children + about keeping the beach clean."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "organized", "cleanup", "campaigns", "for", "polluted", "beaches"],
-            correctAnswer: "We have organized cleanup campaigns for polluted beaches.",
-            correctFeedback: "Great job! 'We have organized cleanup campaigns for polluted beaches' is correct. Direct environmental action!",
-            correctFeedbackRu: "Отличная работа! 'We have organized cleanup campaigns for polluted beaches' верно. Прямое экологическое действие!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + organized + cleanup campaigns + for polluted beaches.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + organized + cleanup campaigns + for polluted beaches."
+            words: ["We", "have", "organized", "cleanup", "days", "at", "the", "beach"],
+            correctAnswer: "We have organized cleanup days at the beach.",
+            correctFeedback: "Great job! 'We have organized cleanup days at the beach' is correct. Direct environmental action!",
+            correctFeedbackRu: "Отличная работа! 'We have organized cleanup days at the beach' верно. Прямое экологическое действие!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + organized + cleanup days + at the beach.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + organized + cleanup days + at the beach."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "developed", "sustainable", "farming", "practices", "locally"],
-            correctAnswer: "They have developed sustainable farming practices locally.",
-            correctFeedback: "Excellent! 'They have developed sustainable farming practices locally' is correct. Agricultural sustainability innovation!",
-            correctFeedbackRu: "Отлично! 'They have developed sustainable farming practices locally' верно. Инновации в сельскохозяйственной устойчивости!",
-            incorrectFeedback: "Not correct. The right order is: They + have + developed + sustainable farming practices + locally.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + developed + sustainable farming practices + locally."
+            words: ["They", "have", "grown", "vegetables", "without", "chemicals", "on", "their", "farm"],
+            correctAnswer: "They have grown vegetables without chemicals on their farm.",
+            correctFeedback: "Excellent! 'They have grown vegetables without chemicals on their farm' is correct. Healthy farming choice!",
+            correctFeedbackRu: "Отлично! 'They have grown vegetables without chemicals on their farm' верно. Здоровый выбор для фермы!",
+            incorrectFeedback: "Not correct. The right order is: They + have + grown + vegetables + without chemicals + on their farm.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + grown + vegetables + without chemicals + on their farm."
         }
     ]
 };
@@ -3783,107 +3783,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
 Page 9: Cultural Exchange and Global Connections
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] = {
-    title: "Present Perfect - Cultural Exchange and Global Connections",
+    title: "Present Perfect - Travel and Meeting People",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "hosted", "international", "exchange", "students", "frequently"],
-            correctAnswer: "I have hosted international exchange students frequently.",
-            correctFeedback: "Excellent! 'I have hosted international exchange students frequently' is correct. Global hospitality leadership!",
-            correctFeedbackRu: "Отлично! 'I have hosted international exchange students frequently' верно. Лидерство глобального гостеприимства!",
-            incorrectFeedback: "Try again. Remember: I + have + hosted + international exchange students + frequently.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + hosted + international exchange students + frequently."
+            words: ["I", "have", "hosted", "foreign", "students", "at", "my", "house"],
+            correctAnswer: "I have hosted foreign students at my house.",
+            correctFeedback: "Excellent! 'I have hosted foreign students at my house' is correct. Great hospitality!",
+            correctFeedbackRu: "Отлично! 'I have hosted foreign students at my house' верно. Отличное гостеприимство!",
+            incorrectFeedback: "Try again. Remember: I + have + hosted + foreign students + at my house.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + hosted + foreign students + at my house."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "translated", "literature", "between", "multiple", "languages"],
-            correctAnswer: "She has translated literature between multiple languages.",
-            correctFeedback: "Perfect! 'She has translated literature between multiple languages' is correct. Cross-cultural literary bridge!",
-            correctFeedbackRu: "Идеально! 'She has translated literature between multiple languages' верно. Межкультурный литературный мост!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + translated + literature + between multiple languages.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + translated + literature + between multiple languages."
+            words: ["She", "has", "translated", "a", "book", "into", "two", "languages"],
+            correctAnswer: "She has translated a book into two languages.",
+            correctFeedback: "Perfect! 'She has translated a book into two languages' is correct. Impressive language skill!",
+            correctFeedbackRu: "Идеально! 'She has translated a book into two languages' верно. Впечатляющий языковой навык!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + translated + a book + into two languages.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + translated + a book + into two languages."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "celebrated", "diverse", "cultural", "festivals", "together"],
-            correctAnswer: "We have celebrated diverse cultural festivals together.",
-            correctFeedback: "Great job! 'We have celebrated diverse cultural festivals together' is correct. Beautiful multicultural unity!",
-            correctFeedbackRu: "Отличная работа! 'We have celebrated diverse cultural festivals together' верно. Прекрасное мультикультурное единство!",
-            incorrectFeedback: "Try again. Remember: We + have + celebrated + diverse cultural festivals + together.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + celebrated + diverse cultural festivals + together."
+            words: ["We", "have", "celebrated", "different", "festivals", "together", "this", "year"],
+            correctAnswer: "We have celebrated different festivals together this year.",
+            correctFeedback: "Great job! 'We have celebrated different festivals together this year' is correct. Beautiful shared moments!",
+            correctFeedbackRu: "Отличная работа! 'We have celebrated different festivals together this year' верно. Прекрасные общие моменты!",
+            incorrectFeedback: "Try again. Remember: We + have + celebrated + different festivals + together this year.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + celebrated + different festivals + together this year."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "established", "sister", "city", "relationships", "internationally"],
-            correctAnswer: "They have established sister city relationships internationally.",
-            correctFeedback: "Excellent! 'They have established sister city relationships internationally' is correct. Diplomatic cultural networking!",
-            correctFeedbackRu: "Отлично! 'They have established sister city relationships internationally' верно. Дипломатическое культурное сетевое взаимодействие!",
-            incorrectFeedback: "Not correct. The right order is: They + have + established + sister city relationships + internationally.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + established + sister city relationships + internationally."
+            words: ["They", "have", "become", "friends", "with", "our", "town", "abroad"],
+            correctAnswer: "They have become friends with our town abroad.",
+            correctFeedback: "Excellent! 'They have become friends with our town abroad' is correct. Nice international friendship!",
+            correctFeedbackRu: "Отлично! 'They have become friends with our town abroad' верно. Приятная международная дружба!",
+            incorrectFeedback: "Not correct. The right order is: They + have + become + friends + with our town abroad.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + become + friends + with our town abroad."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "documented", "indigenous", "traditions", "through", "photography"],
-            correctAnswer: "He has documented indigenous traditions through photography.",
-            correctFeedback: "Perfect! 'He has documented indigenous traditions through photography' is correct. Cultural heritage preservation!",
-            correctFeedbackRu: "Идеально! 'He has documented indigenous traditions through photography' верно. Сохранение культурного наследия!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + documented + indigenous traditions + through photography.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + documented + indigenous traditions + through photography."
+            words: ["He", "has", "taken", "photos", "of", "old", "traditions", "in", "his", "village"],
+            correctAnswer: "He has taken photos of old traditions in his village.",
+            correctFeedback: "Perfect! 'He has taken photos of old traditions in his village' is correct. Wonderful way to remember the past!",
+            correctFeedbackRu: "Идеально! 'He has taken photos of old traditions in his village' верно. Прекрасный способ помнить прошлое!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + taken + photos + of old traditions + in his village.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + taken + photos + of old traditions + in his village."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "connected", "communities", "across", "different", "continents"],
-            correctAnswer: "You have connected communities across different continents.",
-            correctFeedback: "Great! 'You have connected communities across different continents' is correct. Global community building!",
-            correctFeedbackRu: "Отлично! 'You have connected communities across different continents' верно. Построение глобального сообщества!",
-            incorrectFeedback: "Not right. Remember: You + have + connected + communities + across different continents.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + connected + communities + across different continents."
+            words: ["You", "have", "made", "friends", "with", "people", "from", "other", "countries"],
+            correctAnswer: "You have made friends with people from other countries.",
+            correctFeedback: "Great! 'You have made friends with people from other countries' is correct. Great new friendships!",
+            correctFeedbackRu: "Отлично! 'You have made friends with people from other countries' верно. Отличные новые дружеские связи!",
+            incorrectFeedback: "Not right. Remember: You + have + made + friends + with people from other countries.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + made + friends + with people from other countries."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "participated", "in", "cultural", "immersion", "programs", "abroad"],
-            correctAnswer: "I have participated in cultural immersion programs abroad.",
-            correctFeedback: "Excellent! 'I have participated in cultural immersion programs abroad' is correct. Deep cross-cultural learning!",
-            correctFeedbackRu: "Отлично! 'I have participated in cultural immersion programs abroad' верно. Глубокое межкультурное обучение!",
-            incorrectFeedback: "Try again. The correct order is: I + have + participated + in cultural immersion programs + abroad.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + participated + in cultural immersion programs + abroad."
+            words: ["I", "have", "taken", "part", "in", "a", "language", "exchange", "abroad"],
+            correctAnswer: "I have taken part in a language exchange abroad.",
+            correctFeedback: "Excellent! 'I have taken part in a language exchange abroad' is correct. Great way to learn!",
+            correctFeedbackRu: "Отлично! 'I have taken part in a language exchange abroad' верно. Отличный способ учиться!",
+            incorrectFeedback: "Try again. The correct order is: I + have + taken + part + in a language exchange + abroad.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + taken + part + in a language exchange + abroad."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "facilitated", "interfaith", "dialogue", "sessions", "regularly"],
-            correctAnswer: "She has facilitated interfaith dialogue sessions regularly.",
-            correctFeedback: "Perfect! 'She has facilitated interfaith dialogue sessions regularly' is correct. Spiritual bridge-building work!",
-            correctFeedbackRu: "Идеально! 'She has facilitated interfaith dialogue sessions regularly' верно. Работа по построению духовных мостов!",
-            incorrectFeedback: "Not quite. Remember: She + has + facilitated + interfaith dialogue sessions + regularly.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + facilitated + interfaith dialogue sessions + regularly."
+            words: ["She", "has", "organized", "talks", "between", "different", "groups", "regularly"],
+            correctAnswer: "She has organized talks between different groups regularly.",
+            correctFeedback: "Perfect! 'She has organized talks between different groups regularly' is correct. Helpful bridge-building work!",
+            correctFeedbackRu: "Идеально! 'She has organized talks between different groups regularly' верно. Полезная работа по объединению людей!",
+            incorrectFeedback: "Not quite. Remember: She + has + organized + talks + between different groups + regularly.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + organized + talks + between different groups + regularly."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "shared", "traditional", "recipes", "with", "global", "friends"],
-            correctAnswer: "We have shared traditional recipes with global friends.",
-            correctFeedback: "Great job! 'We have shared traditional recipes with global friends' is correct. Culinary cultural exchange!",
-            correctFeedbackRu: "Отличная работа! 'We have shared traditional recipes with global friends' верно. Кулинарный культурный обмен!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + shared + traditional recipes + with global friends.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + shared + traditional recipes + with global friends."
+            words: ["We", "have", "shared", "family", "recipes", "with", "friends", "abroad"],
+            correctAnswer: "We have shared family recipes with friends abroad.",
+            correctFeedback: "Great job! 'We have shared family recipes with friends abroad' is correct. Nice food exchange!",
+            correctFeedbackRu: "Отличная работа! 'We have shared family recipes with friends abroad' верно. Приятный обмен рецептами!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + shared + family recipes + with friends abroad.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + shared + family recipes + with friends abroad."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "preserved", "oral", "histories", "from", "elderly", "storytellers"],
-            correctAnswer: "They have preserved oral histories from elderly storytellers.",
-            correctFeedback: "Excellent! 'They have preserved oral histories from elderly storytellers' is correct. Wisdom heritage conservation!",
-            correctFeedbackRu: "Отлично! 'They have preserved oral histories from elderly storytellers' верно. Сохранение наследия мудрости!",
-            incorrectFeedback: "Not correct. The right order is: They + have + preserved + oral histories + from elderly storytellers.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + preserved + oral histories + from elderly storytellers."
+            words: ["They", "have", "written", "down", "stories", "from", "their", "grandparents"],
+            correctAnswer: "They have written down stories from their grandparents.",
+            correctFeedback: "Excellent! 'They have written down stories from their grandparents' is correct. Wonderful family memory!",
+            correctFeedbackRu: "Отлично! 'They have written down stories from their grandparents' верно. Замечательная семейная память!",
+            incorrectFeedback: "Not correct. The right order is: They + have + written down + stories + from their grandparents.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + written down + stories + from their grandparents."
         }
     ]
 };
@@ -3892,107 +3892,107 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
 Page 10: Life Legacy and Future Impact
 ============================================ */
 window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10'] = {
-    title: "Present Perfect - Life Legacy and Future Impact",
+    title: "Present Perfect - Life and Achievements",
     sentenceBuilding: [
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "inspired", "countless", "people", "through", "my", "journey"],
-            correctAnswer: "I have inspired countless people through my journey.",
-            correctFeedback: "Excellent! 'I have inspired countless people through my journey' is correct. Powerful human influence!",
-            correctFeedbackRu: "Отлично! 'I have inspired countless people through my journey' верно. Мощное человеческое влияние!",
-            incorrectFeedback: "Try again. Remember: I + have + inspired + countless people + through my journey.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + inspired + countless people + through my journey."
+            words: ["I", "have", "helped", "many", "friends", "during", "my", "life"],
+            correctAnswer: "I have helped many friends during my life.",
+            correctFeedback: "Excellent! 'I have helped many friends during my life' is correct. Kind and caring person!",
+            correctFeedbackRu: "Отлично! 'I have helped many friends during my life' верно. Добрый и заботливый человек!",
+            incorrectFeedback: "Try again. Remember: I + have + helped + many friends + during my life.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: I + have + helped + many friends + during my life."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "created", "lasting", "change", "in", "educational", "systems"],
-            correctAnswer: "She has created lasting change in educational systems.",
-            correctFeedback: "Perfect! 'She has created lasting change in educational systems' is correct. Transformational educational impact!",
-            correctFeedbackRu: "Идеально! 'She has created lasting change in educational systems' верно. Трансформационное образовательное воздействие!",
-            incorrectFeedback: "Not quite. The correct order is: She + has + created + lasting change + in educational systems.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + created + lasting change + in educational systems."
+            words: ["She", "has", "made", "big", "changes", "at", "her", "school"],
+            correctAnswer: "She has made big changes at her school.",
+            correctFeedback: "Perfect! 'She has made big changes at her school' is correct. Impressive achievement!",
+            correctFeedbackRu: "Идеально! 'She has made big changes at her school' верно. Впечатляющее достижение!",
+            incorrectFeedback: "Not quite. The correct order is: She + has + made + big changes + at her school.",
+            incorrectFeedbackRu: "Не совсем так. Правильный порядок: She + has + made + big changes + at her school."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "built", "bridges", "between", "divided", "communities"],
-            correctAnswer: "We have built bridges between divided communities.",
-            correctFeedback: "Great job! 'We have built bridges between divided communities' is correct. Peaceful reconciliation work!",
-            correctFeedbackRu: "Отличная работа! 'We have built bridges between divided communities' верно. Работа мирного примирения!",
-            incorrectFeedback: "Try again. Remember: We + have + built + bridges + between divided communities.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + built + bridges + between divided communities."
+            words: ["We", "have", "brought", "two", "families", "closer", "together"],
+            correctAnswer: "We have brought two families closer together.",
+            correctFeedback: "Great job! 'We have brought two families closer together' is correct. Wonderful family work!",
+            correctFeedbackRu: "Отличная работа! 'We have brought two families closer together' верно. Замечательная семейная работа!",
+            incorrectFeedback: "Try again. Remember: We + have + brought + two families + closer together.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: We + have + brought + two families + closer together."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "empowered", "future", "generations", "through", "mentorship"],
-            correctAnswer: "They have empowered future generations through mentorship.",
-            correctFeedback: "Excellent! 'They have empowered future generations through mentorship' is correct. Generational wisdom transfer!",
-            correctFeedbackRu: "Отлично! 'They have empowered future generations through mentorship' верно. Передача поколенческой мудрости!",
-            incorrectFeedback: "Not correct. The right order is: They + have + empowered + future generations + through mentorship.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + empowered + future generations + through mentorship."
+            words: ["They", "have", "helped", "younger", "students", "with", "their", "homework"],
+            correctAnswer: "They have helped younger students with their homework.",
+            correctFeedback: "Excellent! 'They have helped younger students with their homework' is correct. Kind support for students!",
+            correctFeedbackRu: "Отлично! 'They have helped younger students with their homework' верно. Добрая поддержка для студентов!",
+            incorrectFeedback: "Not correct. The right order is: They + have + helped + younger students + with their homework.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + helped + younger students + with their homework."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "dedicated", "his", "life", "to", "social", "justice"],
-            correctAnswer: "He has dedicated his life to social justice.",
-            correctFeedback: "Perfect! 'He has dedicated his life to social justice' is correct. Noble life purpose commitment!",
-            correctFeedbackRu: "Идеально! 'He has dedicated his life to social justice' верно. Благородная приверженность жизненной цели!",
-            incorrectFeedback: "Try again. The correct structure is: He + has + dedicated + his life + to social justice.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + dedicated + his life + to social justice."
+            words: ["He", "has", "given", "his", "time", "to", "help", "his", "neighbors"],
+            correctAnswer: "He has given his time to help his neighbors.",
+            correctFeedback: "Perfect! 'He has given his time to help his neighbors' is correct. Noble and kind action!",
+            correctFeedbackRu: "Идеально! 'He has given his time to help his neighbors' верно. Благородное и доброе действие!",
+            incorrectFeedback: "Try again. The correct structure is: He + has + given + his time + to help his neighbors.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: He + has + given + his time + to help his neighbors."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "left", "positive", "footprints", "everywhere", "you've", "been"],
-            correctAnswer: "You have left positive footprints everywhere you've been.",
-            correctFeedback: "Great! 'You have left positive footprints everywhere you've been' is correct. Beautiful life impact trail!",
-            correctFeedbackRu: "Отлично! 'You have left positive footprints everywhere you've been' верно. Прекрасный след жизненного воздействия!",
-            incorrectFeedback: "Not right. Remember: You + have + left + positive footprints + everywhere you've been.",
-            incorrectFeedbackRu: "Неверно. Помните: You + have + left + positive footprints + everywhere you've been."
+            words: ["You", "have", "left", "a", "good", "impression", "everywhere", "you've", "been"],
+            correctAnswer: "You have left a good impression everywhere you've been.",
+            correctFeedback: "Great! 'You have left a good impression everywhere you've been' is correct. Beautiful impact on people!",
+            correctFeedbackRu: "Отлично! 'You have left a good impression everywhere you've been' верно. Прекрасное влияние на людей!",
+            incorrectFeedback: "Not right. Remember: You + have + left + a good impression + everywhere you've been.",
+            incorrectFeedbackRu: "Неверно. Помните: You + have + left + a good impression + everywhere you've been."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "contributed", "to", "humanity's", "collective", "wisdom"],
-            correctAnswer: "I have contributed to humanity's collective wisdom.",
-            correctFeedback: "Excellent! 'I have contributed to humanity's collective wisdom' is correct. Universal knowledge enhancement!",
-            correctFeedbackRu: "Отлично! 'I have contributed to humanity's collective wisdom' верно. Улучшение универсального знания!",
-            incorrectFeedback: "Try again. The correct order is: I + have + contributed + to humanity's collective wisdom.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + contributed + to humanity's collective wisdom."
+            words: ["I", "have", "shared", "my", "knowledge", "with", "my", "team"],
+            correctAnswer: "I have shared my knowledge with my team.",
+            correctFeedback: "Excellent! 'I have shared my knowledge with my team' is correct. Helpful team spirit!",
+            correctFeedbackRu: "Отлично! 'I have shared my knowledge with my team' верно. Полезный командный дух!",
+            incorrectFeedback: "Try again. The correct order is: I + have + shared + my knowledge + with my team.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: I + have + shared + my knowledge + with my team."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "planted", "seeds", "of", "hope", "in", "dark", "times"],
-            correctAnswer: "She has planted seeds of hope in dark times.",
-            correctFeedback: "Perfect! 'She has planted seeds of hope in dark times' is correct. Light-bringing inspiration!",
-            correctFeedbackRu: "Идеально! 'She has planted seeds of hope in dark times' верно. Вдохновение, несущее свет!",
-            incorrectFeedback: "Not quite. Remember: She + has + planted + seeds of hope + in dark times.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + has + planted + seeds of hope + in dark times."
+            words: ["She", "has", "given", "hope", "to", "people", "in", "hard", "times"],
+            correctAnswer: "She has given hope to people in hard times.",
+            correctFeedback: "Perfect! 'She has given hope to people in hard times' is correct. Warm and kind inspiration!",
+            correctFeedbackRu: "Идеально! 'She has given hope to people in hard times' верно. Тёплое и доброе вдохновение!",
+            incorrectFeedback: "Not quite. Remember: She + has + given + hope + to people + in hard times.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + has + given + hope + to people + in hard times."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "demonstrated", "that", "change", "is", "possible", "together"],
-            correctAnswer: "We have demonstrated that change is possible together.",
-            correctFeedback: "Great job! 'We have demonstrated that change is possible together' is correct. Collective transformation proof!",
-            correctFeedbackRu: "Отличная работа! 'We have demonstrated that change is possible together' верно. Доказательство коллективной трансформации!",
-            incorrectFeedback: "Try again. The correct structure is: We + have + demonstrated + that change is possible together.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + demonstrated + that change is possible together."
+            words: ["We", "have", "shown", "that", "teamwork", "is", "possible", "together"],
+            correctAnswer: "We have shown that teamwork is possible together.",
+            correctFeedback: "Great job! 'We have shown that teamwork is possible together' is correct. Wonderful proof of teamwork!",
+            correctFeedbackRu: "Отличная работа! 'We have shown that teamwork is possible together' верно. Прекрасное доказательство командной работы!",
+            incorrectFeedback: "Try again. The correct structure is: We + have + shown + that teamwork is possible together.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: We + have + shown + that teamwork is possible together."
         },
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "transformed", "the", "world", "through", "small", "daily", "actions"],
-            correctAnswer: "They have transformed the world through small daily actions.",
-            correctFeedback: "Excellent! 'They have transformed the world through small daily actions' is correct. Profound ripple effect wisdom! You've completed all 10 pages of Present Perfect Sentence Building!",
-            correctFeedbackRu: "Отлично! 'They have transformed the world through small daily actions' верно. Глубокая мудрость эффекта ряби! Вы завершили все 10 страниц Present Perfect Sentence Building!",
-            incorrectFeedback: "Not correct. The right order is: They + have + transformed + the world + through small daily actions.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + transformed + the world + through small daily actions."
+            words: ["They", "have", "changed", "their", "street", "through", "small", "daily", "actions"],
+            correctAnswer: "They have changed their street through small daily actions.",
+            correctFeedback: "Excellent! 'They have changed their street through small daily actions' is correct. Nice everyday impact! You've completed all 10 pages of Present Perfect Sentence Building!",
+            correctFeedbackRu: "Отлично! 'They have changed their street through small daily actions' верно. Приятное повседневное влияние! Вы завершили все 10 страниц Present Perfect Sentence Building!",
+            incorrectFeedback: "Not correct. The right order is: They + have + changed + their street + through small daily actions.",
+            incorrectFeedbackRu: "Неверно. Правильный порядок: They + have + changed + their street + through small daily actions."
         }
     ]
 };

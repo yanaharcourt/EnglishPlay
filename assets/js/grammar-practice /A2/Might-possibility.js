@@ -925,7 +925,7 @@ window.grammarExercises['modals']['might-possibility-page6'] = {
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Someone _____ have left this umbrella in the hallway by mistake.",
+            sentence: "This umbrella _____ belong to one of our neighbours - it isn't ours.",
             options: [
                 "might",
                 "can't",
@@ -933,10 +933,10 @@ window.grammarExercises['modals']['might-possibility-page6'] = {
                 "should"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Might' makes a logical guess about how the umbrella ended up there.",
-            correctFeedbackRu: "Превосходно! 'Might' делает логическое предположение о том, как зонт оказался там.",
-            incorrectFeedback: "Almost! 'Might' is perfect for making reasonable guesses about everyday mysteries. Someone forgetting an umbrella **is a very plausible explanation**, but there could be other reasons too — maybe a visitor left it intentionally for someone else. You're making a sensible guess. 'Can't' means it's impossible to have been left by mistake. 'Will' is about future events. 'Should' is about expectations or what's correct.",
-            incorrectFeedbackRu: "Почти! 'Might' идеально подходит для разумных предположений о повседневных загадках. Кто-то забыл зонт — **очень правдоподобное объяснение**, но могут быть и другие причины — возможно, посетитель намеренно оставил его для кого-то другого. Вы делаете разумное предположение. 'Can't' означает, что невозможно, чтобы это было оставлено по ошибке. 'Will' о будущих событиях. 'Should' о ожиданиях или о том, что правильно."
+            correctFeedback: "Excellent! 'Might' makes a logical guess about who the umbrella belongs to.",
+            correctFeedbackRu: "Превосходно! 'Might' делает логическое предположение о том, кому принадлежит зонт.",
+            incorrectFeedback: "Almost! 'Might' is perfect for making reasonable guesses about everyday mysteries. A neighbour **is a plausible owner**, but there could be other explanations too - maybe a visitor left it behind. You're making a sensible guess, not stating a fact. 'Can't' means it's impossible to belong to a neighbour. 'Will' is about future events. 'Should' is about expectations or what's correct.",
+            incorrectFeedbackRu: "Почти! 'Might' идеально подходит для разумных предположений о повседневных загадках. Сосед — **правдоподобный владелец**, но могут быть и другие объяснения — возможно, его оставил гость. Вы делаете разумное предположение, а не констатируете факт. 'Can't' означает, что невозможно, чтобы он принадлежал соседу. 'Will' о будущих событиях. 'Should' о ожиданиях или о том, что правильно."
         },
         {
             question: "Select the correct modal verb:",
@@ -1710,6 +1710,7 @@ window.grammarExercises['modals']['might-possibility-gap-page1'] = {
             questionRu: "Заполните предложение словом 'might' или 'might not':",
             sentence: "It ____ snow tonight according to the weather forecast.",
             correctAnswer: "might",
+            options: ["might", "might not", "will", "must"],
             correctFeedback: "Perfect! 'Might' is great when weather forecasts show possibility.",
             correctFeedbackRu: "Идеально! 'Might' отлично подходит, когда прогнозы погоды показывают возможность.",
             incorrectFeedback: "Try again! Use 'might' when weather forecasts aren't completely sure. Weather can change!",

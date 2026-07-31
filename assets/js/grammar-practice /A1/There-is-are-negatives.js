@@ -152,10 +152,10 @@ window.grammarExercises['articles']['there-is-are-negatives-page1'] = {
                 "There are"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'There isn't' is correct because 'water' is uncountable, and we can use 'isn't' with uncountable nouns.",
-            correctFeedbackRu: "Отлично! 'There isn't' правильно, потому что 'water' неисчисляемое, и мы можем использовать 'isn't' с неисчисляемыми существительными.",
-            incorrectFeedback: "Try again. With uncountable nouns like 'water', we can use either 'There isn't' or 'There aren't', but 'There isn't' is more common. The positive forms don't work for negative sentences.",
-            incorrectFeedbackRu: "Попробуйте снова. С неисчисляемыми существительными как 'water' можно использовать 'There isn't' или 'There aren't', но 'There isn't' более распространенно. Положительные формы не работают для отрицательных предложений."
+            correctFeedback: "Perfect! 'There isn't' is correct because 'water' is uncountable, and uncountable nouns always use 'isn't', never 'aren't'.",
+            correctFeedbackRu: "Отлично! 'There isn't' правильно, потому что 'water' неисчисляемое, а неисчисляемые существительные всегда используются с 'isn't', а не с 'aren't'.",
+            incorrectFeedback: "Try again. 'Water' is uncountable, so we must use 'There isn't'. Unlike plural nouns, uncountable nouns never take 'There aren't'. The positive forms don't work for negative sentences.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Water' неисчисляемое существительное, поэтому нужно использовать 'There isn't'. В отличие от существительных во множественном числе, с неисчисляемыми существительными никогда не используется 'There aren't'. Положительные формы не подходят для отрицательных предложений."
         },
         {
             question: "What's the answer?",
@@ -364,8 +364,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'There isn't' is used with uncountable 'bread'.",
             correctFeedbackRu: "Правильно! 'There isn't' используется с неисчисляемым 'bread'.",
-            incorrectFeedback: "Try again. 'Bread' is uncountable, so we usually use 'There isn't' (though 'There aren't' is also possible with 'any'). Positive forms don't make negative sentences.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Bread' неисчисляемое, поэтому обычно используем 'There isn't' (хотя 'There aren't' тоже возможно с 'any'). Положительные формы не делают отрицательные предложения."
+            incorrectFeedback: "Try again. 'Bread' is uncountable, so we always use 'There isn't', never 'There aren't'. Positive forms don't make negative sentences.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Bread' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Положительные формы не делают отрицательные предложения."
         },
         {
             question: "Select the right option:",
@@ -772,7 +772,7 @@ window.grammarExercises['articles']['there-is-are-negatives-page5'] = {
         {
             question: "What's the correct choice?",
             questionRu: "Какой правильный выбор?",
-            sentence: "_____ any fish in this river.",
+            sentence: "_____ any turtles in this river.",
             options: [
                 "There aren't",
                 "There isn't",
@@ -780,10 +780,10 @@ window.grammarExercises['articles']['there-is-are-negatives-page5'] = {
                 "There is"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'There aren't' works well with plural 'fish'.",
-            correctFeedbackRu: "Отлично! 'There aren't' хорошо работает с множественным числом 'fish'.",
-            incorrectFeedback: "Not quite. 'Fish' is plural here, so we need 'There aren't'. While 'There isn't' could also work, 'aren't' sounds more natural with 'any'. We need negative forms to match the meaning.",
-            incorrectFeedbackRu: "Не совсем. 'Fish' здесь во множественном числе, поэтому нужно 'There aren't'. Хотя 'There isn't' тоже может работать, 'aren't' звучит более естественно с 'any'. Нам нужны отрицательные формы, чтобы соответствовать смыслу."
+            correctFeedback: "Great! 'There aren't' works well with plural 'turtles'.",
+            correctFeedbackRu: "Отлично! 'There aren't' хорошо работает с множественным числом 'turtles'.",
+            incorrectFeedback: "Not quite. 'Turtles' is plural, so we need 'There aren't'. 'There isn't' is only for singular nouns. We need negative forms to match the meaning.",
+            incorrectFeedbackRu: "Не совсем. 'Turtles' во множественном числе, поэтому нужно 'There aren't'. 'There isn't' только для единственного числа. Нам нужны отрицательные формы, чтобы соответствовать смыслу."
         },
         {
             question: "Select correctly:",
@@ -1210,8 +1210,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'There isn't' is used because 'snow' is uncountable.",
             correctFeedbackRu: "Правильно! 'There isn't' используется, потому что 'snow' неисчисляемое.",
-            incorrectFeedback: "Try again. 'Snow' is uncountable, so we usually use 'There isn't'. While 'There aren't' is possible with 'any', 'isn't' sounds more natural. Positive forms don't make negative sentences.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Snow' неисчисляемое, поэтому обычно используем 'There isn't'. Хотя 'There aren't' возможно с 'any', 'isn't' звучит более естественно. Положительные формы не делают отрицательные предложения."
+            incorrectFeedback: "Try again. 'Snow' is uncountable, so we always use 'There isn't', never 'There aren't'. Positive forms don't make negative sentences.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Snow' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Положительные формы не делают отрицательные предложения."
         },
         {
             question: "Select the right option:",
@@ -1242,8 +1242,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'There isn't' is perfect for uncountable 'wind'.",
             correctFeedbackRu: "Отлично! 'There isn't' идеально подходит для неисчисляемого 'wind'.",
-            incorrectFeedback: "Not right. 'Wind' is uncountable, so we use 'There isn't'. While 'There aren't' could work with 'any', 'isn't' sounds more natural. We need negative forms, not positive ones.",
-            incorrectFeedbackRu: "Неправильно. 'Wind' неисчисляемое, поэтому используем 'There isn't'. Хотя 'There aren't' может работать с 'any', 'isn't' звучит более естественно. Нам нужны отрицательные формы, не положительные."
+            incorrectFeedback: "Not right. 'Wind' is uncountable, so we always use 'There isn't', never 'There aren't'. We need negative forms, not positive ones.",
+            incorrectFeedbackRu: "Неправильно. 'Wind' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Нам нужны отрицательные формы, не положительные."
         },
         {
             question: "Pick the correct answer:",
@@ -1274,8 +1274,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'There isn't' is correct with uncountable 'sunshine'.",
             correctFeedbackRu: "Отлично! 'There isn't' правильно с неисчисляемым 'sunshine'.",
-            incorrectFeedback: "Almost there. 'Sunshine' is uncountable, so we use 'There isn't'. 'There aren't' could work with 'any' but is less natural. The positive forms don't work for negative sentences.",
-            incorrectFeedbackRu: "Почти правильно. 'Sunshine' неисчисляемое, поэтому используем 'There isn't'. 'There aren't' может работать с 'any', но менее естественно. Положительные формы не работают для отрицательных предложений."
+            incorrectFeedback: "Almost there. 'Sunshine' is uncountable, so we always use 'There isn't', never 'There aren't'. The positive forms don't work for negative sentences.",
+            incorrectFeedbackRu: "Почти правильно. 'Sunshine' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Положительные формы не работают для отрицательных предложений."
         },
         {
             question: "What's the correct choice?",
@@ -1306,8 +1306,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'There isn't' is right for uncountable 'fog'.",
             correctFeedbackRu: "Правильно! 'There isn't' верно для неисчисляемого 'fog'.",
-            incorrectFeedback: "Try again. 'Fog' is uncountable, so we use 'There isn't'. 'There aren't' is possible with 'any' but less common. Positive forms don't create negative sentences.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Fog' неисчисляемое, поэтому используем 'There isn't'. 'There aren't' возможно с 'any', но менее распространено. Положительные формы не создают отрицательные предложения."
+            incorrectFeedback: "Try again. 'Fog' is uncountable, so we always use 'There isn't', never 'There aren't'. Positive forms don't create negative sentences.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Fog' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Положительные формы не создают отрицательные предложения."
         },
         {
             question: "What's right?",
@@ -1338,8 +1338,8 @@ window.grammarExercises['articles']['there-is-are-negatives-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'There isn't' is correct because 'thunder' is uncountable.",
             correctFeedbackRu: "Отлично! 'There isn't' правильно, потому что 'thunder' неисчисляемое.",
-            incorrectFeedback: "Not quite right. 'Thunder' is uncountable, so we use 'There isn't'. 'There aren't' could work with 'any' but is less natural. We need negative forms here, not positive ones.",
-            incorrectFeedbackRu: "Не совсем правильно. 'Thunder' неисчисляемое, поэтому используем 'There isn't'. 'There aren't' может работать с 'any', но менее естественно. Здесь нам нужны отрицательные формы, не положительные."
+            incorrectFeedback: "Not quite right. 'Thunder' is uncountable, so we always use 'There isn't', never 'There aren't'. We need negative forms here, not positive ones.",
+            incorrectFeedbackRu: "Не совсем правильно. 'Thunder' неисчисляемое существительное, поэтому всегда используем 'There isn't', а не 'There aren't'. Здесь нам нужны отрицательные формы, не положительные."
         },
         {
             question: "Pick the right one:",
@@ -2203,13 +2203,13 @@ window.grammarExercises['articles']['there-is-are-negatives-gap-page5'] = {
         {
             question: "Complete the sentence with 'There isn't' or 'There aren't':",
             questionRu: "Заполните предложение словами 'There isn't' или 'There aren't':",
-            sentence: "____ any deer in this area.",
+            sentence: "____ any otters in this area.",
             correctAnswer: "There aren't",
             options: ["There aren't", "There isn't", "There are", "There is"],
-            correctFeedback: "Perfect! 'There aren't' is correct because 'deer' is plural here.",
-            correctFeedbackRu: "Отлично! 'There aren't' правильно, потому что 'deer' здесь во множественном числе.",
-            incorrectFeedback: "Try again. Use 'There aren't' because 'deer' can be plural and we have 'any'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'There aren't', потому что 'deer' может быть во множественном числе и у нас есть 'any'."
+            correctFeedback: "Perfect! 'There aren't' is correct because 'otters' is plural.",
+            correctFeedbackRu: "Отлично! 'There aren't' правильно, потому что 'otters' во множественном числе.",
+            incorrectFeedback: "Try again. Use 'There aren't' because 'otters' is plural and we have 'any'.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'There aren't', потому что 'otters' во множественном числе и у нас есть 'any'."
         },
         {
             question: "Complete the sentence with 'There isn't' or 'There aren't':",

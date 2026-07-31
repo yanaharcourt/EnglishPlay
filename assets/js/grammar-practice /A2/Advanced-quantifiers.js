@@ -1786,7 +1786,7 @@ window.grammarExercises['articles']['advanced-quantifiers-gap-page1'] = {
             options: ["a little", "a few", "many", "several"],
             correctFeedback: "Excellent! 'A little' is correct because free time is uncountable and 30 minutes is a small amount of time.",
             correctFeedbackRu: "Отлично! 'A little' правильно, потому что свободное время неисчисляемо, а 30 минут — это небольшое количество времени.",
-            incorrectFeedback: "Try again. Use 'a little' because free time is uncountable and 30 минут is a small amount of time.",
+            incorrectFeedback: "Try again. Use 'a little' because free time is uncountable and 30 minutes is a small amount of time.",
             incorrectFeedbackRu: "Попробуйте снова. Используйте 'a little', потому что свободное время неисчисляемо, а 30 минут — это небольшое количество времени."
         },
         {

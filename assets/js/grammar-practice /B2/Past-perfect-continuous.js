@@ -2184,13 +2184,13 @@ window.grammarExercises['past-tenses']['past-perfect-continuous-gap-page5'] = {
         {
             question: "Complete the sentence with the correct past perfect continuous form:",
             questionRu: "Заполните предложение правильной формой прошедшего совершенного длительного времени:",
-            sentence: "By the time the rescue team arrived, the climbers ____ on the mountain for three days.",
-            correctAnswer: "had been stranded",
-            options: ["had been stranded", "were stranded", "have been stranded", "stranded"],
-            correctFeedback: "Excellent! 'Had been stranded' shows the duration of their difficult situation before rescue.",
-            correctFeedbackRu: "Отлично! 'Had been stranded' показывает длительность их трудной ситуации перед спасением.",
-            incorrectFeedback: "Try again! **'Had been stranded' works perfectly with 'by the time' expressions.** This emphasizes how long they were trapped before help finally came.",
-            incorrectFeedbackRu: "Попробуйте снова! **'Had been stranded' идеально работает с выражениями 'by the time'.** Это подчёркивает, как долго они были в ловушке до того, как наконец пришла помощь."
+            sentence: "By the time the rescue team arrived, the climbers ____ for help for three days.",
+            correctAnswer: "had been waiting",
+            options: ["had been waiting", "were waiting", "have been waiting", "waited"],
+            correctFeedback: "Excellent! 'Had been waiting' shows the duration of their difficult situation before rescue.",
+            correctFeedbackRu: "Отлично! 'Had been waiting' показывает длительность их трудной ситуации перед спасением.",
+            incorrectFeedback: "Try again! **'Had been waiting' works perfectly with 'by the time' expressions.** This emphasizes how long they were waiting for help before rescuers finally came. 'Were waiting' is past continuous, 'have been waiting' is present perfect continuous, and 'waited' doesn't capture the full duration leading up to the rescue.",
+            incorrectFeedbackRu: "Попробуйте снова! **'Had been waiting' идеально работает с выражениями 'by the time'.** Это подчёркивает, как долго они ждали помощи до того, как наконец пришли спасатели. 'Were waiting' — прошедшее длительное, 'have been waiting' — настоящее совершенное длительное, а 'waited' не передаёт полную длительность вплоть до спасения."
         },
         {
             question: "Complete the sentence with the correct past perfect continuous form:",

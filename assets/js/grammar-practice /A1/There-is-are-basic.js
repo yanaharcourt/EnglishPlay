@@ -2296,596 +2296,596 @@ window.grammarExercises['articles']['there-is-are-basic-gap-page5'] = {
 };
 
 /* ============================================
-Page 6: There is/are - Mixed advanced practice
+Page 6: There is/are - Mixed practice (affirmative and negative)
 ============================================ */
 window.grammarExercises['articles']['there-is-are-basic-gap-page6'] = {
-    title: "There is/are - Basic Usage - Mixed advanced practice",
+    title: "There is/are - Basic Usage - Mixed practice (affirmative and negative)",
     fillGaps: [
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "____ going to be a meeting tomorrow morning.",
+            sentence: "____ a lamp on the desk.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "There will"],
-            correctFeedback: "Perfect! We use 'There is going to be' for future events with one thing.",
-            correctFeedbackRu: "Отлично! Мы используем 'There is going to be' для будущих событий с одной вещью.",
-            incorrectFeedback: "Good try! 'A meeting' = one event = 'There is going to be'.",
-            incorrectFeedbackRu: "Хорошая попытка! 'A meeting' = одно событие = 'There is going to be'."
+            options: ["There is", "There are", "It is", "This is"],
+            correctFeedback: "Perfect! 'A lamp' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A lamp' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A lamp' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A lamp' = одна вещь = 'There is'."
         },
         {
             question: "Fill in with the correct words:",
             questionRu: "Заполните правильными словами:",
-            sentence: "____ never been so many options before.",
-            correctAnswer: "There have",
-            options: ["There have", "There has", "It has", "They have"],
-            correctFeedback: "Excellent! 'So many options' = plural = 'There have been'.",
-            correctFeedbackRu: "Отлично! 'So many options' = множественное число = 'There have been'.",
-            incorrectFeedback: "Almost! 'Options' = plural = 'There have been'.",
-            incorrectFeedbackRu: "Почти! 'Options' = множественное число = 'There have been'."
+            sentence: "____ two windows in this room.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Two windows' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Two windows' = больше одного = 'There are'.",
+            incorrectFeedback: "Almost! 'Windows' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Windows' = множественное число = 'There are'."
         },
         {
-            question: "Choose the right form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "____ nothing wrong with asking for help.",
-            correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Nothing is"],
-            correctFeedback: "Great! 'Nothing' is treated as one thing, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! 'Nothing' рассматривается как одна вещь, поэтому мы используем 'There is'.",
-            incorrectFeedback: "Try again! 'Nothing' = singular = 'There is'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! 'Nothing' = единственное число = 'There is'."
+            question: "Choose the right negative form:",
+            questionRu: "Выберите правильную отрицательную форму:",
+            sentence: "____ any milk in the fridge.",
+            correctAnswer: "There isn't",
+            options: ["There isn't", "There aren't", "It isn't", "Milk isn't"],
+            correctFeedback: "Great! Milk is like water - we can't count it, so we use 'There isn't'.",
+            correctFeedbackRu: "Отлично! Молоко как вода - мы не можем его посчитать, поэтому используем 'There isn't'.",
+            incorrectFeedback: "Try again! Milk is uncountable, so we use 'There isn't'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Молоко неисчисляемое, поэтому мы используем 'There isn't'."
         },
         {
             question: "Complete with the correct form:",
             questionRu: "Заполните правильной формой:",
-            sentence: "____ been some changes to the schedule.",
-            correctAnswer: "There have",
-            options: ["There have", "There has", "It has", "Changes have"],
-            correctFeedback: "Perfect! 'Some changes' = plural = 'There have been'.",
-            correctFeedbackRu: "Отлично! 'Some changes' = множественное число = 'There have been'.",
-            incorrectFeedback: "Good thinking! 'Changes' = plural = 'There have been'.",
-            incorrectFeedbackRu: "Хорошо думаете! 'Changes' = множественное число = 'There have been'."
+            sentence: "____ five chairs around the table.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "It is", "Chairs are"],
+            correctFeedback: "Perfect! 'Five chairs' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Five chairs' = больше одного = 'There are'.",
+            incorrectFeedback: "Good thinking! 'Chairs' = plural = 'There are'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'Chairs' = множественное число = 'There are'."
         },
         {
             question: "Fill in the sentence:",
             questionRu: "Заполните предложение:",
-            sentence: "____ no point in worrying about it now.",
+            sentence: "____ a mirror in the bathroom.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Point is"],
-            correctFeedback: "Excellent! 'No point' is treated as one thing, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! 'No point' рассматривается как одна вещь, поэтому мы используем 'There is'.",
-            incorrectFeedback: "Close! 'Point' = singular = 'There is'.",
-            incorrectFeedbackRu: "Близко! 'Point' = единственное число = 'There is'."
+            options: ["There is", "There are", "It is", "Mirror is"],
+            correctFeedback: "Excellent! 'A mirror' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A mirror' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Close! 'A mirror' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Близко! 'A mirror' = одна вещь = 'There is'."
         },
         {
-            question: "Complete the sentence:",
-            questionRu: "Заполните предложение:",
-            sentence: "____ always something interesting happening in this city.",
-            correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Something is"],
-            correctFeedback: "Great! 'Something' is always singular, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! 'Something' всегда единственное число, поэтому мы используем 'There is'.",
-            incorrectFeedback: "Almost! 'Something' = singular = 'There is'.",
-            incorrectFeedbackRu: "Почти! 'Something' = единственное число = 'There is'."
+            question: "Complete the sentence with the correct negative form:",
+            questionRu: "Заполните предложение правильной отрицательной формой:",
+            sentence: "____ any pencils in my bag.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Pencils aren't"],
+            correctFeedback: "Great! 'Pencils' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Pencils' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Almost! 'Pencils' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Почти! 'Pencils' = множественное число = 'There aren't'."
         },
         {
             question: "Fill in with the correct words:",
             questionRu: "Заполните правильными словами:",
-            sentence: "____ bound to be some difficulties with this project.",
-            correctAnswer: "There are",
-            options: ["There are", "There is", "It is", "Difficulties are"],
-            correctFeedback: "Perfect! 'Some difficulties' = plural = 'There are bound to be'.",
-            correctFeedbackRu: "Отлично! 'Some difficulties' = множественное число = 'There are bound to be'.",
-            incorrectFeedback: "Good try! 'Difficulties' = plural = 'There are'.",
-            incorrectFeedbackRu: "Хорошая попытка! 'Difficulties' = множественное число = 'There are'."
+            sentence: "____ some sugar in the jar.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Sugar is"],
+            correctFeedback: "Perfect! Sugar is like salt - we can't count it, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Сахар как соль - мы не можем его посчитать, поэтому используем 'There is'.",
+            incorrectFeedback: "Good try! Sugar is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! Сахар неисчисляемый, поэтому мы используем 'There is'."
         },
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "____ hardly any space left in the parking lot.",
+            sentence: "____ a plant near the window.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Space is"],
-            correctFeedback: "Excellent! Space is like air - we can't count it, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! Пространство как воздух - мы не можем его посчитать, поэтому используем 'There is'.",
-            incorrectFeedback: "Try again! Space is special - we can't count it, so we use 'There is'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Пространство особенное - мы не можем его посчитать, поэтому используем 'There is'."
+            options: ["There is", "There are", "It is", "Plant is"],
+            correctFeedback: "Excellent! 'A plant' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A plant' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Try again! 'A plant' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'A plant' = одна вещь = 'There is'."
         },
         {
-            question: "Complete with the right form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "____ likely to be delays due to the strike.",
-            correctAnswer: "There are",
-            options: ["There are", "There is", "It is", "Delays are"],
-            correctFeedback: "Great! 'Delays' = plural = 'There are likely to be'.",
-            correctFeedbackRu: "Отлично! 'Delays' = множественное число = 'There are likely to be'.",
-            incorrectFeedback: "Almost! 'Delays' = plural = 'There are'.",
-            incorrectFeedbackRu: "Почти! 'Delays' = множественное число = 'There are'."
+            question: "Complete with the right negative form:",
+            questionRu: "Заполните правильной отрицательной формой:",
+            sentence: "____ any chairs in the hallway.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Chairs aren't"],
+            correctFeedback: "Great! 'Chairs' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Chairs' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Almost! 'Chairs' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Почти! 'Chairs' = множественное число = 'There aren't'."
         },
         {
             question: "Fill in the blank:",
             questionRu: "Заполните пропуск:",
-            sentence: "____ no doubt that this plan will work.",
+            sentence: "____ enough water in the bottle.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Doubt is"],
-            correctFeedback: "Perfect! 'No doubt' is treated as one thing, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! 'No doubt' рассматривается как одна вещь, поэтому мы используем 'There is'.",
-            incorrectFeedback: "Good thinking! 'Doubt' = singular = 'There is'.",
-            incorrectFeedbackRu: "Хорошо думаете! 'Doubt' = единственное число = 'There is'."
+            options: ["There is", "There are", "It is", "Water is"],
+            correctFeedback: "Perfect! Water is uncountable, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Вода неисчисляемая, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good thinking! Water is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Хорошо думаете! Вода неисчисляемая, поэтому мы используем 'There is'."
         }
     ]
 };
 
 /* ============================================
-Page 7: There is/are - Future forms and possibilities
+Page 7: There is/are - In the park
 ============================================ */
 window.grammarExercises['articles']['there-is-are-basic-gap-page7'] = {
-    title: "There is/are - Basic Usage - Future forms and possibilities",
+    title: "There is/are - Basic Usage - In the park",
     fillGaps: [
         {
-            question: "Complete the sentence with 'There will be' or 'There won't be':",
-            questionRu: "Заполните предложение словами 'There will be' или 'There won't be':",
-            sentence: "____ a party at my house next weekend.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "It will be", "Party will be"],
-            correctFeedback: "Perfect! We use 'There will be' to talk about future events.",
-            correctFeedbackRu: "Отлично! Мы используем 'There will be', чтобы говорить о будущих событиях.",
-            incorrectFeedback: "Good try! For future plans, we say 'There will be a party'.",
-            incorrectFeedbackRu: "Хорошая попытка! Для будущих планов мы говорим 'There will be a party'."
-        },
-        {
-            question: "Fill in with the correct future form:",
-            questionRu: "Заполните правильной формой будущего времени:",
-            sentence: "____ any classes tomorrow because of the holiday.",
-            correctAnswer: "There won't be",
-            options: ["There won't be", "There will be", "They won't be", "Classes won't be"],
-            correctFeedback: "Excellent! 'Won't be any classes' means no classes in the future.",
-            correctFeedbackRu: "Отлично! 'Won't be any classes' означает никаких занятий в будущем.",
-            incorrectFeedback: "Almost! 'No classes' = 'There won't be any classes'.",
-            incorrectFeedbackRu: "Почти! 'No classes' = 'There won't be any classes'."
-        },
-        {
-            question: "Choose the right future form:",
-            questionRu: "Выберите правильную форму будущего времени:",
-            sentence: "____ probably some traffic on the highway tonight.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "It will be", "Traffic will be"],
-            correctFeedback: "Great! We use 'There will be' to predict future situations.",
-            correctFeedbackRu: "Отлично! Мы используем 'There will be', чтобы предсказать будущие ситуации.",
-            incorrectFeedback: "Try again! For predictions, we say 'There will be traffic'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Для предсказаний мы говорим 'There will be traffic'."
-        },
-        {
-            question: "Complete with the correct form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "____ enough time to finish the project if we start now.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "It will be", "Time will be"],
-            correctFeedback: "Perfect! We use 'There will be enough time' for future possibility.",
-            correctFeedbackRu: "Отлично! Мы используем 'There will be enough time' для будущей возможности.",
-            incorrectFeedback: "Good thinking! For future time, we say 'There will be enough time'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для будущего времени мы говорим 'There will be enough time'."
-        },
-        {
-            question: "Fill in the future form:",
-            questionRu: "Заполните формой будущего времени:",
-            sentence: "____ a new shopping mall opening in our area next year.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "It will be", "Mall will be"],
-            correctFeedback: "Excellent! 'There will be a new mall' talks about future construction.",
-            correctFeedbackRu: "Отлично! 'There will be a new mall' говорит о будущем строительстве.",
-            incorrectFeedback: "Close! For future buildings, we say 'There will be a mall'.",
-            incorrectFeedbackRu: "Близко! Для будущих зданий мы говорим 'There will be a mall'."
-        },
-        {
-            question: "Complete the sentence:",
-            questionRu: "Заполните предложение:",
-            sentence: "____ any problems with the new system, I hope.",
-            correctAnswer: "There won't be",
-            options: ["There won't be", "There will be", "They won't be", "Problems won't be"],
-            correctFeedback: "Great! We use 'There won't be' to express hope about no problems.",
-            correctFeedbackRu: "Отлично! Мы используем 'There won't be', чтобы выразить надежду на отсутствие проблем.",
-            incorrectFeedback: "Almost! For hoping no problems, we say 'There won't be any problems'.",
-            incorrectFeedbackRu: "Почти! Для надежды на отсутствие проблем мы говорим 'There won't be any problems'."
-        },
-        {
-            question: "Fill in with the correct words:",
-            questionRu: "Заполните правильными словами:",
-            sentence: "____ more opportunities for young people in the future.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "They will be", "Opportunities will be"],
-            correctFeedback: "Perfect! We use 'There will be more' to talk about future increases.",
-            correctFeedbackRu: "Отлично! Мы используем 'There will be more', чтобы говорить о будущем увеличении.",
-            incorrectFeedback: "Good try! For future increases, we say 'There will be more opportunities'.",
-            incorrectFeedbackRu: "Хорошая попытка! Для будущего увеличения мы говорим 'There will be more opportunities'."
-        },
-        {
-            question: "Choose the correct future form:",
-            questionRu: "Выберите правильную форму будущего времени:",
-            sentence: "____ anyone at the office during the weekend.",
-            correctAnswer: "There won't be",
-            options: ["There won't be", "There will be", "They won't be", "Anyone won't be"],
-            correctFeedback: "Excellent! 'There won't be anyone' means no people will be there.",
-            correctFeedbackRu: "Отлично! 'There won't be anyone' означает, что никого там не будет.",
-            incorrectFeedback: "Try again! For no people, we say 'There won't be anyone'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Для отсутствия людей мы говорим 'There won't be anyone'."
-        },
-        {
-            question: "Complete with the right form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "____ a lot of changes in technology over the next decade.",
-            correctAnswer: "There will be",
-            options: ["There will be", "There won't be", "It will be", "Changes will be"],
-            correctFeedback: "Great! We use 'There will be' to predict future developments.",
-            correctFeedbackRu: "Отлично! Мы используем 'There will be', чтобы предсказать будущие изменения.",
-            incorrectFeedback: "Almost! For future predictions, we say 'There will be changes'.",
-            incorrectFeedbackRu: "Почти! Для будущих предсказаний мы говорим 'There will be changes'."
-        },
-        {
-            question: "Fill in the blank:",
-            questionRu: "Заполните пропуск:",
-            sentence: "____ any space in the parking garage by the time we arrive.",
-            correctAnswer: "There won't be",
-            options: ["There won't be", "There will be", "It won't be", "Space won't be"],
-            correctFeedback: "Perfect! We use 'There won't be any space' to predict no availability.",
-            correctFeedbackRu: "Отлично! Мы используем 'There won't be any space', чтобы предсказать отсутствие мест.",
-            incorrectFeedback: "Good thinking! For no space in the future, we say 'There won't be any space'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для отсутствия места в будущем мы говорим 'There won't be any space'."
-        }
-    ]
-};
-
-/* ============================================
-Page 8: There is/are - Conditional and modal forms
-============================================ */
-window.grammarExercises['articles']['there-is-are-basic-gap-page8'] = {
-    title: "There is/are - Basic Usage - Conditional and modal forms",
-    fillGaps: [
-        {
-            question: "Complete the sentence with 'There might be' or 'There must be':",
-            questionRu: "Заполните предложение словами 'There might be' или 'There must be':",
-            sentence: "____ a reason why she didn't come to the meeting.",
-            correctAnswer: "There must be",
-            options: ["There must be", "There might be", "It must be", "Reason must be"],
-            correctFeedback: "Perfect! We use 'There must be' when we're sure something exists.",
-            correctFeedbackRu: "Отлично! Мы используем 'There must be', когда уверены, что что-то существует.",
-            incorrectFeedback: "Good try! When we're certain, we say 'There must be a reason'.",
-            incorrectFeedbackRu: "Хорошая попытка! Когда мы уверены, мы говорим 'There must be a reason'."
-        },
-        {
-            question: "Fill in with the correct modal form:",
-            questionRu: "Заполните правильной модальной формой:",
-            sentence: "____ some delays due to the weather, but I'm not sure.",
-            correctAnswer: "There might be",
-            options: ["There might be", "There must be", "There will be", "Delays might be"],
-            correctFeedback: "Excellent! We use 'There might be' when something is possible but not certain.",
-            correctFeedbackRu: "Отлично! Мы используем 'There might be', когда что-то возможно, но не точно.",
-            incorrectFeedback: "Almost! For uncertainty, we say 'There might be delays'.",
-            incorrectFeedbackRu: "Почти! Для неуверенности мы говорим 'There might be delays'."
-        },
-        {
-            question: "Choose the right modal form:",
-            questionRu: "Выберите правильную модальную форму:",
-            sentence: "____ a mistake in these calculations somewhere.",
-            correctAnswer: "There must be",
-            options: ["There must be", "There might be", "It must be", "Mistake must be"],
-            correctFeedback: "Great! When the evidence is clear, we use 'There must be'.",
-            correctFeedbackRu: "Отлично! Когда доказательства очевидны, мы используем 'There must be'.",
-            incorrectFeedback: "Try again! When we're confident, we say 'There must be a mistake'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Когда мы уверены, мы говорим 'There must be a mistake'."
-        },
-        {
-            question: "Complete with the correct form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "____ an easier way to solve this problem.",
-            correctAnswer: "There might be",
-            options: ["There might be", "There must be", "It might be", "Way might be"],
-            correctFeedback: "Perfect! We use 'There might be' to suggest possibility.",
-            correctFeedbackRu: "Отлично! Мы используем 'There might be', чтобы предположить возможность.",
-            incorrectFeedback: "Good thinking! For possibilities, we say 'There might be a way'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для возможностей мы говорим 'There might be a way'."
-        },
-        {
-            question: "Fill in the modal form:",
-            questionRu: "Заполните модальной формой:",
-            sentence: "____ something wrong with the computer - it's making strange noises.",
-            correctAnswer: "There must be",
-            options: ["There must be", "There might be", "It must be", "Something must be"],
-            correctFeedback: "Excellent! The evidence (strange noises) makes us certain = 'There must be'.",
-            correctFeedbackRu: "Отлично! Доказательства (странные звуки) делают нас уверенными = 'There must be'.",
-            incorrectFeedback: "Close! With clear evidence, we say 'There must be something wrong'.",
-            incorrectFeedbackRu: "Близко! С явными доказательствами мы говорим 'There must be something wrong'."
-        },
-        {
-            question: "Complete the sentence:",
-            questionRu: "Заполните предложение:",
-            sentence: "____ other options available if this plan doesn't work.",
-            correctAnswer: "There might be",
-            options: ["There might be", "There must be", "There will be", "Options might be"],
-            correctFeedback: "Great! We use 'There might be' for uncertain alternatives.",
-            correctFeedbackRu: "Отлично! Мы используем 'There might be' для неопределённых альтернатив.",
-            incorrectFeedback: "Almost! For uncertain options, we say 'There might be other options'.",
-            incorrectFeedbackRu: "Почти! Для неопределённых вариантов мы говорим 'There might be other options'."
-        },
-        {
-            question: "Fill in with the correct words:",
-            questionRu: "Заполните правильными словами:",
-            sentence: "____ a good explanation for his behavior.",
-            correctAnswer: "There must be",
-            options: ["There must be", "There might be", "It must be", "Explanation must be"],
-            correctFeedback: "Perfect! When we're looking for logical reasons, we use 'There must be'.",
-            correctFeedbackRu: "Отлично! Когда мы ищем логические причины, мы используем 'There must be'.",
-            incorrectFeedback: "Good try! For logical deduction, we say 'There must be an explanation'.",
-            incorrectFeedbackRu: "Хорошая попытка! Для логического вывода мы говорим 'There must be an explanation'."
-        },
-        {
-            question: "Choose the correct modal form:",
-            questionRu: "Выберите правильную модальную форму:",
-            sentence: "____ some people who disagree with this decision.",
-            correctAnswer: "There might be",
-            options: ["There might be", "There must be", "They might be", "People might be"],
-            correctFeedback: "Excellent! We use 'There might be' for possible situations.",
-            correctFeedbackRu: "Отлично! Мы используем 'There might be' для возможных ситуаций.",
-            incorrectFeedback: "Try again! For possibilities, we say 'There might be some people'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Для возможностей мы говорим 'There might be some people'."
-        },
-        {
-            question: "Complete with the right form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "____ a power failure - all the lights went out suddenly.",
-            correctAnswer: "There must be",
-            options: ["There must be", "There might be", "It must be", "Power must be"],
-            correctFeedback: "Great! The evidence (lights went out) proves something happened = 'There must be'.",
-            correctFeedbackRu: "Отлично! Доказательства (свет погас) доказывают, что что-то случилось = 'There must be'.",
-            incorrectFeedback: "Almost! With clear evidence, we say 'There must be a power failure'.",
-            incorrectFeedbackRu: "Почти! С явными доказательствами мы говорим 'There must be a power failure'."
-        },
-        {
-            question: "Fill in the blank:",
-            questionRu: "Заполните пропуск:",
-            sentence: "____ better solutions if we think more creatively.",
-            correctAnswer: "There might be",
-            options: ["There might be", "There must be", "There will be", "Solutions might be"],
-            correctFeedback: "Perfect! We use 'There might be' to suggest creative possibilities.",
-            correctFeedbackRu: "Отлично! Мы используем 'There might be', чтобы предложить творческие возможности.",
-            incorrectFeedback: "Good thinking! For creative possibilities, we say 'There might be better solutions'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для творческих возможностей мы говорим 'There might be better solutions'."
-        }
-    ]
-};
-
-/* ============================================
-Page 9: There is/are - Complex situations
-============================================ */
-window.grammarExercises['articles']['there-is-are-basic-gap-page9'] = {
-    title: "There is/are - Basic Usage - Complex situations",
-    fillGaps: [
-        {
-            question: "Complete the sentence with 'There seems to be' or 'There appear to be':",
-            questionRu: "Заполните предложение словами 'There seems to be' или 'There appear to be':",
-            sentence: "____ a problem with the internet connection today.",
-            correctAnswer: "There seems to be",
-            options: ["There seems to be", "There appear to be", "It seems to be", "Problem seems to be"],
-            correctFeedback: "Perfect! We use 'There seems to be' for one thing that appears to exist.",
-            correctFeedbackRu: "Отлично! Мы используем 'There seems to be' для одной вещи, которая, кажется, существует.",
-            incorrectFeedback: "Good try! For one problem, we say 'There seems to be a problem'.",
-            incorrectFeedbackRu: "Хорошая попытка! Для одной проблемы мы говорим 'There seems to be a problem'."
+            question: "Complete the sentence with 'There is' or 'There are':",
+            questionRu: "Заполните предложение словами 'There is' или 'There are':",
+            sentence: "____ a bench under the tree.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "This is"],
+            correctFeedback: "Perfect! 'A bench' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A bench' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A bench' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A bench' = одна вещь = 'There is'."
         },
         {
             question: "Fill in with the correct form:",
             questionRu: "Заполните правильной формой:",
-            sentence: "____ several mistakes in this report.",
-            correctAnswer: "There appear to be",
-            options: ["There appear to be", "There seems to be", "They appear to be", "Mistakes appear to be"],
-            correctFeedback: "Excellent! We use 'There appear to be' for multiple things that seem to exist.",
-            correctFeedbackRu: "Отлично! Мы используем 'There appear to be' для нескольких вещей, которые, кажется, существуют.",
-            incorrectFeedback: "Almost! For several mistakes, we say 'There appear to be several mistakes'.",
-            incorrectFeedbackRu: "Почти! Для нескольких ошибок мы говорим 'There appear to be several mistakes'."
+            sentence: "____ many ducks on the lake.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Many ducks' = lots of ducks = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Many ducks' = много уток = 'There are'.",
+            incorrectFeedback: "Almost! 'Ducks' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Ducks' = множественное число = 'There are'."
         },
         {
-            question: "Choose the right form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "____ no way to contact him right now.",
-            correctAnswer: "There seems to be",
-            options: ["There seems to be", "There appear to be", "It seems to be", "Way seems to be"],
-            correctFeedback: "Great! 'No way' is treated as one situation, so we use 'There seems to be'.",
-            correctFeedbackRu: "Отлично! 'No way' рассматривается как одна ситуация, поэтому мы используем 'There seems to be'.",
-            incorrectFeedback: "Try again! For 'no way' (one situation), we say 'There seems to be no way'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Для 'no way' (одна ситуация) мы говорим 'There seems to be no way'."
+            question: "Choose the right negative form:",
+            questionRu: "Выберите правильную отрицательную форму:",
+            sentence: "____ any benches near the playground.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Benches aren't"],
+            correctFeedback: "Great! 'Benches' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Benches' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Try again! 'Benches' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Benches' = множественное число = 'There aren't'."
         },
         {
-            question: "Complete with the correct expression:",
-            questionRu: "Заполните правильным выражением:",
-            sentence: "____ more tourists visiting the city this summer than last year.",
-            correctAnswer: "There appear to be",
-            options: ["There appear to be", "There seems to be", "They appear to be", "Tourists appear to be"],
-            correctFeedback: "Perfect! 'More tourists' = multiple people = 'There appear to be'.",
-            correctFeedbackRu: "Отлично! 'More tourists' = много людей = 'There appear to be'.",
-            incorrectFeedback: "Good thinking! For multiple tourists, we say 'There appear to be more tourists'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для множества туристов мы говорим 'There appear to be more tourists'."
+            question: "Complete with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ a fountain in the middle of the park.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Fountain is"],
+            correctFeedback: "Perfect! 'A fountain' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A fountain' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good thinking! 'A fountain' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'A fountain' = одна вещь = 'There is'."
         },
         {
             question: "Fill in the sentence:",
             questionRu: "Заполните предложение:",
-            sentence: "____ little interest in the new product among customers.",
-            correctAnswer: "There seems to be",
-            options: ["There seems to be", "There appear to be", "It seems to be", "Interest seems to be"],
-            correctFeedback: "Excellent! Interest is like water - we can't count it, so we use 'There seems to be'.",
-            correctFeedbackRu: "Отлично! Интерес как вода - мы не можем его посчитать, поэтому используем 'There seems to be'.",
-            incorrectFeedback: "Close! Interest is uncountable, so we say 'There seems to be little interest'.",
-            incorrectFeedbackRu: "Близко! Интерес неисчисляемый, поэтому мы говорим 'There seems to be little interest'."
+            sentence: "____ some grass on the ground.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Grass is"],
+            correctFeedback: "Excellent! Grass is like water - we can't count it, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Трава как вода - мы не можем её посчитать, поэтому используем 'There is'.",
+            incorrectFeedback: "Close! Grass is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Близко! Трава неисчисляемая, поэтому мы используем 'There is'."
         },
         {
             question: "Complete the sentence:",
             questionRu: "Заполните предложение:",
-            sentence: "____ different opinions about the new policy.",
-            correctAnswer: "There appear to be",
-            options: ["There appear to be", "There seems to be", "They appear to be", "Opinions appear to be"],
-            correctFeedback: "Great! 'Different opinions' = multiple views = 'There appear to be'.",
-            correctFeedbackRu: "Отлично! 'Different opinions' = множество мнений = 'There appear to be'.",
-            incorrectFeedback: "Almost! For multiple opinions, we say 'There appear to be different opinions'.",
-            incorrectFeedbackRu: "Почти! Для множества мнений мы говорим 'There appear to be different opinions'."
+            sentence: "____ three swings in the playground.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Great! 'Three swings' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Three swings' = больше одного = 'There are'.",
+            incorrectFeedback: "Almost! 'Swings' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Swings' = множественное число = 'There are'."
         },
         {
-            question: "Fill in with the correct words:",
-            questionRu: "Заполните правильными словами:",
-            sentence: "____ some confusion about the meeting time.",
-            correctAnswer: "There seems to be",
-            options: ["There seems to be", "There appear to be", "It seems to be", "Confusion seems to be"],
-            correctFeedback: "Perfect! Confusion is like fog - we can't count it, so we use 'There seems to be'.",
-            correctFeedbackRu: "Отлично! Путаница как туман - мы не можем её посчитать, поэтому используем 'There seems to be'.",
-            incorrectFeedback: "Good try! Confusion is uncountable, so we say 'There seems to be some confusion'.",
-            incorrectFeedbackRu: "Хорошая попытка! Путаница неисчисляемая, поэтому мы говорим 'There seems to be some confusion'."
+            question: "Fill in with the correct negative form:",
+            questionRu: "Заполните правильной отрицательной формой:",
+            sentence: "____ any rubbish on the path.",
+            correctAnswer: "There isn't",
+            options: ["There isn't", "There aren't", "It isn't", "Rubbish isn't"],
+            correctFeedback: "Perfect! Rubbish is uncountable, so we use 'There isn't'.",
+            correctFeedbackRu: "Отлично! Мусор неисчисляемый, поэтому мы используем 'There isn't'.",
+            incorrectFeedback: "Good try! Rubbish is uncountable, so we use 'There isn't'.",
+            incorrectFeedbackRu: "Хорошая попытка! Мусор неисчисляемый, поэтому мы используем 'There isn't'."
         },
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "____ many benefits to exercising regularly.",
-            correctAnswer: "There appear to be",
-            options: ["There appear to be", "There seems to be", "They appear to be", "Benefits appear to be"],
-            correctFeedback: "Excellent! 'Many benefits' = multiple advantages = 'There appear to be'.",
-            correctFeedbackRu: "Отлично! 'Many benefits' = множество преимуществ = 'There appear to be'.",
-            incorrectFeedback: "Try again! For many benefits, we say 'There appear to be many benefits'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Для многих преимуществ мы говорим 'There appear to be many benefits'."
+            sentence: "____ a big tree next to the gate.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Tree is"],
+            correctFeedback: "Excellent! 'A big tree' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A big tree' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Try again! 'A tree' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'A tree' = одна вещь = 'There is'."
         },
         {
-            question: "Complete with the right expression:",
-            questionRu: "Заполните правильным выражением:",
-            sentence: "____ a misunderstanding between the two departments.",
-            correctAnswer: "There seems to be",
-            options: ["There seems to be", "There appear to be", "It seems to be", "Misunderstanding seems to be"],
-            correctFeedback: "Great! 'A misunderstanding' is one situation, so we use 'There seems to be'.",
-            correctFeedbackRu: "Отлично! 'A misunderstanding' - это одна ситуация, поэтому мы используем 'There seems to be'.",
-            incorrectFeedback: "Almost! For one misunderstanding, we say 'There seems to be a misunderstanding'.",
-            incorrectFeedbackRu: "Почти! Для одного недоразумения мы говорим 'There seems to be a misunderstanding'."
+            question: "Complete with the right form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ many flowers near the fountain.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Great! 'Many flowers' = lots of flowers = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Many flowers' = много цветов = 'There are'.",
+            incorrectFeedback: "Almost! 'Flowers' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Flowers' = множественное число = 'There are'."
         },
         {
-            question: "Fill in the blank:",
-            questionRu: "Заполните пропуск:",
-            sentence: "____ fewer people interested in traditional shopping these days.",
-            correctAnswer: "There appear to be",
-            options: ["There appear to be", "There seems to be", "They appear to be", "People appear to be"],
-            correctFeedback: "Perfect! 'Fewer people' = multiple individuals = 'There appear to be'.",
-            correctFeedbackRu: "Отлично! 'Fewer people' = множество людей = 'There appear to be'.",
-            incorrectFeedback: "Good thinking! For multiple people, we say 'There appear to be fewer people'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для множества людей мы говорим 'There appear to be fewer people'."
+            question: "Complete the question with 'Is there' or 'Are there':",
+            questionRu: "Заполните вопрос словами 'Is there' или 'Are there':",
+            sentence: "____ any dogs in the park today?",
+            correctAnswer: "Are there",
+            options: ["Are there", "Is there", "Do they", "Are they"],
+            correctFeedback: "Perfect! 'Dogs' = plural = 'Are there'.",
+            correctFeedbackRu: "Отлично! 'Dogs' = множественное число = 'Are there'.",
+            incorrectFeedback: "Good thinking! 'Dogs' = plural = 'Are there'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'Dogs' = множественное число = 'Are there'."
         }
     ]
 };
 
 /* ============================================
-Page 10: There is/are - Advanced expressions and review
+Page 8: There is/are - In the classroom
 ============================================ */
-window.grammarExercises['articles']['there-is-are-basic-gap-page10'] = {
-    title: "There is/are - Basic Usage - Advanced expressions and review",
+window.grammarExercises['articles']['there-is-are-basic-gap-page8'] = {
+    title: "There is/are - Basic Usage - In the classroom",
     fillGaps: [
         {
-            question: "Complete the sentence with 'There's no point in' or 'There's no use in':",
-            questionRu: "Заполните предложение словами 'There's no point in' или 'There's no use in':",
-            sentence: "____ arguing about this anymore.",
-            correctAnswer: "There's no point in",
-            options: ["There's no point in", "There's no use in", "It's no point in", "No point in"],
-            correctFeedback: "Perfect! 'There's no point in' means it's not worth doing something.",
-            correctFeedbackRu: "Отлично! 'There's no point in' означает, что не стоит что-то делать.",
-            incorrectFeedback: "Good try! When something is useless, we say 'There's no point in arguing'.",
-            incorrectFeedbackRu: "Хорошая попытка! Когда что-то бесполезно, мы говорим 'There's no point in arguing'."
+            question: "Complete the sentence with 'There is' or 'There are':",
+            questionRu: "Заполните предложение словами 'There is' или 'There are':",
+            sentence: "____ a whiteboard on the wall.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "This is"],
+            correctFeedback: "Perfect! 'A whiteboard' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A whiteboard' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A whiteboard' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A whiteboard' = одна вещь = 'There is'."
         },
         {
-            question: "Fill in with the correct expression:",
-            questionRu: "Заполните правильным выражением:",
-            sentence: "____ trying to fix this old computer.",
-            correctAnswer: "There's no use in",
-            options: ["There's no use in", "There's no point in", "It's no use in", "No use in"],
-            correctFeedback: "Excellent! 'There's no use in' means the action won't help or work.",
-            correctFeedbackRu: "Отлично! 'There's no use in' означает, что действие не поможет или не сработает.",
-            incorrectFeedback: "Almost! When something won't work, we say 'There's no use in trying'.",
-            incorrectFeedbackRu: "Почти! Когда что-то не сработает, мы говорим 'There's no use in trying'."
+            question: "Fill in with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ twenty desks in the classroom.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Twenty desks' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Twenty desks' = больше одного = 'There are'.",
+            incorrectFeedback: "Almost! 'Desks' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Desks' = множественное число = 'There are'."
         },
         {
-            question: "Choose the right expression:",
-            questionRu: "Выберите правильное выражение:",
-            sentence: "____ waiting for him - he's always late.",
-            correctAnswer: "There's no point in",
-            options: ["There's no point in", "There's no use in", "It's no point in", "No point in"],
-            correctFeedback: "Great! 'There's no point in waiting' means waiting is not worthwhile.",
-            correctFeedbackRu: "Отлично! 'There's no point in waiting' означает, что ждать не имеет смысла.",
-            incorrectFeedback: "Try again! When something is not worthwhile, we say 'There's no point in waiting'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Когда что-то не имеет смысла, мы говорим 'There's no point in waiting'."
+            question: "Choose the right negative form:",
+            questionRu: "Выберите правильную отрицательную форму:",
+            sentence: "____ any chalk in the box.",
+            correctAnswer: "There isn't",
+            options: ["There isn't", "There aren't", "It isn't", "Chalk isn't"],
+            correctFeedback: "Great! Chalk is like sugar - we can't count it, so we use 'There isn't'.",
+            correctFeedbackRu: "Отлично! Мел как сахар - мы не можем его посчитать, поэтому используем 'There isn't'.",
+            incorrectFeedback: "Try again! Chalk is uncountable, so we use 'There isn't'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Мел неисчисляемый, поэтому мы используем 'There isn't'."
         },
         {
             question: "Complete with the correct form:",
             questionRu: "Заполните правильной формой:",
-            sentence: "____ plenty of time to finish the assignment.",
+            sentence: "____ a clock above the door.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Time is"],
-            correctFeedback: "Perfect! Time is like water - we can't count it, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! Время как вода - мы не можем его посчитать, поэтому используем 'There is'.",
-            incorrectFeedback: "Good thinking! Time is uncountable, so we say 'There is plenty of time'.",
-            incorrectFeedbackRu: "Хорошо думаете! Время неисчисляемое, поэтому мы говорим 'There is plenty of time'."
+            options: ["There is", "There are", "It is", "Clock is"],
+            correctFeedback: "Perfect! 'A clock' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A clock' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good thinking! 'A clock' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'A clock' = одна вещь = 'There is'."
         },
         {
             question: "Fill in the sentence:",
             questionRu: "Заполните предложение:",
-            sentence: "____ telling her the truth now - she already knows.",
-            correctAnswer: "There's no use in",
-            options: ["There's no use in", "There's no point in", "It's no use in", "No use in"],
-            correctFeedback: "Excellent! 'There's no use in telling' means it won't change anything.",
-            correctFeedbackRu: "Отлично! 'There's no use in telling' означает, что это ничего не изменит.",
-            incorrectFeedback: "Close! When action won't change anything, we say 'There's no use in telling'.",
-            incorrectFeedbackRu: "Близко! Когда действие ничего не изменит, мы говорим 'There's no use in telling'."
+            sentence: "____ many books on the shelf.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Many books' = lots of books = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Many books' = много книг = 'There are'.",
+            incorrectFeedback: "Close! 'Books' = plural = 'There are'.",
+            incorrectFeedbackRu: "Близко! 'Books' = множественное число = 'There are'."
         },
         {
-            question: "Complete the sentence:",
-            questionRu: "Заполните предложение:",
-            sentence: "____ certain to be complications with this plan.",
-            correctAnswer: "There are",
-            options: ["There are", "There is", "It is", "Complications are"],
-            correctFeedback: "Great! 'Complications' = multiple problems = 'There are certain to be'.",
-            correctFeedbackRu: "Отлично! 'Complications' = множество проблем = 'There are certain to be'.",
-            incorrectFeedback: "Almost! For multiple complications, we say 'There are certain to be complications'.",
-            incorrectFeedbackRu: "Почти! Для множества осложнений мы говорим 'There are certain to be complications'."
+            question: "Complete the sentence with the correct negative form:",
+            questionRu: "Заполните предложение правильной отрицательной формой:",
+            sentence: "____ any pens on my desk.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Pens aren't"],
+            correctFeedback: "Great! 'Pens' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Pens' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Almost! 'Pens' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Почти! 'Pens' = множественное число = 'There aren't'."
         },
         {
             question: "Fill in with the correct words:",
             questionRu: "Заполните правильными словами:",
-            sentence: "____ hoping for better weather tomorrow.",
-            correctAnswer: "There's no point in",
-            options: ["There's no point in", "There's no use in", "It's no point in", "No point in"],
-            correctFeedback: "Perfect! 'There's no point in hoping' means hoping won't change the weather.",
-            correctFeedbackRu: "Отлично! 'There's no point in hoping' означает, что надежда не изменит погоду.",
-            incorrectFeedback: "Good try! When something won't change the outcome, we say 'There's no point in hoping'.",
-            incorrectFeedbackRu: "Хорошая попытка! Когда что-то не изменит результат, мы говорим 'There's no point in hoping'."
+            sentence: "____ a map on the wall.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Map is"],
+            correctFeedback: "Perfect! 'A map' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A map' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A map' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A map' = одна вещь = 'There is'."
         },
         {
-            question: "Choose the correct expression:",
-            questionRu: "Выберите правильное выражение:",
-            sentence: "____ likely to be heavy traffic during rush hour.",
+            question: "Choose the correct form:",
+            questionRu: "Выберите правильную форму:",
+            sentence: "____ some paper in the drawer.",
             correctAnswer: "There is",
-            options: ["There is", "There are", "It is", "Traffic is"],
-            correctFeedback: "Excellent! Traffic is like water - we can't count it, so we use 'There is'.",
-            correctFeedbackRu: "Отлично! Трафик как вода - мы не можем его посчитать, поэтому используем 'There is'.",
-            incorrectFeedback: "Try again! Traffic is uncountable, so we say 'There is likely to be traffic'.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Трафик неисчисляемый, поэтому мы говорим 'There is likely to be traffic'."
+            options: ["There is", "There are", "It is", "Paper is"],
+            correctFeedback: "Excellent! Paper is uncountable, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Бумага неисчисляемая, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Try again! Paper is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Бумага неисчисляемая, поэтому мы используем 'There is'."
+        },
+        {
+            question: "Complete the question with 'Is there' or 'Are there':",
+            questionRu: "Заполните вопрос словами 'Is there' или 'Are there':",
+            sentence: "____ any students in the classroom now?",
+            correctAnswer: "Are there",
+            options: ["Are there", "Is there", "Do they", "Are they"],
+            correctFeedback: "Great! 'Students' = plural = 'Are there'.",
+            correctFeedbackRu: "Отлично! 'Students' = множественное число = 'Are there'.",
+            incorrectFeedback: "Almost! 'Students' = plural = 'Are there'.",
+            incorrectFeedbackRu: "Почти! 'Students' = множественное число = 'Are there'."
+        },
+        {
+            question: "Fill in the question:",
+            questionRu: "Заполните вопрос:",
+            sentence: "____ a teacher in the room?",
+            correctAnswer: "Is there",
+            options: ["Is there", "Are there", "Does it", "Is it"],
+            correctFeedback: "Perfect! 'A teacher' is one person, so we ask 'Is there'.",
+            correctFeedbackRu: "Отлично! 'A teacher' - это один человек, поэтому мы спрашиваем 'Is there'.",
+            incorrectFeedback: "Good thinking! 'A teacher' = one person = 'Is there'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'A teacher' = один человек = 'Is there'."
+        }
+    ]
+};
+
+/* ============================================
+Page 9: There is/are - Animals
+============================================ */
+window.grammarExercises['articles']['there-is-are-basic-gap-page9'] = {
+    title: "There is/are - Basic Usage - Animals",
+    fillGaps: [
+        {
+            question: "Complete the sentence with 'There is' or 'There are':",
+            questionRu: "Заполните предложение словами 'There is' или 'There are':",
+            sentence: "____ a lion at the zoo.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "This is"],
+            correctFeedback: "Perfect! 'A lion' is one animal, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A lion' - это одно животное, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A lion' = one animal = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A lion' = одно животное = 'There is'."
+        },
+        {
+            question: "Fill in with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ many monkeys in the tree.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Many monkeys' = lots of monkeys = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Many monkeys' = много обезьян = 'There are'.",
+            incorrectFeedback: "Almost! 'Monkeys' = plural = 'There are'.",
+            incorrectFeedbackRu: "Почти! 'Monkeys' = множественное число = 'There are'."
+        },
+        {
+            question: "Choose the right negative form:",
+            questionRu: "Выберите правильную отрицательную форму:",
+            sentence: "____ any elephants in this zoo.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Elephants aren't"],
+            correctFeedback: "Great! 'Elephants' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Elephants' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Try again! 'Elephants' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Elephants' = множественное число = 'There aren't'."
+        },
+        {
+            question: "Complete with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ a rabbit in the garden.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Rabbit is"],
+            correctFeedback: "Perfect! 'A rabbit' is one animal, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A rabbit' - это одно животное, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good thinking! 'A rabbit' = one animal = 'There is'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'A rabbit' = одно животное = 'There is'."
+        },
+        {
+            question: "Fill in the sentence:",
+            questionRu: "Заполните предложение:",
+            sentence: "____ three horses in the field.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Three horses' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Three horses' = больше одного = 'There are'.",
+            incorrectFeedback: "Close! 'Horses' = plural = 'There are'.",
+            incorrectFeedbackRu: "Близко! 'Horses' = множественное число = 'There are'."
+        },
+        {
+            question: "Complete the sentence with the correct negative form:",
+            questionRu: "Заполните предложение правильной отрицательной формой:",
+            sentence: "____ any birds in the cage.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Birds aren't"],
+            correctFeedback: "Great! 'Birds' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Birds' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Almost! 'Birds' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Почти! 'Birds' = множественное число = 'There aren't'."
+        },
+        {
+            question: "Fill in with the correct words:",
+            questionRu: "Заполните правильными словами:",
+            sentence: "____ a snake in the box.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Snake is"],
+            correctFeedback: "Perfect! 'A snake' is one animal, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'A snake' - это одно животное, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'A snake' = one animal = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A snake' = одно животное = 'There is'."
+        },
+        {
+            question: "Choose the correct form:",
+            questionRu: "Выберите правильную форму:",
+            sentence: "____ many fish in the tank.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Many fish' = lots of fish = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Many fish' = много рыбы = 'There are'.",
+            incorrectFeedback: "Try again! 'Fish' here is plural = 'There are'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Fish' здесь во множественном числе = 'There are'."
+        },
+        {
+            question: "Complete the question with 'Is there' or 'Are there':",
+            questionRu: "Заполните вопрос словами 'Is there' или 'Are there':",
+            sentence: "____ a cat under the table?",
+            correctAnswer: "Is there",
+            options: ["Is there", "Are there", "Does it", "Is it"],
+            correctFeedback: "Great! 'A cat' is one animal, so we ask 'Is there'.",
+            correctFeedbackRu: "Отлично! 'A cat' - это одно животное, поэтому мы спрашиваем 'Is there'.",
+            incorrectFeedback: "Almost! 'A cat' = one animal = 'Is there'.",
+            incorrectFeedbackRu: "Почти! 'A cat' = одно животное = 'Is there'."
+        },
+        {
+            question: "Fill in the question:",
+            questionRu: "Заполните вопрос:",
+            sentence: "____ any sheep on the farm?",
+            correctAnswer: "Are there",
+            options: ["Are there", "Is there", "Do they", "Are they"],
+            correctFeedback: "Perfect! 'Sheep' here is plural, so we ask 'Are there'.",
+            correctFeedbackRu: "Отлично! 'Sheep' здесь во множественном числе, поэтому мы спрашиваем 'Are there'.",
+            incorrectFeedback: "Good thinking! 'Sheep' (plural) = 'Are there'.",
+            incorrectFeedbackRu: "Хорошо думаете! 'Sheep' (множественное число) = 'Are there'."
+        }
+    ]
+};
+
+/* ============================================
+Page 10: There is/are - Food and drinks (final review)
+============================================ */
+window.grammarExercises['articles']['there-is-are-basic-gap-page10'] = {
+    title: "There is/are - Basic Usage - Food and drinks (final review)",
+    fillGaps: [
+        {
+            question: "Complete the sentence with 'There is' or 'There are':",
+            questionRu: "Заполните предложение словами 'There is' или 'There are':",
+            sentence: "____ an apple in the basket.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "This is"],
+            correctFeedback: "Perfect! 'An apple' is one thing, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! 'An apple' - это одна вещь, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good try! 'An apple' = one thing = 'There is'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'An apple' = одна вещь = 'There is'."
+        },
+        {
+            question: "Fill in with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ some orange juice in the fridge.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Juice is"],
+            correctFeedback: "Excellent! Juice is like water - we can't count it, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Сок как вода - мы не можем его посчитать, поэтому используем 'There is'.",
+            incorrectFeedback: "Almost! Juice is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Почти! Сок неисчисляемый, поэтому мы используем 'There is'."
+        },
+        {
+            question: "Choose the right negative form:",
+            questionRu: "Выберите правильную отрицательную форму:",
+            sentence: "____ any bananas on the table.",
+            correctAnswer: "There aren't",
+            options: ["There aren't", "There isn't", "They aren't", "Bananas aren't"],
+            correctFeedback: "Great! 'Bananas' = plural = 'There aren't'.",
+            correctFeedbackRu: "Отлично! 'Bananas' = множественное число = 'There aren't'.",
+            incorrectFeedback: "Try again! 'Bananas' = plural = 'There aren't'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Bananas' = множественное число = 'There aren't'."
+        },
+        {
+            question: "Complete with the correct form:",
+            questionRu: "Заполните правильной формой:",
+            sentence: "____ enough bread for breakfast.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Bread is"],
+            correctFeedback: "Perfect! Bread is uncountable, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Хлеб неисчисляемый, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Good thinking! Bread is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Хорошо думаете! Хлеб неисчисляемый, поэтому мы используем 'There is'."
+        },
+        {
+            question: "Fill in the sentence:",
+            questionRu: "Заполните предложение:",
+            sentence: "____ five eggs in the box.",
+            correctAnswer: "There are",
+            options: ["There are", "There is", "They are", "These are"],
+            correctFeedback: "Excellent! 'Five eggs' = more than one = 'There are'.",
+            correctFeedbackRu: "Отлично! 'Five eggs' = больше одного = 'There are'.",
+            incorrectFeedback: "Close! 'Eggs' = plural = 'There are'.",
+            incorrectFeedbackRu: "Близко! 'Eggs' = множественное число = 'There are'."
+        },
+        {
+            question: "Complete the sentence with the correct negative form:",
+            questionRu: "Заполните предложение правильной отрицательной формой:",
+            sentence: "____ any cheese in the fridge.",
+            correctAnswer: "There isn't",
+            options: ["There isn't", "There aren't", "It isn't", "Cheese isn't"],
+            correctFeedback: "Great! Cheese is uncountable, so we use 'There isn't'.",
+            correctFeedbackRu: "Отлично! Сыр неисчисляемый, поэтому мы используем 'There isn't'.",
+            incorrectFeedback: "Almost! Cheese is uncountable, so we use 'There isn't'.",
+            incorrectFeedbackRu: "Почти! Сыр неисчисляемый, поэтому мы используем 'There isn't'."
+        },
+        {
+            question: "Complete the question with 'Is there' or 'Are there':",
+            questionRu: "Заполните вопрос словами 'Is there' или 'Are there':",
+            sentence: "____ a cake on the table?",
+            correctAnswer: "Is there",
+            options: ["Is there", "Are there", "Does it", "Is it"],
+            correctFeedback: "Perfect! 'A cake' is one thing, so we ask 'Is there'.",
+            correctFeedbackRu: "Отлично! 'A cake' - это одна вещь, поэтому мы спрашиваем 'Is there'.",
+            incorrectFeedback: "Good try! 'A cake' = one thing = 'Is there'.",
+            incorrectFeedbackRu: "Хорошая попытка! 'A cake' = одна вещь = 'Is there'."
+        },
+        {
+            question: "Fill in the question:",
+            questionRu: "Заполните вопрос:",
+            sentence: "____ any vegetables in the soup?",
+            correctAnswer: "Are there",
+            options: ["Are there", "Is there", "Do they", "Are they"],
+            correctFeedback: "Excellent! 'Vegetables' = plural = 'Are there'.",
+            correctFeedbackRu: "Отлично! 'Vegetables' = множественное число = 'Are there'.",
+            incorrectFeedback: "Try again! 'Vegetables' = plural = 'Are there'.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Vegetables' = множественное число = 'Are there'."
         },
         {
             question: "Complete with the right form:",
             questionRu: "Заполните правильной формой:",
-            sentence: "____ complaining about the service - they won't listen.",
-            correctAnswer: "There's no use in",
-            options: ["There's no use in", "There's no point in", "It's no use in", "No use in"],
-            correctFeedback: "Great! 'There's no use in complaining' means it won't help solve the problem.",
-            correctFeedbackRu: "Отлично! 'There's no use in complaining' означает, что это не поможет решить проблему.",
-            incorrectFeedback: "Almost! When action won't help, we say 'There's no use in complaining'.",
-            incorrectFeedbackRu: "Почти! Когда действие не поможет, мы говорим 'There's no use in complaining'."
+            sentence: "____ some tea in the cup.",
+            correctAnswer: "There is",
+            options: ["There is", "There are", "It is", "Tea is"],
+            correctFeedback: "Great! Tea is uncountable, so we use 'There is'.",
+            correctFeedbackRu: "Отлично! Чай неисчисляемый, поэтому мы используем 'There is'.",
+            incorrectFeedback: "Almost! Tea is uncountable, so we use 'There is'.",
+            incorrectFeedbackRu: "Почти! Чай неисчисляемый, поэтому мы используем 'There is'."
         },
         {
-            question: "Fill in the blank:",
-            questionRu: "Заполните пропуск:",
-            sentence: "____ bound to be questions about the new policy at the meeting.",
-            correctAnswer: "There are",
-            options: ["There are", "There is", "It is", "Questions are"],
-            correctFeedback: "Perfect! 'Questions' = multiple inquiries = 'There are bound to be'.",
-            correctFeedbackRu: "Отлично! 'Questions' = множество вопросов = 'There are bound to be'.",
-            incorrectFeedback: "Good thinking! For multiple questions, we say 'There are bound to be questions'.",
-            incorrectFeedbackRu: "Хорошо думаете! Для множества вопросов мы говорим 'There are bound to be questions'."
+            question: "Fill in the blank with the correct negative form:",
+            questionRu: "Заполните пропуск правильной отрицательной формой:",
+            sentence: "____ any coffee left in the pot.",
+            correctAnswer: "There isn't",
+            options: ["There isn't", "There aren't", "It isn't", "Coffee isn't"],
+            correctFeedback: "Perfect! Coffee is uncountable, so we use 'There isn't'.",
+            correctFeedbackRu: "Отлично! Кофе неисчисляемый, поэтому мы используем 'There isn't'.",
+            incorrectFeedback: "Good thinking! Coffee is uncountable, so we use 'There isn't'.",
+            incorrectFeedbackRu: "Хорошо думаете! Кофе неисчисляемый, поэтому мы используем 'There isn't'."
         }
     ]
 };

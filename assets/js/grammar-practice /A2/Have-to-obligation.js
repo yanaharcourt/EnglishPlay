@@ -877,7 +877,7 @@ window.grammarExercises['modals']['have-to-obligation-page6'] = {
         {
             question: "Select the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "PhD candidates _____ defend their dissertation in front of a committee. It's the final requirement.",
+            sentence: "University students _____ pass their final exams to finish their degree. It's the last step.",
             options: [
                 "have to",
                 "don't have to",
@@ -885,15 +885,15 @@ window.grammarExercises['modals']['have-to-obligation-page6'] = {
                 "could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Have to' shows doctoral degree completion requirements.",
-            correctFeedbackRu: "Превосходно! 'Have to' показывает требования завершения докторской степени.",
-            incorrectFeedback: "Almost! 'Have to' is right. **It's the final requirement** means dissertation defense is mandatory for earning a PhD. Candidates must demonstrate their research expertise to qualified professors before receiving their degree. 'Don't have to' means no defense requirement. 'Might' and 'could' show possibility, not degree completion requirements.",
-            incorrectFeedbackRu: "Почти! Правильно 'have to'. **Это финальное требование** означает, что защита диссертации обязательна для получения PhD. Кандидаты должны продемонстрировать свои исследовательские знания квалифицированным профессорам перед получением степени. 'Don't have to' означает отсутствие требования защиты. 'Might' и 'could' показывают возможность, а не требования завершения степени."
+            correctFeedback: "Excellent! 'Have to' shows a requirement for completing a university degree.",
+            correctFeedbackRu: "Превосходно! 'Have to' показывает требование для завершения университетского образования.",
+            incorrectFeedback: "Almost! 'Have to' is right. **It's the last step** means passing final exams is mandatory before graduating. Students must show they have learned enough before the university gives them their degree. 'Don't have to' means no exam requirement. 'Might' and 'could' show possibility, not a requirement.",
+            incorrectFeedbackRu: "Почти! Правильно 'have to'. **Это последний шаг** означает, что сдача выпускных экзаменов обязательна перед окончанием учёбы. Студенты должны показать, что они выучили достаточно, прежде чем университет даст им диплом. 'Don't have to' означает отсутствие требования экзамена. 'Might' и 'could' показывают возможность, а не требование."
         },
         {
             question: "Pick the correct option:",
             questionRu: "Выберите правильный вариант:",
-            sentence: "Lawyers _____ pass the bar exam to practice law. Legal licensing demands this.",
+            sentence: "Lawyers _____ study law at university before they can work. It's a legal requirement.",
             options: [
                 "have to",
                 "don't have to",
@@ -901,10 +901,10 @@ window.grammarExercises['modals']['have-to-obligation-page6'] = {
                 "can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Have to' expresses legal profession licensing requirements.",
-            correctFeedbackRu: "Отлично! 'Have to' выражает требования лицензирования юридической профессии.",
-            incorrectFeedback: "Not quite! 'Have to' is correct. **Legal licensing demands** bar exam passage to protect the public from unqualified legal representation. Without passing the bar, law school graduates cannot represent clients or practice law. 'Don't have to' means no licensing requirement. 'Should' is advice. 'Can' shows ability or permission.",
-            incorrectFeedbackRu: "Не совсем! Правильно 'have to'. **Юридическое лицензирование требует** сдачи экзамена на адвоката для защиты общественности от неквалифицированного юридического представительства. Без сдачи экзамена на адвоката выпускники юридических школ не могут представлять клиентов или заниматься юридической практикой. 'Don't have to' означает отсутствие требования лицензирования. 'Should' - это совет. 'Can' показывает способность или разрешение."
+            correctFeedback: "Great! 'Have to' expresses a legal requirement for becoming a lawyer.",
+            correctFeedbackRu: "Отлично! 'Have to' выражает юридическое требование для того, чтобы стать юристом.",
+            incorrectFeedback: "Not quite! 'Have to' is correct. **It's a legal requirement** means studying law is necessary before someone can work as a lawyer, to protect people who need legal help. 'Don't have to' means no study requirement. 'Should' is advice. 'Can' shows ability or permission.",
+            incorrectFeedbackRu: "Не совсем! Правильно 'have to'. **Это юридическое требование** означает, что изучение права необходимо, прежде чем кто-то сможет работать юристом, чтобы защитить людей, которым нужна юридическая помощь. 'Don't have to' означает отсутствие требования учёбы. 'Should' - это совет. 'Can' показывает способность или разрешение."
         },
         {
             question: "Choose the right answer:",
@@ -925,7 +925,7 @@ window.grammarExercises['modals']['have-to-obligation-page6'] = {
         {
             question: "Select the correct modal:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Engineering students _____ complete a capstone project. Graduation depends on it.",
+            sentence: "Engineering students _____ finish a final project before they graduate. It's a course requirement.",
             options: [
                 "have to",
                 "don't have to",
@@ -933,10 +933,10 @@ window.grammarExercises['modals']['have-to-obligation-page6'] = {
                 "could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Have to' expresses engineering degree completion requirements.",
-            correctFeedbackRu: "Отлично! 'Have to' выражает требования завершения инженерной степени.",
-            incorrectFeedback: "Almost there! 'Have to' is correct. **Graduation depends on it** means capstone projects are mandatory for engineering degrees. These projects demonstrate students can apply their knowledge to solve real engineering problems. 'Don't have to' means no project requirement. 'Might' and 'could' show possibility, not graduation requirements.",
-            incorrectFeedbackRu: "Почти! Правильно 'have to'. **Выпуск зависит от этого** означает, что завершающие проекты обязательны для инженерных степеней. Эти проекты демонстрируют, что студенты могут применять свои знания для решения реальных инженерных проблем. 'Don't have to' означает отсутствие требования проекта. 'Might' и 'could' показывают возможность, а не требования выпуска."
+            correctFeedback: "Perfect! 'Have to' expresses a requirement for finishing an engineering degree.",
+            correctFeedbackRu: "Отлично! 'Have to' выражает требование для завершения инженерного образования.",
+            incorrectFeedback: "Almost there! 'Have to' is correct. **It's a course requirement** means the final project is mandatory for engineering students. The project shows that students can use what they learned to solve a real problem. 'Don't have to' means no project requirement. 'Might' and 'could' show possibility, not a requirement.",
+            incorrectFeedbackRu: "Почти! Правильно 'have to'. **Это требование курса** означает, что финальный проект обязателен для студентов-инженеров. Проект показывает, что студенты могут использовать то, что они выучили, для решения реальной проблемы. 'Don't have to' означает отсутствие требования проекта. 'Might' и 'could' показывают возможность, а не требование."
         },
         {
             question: "Choose the correct form:",
@@ -2093,7 +2093,7 @@ window.grammarExercises['modals']['have-to-obligation-gap-page4'] = {
             options: ["have to", "don't have to", "should", "can"],
             correctFeedback: "Great! 'Have to' is correct because final projects are mandatory degree requirements.",
             correctFeedbackRu: "Отлично! 'Have to' правильно, потому что финальные проекты - это обязательные требования степени.",
-            incorrectFeedback: "Try once more. Use 'have to' because capstone projects are essential for engineering degrees.",
+            incorrectFeedback: "Try once more. Use 'have to' because final projects are essential for engineering degrees.",
             incorrectFeedbackRu: "Попробуйте ещё раз. Используйте 'have to', потому что завершающие проекты необходимы для инженерных степеней."
         },
         {
@@ -3348,12 +3348,12 @@ window.grammarExercises['modals']['have-to-obligation-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Lawyers", "have", "to", "pass", "the", "bar", "exam", "first."],
-            correctAnswer: "Lawyers have to pass the bar exam first.",
-            correctFeedback: "Excellent! 'Lawyers have to pass the bar exam first.' is correct. Perfect legal requirement!",
-            correctFeedbackRu: "Превосходно! 'Lawyers have to pass the bar exam first.' верно. Идеальное юридическое требование!",
-            incorrectFeedback: "Not quite. Remember: Lawyers + have to + verb + article + adjective + object + adverb.",
-            incorrectFeedbackRu: "Не совсем. Помните: Lawyers + have to + глагол + артикль + прилагательное + дополнение + наречие."
+            words: ["Lawyers", "have", "to", "study", "law", "at", "university."],
+            correctAnswer: "Lawyers have to study law at university.",
+            correctFeedback: "Excellent! 'Lawyers have to study law at university.' is correct. Perfect legal requirement!",
+            correctFeedbackRu: "Превосходно! 'Lawyers have to study law at university.' верно. Идеальное юридическое требование!",
+            incorrectFeedback: "Not quite. Remember: Lawyers + have to + verb + object + preposition + noun.",
+            incorrectFeedbackRu: "Не совсем. Помните: Lawyers + have to + глагол + дополнение + предлог + существительное."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3418,12 +3418,12 @@ window.grammarExercises['modals']['have-to-obligation-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "has", "to", "defend", "his", "dissertation", "publicly."],
-            correctAnswer: "He has to defend his dissertation publicly.",
-            correctFeedback: "Great! 'He has to defend his dissertation publicly.' is correct. Excellent academic requirement!",
-            correctFeedbackRu: "Отлично! 'He has to defend his dissertation publicly.' верно. Превосходное академическое требование!",
-            incorrectFeedback: "Try again. Remember: He + has to + verb + possessive + object + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + has to + глагол + притяжательное + дополнение + наречие."
+            words: ["He", "has", "to", "present", "his", "final", "project."],
+            correctAnswer: "He has to present his final project.",
+            correctFeedback: "Great! 'He has to present his final project.' is correct. Excellent academic requirement!",
+            correctFeedbackRu: "Отлично! 'He has to present his final project.' верно. Превосходное академическое требование!",
+            incorrectFeedback: "Try again. Remember: He + has to + verb + possessive + adjective + object.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + has to + глагол + притяжательное + прилагательное + дополнение."
         },
         {
             question: "Form a correct sentence using these words:",

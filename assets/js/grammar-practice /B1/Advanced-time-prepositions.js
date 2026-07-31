@@ -3164,12 +3164,12 @@ window.grammarExercises['connectors']['advanced-time-prepositions-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "completed", "his", "PhD,", "he", "immediately", "accepted", "a", "research", "post."],
-            correctAnswer: "Having completed his PhD, he immediately accepted a research post.",
-            correctFeedback: "Correct! 'Having completed his PhD' = the completion happened before accepting the post. Perfect participle for prior action.",
-            correctFeedbackRu: "Правильно! 'Having completed his PhD' = завершение произошло до принятия должности. Перфектное причастие для предшествующего действия.",
-            incorrectFeedback: "Try again. 'Having + past participle' shows a completed action before the main verb. Place it at the start with a comma.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Having + причастие прошедшего времени' показывает завершённое действие до главного глагола."
+            words: ["Following", "his", "graduation,", "he", "immediately", "accepted", "a", "job", "offer."],
+            correctAnswer: "Following his graduation, he immediately accepted a job offer.",
+            correctFeedback: "Correct! 'Following his graduation' = after he graduated. 'Following' is a formal alternative to 'after'.",
+            correctFeedbackRu: "Правильно! 'Following his graduation' = после того, как он закончил учёбу. 'Following' — формальная альтернатива 'after'.",
+            incorrectFeedback: "Try again. 'Following' + noun = after. Place it at the start with a comma.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Following' + существительное = после. Ставьте в начало с запятой."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3234,12 +3234,12 @@ window.grammarExercises['connectors']['advanced-time-prepositions-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "reactor,", "having", "been", "decommissioned,", "will", "take", "twenty", "years", "to", "dismantle."],
-            correctAnswer: "The reactor, having been decommissioned, will take twenty years to dismantle.",
-            correctFeedback: "Correct! 'Having been decommissioned' = passive perfect participle. The decommissioning happened before the dismantling.",
-            correctFeedbackRu: "Правильно! 'Having been decommissioned' = пассивное перфектное причастие. Вывод из эксплуатации произошёл до демонтажа.",
-            incorrectFeedback: "Try again. 'Having been + past participle' = passive prior action. Insert with commas into the sentence.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Having been + причастие прошедшего времени' = пассивное предшествующее действие."
+            words: ["The", "old", "factory", "will", "be", "demolished", "within", "two", "years."],
+            correctAnswer: "The old factory will be demolished within two years.",
+            correctFeedback: "Correct! 'Within two years' = before two years pass. 'Within' sets an upper time limit for when something will happen.",
+            correctFeedbackRu: "Правильно! 'Within two years' = до истечения двух лет. 'Within' устанавливает верхний временной предел.",
+            incorrectFeedback: "Try again. 'Within' + time period = inside that time limit. Structure: Subject + will be + past participle + within + time.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Within' + период времени = в пределах этого временного ограничения."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3293,32 +3293,32 @@ window.grammarExercises['connectors']['advanced-time-prepositions-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "failed", "to", "secure", "a", "majority,", "the", "prime", "minister", "announced", "her", "resignation."],
-            correctAnswer: "Having failed to secure a majority, the prime minister announced her resignation.",
-            correctFeedback: "Correct! 'Having failed to secure a majority' = the failure happened before the resignation. Perfect participle for prior action.",
-            correctFeedbackRu: "Правильно! 'Having failed to secure a majority' = провал произошёл до отставки. Перфектное причастие для предшествующего действия.",
-            incorrectFeedback: "Try again. 'Having + past participle' = action completed before the main verb. Place at the start with a comma.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Having + причастие прошедшего времени' = действие завершено до главного глагола."
+            words: ["Following", "the", "election", "defeat,", "the", "leader", "announced", "her", "resignation."],
+            correctAnswer: "Following the election defeat, the leader announced her resignation.",
+            correctFeedback: "Correct! 'Following the election defeat' = after the defeat. 'Following' is a formal alternative to 'after'.",
+            correctFeedbackRu: "Правильно! 'Following the election defeat' = после поражения на выборах. 'Following' — формальная альтернатива 'after'.",
+            incorrectFeedback: "Try again. 'Following' + noun = after. Place it at the start with a comma.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Following' + существительное = после. Ставьте в начало с запятой."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "inquiry,", "established", "in", "the", "wake", "of", "the", "scandal,", "published", "its", "findings", "after", "eighteen", "months."],
-            correctAnswer: "The inquiry, established in the wake of the scandal, published its findings after eighteen months.",
-            correctFeedback: "Correct! 'Established in the wake of the scandal' = a reduced relative clause. The inquiry was set up after the scandal.",
-            correctFeedbackRu: "Правильно! 'Established in the wake of the scandal' = сокращённое придаточное. Расследование было начато после скандала.",
-            incorrectFeedback: "Try again. The reduced relative clause 'established in the wake of the scandal' is placed between commas after the noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Сокращённое придаточное 'established in the wake of the scandal' стоит между запятыми после существительного."
+            words: ["The", "investigation", "published", "its", "findings", "within", "eighteen", "months."],
+            correctAnswer: "The investigation published its findings within eighteen months.",
+            correctFeedback: "Correct! 'Within eighteen months' = before eighteen months passed. 'Within' sets a limit on how long something takes.",
+            correctFeedbackRu: "Правильно! 'Within eighteen months' = до истечения восемнадцати месяцев. 'Within' устанавливает предел на то, сколько времени что-то занимает.",
+            incorrectFeedback: "Try again. 'Within' + time period = inside that time limit. Structure: Subject + verb + object + within + time.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Within' + период времени = в пределах этого временного ограничения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "Arctic", "ice", "cap,", "shrinking", "at", "an", "accelerating", "rate,", "could", "disappear", "entirely", "during", "summer", "months", "by", "2040."],
-            correctAnswer: "The Arctic ice cap, shrinking at an accelerating rate, could disappear entirely during summer months by 2040.",
-            correctFeedback: "Correct! 'Shrinking at an accelerating rate' = non-defining reduced clause. 'During summer months' = within that named period. 'By 2040' = deadline.",
-            correctFeedbackRu: "Правильно! 'Shrinking at an accelerating rate' = неопределительное сокращённое придаточное. 'During summer months' = в течение этого периода. 'By 2040' = дедлайн.",
-            incorrectFeedback: "Try again. Three time prepositions: 'shrinking' (reduced clause), 'during summer months' (within a period), 'by 2040' (deadline).",
-            incorrectFeedbackRu: "Попробуйте снова. Три предлога времени: 'shrinking' (сокращённое придаточное), 'during summer months', 'by 2040' (дедлайн)."
+            words: ["The", "ice", "on", "the", "lake", "usually", "melts", "during", "the", "spring."],
+            correctAnswer: "The ice on the lake usually melts during the spring.",
+            correctFeedback: "Correct! 'During the spring' + noun. Something happens at some point within that named period.",
+            correctFeedbackRu: "Правильно! 'During the spring' + существительное. Что-то происходит в какой-то момент в течение названного периода.",
+            incorrectFeedback: "Try again. 'During' + noun (the spring). Structure: Subject + verb + during + noun phrase.",
+            incorrectFeedbackRu: "Попробуйте снова. 'During' + существительное (the spring). Структура: Подлежащее + глагол + during + именная фраза."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3343,22 +3343,22 @@ window.grammarExercises['connectors']['advanced-time-prepositions-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "legislation,", "rushed", "through", "parliament,", "was", "immediately", "challenged", "in", "the", "Supreme", "Court."],
-            correctAnswer: "The legislation, rushed through parliament, was immediately challenged in the Supreme Court.",
-            correctFeedback: "Correct! 'Rushed through parliament' = non-defining reduced relative clause (passive). The legislation was passed quickly.",
-            correctFeedbackRu: "Правильно! 'Rushed through parliament' = неопределительное сокращённое придаточное (пассив). Закон был принят быстро.",
-            incorrectFeedback: "Try again. The reduced clause 'rushed through parliament' comes after the noun with commas on both sides.",
-            incorrectFeedbackRu: "Попробуйте снова. Сокращённое придаточное 'rushed through parliament' стоит после существительного с запятыми с обеих сторон."
+            words: ["The", "new", "law", "was", "criticised", "following", "its", "announcement."],
+            correctAnswer: "The new law was criticised following its announcement.",
+            correctFeedback: "Correct! 'Following its announcement' = after it was announced. 'Following' is a formal alternative to 'after'.",
+            correctFeedbackRu: "Правильно! 'Following its announcement' = после того, как о нём объявили. 'Following' — формальная альтернатива 'after'.",
+            incorrectFeedback: "Try again. 'Following' + noun = after. Structure: Subject + verb + following + noun phrase.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Following' + существительное = после. Структура: Подлежащее + глагол + following + именная фраза."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "been", "denied", "access", "to", "the", "documents,", "the", "team", "filed", "a", "freedom", "of", "information", "request."],
-            correctAnswer: "Having been denied access to the documents, the team filed a freedom of information request.",
-            correctFeedback: "Correct! 'Having been denied access' = passive perfect participle. The denial happened before the filing.",
-            correctFeedbackRu: "Правильно! 'Having been denied access' = пассивное перфектное причастие. Отказ произошёл до подачи запроса.",
-            incorrectFeedback: "Try again. 'Having been + past participle' = passive action completed before the main verb.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Having been + причастие прошедшего времени' = пассивное действие, завершённое до главного глагола."
+            words: ["Following", "the", "refusal,", "she", "decided", "to", "appeal", "the", "decision."],
+            correctAnswer: "Following the refusal, she decided to appeal the decision.",
+            correctFeedback: "Correct! 'Following the refusal' = after she was refused. 'Following' is a formal alternative to 'after'.",
+            correctFeedbackRu: "Правильно! 'Following the refusal' = после того, как ей отказали. 'Following' — формальная альтернатива 'after'.",
+            incorrectFeedback: "Try again. 'Following' + noun = after. Place it at the start with a comma.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Following' + существительное = после. Ставьте в начало с запятой."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3382,12 +3382,12 @@ window.grammarExercises['connectors']['advanced-time-prepositions-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "been", "repeatedly", "warned,", "the", "building's", "owners", "face", "criminal", "negligence", "charges."],
-            correctAnswer: "Having been repeatedly warned, the building's owners face criminal negligence charges.",
-            correctFeedback: "Correct! 'Having been repeatedly warned' = passive perfect participle. The warnings preceded the charges.",
-            correctFeedbackRu: "Правильно! 'Having been repeatedly warned' = пассивное перфектное причастие. Предупреждения предшествовали обвинениям.",
-            incorrectFeedback: "Try again. 'Having been + past participle' (passive) = prior action. Place at the start with a comma.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Having been + причастие прошедшего времени' (пассив) = предшествующее действие."
+            words: ["The", "shop", "closed", "down", "within", "a", "year", "of", "opening."],
+            correctAnswer: "The shop closed down within a year of opening.",
+            correctFeedback: "Correct! 'Within a year of opening' = before a year after opening had passed. 'Within' + time + of + event.",
+            correctFeedbackRu: "Правильно! 'Within a year of opening' = до истечения года после открытия. 'Within' + время + of + событие.",
+            incorrectFeedback: "Try again. 'Within' + time + of + event = inside that time frame after the event.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Within' + время + of + событие = в пределах этого промежутка после события."
         },
         {
             question: "Form a correct sentence using these words:",

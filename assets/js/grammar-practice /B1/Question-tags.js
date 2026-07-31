@@ -435,18 +435,18 @@ window.grammarExercises['questions']['question-tags-page3'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "You'd better not be late, _____?",
+            sentence: "You won't be late again, _____?",
             options: [
-                "had you",
-                "hadn't you",
-                "wouldn't you",
-                "would you"
+                "will you",
+                "won't you",
+                "are you",
+                "aren't you"
             ],
             correctAnswer: 0,
-            correctFeedback: "Brilliant! 'You'd better not be late, had you?' is exactly right. 'Had better' creates its own tag with 'had' - sophisticated structure!",
-            correctFeedbackRu: "Блестяще! 'You'd better not be late, had you?' совершенно правильно. 'Had better' создает свой собственный тег с 'had' - изощренная структура!",
-            incorrectFeedback: "Think advice structure! **'You'd better' = 'you had better', so the tag uses 'had'.** Since the statement contains 'not', we use positive 'had you' - advanced!",
-            incorrectFeedbackRu: "Думайте о структуре совета! **'You'd better' = 'you had better', поэтому тег использует 'had'.** Поскольку утверждение содержит 'not', мы используем положительное 'had you' - продвинуто!"
+            correctFeedback: "Brilliant! 'You won't be late again, will you?' is exactly right. Future negative 'won't' needs a positive tag 'will you'!",
+            correctFeedbackRu: "Блестяще! 'You won't be late again, will you?' совершенно правильно. Будущее отрицательное 'won't' нуждается в положительном теге 'will you'!",
+            incorrectFeedback: "Think future! **'Won't be late' is future negative, so we need positive 'will you'.** Negative statement + positive tag = perfect balance!",
+            incorrectFeedbackRu: "Думайте о будущем! **'Won't be late' - это будущее отрицательное, поэтому нам нужно положительное 'will you'.** Отрицательное утверждение + положительный тег = идеальный баланс!"
         },
         {
             question: "Choose the correct question tag:",
@@ -483,7 +483,7 @@ window.grammarExercises['questions']['question-tags-page3'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "Hardly anyone came to the event, _____?",
+            sentence: "Not many people came to the event, _____?",
             options: [
                 "did they",
                 "didn't they",
@@ -491,10 +491,10 @@ window.grammarExercises['questions']['question-tags-page3'] = {
                 "did anyone"
             ],
             correctAnswer: 0,
-            correctFeedback: "Outstanding! 'Hardly anyone came to the event, did they?' is perfect. 'Hardly' is negative, 'anyone' becomes 'they', and past simple needs 'did' - triple mastery!",
-            correctFeedbackRu: "Выдающе! 'Hardly anyone came to the event, did they?' идеально. 'Hardly' отрицательное, 'anyone' становится 'they', и past simple нуждается в 'did' - тройное мастерство!",
-            incorrectFeedback: "Triple grammar rule! **'Hardly' = negative, 'anyone' = 'they' in tags, 'came' = past simple needs 'did'.** You're tackling advanced negative adverbs!",
-            incorrectFeedbackRu: "Тройное грамматическое правило! **'Hardly' = отрицательное, 'anyone' = 'they' в тегах, 'came' = past simple нуждается в 'did'.** Вы разбираетесь с продвинутыми отрицательными наречиями!"
+            correctFeedback: "Outstanding! 'Not many people came to the event, did they?' is perfect. 'Not many' is negative in meaning, so we need positive 'did they'!",
+            correctFeedbackRu: "Выдающе! 'Not many people came to the event, did they?' идеально. 'Not many' отрицательное по значению, поэтому нам нужно положительное 'did they'!",
+            incorrectFeedback: "Hidden negative! **'Not many' means the sentence is negative in meaning, so we need positive 'did they'.** Past simple 'came' uses 'did' in the tag!",
+            incorrectFeedbackRu: "Скрытое отрицание! **'Not many' означает, что предложение отрицательное по значению, поэтому нам нужно положительное 'did they'.** Past simple 'came' использует 'did' в теге!"
         },
         {
             question: "Choose the correct question tag:",
@@ -540,18 +540,18 @@ window.grammarExercises['questions']['question-tags-page4'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "There couldn't have been a better solution, _____?",
+            sentence: "There isn't a better solution than this one, _____?",
             options: [
-                "could there",
-                "couldn't there",
+                "is there",
+                "isn't there",
                 "was there",
                 "wasn't there"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exceptional! 'There couldn't have been a better solution, could there?' is flawless. Complex modal perfect with 'there' structure - you're operating at advanced level!",
-            correctFeedbackRu: "Исключительно! 'There couldn't have been a better solution, could there?' безупречно. Сложная модальная перфектная форма со структурой 'there' - вы работаете на продвинутом уровне!",
-            incorrectFeedback: "Advanced modal perfect! **'Couldn't have been' is negative modal perfect, needs positive 'could there'.** Plus, 'there' structures keep 'there' in the tag!",
-            incorrectFeedbackRu: "Продвинутая модальная перфектная форма! **'Couldn't have been' - это отрицательная модальная перфектная форма, нуждается в положительном 'could there'.** Плюс, структуры с 'there' сохраняют 'there' в теге!"
+            correctFeedback: "Exceptional! 'There isn't a better solution than this one, is there?' is flawless. 'There isn't' is negative, so the tag with 'there' is positive!",
+            correctFeedbackRu: "Исключительно! 'There isn't a better solution than this one, is there?' безупречно. 'There isn't' отрицательное, поэтому тег с 'there' положительный!",
+            incorrectFeedback: "'There' structures! **'There isn't' is negative, so we need positive 'is there'.** 'There' structures always keep 'there' in the question tag!",
+            incorrectFeedbackRu: "Структуры с 'There'! **'There isn't' отрицательное, поэтому нам нужно положительное 'is there'.** Структуры с 'there' всегда сохраняют 'there' в разделительном вопросе!"
         },
         {
             question: "Choose the correct question tag:",
@@ -604,34 +604,34 @@ window.grammarExercises['questions']['question-tags-page4'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "You ought to have told me earlier, _____?",
+            sentence: "You should have told me earlier, _____?",
             options: [
-                "oughtn't you",
                 "shouldn't you",
+                "should you",
                 "didn't you",
                 "haven't you"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exceptional! 'You ought to have told me earlier, oughtn't you?' is perfect. 'Ought to' creates its own question tag - you've mastered this rare modal!",
-            correctFeedbackRu: "Исключительно! 'You ought to have told me earlier, oughtn't you?' идеально. 'Ought to' создает свой собственный разделительный вопрос - вы освоили этот редкий модальный глагол!",
-            incorrectFeedback: "Rare modal! **'Ought to' forms its own question tag with 'oughtn't'.** It's like 'should' but creates its own tag pattern - quite sophisticated!",
-            incorrectFeedbackRu: "Редкий модальный глагол! **'Ought to' формирует свой собственный разделительный вопрос с 'oughtn't'.** Это как 'should', но создает свой собственный шаблон тега - довольно изощренно!"
+            correctFeedback: "Exceptional! 'You should have told me earlier, shouldn't you?' is perfect. 'Should' creates its own question tag, even in this perfect form!",
+            correctFeedbackRu: "Исключительно! 'You should have told me earlier, shouldn't you?' идеально. 'Should' создает свой собственный разделительный вопрос, даже в этой перфектной форме!",
+            incorrectFeedback: "Modal verb! **'Should' forms its own question tag with 'shouldn't'.** Positive 'should' becomes negative 'shouldn't' in the tag!",
+            incorrectFeedbackRu: "Модальный глагол! **'Should' формирует свой собственный разделительный вопрос с 'shouldn't'.** Положительное 'should' становится отрицательным 'shouldn't' в теге!"
         },
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "Scarcely anyone saw the mistake, _____?",
+            sentence: "Nobody noticed the mistake, _____?",
             options: [
                 "did they",
                 "didn't they",
-                "saw they", 
-                "did anyone"
+                "noticed they",
+                "did anybody"
             ],
             correctAnswer: 0,
-            correctFeedback: "Brilliant! 'Scarcely anyone saw the mistake, did they?' is exactly right. 'Scarcely' is negative, 'anyone' becomes 'they', past simple needs 'did' - masterful!",
-            correctFeedbackRu: "Блестяще! 'Scarcely anyone saw the mistake, did they?' совершенно правильно. 'Scarcely' отрицательное, 'anyone' становится 'they', past simple нуждается в 'did' - мастерски!",
-            incorrectFeedback: "Advanced negative adverb! **'Scarcely' means 'barely/hardly' - it's negative, so positive tag needed.** 'Anyone' = 'they' and past simple 'saw' = 'did'!",
-            incorrectFeedbackRu: "Продвинутое отрицательное наречие! **'Scarcely' означает 'едва/с трудом' - это отрицательное, поэтому нужен положительный тег.** 'Anyone' = 'they' и past simple 'saw' = 'did'!"
+            correctFeedback: "Brilliant! 'Nobody noticed the mistake, did they?' is exactly right. 'Nobody' is negative, so we need positive 'did they' - and 'nobody' becomes 'they' in the tag!",
+            correctFeedbackRu: "Блестяще! 'Nobody noticed the mistake, did they?' совершенно правильно. 'Nobody' отрицательное, поэтому нам нужно положительное 'did they' - и 'nobody' становится 'they' в теге!",
+            incorrectFeedback: "Negative pronoun! **'Nobody' is negative, so we need positive 'did they'.** Remember: negative words like 'nobody' use 'they' in the tag, and past simple 'noticed' needs 'did'!",
+            incorrectFeedbackRu: "Отрицательное местоимение! **'Nobody' отрицательное, поэтому нам нужно положительное 'did they'.** Помните: отрицательные слова как 'nobody' используют 'they' в теге, и past simple 'noticed' нуждается в 'did'!"
         },
         {
             question: "Choose the correct question tag:",
@@ -926,18 +926,18 @@ window.grammarExercises['questions']['question-tags-page6'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "The children may go to the park later, _____?",
+            sentence: "The children will go to the park later, _____?",
             options: [
-                "mayn't they",
-                "may they",
+                "won't they",
+                "will they",
                 "don't they",
-                "won't they"
+                "do they"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The children may go to the park later, mayn't they?' is perfect. 'May' for possibility creates its own question tag - advanced modal usage!",
-            correctFeedbackRu: "Отлично! 'The children may go to the park later, mayn't they?' идеально. 'May' для возможности создает свой собственный разделительный вопрос - продвинутое использование модального глагола!",
-            incorrectFeedback: "Possibility talk! **'May go' is modal positive, so 'mayn't they' is needed.** 'May' keeps its modal form in question tags for possibilities!",
-            incorrectFeedbackRu: "Разговор о возможности! **'May go' - это модальный положительный, поэтому нужно 'mayn't they'.** 'May' сохраняет свою модальную форму в разделительных вопросах для возможностей!"
+            correctFeedback: "Excellent! 'The children will go to the park later, won't they?' is perfect. Future 'will' creates its own question tag - sounds so natural!",
+            correctFeedbackRu: "Отлично! 'The children will go to the park later, won't they?' идеально. Будущее 'will' создает свой собственный разделительный вопрос - звучит так естественно!",
+            incorrectFeedback: "Future plans! **'Will go' is future positive, so 'won't they' is needed.** 'Will' always keeps its own form in question tags!",
+            incorrectFeedbackRu: "Будущие планы! **'Will go' - это будущее положительное, поэтому нужно 'won't they'.** 'Will' всегда сохраняет свою форму в разделительных вопросах!"
         },
         {
             question: "Choose the correct question tag:",
@@ -1063,7 +1063,7 @@ window.grammarExercises['questions']['question-tags-page7'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "The problem should have been addressed earlier, _____?",
+            sentence: "The problem should be addressed soon, _____?",
             options: [
                 "shouldn't it",
                 "should it",
@@ -1071,10 +1071,10 @@ window.grammarExercises['questions']['question-tags-page7'] = {
                 "was it"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exceptional! 'The problem should have been addressed earlier, shouldn't it?' is flawless. Modal perfect passive - you're operating at the highest grammatical level!",
-            correctFeedbackRu: "Исключительно! 'The problem should have been addressed earlier, shouldn't it?' безупречно. Модальная перфектная пассивная форма - вы работаете на высшем грамматическом уровне!",
-            incorrectFeedback: "Advanced construction! **'Should have been' is modal perfect passive, and 'should' carries the question tag.** The modal takes precedence over the passive structure!",
-            incorrectFeedbackRu: "Продвинутая конструкция! **'Should have been' - это модальная перфектная пассивная форма, и 'should' несет разделительный вопрос.** Модальный глагол имеет приоритет над пассивной структурой!"
+            correctFeedback: "Exceptional! 'The problem should be addressed soon, shouldn't it?' is flawless. The modal 'should' carries the question tag, even with a passive main verb!",
+            correctFeedbackRu: "Исключительно! 'The problem should be addressed soon, shouldn't it?' безупречно. Модальный глагол 'should' несет разделительный вопрос, даже с пассивным главным глаголом!",
+            incorrectFeedback: "Modal passive! **'Should be addressed' is modal passive, and 'should' carries the question tag.** The modal always takes priority in tag formation!",
+            incorrectFeedbackRu: "Модальный пассив! **'Should be addressed' - это модальный пассив, и 'should' несет разделительный вопрос.** Модальный глагол всегда имеет приоритет в формировании тега!"
         },
         {
             question: "Choose the correct question tag:",
@@ -1232,7 +1232,7 @@ window.grammarExercises['questions']['question-tags-page8'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "The methodology appears to be flawed, _____?",
+            sentence: "This plan appears to have a problem, _____?",
             options: [
                 "doesn't it",
                 "does it",
@@ -1240,15 +1240,15 @@ window.grammarExercises['questions']['question-tags-page8'] = {
                 "is it"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exceptional! 'The methodology appears to be flawed, doesn't it?' is perfect. Academic critique with 'appears' creates sophisticated, measured criticism!",
-            correctFeedbackRu: "Исключительно! 'The methodology appears to be flawed, doesn't it?' идеально. Академическая критика с 'appears' создает изощренную, взвешенную критику!",
-            incorrectFeedback: "Academic critique! **'Appears to be' uses 'appears' as the main verb, so 'doesn't it' is correct.** Perfect for scholarly discussion and peer review!",
-            incorrectFeedbackRu: "Академическая критика! **'Appears to be' использует 'appears' как главный глагол, поэтому 'doesn't it' правильно.** Идеально для научных дискуссий и экспертной оценки!"
+            correctFeedback: "Exceptional! 'This plan appears to have a problem, doesn't it?' is perfect. 'Appears' is the present simple main verb, so we need negative 'doesn't it'!",
+            correctFeedbackRu: "Исключительно! 'This plan appears to have a problem, doesn't it?' идеально. 'Appears' - главный глагол в present simple, поэтому нам нужно отрицательное 'doesn't it'!",
+            incorrectFeedback: "Main verb focus! **'Appears' is present simple positive, so 'doesn't it' is correct.** Perfect for giving a careful, polite opinion!",
+            incorrectFeedbackRu: "Фокус на главном глаголе! **'Appears' - это present simple положительное, поэтому 'doesn't it' правильно.** Идеально для вежливого высказывания осторожного мнения!"
         },
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "Neither approach has yielded satisfactory results, _____?",
+            sentence: "Neither plan has worked well, _____?",
             options: [
                 "has it",
                 "hasn't it",
@@ -1256,10 +1256,10 @@ window.grammarExercises['questions']['question-tags-page8'] = {
                 "haven't they"
             ],
             correctAnswer: 0,
-            correctFeedback: "Masterful! 'Neither approach has yielded satisfactory results, has it?' is flawless. 'Neither' creates negative meaning with singular reference - advanced academic language!",
-            correctFeedbackRu: "Мастерски! 'Neither approach has yielded satisfactory results, has it?' безупречно. 'Neither' создает отрицательное значение с единственным числом - продвинутый академический язык!",
-            incorrectFeedback: "Complex subject! **'Neither approach' is negative and singular, so positive 'has it' is needed.** 'Neither' refers back to singular 'it' in academic contexts!",
-            incorrectFeedbackRu: "Сложное подлежащее! **'Neither approach' отрицательное и единственное число, поэтому нужно положительное 'has it'.** 'Neither' относится к единственному 'it' в академических контекстах!"
+            correctFeedback: "Masterful! 'Neither plan has worked well, has it?' is flawless. 'Neither' is negative and singular, so we need positive 'has it'!",
+            correctFeedbackRu: "Мастерски! 'Neither plan has worked well, has it?' безупречно. 'Neither' отрицательное и единственное число, поэтому нам нужно положительное 'has it'!",
+            incorrectFeedback: "Negative subject! **'Neither plan' is negative and singular, so positive 'has it' is needed.** 'Neither' refers back to singular 'it' in the tag!",
+            incorrectFeedbackRu: "Отрицательное подлежащее! **'Neither plan' отрицательное и единственное число, поэтому нужно положительное 'has it'.** 'Neither' относится к единственному 'it' в теге!"
         },
         {
             question: "Choose the correct question tag:",
@@ -1280,23 +1280,23 @@ window.grammarExercises['questions']['question-tags-page8'] = {
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "The findings contradict our initial hypothesis, _____?",
+            sentence: "These results don't match what we expected, _____?",
             options: [
-                "don't they",
                 "do they",
-                "aren't they",
-                "are they"
+                "don't they",
+                "are they",
+                "aren't they"
             ],
             correctAnswer: 0,
-            correctFeedback: "Outstanding! 'The findings contradict our initial hypothesis, don't they?' is perfect. Scientific discourse with plural subjects requires precise agreement!",
-            correctFeedbackRu: "Выдающе! 'The findings contradict our initial hypothesis, don't they?' идеально. Научный дискурс с множественными подлежащими требует точного согласования!",
-            incorrectFeedback: "Scientific analysis! **'Findings contradict' is present simple positive with plural subject, so 'don't they' is correct.** Essential for research presentations!",
-            incorrectFeedbackRu: "Научный анализ! **'Findings contradict' - это present simple положительное с множественным подлежащим, поэтому 'don't they' правильно.** Необходимо для представления исследований!"
+            correctFeedback: "Outstanding! 'These results don't match what we expected, do they?' is perfect. Negative present simple with a plural subject needs positive 'do they'!",
+            correctFeedbackRu: "Выдающе! 'These results don't match what we expected, do they?' идеально. Отрицательное present simple с множественным подлежащим нуждается в положительном 'do they'!",
+            incorrectFeedback: "Plural subject! **'Results don't match' is present simple negative with a plural subject, so 'do they' is correct.** Great for discussing test or project results!",
+            incorrectFeedbackRu: "Множественное подлежащее! **'Results don't match' - это present simple отрицательное с множественным подлежащим, поэтому 'do they' правильно.** Отлично для обсуждения результатов теста или проекта!"
         },
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "Rarely do we encounter such comprehensive documentation, _____?",
+            sentence: "We rarely see such detailed reports, _____?",
             options: [
                 "do we",
                 "don't we",
@@ -1304,15 +1304,15 @@ window.grammarExercises['questions']['question-tags-page8'] = {
                 "are we"
             ],
             correctAnswer: 0,
-            correctFeedback: "Brilliant! 'Rarely do we encounter such comprehensive documentation, do we?' is exactly right. Inverted structure with 'rarely' maintains sophisticated formal register!",
-            correctFeedbackRu: "Блестяще! 'Rarely do we encounter such comprehensive documentation, do we?' совершенно правильно. Инвертированная структура с 'rarely' поддерживает изощренный официальный регистр!",
-            incorrectFeedback: "Formal inversion! **'Rarely do we' is inverted negative structure, so positive 'do we' is needed.** This creates highly formal, professional emphasis!",
-            incorrectFeedbackRu: "Формальная инверсия! **'Rarely do we' - это инвертированная отрицательная структура, поэтому нужно положительное 'do we'.** Это создает очень формальное, профессиональное подчеркивание!"
+            correctFeedback: "Brilliant! 'We rarely see such detailed reports, do we?' is exactly right. 'Rarely' has a negative meaning, so we need positive 'do we'!",
+            correctFeedbackRu: "Блестяще! 'We rarely see such detailed reports, do we?' совершенно правильно. 'Rarely' имеет отрицательное значение, поэтому нам нужно положительное 'do we'!",
+            incorrectFeedback: "Hidden negative! **'Rarely' means 'almost never' - it's negative in meaning, so we need positive 'do we'.** Watch out for negative adverbs like 'rarely'!",
+            incorrectFeedbackRu: "Скрытое отрицание! **'Rarely' означает 'почти никогда' - это отрицательное по значению, поэтому нам нужно положительное 'do we'.** Следите за отрицательными наречиями, такими как 'rarely'!"
         },
         {
             question: "Choose the correct question tag:",
             questionRu: "Выберите правильный разделительный вопрос:",
-            sentence: "The implications of this discovery extend far beyond our field, _____?",
+            sentence: "These changes affect the whole team, _____?",
             options: [
                 "don't they",
                 "do they",
@@ -1320,10 +1320,10 @@ window.grammarExercises['questions']['question-tags-page8'] = {
                 "is it"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exceptional! 'The implications of this discovery extend far beyond our field, don't they?' is perfect. Complex academic language with plural subjects and abstract concepts!",
-            correctFeedbackRu: "Исключительно! 'The implications of this discovery extend far beyond our field, don't they?' идеально. Сложный академический язык с множественными подлежащими и абстрактными концепциями!",
-            incorrectFeedback: "Abstract academic language! **'Implications extend' is present simple positive with plural subject, so 'don't they' is correct.** Perfect for discussing research impact!",
-            incorrectFeedbackRu: "Абстрактный академический язык! **'Implications extend' - это present simple положительное с множественным подлежащим, поэтому 'don't they' правильно.** Идеально для обсуждения влияния исследований!"
+            correctFeedback: "Exceptional! 'These changes affect the whole team, don't they?' is perfect. Present simple positive with a plural subject needs negative 'don't they'!",
+            correctFeedbackRu: "Исключительно! 'These changes affect the whole team, don't they?' идеально. Present simple положительное с множественным подлежащим нуждается в отрицательном 'don't they'!",
+            incorrectFeedback: "Plural subject! **'Changes affect' is present simple positive with a plural subject, so 'don't they' is correct.** Great for discussing the impact of decisions at work!",
+            incorrectFeedbackRu: "Множественное подлежащее! **'Changes affect' - это present simple положительное с множественным подлежащим, поэтому 'don't they' правильно.** Отлично для обсуждения влияния решений на работе!"
         },
         {
             question: "Choose the correct question tag:",

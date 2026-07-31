@@ -2523,13 +2523,13 @@ window.grammarExercises['pronouns']['reflexive-pronouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct reflexive pronoun:",
             questionRu: "Заполните предложение правильным возвратным местоимением:",
-            sentence: "The wedding video captures ____ beautifully with emotional moments.",
+            sentence: "The digital photo frame updates ____ with new family pictures every week.",
             correctAnswer: "itself",
             options: ["itself", "himself", "herself", "ourselves"],
-            correctFeedback: "Excellent! 'Itself' is right for videos that record and present content.",
-            correctFeedbackRu: "Отлично! 'Itself' правильно для видео, которые записывают и представляют контент.",
-            incorrectFeedback: "Try again! Wedding videos and recordings use 'itself' because they're not people. The video presents itself as a treasure of family memories!",
-            incorrectFeedbackRu: "Попробуйте снова! Свадебные видео и записи используют 'itself', потому что они не люди. Видео представляет себя как сокровище семейных воспоминаний!"
+            correctFeedback: "Excellent! 'Itself' is right for devices that work automatically. The photo frame refreshes itself with new pictures without anyone touching it!",
+            correctFeedbackRu: "Отлично! 'Itself' правильно для устройств, которые работают автоматически. Фоторамка обновляет себя новыми фотографиями без чьего-либо участия!",
+            incorrectFeedback: "Try again! Digital devices like photo frames use 'itself' because they're not people. The frame updates itself automatically with new family photos!",
+            incorrectFeedbackRu: "Попробуйте снова! Цифровые устройства, такие как фоторамки, используют 'itself', потому что они не люди. Рамка автоматически обновляет себя новыми семейными фотографиями!"
         }
     ]
 };
@@ -3586,12 +3586,12 @@ window.grammarExercises['pronouns']['reflexive-pronouns-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "family", "photo", "captured", "itself", "beautifully", "in", "natural", "lighting."],
-            correctAnswer: "The family photo captured itself beautifully in natural lighting.",
-            correctFeedback: "Perfect! 'The family photo captured itself beautifully in natural lighting.' is correct. Lovely memory preservation!",
-            correctFeedbackRu: "Отлично! 'The family photo captured itself beautifully in natural lighting.' верно. Прекрасное сохранение воспоминаний!",
-            incorrectFeedback: "Try again. Remember: Article + adjective + noun + verb + itself + adverb + in + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Артикль + прилагательное + существительное + глагол + itself + наречие + in + прилагательное + существительное."
+            words: ["The", "digital", "photo", "frame", "updates", "itself", "with", "new", "pictures", "weekly."],
+            correctAnswer: "The digital photo frame updates itself with new pictures weekly.",
+            correctFeedback: "Perfect! 'The digital photo frame updates itself with new pictures weekly.' is correct. Smart family technology!",
+            correctFeedbackRu: "Отлично! 'The digital photo frame updates itself with new pictures weekly.' верно. Умные технологии для семьи!",
+            incorrectFeedback: "Try again. Remember: Article + adjective + noun + noun + verb + itself + with + adjective + noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Артикль + прилагательное + существительное + существительное + глагол + itself + with + прилагательное + существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",

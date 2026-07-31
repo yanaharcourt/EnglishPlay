@@ -233,18 +233,18 @@ window.grammarExercises['articles']['zero-article-basics-page2'] = {
         {
             question: "Select the correct option:",
             questionRu: "Выберите правильный вариант:",
-            sentence: "I need to buy _____ for breakfast.",
+            sentence: "_____ is a basic food in most cultures around the world.",
             options: [
-                "bread",
-                "a bread",
-                "the bread",
-                "some bread"
+                "Bread",
+                "A bread",
+                "The bread",
+                "Some bread"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! Uncountable food items don't use articles in general contexts.",
-            correctFeedbackRu: "Отлично! Неисчисляемые продукты питания не используются с артиклями в общих контекстах.",
-            incorrectFeedback: "Think again. Bread is uncountable, so we can't say 'a bread'. When we want to buy bread in general, we say 'buy bread'. 'Some bread' would emphasize quantity, but simple 'bread' is more natural here.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Bread - неисчисляемое, поэтому мы не можем сказать 'a bread'. Когда мы хотим купить хлеб вообще, мы говорим 'buy bread'. 'Some bread' подчёркивало бы количество, но простое 'bread' здесь более естественно."
+            correctFeedback: "Great! When talking about bread as a general food category, we use no article.",
+            correctFeedbackRu: "Отлично! Когда мы говорим о хлебе как об общей категории еды, мы не используем артикль.",
+            incorrectFeedback: "Think again. Bread is uncountable, so we can't say 'a bread'. This sentence talks about bread as a general food category, not one specific loaf or a portion, so no article is used: 'Bread is a basic food...'. 'The bread' would mean one particular bread already mentioned, and 'some bread' would mean a specific portion - neither fits this general statement about bread worldwide.",
+            incorrectFeedbackRu: "Подумайте ещё раз. Bread - неисчисляемое существительное, поэтому мы не можем сказать 'a bread'. Это предложение говорит о хлебе как об общей категории еды, а не об одной конкретной буханке или порции, поэтому артикль не используется: 'Bread is a basic food...'. 'The bread' означало бы один конкретный, уже упомянутый хлеб, а 'some bread' означало бы конкретную порцию - ни то, ни другое не подходит для этого общего утверждения о хлебе во всём мире."
         },
         {
             question: "Choose the correct option:",
@@ -281,18 +281,18 @@ window.grammarExercises['articles']['zero-article-basics-page2'] = {
         {
             question: "Choose the correct option:",
             questionRu: "Выберите правильный вариант:",
-            sentence: "We need _____ to buy a house.",
+            sentence: "_____ doesn't grow on trees.",
             options: [
-                "money",
-                "a money",
-                "the money",
-                "some money"
+                "Money",
+                "A money",
+                "The money",
+                "Some money"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! Money is uncountable and doesn't use articles in general statements.",
-            correctFeedbackRu: "Отлично! Money - неисчисляемое и не используется с артиклями в общих утверждениях.",
-            incorrectFeedback: "Not correct. Money is uncountable, so we can't say 'a money'. In general statements about needing money, we use no article. 'Some money' would work but sounds less natural than simple 'money' here.",
-            incorrectFeedbackRu: "Неправильно. Money - неисчисляемое, поэтому мы не можем сказать 'a money'. В общих утверждениях о потребности в деньгах мы не используем артикль. 'Some money' подошло бы, но звучит менее естественно, чем простое 'money' здесь."
+            correctFeedback: "Excellent! In this saying about money in general, 'money' is uncountable and takes no article.",
+            correctFeedbackRu: "Отлично! В этой поговорке о деньгах в общем 'money' - неисчисляемое существительное и не используется с артиклем.",
+            incorrectFeedback: "Not correct. Money is uncountable, so 'a money' is ungrammatical. This saying talks about money as a general concept, so no article is used: 'Money doesn't grow on trees.' 'The money' would mean one specific sum already mentioned, and 'some money' would mean a particular amount - neither fits this general saying.",
+            incorrectFeedbackRu: "Неправильно. Money - неисчисляемое существительное, поэтому 'a money' грамматически неверно. Эта поговорка говорит о деньгах как об общем понятии, поэтому артикль не используется: 'Money doesn't grow on trees.' 'The money' означало бы одну конкретную сумму, уже упомянутую, а 'some money' означало бы определённое количество - ни то, ни другое не подходит для этой общей поговорки."
         },
         {
             question: "Select the correct option:",
@@ -708,18 +708,18 @@ window.grammarExercises['articles']['zero-article-basics-page5'] = {
         {
             question: "Select the correct option:",
             questionRu: "Выберите правильный вариант:",
-            sentence: "She is sick with _____ this week.",
+            sentence: "Her grandfather has _____ and takes medicine every day.",
             options: [
-                "flu",
-                "a flu",
-                "the flu",
-                "some flu"
+                "diabetes",
+                "a diabetes",
+                "the diabetes",
+                "some diabetes"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! Illness names like flu don't use articles in general contexts.",
-            correctFeedbackRu: "Отлично! Названия болезней, такие как flu, не используются с артиклями в общих контекстах.",
-            incorrectFeedback: "Try again! Most illness names like flu, diabetes, cancer don't need articles. We say 'have flu', 'catch flu', 'sick with flu'. Exception: 'the flu' is also common in American English.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Большинство названий болезней, таких как flu, diabetes, cancer, не нуждаются в артиклях. Мы говорим 'have flu', 'catch flu', 'sick with flu'. Исключение: 'the flu' также распространено в американском английском."
+            correctFeedback: "Perfect! Illness names like diabetes don't use articles in general contexts.",
+            correctFeedbackRu: "Отлично! Названия болезней, такие как diabetes, не используются с артиклями в общих контекстах.",
+            incorrectFeedback: "Try again! Most illness names like diabetes, cancer, arthritis don't need articles. We say 'has diabetes', 'suffers from cancer', 'has arthritis'. 'A diabetes' is ungrammatical, and 'the diabetes' or 'some diabetes' are not used in standard English.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Большинство названий болезней, таких как diabetes, cancer, arthritis, не нуждаются в артиклях. Мы говорим 'has diabetes', 'suffers from cancer', 'has arthritis'. 'A diabetes' грамматически неверно, а 'the diabetes' или 'some diabetes' не используются в стандартном английском языке."
         },
         {
             question: "Choose the correct option:",

@@ -124,18 +124,18 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-page1'] = {
         {
             question: "Select the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "We ___ English at school.",
+            sentence: "We ___ a spelling competition at school.",
             options: [
-                "learned",
-                "learnt",
-                "learn",
-                "learning"
+                "won",
+                "win",
+                "winned",
+                "winning"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Excellent! 'learnt' is the past simple form of 'learn' (British English).",
-            correctFeedbackRu: "Отлично! 'learnt' - это форма прошедшего времени глагола 'learn' (британский английский).",
-            incorrectFeedback: "Incorrect. 'Learn' can be irregular - 'learnt' is the past form in British English.",
-            incorrectFeedbackRu: "Неправильно. 'Learn' может быть неправильным глаголом - 'learnt' это форма прошедшего времени в британском английском."
+            correctAnswer: 0,
+            correctFeedback: "Excellent! 'won' is the past simple form of 'win'.",
+            correctFeedbackRu: "Отлично! 'won' - это форма прошедшего времени глагола 'win'.",
+            incorrectFeedback: "Incorrect. 'Win' is irregular - it becomes 'won' in past simple, not 'winned'.",
+            incorrectFeedbackRu: "Неправильно. 'Win' - неправильный глагол, в прошедшем времени становится 'won', а не 'winned'."
         },
         {
             question: "Choose the correct past simple form:",
@@ -213,18 +213,18 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-page2'] = {
         {
             question: "Select the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "He ___ over the wall.",
+            sentence: "He ___ over the wall on a rope.",
             options: [
-                "leapt",
-                "leap",
-                "leaped",
-                "leaping"
+                "swung",
+                "swing",
+                "swinged",
+                "swinging"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'leapt' is the past simple form of 'leap' (irregular form).",
-            correctFeedbackRu: "Отлично! 'leapt' - это форма прошедшего времени глагола 'leap' (неправильная форма).",
-            incorrectFeedback: "Incorrect. 'Leap' can be irregular - 'leapt' is the irregular past form.",
-            incorrectFeedbackRu: "Неправильно. 'Leap' может быть неправильным глаголом - 'leapt' это неправильная форма прошедшего времени."
+            correctFeedback: "Excellent! 'swung' is the past simple form of 'swing'.",
+            correctFeedbackRu: "Отлично! 'swung' - это форма прошедшего времени глагола 'swing'.",
+            incorrectFeedback: "Incorrect. 'Swing' is irregular - it becomes 'swung' in past simple, not 'swinged'.",
+            incorrectFeedbackRu: "Неправильно. 'Swing' - неправильный глагол, в прошедшем времени становится 'swung', а не 'swinged'."
         },
         {
             question: "Choose the correct past simple form:",
@@ -752,18 +752,18 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-page5'] = {
         {
             question: "Select the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "They ___ in a beautiful hotel.",
+            sentence: "They ___ two weeks in a beautiful hotel.",
             options: [
-                "dwelt",
-                "dwell",
-                "dwelled",
-                "dwelling"
+                "spent",
+                "spend",
+                "spended",
+                "spending"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'dwelt' is the past simple form of 'dwell' (irregular form).",
-            correctFeedbackRu: "Отлично! 'dwelt' - это форма прошедшего времени глагола 'dwell' (неправильная форма).",
-            incorrectFeedback: "Incorrect. 'Dwell' can be irregular - 'dwelt' is the irregular past form.",
-            incorrectFeedbackRu: "Неправильно. 'Dwell' может быть неправильным глаголом - 'dwelt' это неправильная форма прошедшего времени."
+            correctFeedback: "Perfect! 'spent' is the past simple form of 'spend'.",
+            correctFeedbackRu: "Отлично! 'spent' - это форма прошедшего времени глагола 'spend'.",
+            incorrectFeedback: "Incorrect. 'Spend' is irregular - the past form is 'spent', not 'spended'.",
+            incorrectFeedbackRu: "Неправильно. 'Spend' - неправильный глагол, форма прошедшего времени 'spent', а не 'spended'."
         },
         {
             question: "Choose the correct past simple form:",
@@ -873,18 +873,18 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-page6'] = {
         {
             question: "Select the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "He ___ how to swim last year.",
+            sentence: "He ___ across the lake last year.",
             options: [
-                "learned",
-                "learnt",
-                "learn",
-                "learning"
+                "swam",
+                "swim",
+                "swimmed",
+                "swimming"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Excellent! 'learnt' is the past simple form of 'learn' (British English irregular form).",
-            correctFeedbackRu: "Отлично! 'learnt' - это форма прошедшего времени глагола 'learn' (британская неправильная форма).",
-            incorrectFeedback: "Remember: 'learn' can be irregular - 'learnt' is the British English past form.",
-            incorrectFeedbackRu: "Помните: 'learn' может быть неправильным глаголом - 'learnt' это британская форма прошедшего времени."
+            correctAnswer: 0,
+            correctFeedback: "Excellent! 'swam' is the past simple form of 'swim'.",
+            correctFeedbackRu: "Отлично! 'swam' - это форма прошедшего времени глагола 'swim'.",
+            incorrectFeedback: "Incorrect. 'Swim' is irregular - it becomes 'swam' in past simple, not 'swimmed'.",
+            incorrectFeedbackRu: "Неправильно. 'Swim' - неправильный глагол, в прошедшем времени становится 'swam', а не 'swimmed'."
         },
         {
             question: "Choose the correct past simple form:",
@@ -2214,13 +2214,13 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-gap-page5'] 
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "The travelers ____ in the mountain village for two weeks.",
-            correctAnswer: "dwelt",
-            options: ["dwelt", "dwell", "dwelled", "dwelling"],
-            correctFeedback: "Perfect! 'dwelt' is the irregular past form of 'dwell'.",
-            correctFeedbackRu: "Отлично! 'dwelt' - это неправильная форма прошедшего времени глагола 'dwell'.",
-            incorrectFeedback: "Correct! 'Dwell' can be irregular - 'dwelt' is the irregular past form.",
-            incorrectFeedbackRu: "Правильно! 'Dwell' может быть неправильным - 'dwelt' это неправильная форма прошедшего времени."
+            sentence: "The travelers ____ two weeks in the mountain village.",
+            correctAnswer: "spent",
+            options: ["spent", "spend", "spended", "spending"],
+            correctFeedback: "Perfect! 'spent' is the past simple form of 'spend'.",
+            correctFeedbackRu: "Отлично! 'spent' - это форма прошедшего времени глагола 'spend'.",
+            incorrectFeedback: "Incorrect. 'Spend' is irregular - the past form is 'spent', not 'spended'.",
+            incorrectFeedbackRu: "Неправильно. 'Spend' - неправильный глагол, форма прошедшего времени 'spent', а не 'spended'."
         },
         {
             question: "Complete the sentence with the correct past form:",

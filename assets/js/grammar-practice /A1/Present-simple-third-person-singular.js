@@ -447,7 +447,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page3'] 
         {
             question: "Choose the correct form for -fy ending:",
             questionRu: "Выберите правильную форму для окончания -fy:",
-            sentence: "It ___ all the requirements.",
+            sentence: "She ___ all the rules.",
             options: [
                 "satisfies",
                 "satisfy",
@@ -455,8 +455,8 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page3'] 
                 "satisfying"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'It satisfies requirements' - change 'y' to 'ies' when verb ends in consonant + y.",
-            correctFeedbackRu: "Правильно! 'It satisfies requirements' - меняем 'y' на 'ies', когда глагол оканчивается на согласную + y.",
+            correctFeedback: "Correct! 'She satisfies the rules' - change 'y' to 'ies' when verb ends in consonant + y.",
+            correctFeedbackRu: "Правильно! 'She satisfies the rules' - меняем 'y' на 'ies', когда глагол оканчивается на согласную + y.",
             incorrectFeedback: "Incorrect. With consonant + y, change 'y' to 'ies': satisfy → satisfies.",
             incorrectFeedbackRu: "Неправильно. С согласной + y меняем 'y' на 'ies': satisfy → satisfies."
         },
@@ -765,20 +765,20 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page5'] 
             incorrectFeedbackRu: "Неправильно. С 'she' добавляем -s: write → writes."
         },
         {
-            question: "Select the correct verb form for engineering:",
-            questionRu: "Выберите правильную форму глагола для инженерии:",
-            sentence: "He ___ bridges and buildings.",
+            question: "Select the correct verb form for a builder's job:",
+            questionRu: "Выберите правильную форму глагола для работы строителя:",
+            sentence: "He ___ new houses.",
             options: [
-                "designs",
-                "design",
-                "designing",
-                "designed"
+                "builds",
+                "build",
+                "building",
+                "built"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He designs bridges' - describing engineer's work with third person singular.",
-            correctFeedbackRu: "Правильно! 'He designs bridges' - описание работы инженера с третьим лицом единственного числа.",
-            incorrectFeedback: "Incorrect. With 'he', add -s: design → designs.",
-            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: design → designs."
+            correctFeedback: "Correct! 'He builds houses' - describing a job with third person singular.",
+            correctFeedbackRu: "Правильно! 'He builds houses' - описание работы с третьим лицом единственного числа.",
+            incorrectFeedback: "Incorrect. With 'he', add -s: build → builds.",
+            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: build → builds."
         },
         {
             question: "Choose the correct form for customer service:",
@@ -797,25 +797,25 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page5'] 
             incorrectFeedbackRu: "Неправильно. С 'she' добавляем -s: answer → answers."
         },
         {
-            question: "Select the correct verb form for management:",
-            questionRu: "Выберите правильную форму глагола для управления:",
-            sentence: "He ___ a team of 10 people.",
+            question: "Select the correct verb form for a small business:",
+            questionRu: "Выберите правильную форму глагола для маленького бизнеса:",
+            sentence: "He ___ a small shop.",
             options: [
-                "manages",
-                "manage",
-                "managing",
-                "managed"
+                "owns",
+                "own",
+                "owning",
+                "owned"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He manages a team' - describing leadership role with third person singular.",
-            correctFeedbackRu: "Правильно! 'He manages a team' - описание руководящей роли с третьим лицом единственного числа.",
-            incorrectFeedback: "Incorrect. With 'he', add -s: manage → manages.",
-            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: manage → manages."
+            correctFeedback: "Correct! 'He owns a shop' - describing a job with third person singular.",
+            correctFeedbackRu: "Правильно! 'He owns a shop' - описание работы с третьим лицом единственного числа.",
+            incorrectFeedback: "Incorrect. With 'he', add -s: own → owns.",
+            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: own → owns."
         },
         {
-            question: "Choose the correct form for research work:",
-            questionRu: "Выберите правильную форму для исследовательской работы:",
-            sentence: "She ___ new technologies.",
+            question: "Choose the correct form for studying:",
+            questionRu: "Выберите правильную форму для учебы:",
+            sentence: "She ___ English every day.",
             options: [
                 "studies",
                 "study",
@@ -823,15 +823,15 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page5'] 
                 "studying"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'She studies technologies' - consonant + y becomes 'ies' with third person singular.",
-            correctFeedbackRu: "Правильно! 'She studies technologies' - согласная + y становится 'ies' с третьим лицом единственного числа.",
+            correctFeedback: "Correct! 'She studies English' - consonant + y becomes 'ies' with third person singular.",
+            correctFeedbackRu: "Правильно! 'She studies English' - согласная + y становится 'ies' с третьим лицом единственного числа.",
             incorrectFeedback: "Incorrect. With consonant + y, change 'y' to 'ies': study → studies.",
             incorrectFeedbackRu: "Неправильно. С согласной + y меняем 'y' на 'ies': study → studies."
         },
         {
             question: "Select the correct verb form for travel work:",
             questionRu: "Выберите правильную форму глагола для работы с поездками:",
-            sentence: "He ___ to different countries for business.",
+            sentence: "He ___ to different countries on holiday.",
             options: [
                 "flies",
                 "fly",
@@ -1333,20 +1333,20 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page8'] 
             incorrectFeedbackRu: "Неправильно. С 'she' добавляем -s: pay → pays."
         },
         {
-            question: "Select the correct verb form for cloud storage:",
-            questionRu: "Выберите правильную форму глагола для облачного хранилища:",
-            sentence: "He ___ all his files in the cloud.",
+            question: "Select the correct verb form for saving photos:",
+            questionRu: "Выберите правильную форму глагола для сохранения фотографий:",
+            sentence: "He ___ his photos on his phone.",
             options: [
-                "stores",
-                "store",
-                "storing",
-                "stored"
+                "keeps",
+                "keep",
+                "keeping",
+                "kept"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He stores files' - describing data management with third person singular.",
-            correctFeedbackRu: "Правильно! 'He stores files' - описание управления данными с третьим лицом единственного числа.",
-            incorrectFeedback: "Incorrect. With 'he', add -s: store → stores.",
-            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: store → stores."
+            correctFeedback: "Correct! 'He keeps photos' - describing a habit with third person singular.",
+            correctFeedbackRu: "Правильно! 'He keeps photos' - описание привычки с третьим лицом единственного числа.",
+            incorrectFeedback: "Incorrect. With 'he', add -s: keep → keeps.",
+            incorrectFeedbackRu: "Неправильно. С 'he' добавляем -s: keep → keeps."
         }
     ]
 };
@@ -1541,20 +1541,20 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page10']
             incorrectFeedbackRu: "Неправильно. С 'she' используйте -es для 'finish' и меняйте 'y' на 'ies' для 'hurry'."
         },
         {
-            question: "Select the correct verb forms for professional activities:",
-            questionRu: "Выберите правильные формы глаголов для профессиональной деятельности:",
-            sentence: "He ___ reports and ___ presentations weekly.",
+            question: "Select the correct verb forms for daily chores:",
+            questionRu: "Выберите правильные формы глаголов для ежедневных дел:",
+            sentence: "He ___ dinner and ___ the dishes every day.",
             options: [
-                "writes / gives",
-                "write / give",
-                "writes / give",
-                "write / gives"
+                "cooks / washes",
+                "cook / wash",
+                "cooks / wash",
+                "cook / washes"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He writes reports and gives presentations' - both verbs need -s ending with 'he'.",
-            correctFeedbackRu: "Правильно! 'He writes reports and gives presentations' - оба глагола нуждаются в окончании -s с 'he'.",
-            incorrectFeedback: "Incorrect. With 'he', both verbs need -s ending: write → writes, give → gives.",
-            incorrectFeedbackRu: "Неправильно. С 'he' оба глагола нуждаются в окончании -s: write → writes, give → gives."
+            correctFeedback: "Correct! 'He cooks dinner and washes the dishes' - both verbs need -s/-es ending with 'he'.",
+            correctFeedbackRu: "Правильно! 'He cooks dinner and washes the dishes' - оба глагола нуждаются в окончании -s/-es с 'he'.",
+            incorrectFeedback: "Incorrect. With 'he', both verbs need an ending: cook → cooks, wash → washes.",
+            incorrectFeedbackRu: "Неправильно. С 'he' оба глагола нуждаются в окончании: cook → cooks, wash → washes."
         },
         {
             question: "Choose the correct forms for weekend activities:",
@@ -1671,18 +1671,18 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-page10']
         {
             question: "Select the correct verb forms for final review:",
             questionRu: "Выберите правильные формы глаголов для финального повторения:",
-            sentence: "He ___ hard, ___ success, and ___ his dreams.",
+            sentence: "He ___ hard, ___ his family, and ___ his life.",
             options: [
-                "works / achieves / reaches",
-                "work / achieve / reach",
-                "works / achieve / reaches",
-                "work / achieves / reach"
+                "works / helps / enjoys",
+                "work / help / enjoy",
+                "works / help / enjoys",
+                "work / helps / enjoy"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'He works hard, achieves success, and reaches his dreams' - Congratulations! You've mastered Present Simple Third Person Singular!",
-            correctFeedbackRu: "Идеально! 'He works hard, achieves success, and reaches his dreams' - Поздравляем! Вы освоили Present Simple Third Person Singular!",
-            incorrectFeedback: "Almost there! With 'he', all three verbs need -s: work → works, achieve → achieves, reach → reaches.",
-            incorrectFeedbackRu: "Почти получилось! С 'he' все три глагола нуждаются в -s: work → works, achieve → achieves, reach → reaches."
+            correctFeedback: "Perfect! 'He works hard, helps his family, and enjoys his life' - Congratulations! You've mastered Present Simple Third Person Singular!",
+            correctFeedbackRu: "Идеально! 'He works hard, helps his family, and enjoys his life' - Поздравляем! Вы освоили Present Simple Third Person Singular!",
+            incorrectFeedback: "Almost there! With 'he', all three verbs need -s: work → works, help → helps, enjoy → enjoys.",
+            incorrectFeedbackRu: "Почти получилось! С 'he' все три глагола нуждаются в -s: work → works, help → helps, enjoy → enjoys."
         }
     ]
 };
@@ -2007,11 +2007,11 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "The solution ____ all our needs.",
+            sentence: "She ____ all the rules.",
             correctAnswer: "satisfies",
             options: ["satisfy", "satisfies", "satisfys", "satisfying"],
-            correctFeedback: "Great! 'It satisfies' - change 'y' to 'ies' when verb ends in consonant + y.",
-            correctFeedbackRu: "Отлично! 'It satisfies' - меняем 'y' на 'ies', когда глагол оканчивается на согласную + y.",
+            correctFeedback: "Great! 'She satisfies' - change 'y' to 'ies' when verb ends in consonant + y.",
+            correctFeedbackRu: "Отлично! 'She satisfies' - меняем 'y' на 'ies', когда глагол оканчивается на согласную + y.",
             incorrectFeedback: "Incorrect. With consonant + y, change 'y' to 'ies': satisfy → satisfies.",
             incorrectFeedbackRu: "Неправильно. С согласной + y меняем 'y' на 'ies': satisfy → satisfies."
         },
@@ -2029,7 +2029,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "He ____ all accusations against him.",
+            sentence: "He ____ his mistake completely.",
             correctAnswer: "denies",
             options: ["deny", "denies", "denys", "denying"],
             correctFeedback: "Perfect! 'He denies' - change 'y' to 'ies' with consonant + y pattern.",
@@ -2040,7 +2040,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "She ____ for various scholarships.",
+            sentence: "She ____ for a new job.",
             correctAnswer: "applies",
             options: ["apply", "applies", "applys", "applying"],
             correctFeedback: "Great! 'She applies' - consonant + y becomes 'ies' in third person singular form.",
@@ -2210,7 +2210,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ insurance policies to clients.",
+            sentence: "He ____ cars to customers.",
             correctAnswer: "sells",
             options: ["sell", "sells", "selling", "sold"],
             correctFeedback: "Great! 'He sells' - describing someone's profession with third person singular.",
@@ -2232,13 +2232,13 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ software applications.",
-            correctAnswer: "designs",
-            options: ["design", "designs", "designing", "designed"],
-            correctFeedback: "Perfect! 'He designs' - describing engineer's work with third person singular.",
-            correctFeedbackRu: "Идеально! 'He designs' - описание работы инженера с третьим лицом единственного числа.",
-            incorrectFeedback: "Try again. With 'he', add -s: design → designs.",
-            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: design → designs."
+            sentence: "He ____ new houses.",
+            correctAnswer: "builds",
+            options: ["build", "builds", "building", "built"],
+            correctFeedback: "Perfect! 'He builds' - describing a job with third person singular.",
+            correctFeedbackRu: "Идеально! 'He builds' - описание работы с третьим лицом единственного числа.",
+            incorrectFeedback: "Try again. With 'he', add -s: build → builds.",
+            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: build → builds."
         },
         {
             question: "Complete the sentence with the correct form:",
@@ -2254,18 +2254,18 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ a department of 15 employees.",
-            correctAnswer: "manages",
-            options: ["manage", "manages", "managing", "managed"],
-            correctFeedback: "Excellent! 'He manages' - describing leadership role with third person singular.",
-            correctFeedbackRu: "Отлично! 'He manages' - описание руководящей роли с третьим лицом единственного числа.",
-            incorrectFeedback: "Try again. With 'he', add -s: manage → manages.",
-            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: manage → manages."
+            sentence: "He ____ a small shop.",
+            correctAnswer: "owns",
+            options: ["own", "owns", "owning", "owned"],
+            correctFeedback: "Excellent! 'He owns' - describing a job with third person singular.",
+            correctFeedbackRu: "Отлично! 'He owns' - описание работы с третьим лицом единственного числа.",
+            incorrectFeedback: "Try again. With 'he', add -s: own → owns.",
+            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: own → owns."
         },
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "She ____ market trends for the company.",
+            sentence: "She ____ English every day.",
             correctAnswer: "studies",
             options: ["study", "studies", "studys", "studying"],
             correctFeedback: "Perfect! 'She studies' - consonant + y becomes 'ies' with third person singular.",
@@ -2276,7 +2276,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ to meetings around the world.",
+            sentence: "He ____ to different countries on holiday.",
             correctAnswer: "flies",
             options: ["fly", "flies", "flys", "flying"],
             correctFeedback: "Great! 'He flies' - consonant + y becomes 'ies' with third person singular.",
@@ -2630,13 +2630,13 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ documents in cloud storage.",
-            correctAnswer: "stores",
-            options: ["store", "stores", "storing", "stored"],
-            correctFeedback: "Great! 'He stores' - describing data management with third person singular.",
-            correctFeedbackRu: "Отлично! 'He stores' - описание управления данными с третьим лицом единственного числа.",
-            incorrectFeedback: "Try again. With 'he', add -s: store → stores.",
-            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: store → stores."
+            sentence: "He ____ his photos on his phone.",
+            correctAnswer: "keeps",
+            options: ["keep", "keeps", "keeping", "kept"],
+            correctFeedback: "Great! 'He keeps' - describing a habit with third person singular.",
+            correctFeedbackRu: "Отлично! 'He keeps' - описание привычки с третьим лицом единственного числа.",
+            incorrectFeedback: "Try again. With 'he', add -s: keep → keeps.",
+            incorrectFeedbackRu: "Попробуйте снова. С 'he' добавляем -s: keep → keeps."
         }
     ]
 };
@@ -2704,7 +2704,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ vacation itineraries carefully.",
+            sentence: "He ____ his holiday every year.",
             correctAnswer: "plans",
             options: ["plan", "plans", "planning", "planned"],
             correctFeedback: "Perfect! 'He plans' - describing travel preparation with third person singular.",
@@ -2715,7 +2715,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "She ____ accommodations in advance.",
+            sentence: "She ____ hotels for her trip.",
             correctAnswer: "books",
             options: ["book", "books", "booking", "booked"],
             correctFeedback: "Great! 'She books' - describing travel arrangement with third person singular.",
@@ -2748,7 +2748,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ with minimal luggage.",
+            sentence: "He ____ with a small bag.",
             correctAnswer: "travels",
             options: ["travel", "travels", "traveling", "traveled"],
             correctFeedback: "Great! 'He travels' - describing travel style with third person singular.",
@@ -2767,7 +2767,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Complete the sentence with the correct form:",
             questionRu: "Заполните предложение правильной формой:",
-            sentence: "She ____ complex problems at work.",
+            sentence: "She ____ math problems in class.",
             correctAnswer: "solves",
             options: ["solve", "solves", "solving", "solved"],
             correctFeedback: "Correct! 'She solves' - describing problem-solving ability with third person singular.",
@@ -2866,7 +2866,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-gap-page
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "He ____ all his goals successfully.",
+            sentence: "He ____ good grades at school.",
             correctAnswer: "achieves",
             options: ["achieve", "achieves", "achieving", "achieved"],
             correctFeedback: "Great! 'He achieves' - regular verb with -s ending for third person singular. Congratulations! You've completed all 10 pages of Fill in the Gaps exercises!",
@@ -3012,12 +3012,12 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "watches", "documentaries", "on", "weekends"],
-            correctAnswer: "She watches documentaries on weekends.",
-            correctFeedback: "Perfect! 'She watches documentaries on weekends' is correct. Great -ch verb with -es!",
-            correctFeedbackRu: "Идеально! 'She watches documentaries on weekends' верно. Отличный глагол на -ch с -es!",
-            incorrectFeedback: "Not quite. The order is: She + watches + documentaries + on weekends.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: She + watches + documentaries + on weekends."
+            words: ["She", "watches", "cartoons", "on", "weekends"],
+            correctAnswer: "She watches cartoons on weekends.",
+            correctFeedback: "Perfect! 'She watches cartoons on weekends' is correct. Great -ch verb with -es!",
+            correctFeedbackRu: "Идеально! 'She watches cartoons on weekends' верно. Отличный глагол на -ch с -es!",
+            incorrectFeedback: "Not quite. The order is: She + watches + cartoons + on weekends.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: She + watches + cartoons + on weekends."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3072,32 +3072,32 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "relaxes", "after", "stressful", "days"],
-            correctAnswer: "She relaxes after stressful days.",
-            correctFeedback: "Perfect! 'She relaxes after stressful days' is correct. Great -x verb with -es!",
-            correctFeedbackRu: "Идеально! 'She relaxes after stressful days' верно. Отличный глагол на -x с -es!",
-            incorrectFeedback: "Not right. Remember: She + relaxes + after stressful days.",
-            incorrectFeedbackRu: "Неправильно. Помните: She + relaxes + after stressful days."
+            words: ["She", "relaxes", "after", "school", "every", "day"],
+            correctAnswer: "She relaxes after school every day.",
+            correctFeedback: "Perfect! 'She relaxes after school every day' is correct. Great -x verb with -es!",
+            correctFeedbackRu: "Идеально! 'She relaxes after school every day' верно. Отличный глагол на -x с -es!",
+            incorrectFeedback: "Not right. Remember: She + relaxes + after school + every day.",
+            incorrectFeedbackRu: "Неправильно. Помните: She + relaxes + after school + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "finishes", "projects", "on", "time"],
-            correctAnswer: "He finishes projects on time.",
-            correctFeedback: "Great! 'He finishes projects on time' is correct. Perfect -sh verb with -es ending!",
-            correctFeedbackRu: "Отлично! 'He finishes projects on time' верно. Идеальный глагол на -sh с окончанием -es!",
-            incorrectFeedback: "Try again. The order is: He + finishes + projects + on time.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: He + finishes + projects + on time."
+            words: ["He", "finishes", "his", "homework", "on", "time"],
+            correctAnswer: "He finishes his homework on time.",
+            correctFeedback: "Great! 'He finishes his homework on time' is correct. Perfect -sh verb with -es ending!",
+            correctFeedbackRu: "Отлично! 'He finishes his homework on time' верно. Идеальный глагол на -sh с окончанием -es!",
+            incorrectFeedback: "Try again. The order is: He + finishes + his homework + on time.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: He + finishes + his homework + on time."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "searches", "for", "new", "opportunities"],
-            correctAnswer: "She searches for new opportunities.",
-            correctFeedback: "Excellent! 'She searches for new opportunities' is correct. Perfect -ch verb form!",
-            correctFeedbackRu: "Отлично! 'She searches for new opportunities' верно. Идеальная форма глагола на -ch!",
-            incorrectFeedback: "Not quite. Remember: She + searches + for new opportunities.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + searches + for new opportunities."
+            words: ["She", "searches", "for", "her", "keys"],
+            correctAnswer: "She searches for her keys.",
+            correctFeedback: "Excellent! 'She searches for her keys' is correct. Perfect -ch verb form!",
+            correctFeedbackRu: "Отлично! 'She searches for her keys' верно. Идеальная форма глагола на -ch!",
+            incorrectFeedback: "Not quite. Remember: She + searches + for her keys.",
+            incorrectFeedbackRu: "Не совсем так. Помните: She + searches + for her keys."
         }
     ]
 };
@@ -3170,12 +3170,12 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "applies", "for", "scholarships", "annually"],
-            correctAnswer: "She applies for scholarships annually.",
-            correctFeedback: "Excellent! 'She applies for scholarships annually' is correct. Perfect consonant + y becomes 'ies'!",
-            correctFeedbackRu: "Отлично! 'She applies for scholarships annually' верно. Идеальное согласная + y становится 'ies'!",
-            incorrectFeedback: "Try again. The structure is: She + applies + for scholarships + annually.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + applies + for scholarships + annually."
+            words: ["She", "applies", "for", "a", "new", "job"],
+            correctAnswer: "She applies for a new job.",
+            correctFeedback: "Excellent! 'She applies for a new job' is correct. Perfect consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'She applies for a new job' верно. Идеальное согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. The structure is: She + applies + for a new job.",
+            incorrectFeedbackRu: "Попробуйте снова. Структура: She + applies + for a new job."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3190,22 +3190,22 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "marries", "her", "college", "sweetheart"],
-            correctAnswer: "She marries her college sweetheart.",
-            correctFeedback: "Great! 'She marries her college sweetheart' is correct. Perfect consonant + y becomes 'ies'!",
-            correctFeedbackRu: "Отлично! 'She marries her college sweetheart' верно. Идеальное согласная + y становится 'ies'!",
-            incorrectFeedback: "Try again. The order is: She + marries + her college sweetheart.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + marries + her college sweetheart."
+            words: ["She", "marries", "a", "kind", "man"],
+            correctAnswer: "She marries a kind man.",
+            correctFeedback: "Great! 'She marries a kind man' is correct. Perfect consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'She marries a kind man' верно. Идеальное согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. The order is: She + marries + a kind man.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + marries + a kind man."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "denies", "all", "the", "accusations"],
-            correctAnswer: "He denies all the accusations.",
-            correctFeedback: "Excellent! 'He denies all the accusations' is correct. Perfect consonant + y rule!",
-            correctFeedbackRu: "Отлично! 'He denies all the accusations' верно. Идеальное правило согласная + y!",
-            incorrectFeedback: "Not quite. Remember: He + denies (y→ies) + all the accusations.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + denies (y→ies) + all the accusations."
+            words: ["He", "denies", "his", "mistake", "completely"],
+            correctAnswer: "He denies his mistake completely.",
+            correctFeedback: "Excellent! 'He denies his mistake completely' is correct. Perfect consonant + y rule!",
+            correctFeedbackRu: "Отлично! 'He denies his mistake completely' верно. Идеальное правило согласная + y!",
+            incorrectFeedback: "Not quite. Remember: He + denies (y→ies) + his mistake + completely.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + denies (y→ies) + his mistake + completely."
         }
     ]
 };
@@ -3326,102 +3326,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "operates", "complex", "machinery", "safely"],
-            correctAnswer: "She operates complex machinery safely.",
-            correctFeedback: "Excellent! 'She operates complex machinery safely' is correct. Perfect technical job description!",
-            correctFeedbackRu: "Отлично! 'She operates complex machinery safely' верно. Идеальное описание технической работы!",
-            incorrectFeedback: "Try again. Remember: She + operates + complex machinery + safely.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + operates + complex machinery + safely."
+            words: ["She", "works", "in", "a", "shop"],
+            correctAnswer: "She works in a shop.",
+            correctFeedback: "Excellent! 'She works in a shop' is correct. Regular verb + -s with third person singular!",
+            correctFeedbackRu: "Отлично! 'She works in a shop' верно. Правильный глагол + -s с третьим лицом единственного числа!",
+            incorrectFeedback: "Try again. Remember: She + works + in a shop.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + works + in a shop."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "supervises", "the", "construction", "site"],
-            correctAnswer: "He supervises the construction site.",
-            correctFeedback: "Perfect! 'He supervises the construction site' is correct. Great leadership role!",
-            correctFeedbackRu: "Идеально! 'He supervises the construction site' верно. Отличная руководящая роль!",
-            incorrectFeedback: "Not quite. The order is: He + supervises + the construction site.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + supervises + the construction site."
+            words: ["He", "drives", "a", "taxi", "every", "day"],
+            correctAnswer: "He drives a taxi every day.",
+            correctFeedback: "Perfect! 'He drives a taxi every day' is correct. Great use of third person singular!",
+            correctFeedbackRu: "Идеально! 'He drives a taxi every day' верно. Отличное использование третьего лица единственного числа!",
+            incorrectFeedback: "Not quite. The order is: He + drives + a taxi + every day.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + drives + a taxi + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "negotiates", "contracts", "with", "clients"],
-            correctAnswer: "She negotiates contracts with clients.",
-            correctFeedback: "Great! 'She negotiates contracts with clients' is correct. Perfect business skill!",
-            correctFeedbackRu: "Отлично! 'She negotiates contracts with clients' верно. Идеальный бизнес-навык!",
-            incorrectFeedback: "Try again. Remember: She + negotiates + contracts + with clients.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + negotiates + contracts + with clients."
+            words: ["She", "helps", "sick", "people"],
+            correctAnswer: "She helps sick people.",
+            correctFeedback: "Great! 'She helps sick people' is correct. Perfect -s ending with third person singular!",
+            correctFeedbackRu: "Отлично! 'She helps sick people' верно. Идеальное окончание -s с третьим лицом единственного числа!",
+            incorrectFeedback: "Try again. Remember: She + helps + sick people.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + helps + sick people."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "develops", "software", "applications", "professionally"],
-            correctAnswer: "He develops software applications professionally.",
-            correctFeedback: "Excellent! 'He develops software applications professionally' is correct. Perfect tech career!",
-            correctFeedbackRu: "Отлично! 'He develops software applications professionally' верно. Идеальная техническая карьера!",
-            incorrectFeedback: "Not correct. The structure is: He + develops + software applications + professionally.",
-            incorrectFeedbackRu: "Неверно. Структура: He + develops + software applications + professionally."
+            words: ["He", "builds", "new", "houses"],
+            correctAnswer: "He builds new houses.",
+            correctFeedback: "Excellent! 'He builds new houses' is correct. Regular verb with -s for third person singular!",
+            correctFeedbackRu: "Отлично! 'He builds new houses' верно. Правильный глагол с -s для третьего лица единственного числа!",
+            incorrectFeedback: "Not correct. The structure is: He + builds + new houses.",
+            incorrectFeedbackRu: "Неверно. Структура: He + builds + new houses."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "coordinates", "international", "projects", "efficiently"],
-            correctAnswer: "She coordinates international projects efficiently.",
-            correctFeedback: "Perfect! 'She coordinates international projects efficiently' is correct. Great project management!",
-            correctFeedbackRu: "Идеально! 'She coordinates international projects efficiently' верно. Отличное управление проектами!",
-            incorrectFeedback: "Try again. The order is: She + coordinates + international projects + efficiently.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + coordinates + international projects + efficiently."
+            words: ["She", "cooks", "food", "in", "a", "restaurant"],
+            correctAnswer: "She cooks food in a restaurant.",
+            correctFeedback: "Perfect! 'She cooks food in a restaurant' is correct. Great job description!",
+            correctFeedbackRu: "Идеально! 'She cooks food in a restaurant' верно. Отличное описание работы!",
+            incorrectFeedback: "Try again. The order is: She + cooks + food + in a restaurant.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + cooks + food + in a restaurant."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "analyzes", "financial", "data", "thoroughly"],
-            correctAnswer: "He analyzes financial data thoroughly.",
-            correctFeedback: "Great! 'He analyzes financial data thoroughly' is correct. Perfect analytical work!",
-            correctFeedbackRu: "Отлично! 'He analyzes financial data thoroughly' верно. Идеальная аналитическая работа!",
-            incorrectFeedback: "Not quite. Remember: He + analyzes + financial data + thoroughly.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + analyzes + financial data + thoroughly."
+            words: ["He", "teaches", "children", "at", "school"],
+            correctAnswer: "He teaches children at school.",
+            correctFeedback: "Great! 'He teaches children at school' is correct. Verbs ending in -ch add -es!",
+            correctFeedbackRu: "Отлично! 'He teaches children at school' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
+            incorrectFeedback: "Not quite. Remember: He + teaches + children + at school.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + teaches + children + at school."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "conducts", "research", "experiments", "methodically"],
-            correctAnswer: "She conducts research experiments methodically.",
-            correctFeedback: "Excellent! 'She conducts research experiments methodically' is correct. Perfect scientific approach!",
-            correctFeedbackRu: "Отлично! 'She conducts research experiments methodically' верно. Идеальный научный подход!",
-            incorrectFeedback: "Try again. The structure is: She + conducts + research experiments + methodically.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + conducts + research experiments + methodically."
+            words: ["She", "sells", "bread", "in", "a", "shop"],
+            correctAnswer: "She sells bread in a shop.",
+            correctFeedback: "Excellent! 'She sells bread in a shop' is correct. Perfect job description!",
+            correctFeedbackRu: "Отлично! 'She sells bread in a shop' верно. Идеальное описание работы!",
+            incorrectFeedback: "Try again. The structure is: She + sells + bread + in a shop.",
+            incorrectFeedbackRu: "Попробуйте снова. Структура: She + sells + bread + in a shop."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "delivers", "presentations", "to", "stakeholders"],
-            correctAnswer: "He delivers presentations to stakeholders.",
-            correctFeedback: "Perfect! 'He delivers presentations to stakeholders' is correct. Great communication skill!",
-            correctFeedbackRu: "Идеально! 'He delivers presentations to stakeholders' верно. Отличный навык коммуникации!",
-            incorrectFeedback: "Not right. Remember: He + delivers + presentations + to stakeholders.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + delivers + presentations + to stakeholders."
+            words: ["He", "cleans", "the", "office", "every", "night"],
+            correctAnswer: "He cleans the office every night.",
+            correctFeedback: "Perfect! 'He cleans the office every night' is correct. Great work routine!",
+            correctFeedbackRu: "Идеально! 'He cleans the office every night' верно. Отличная рабочая рутина!",
+            incorrectFeedback: "Not right. Remember: He + cleans + the office + every night.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + cleans + the office + every night."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "mentors", "junior", "colleagues", "regularly"],
-            correctAnswer: "She mentors junior colleagues regularly.",
-            correctFeedback: "Great! 'She mentors junior colleagues regularly' is correct. Perfect leadership development!",
-            correctFeedbackRu: "Отлично! 'She mentors junior colleagues regularly' верно. Идеальное развитие лидерства!",
-            incorrectFeedback: "Try again. The order is: She + mentors + junior colleagues + regularly.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + mentors + junior colleagues + regularly."
+            words: ["She", "answers", "the", "phone", "at", "work"],
+            correctAnswer: "She answers the phone at work.",
+            correctFeedback: "Great! 'She answers the phone at work' is correct. Perfect job duty!",
+            correctFeedbackRu: "Отлично! 'She answers the phone at work' верно. Отличная рабочая обязанность!",
+            incorrectFeedback: "Try again. The order is: She + answers + the phone + at work.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + answers + the phone + at work."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "troubleshoots", "technical", "issues", "quickly"],
-            correctAnswer: "He troubleshoots technical issues quickly.",
-            correctFeedback: "Excellent! 'He troubleshoots technical issues quickly' is correct. Perfect problem-solving skill!",
-            correctFeedbackRu: "Отлично! 'He troubleshoots technical issues quickly' верно. Идеальный навык решения проблем!",
-            incorrectFeedback: "Not quite. Remember: He + troubleshoots + technical issues + quickly.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + troubleshoots + technical issues + quickly."
+            words: ["He", "carries", "boxes", "all", "day"],
+            correctAnswer: "He carries boxes all day.",
+            correctFeedback: "Excellent! 'He carries boxes all day' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'He carries boxes all day' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Not quite. Remember: He + carries (y→ies) + boxes + all day.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + carries (y→ies) + boxes + all day."
         }
     ]
 };
@@ -3434,102 +3434,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "composes", "beautiful", "melodies", "regularly"],
-            correctAnswer: "She composes beautiful melodies regularly.",
-            correctFeedback: "Excellent! 'She composes beautiful melodies regularly' is correct. Perfect creative hobby!",
-            correctFeedbackRu: "Отлично! 'She composes beautiful melodies regularly' верно. Идеальное творческое хобби!",
-            incorrectFeedback: "Try again. Remember: She + composes + beautiful melodies + regularly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + composes + beautiful melodies + regularly."
+            words: ["She", "plays", "tennis", "on", "Sunday"],
+            correctAnswer: "She plays tennis on Sunday.",
+            correctFeedback: "Excellent! 'She plays tennis on Sunday' is correct. Perfect hobby sentence!",
+            correctFeedbackRu: "Отлично! 'She plays tennis on Sunday' верно. Идеальное предложение о хобби!",
+            incorrectFeedback: "Try again. Remember: She + plays + tennis + on Sunday.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + plays + tennis + on Sunday."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "photographs", "wildlife", "in", "nature"],
-            correctAnswer: "He photographs wildlife in nature.",
-            correctFeedback: "Perfect! 'He photographs wildlife in nature' is correct. Great outdoor photography hobby!",
-            correctFeedbackRu: "Идеально! 'He photographs wildlife in nature' верно. Отличное хобби природной фотографии!",
-            incorrectFeedback: "Not quite. The order is: He + photographs + wildlife + in nature.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + photographs + wildlife + in nature."
+            words: ["He", "reads", "books", "every", "night"],
+            correctAnswer: "He reads books every night.",
+            correctFeedback: "Perfect! 'He reads books every night' is correct. Great reading hobby!",
+            correctFeedbackRu: "Идеально! 'He reads books every night' верно. Отличное хобби чтения!",
+            incorrectFeedback: "Not quite. The order is: He + reads + books + every night.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + reads + books + every night."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "knits", "scarves", "for", "family", "members"],
-            correctAnswer: "She knits scarves for family members.",
-            correctFeedback: "Great! 'She knits scarves for family members' is correct. Perfect crafting hobby!",
-            correctFeedbackRu: "Отлично! 'She knits scarves for family members' верно. Идеальное рукодельное хобби!",
-            incorrectFeedback: "Try again. Remember: She + knits + scarves + for family members.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + knits + scarves + for family members."
+            words: ["She", "paints", "pictures", "at", "home"],
+            correctAnswer: "She paints pictures at home.",
+            correctFeedback: "Great! 'She paints pictures at home' is correct. Perfect creative hobby!",
+            correctFeedbackRu: "Отлично! 'She paints pictures at home' верно. Идеальное творческое хобби!",
+            incorrectFeedback: "Try again. Remember: She + paints + pictures + at home.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + paints + pictures + at home."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "restores", "vintage", "motorcycles", "skillfully"],
-            correctAnswer: "He restores vintage motorcycles skillfully.",
-            correctFeedback: "Excellent! 'He restores vintage motorcycles skillfully' is correct. Perfect mechanical hobby!",
-            correctFeedbackRu: "Отлично! 'He restores vintage motorcycles skillfully' верно. Идеальное механическое хобби!",
-            incorrectFeedback: "Not correct. The structure is: He + restores + vintage motorcycles + skillfully.",
-            incorrectFeedbackRu: "Неверно. Структура: He + restores + vintage motorcycles + skillfully."
+            words: ["He", "swims", "in", "the", "river"],
+            correctAnswer: "He swims in the river.",
+            correctFeedback: "Excellent! 'He swims in the river' is correct. Perfect exercise hobby!",
+            correctFeedbackRu: "Отлично! 'He swims in the river' верно. Идеальное спортивное хобби!",
+            incorrectFeedback: "Not correct. The structure is: He + swims + in the river.",
+            incorrectFeedbackRu: "Неверно. Структура: He + swims + in the river."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "cultivates", "exotic", "orchids", "passionately"],
-            correctAnswer: "She cultivates exotic orchids passionately.",
-            correctFeedback: "Perfect! 'She cultivates exotic orchids passionately' is correct. Great gardening passion!",
-            correctFeedbackRu: "Идеально! 'She cultivates exotic orchids passionately' верно. Отличное увлечение садоводством!",
-            incorrectFeedback: "Try again. The order is: She + cultivates + exotic orchids + passionately.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + cultivates + exotic orchids + passionately."
+            words: ["She", "dances", "at", "the", "party"],
+            correctAnswer: "She dances at the party.",
+            correctFeedback: "Perfect! 'She dances at the party' is correct. Great fun hobby!",
+            correctFeedbackRu: "Идеально! 'She dances at the party' верно. Отличное веселое хобби!",
+            incorrectFeedback: "Try again. The order is: She + dances + at the party.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + dances + at the party."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "performs", "magic", "tricks", "professionally"],
-            correctAnswer: "He performs magic tricks professionally.",
-            correctFeedback: "Great! 'He performs magic tricks professionally' is correct. Perfect entertainment skill!",
-            correctFeedbackRu: "Отлично! 'He performs magic tricks professionally' верно. Идеальный навык развлечения!",
-            incorrectFeedback: "Not quite. Remember: He + performs + magic tricks + professionally.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + performs + magic tricks + professionally."
+            words: ["He", "sings", "songs", "every", "day"],
+            correctAnswer: "He sings songs every day.",
+            correctFeedback: "Great! 'He sings songs every day' is correct. Perfect music hobby!",
+            correctFeedbackRu: "Отлично! 'He sings songs every day' верно. Идеальное музыкальное хобби!",
+            incorrectFeedback: "Not quite. Remember: He + sings + songs + every day.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + sings + songs + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sculpts", "clay", "figures", "artistically"],
-            correctAnswer: "She sculpts clay figures artistically.",
-            correctFeedback: "Excellent! 'She sculpts clay figures artistically' is correct. Perfect artistic expression!",
-            correctFeedbackRu: "Отлично! 'She sculpts clay figures artistically' верно. Идеальное художественное выражение!",
-            incorrectFeedback: "Try again. The structure is: She + sculpts + clay figures + artistically.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + sculpts + clay figures + artistically."
+            words: ["She", "rides", "her", "bike", "in", "the", "park"],
+            correctAnswer: "She rides her bike in the park.",
+            correctFeedback: "Excellent! 'She rides her bike in the park' is correct. Perfect outdoor hobby!",
+            correctFeedbackRu: "Отлично! 'She rides her bike in the park' верно. Идеальное хобби на свежем воздухе!",
+            incorrectFeedback: "Not correct. The structure is: She + rides + her bike + in the park.",
+            incorrectFeedbackRu: "Неверно. Структура: She + rides + her bike + in the park."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "blogs", "about", "travel", "adventures"],
-            correctAnswer: "He blogs about travel adventures.",
-            correctFeedback: "Perfect! 'He blogs about travel adventures' is correct. Great modern hobby!",
-            correctFeedbackRu: "Идеально! 'He blogs about travel adventures' верно. Отличное современное хобби!",
-            incorrectFeedback: "Not right. Remember: He + blogs + about travel adventures.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + blogs + about travel adventures."
+            words: ["He", "watches", "films", "every", "evening"],
+            correctAnswer: "He watches films every evening.",
+            correctFeedback: "Perfect! 'He watches films every evening' is correct. Verbs ending in -ch add -es!",
+            correctFeedbackRu: "Идеально! 'He watches films every evening' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
+            incorrectFeedback: "Not right. Remember: He + watches + films + every evening.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + watches + films + every evening."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "volunteers", "at", "animal", "shelters", "weekends"],
-            correctAnswer: "She volunteers at animal shelters weekends.",
-            correctFeedback: "Great! 'She volunteers at animal shelters weekends' is correct. Perfect community service!",
-            correctFeedbackRu: "Отлично! 'She volunteers at animal shelters weekends' верно. Идеальная общественная служба!",
-            incorrectFeedback: "Try again. The order is: She + volunteers + at animal shelters + weekends.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + volunteers + at animal shelters + weekends."
+            words: ["She", "collects", "stamps", "from", "other", "countries"],
+            correctAnswer: "She collects stamps from other countries.",
+            correctFeedback: "Great! 'She collects stamps from other countries' is correct. Perfect collecting hobby!",
+            correctFeedbackRu: "Отлично! 'She collects stamps from other countries' верно. Идеальное хобби коллекционирования!",
+            incorrectFeedback: "Try again. The order is: She + collects + stamps + from other countries.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + collects + stamps + from other countries."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "collects", "rare", "vinyl", "records", "enthusiastically"],
-            correctAnswer: "He collects rare vinyl records enthusiastically.",
-            correctFeedback: "Excellent! 'He collects rare vinyl records enthusiastically' is correct. Perfect collecting passion!",
-            correctFeedbackRu: "Отлично! 'He collects rare vinyl records enthusiastically' верно. Идеальное увлечение коллекционированием!",
-            incorrectFeedback: "Not quite. Remember: He + collects + rare vinyl records + enthusiastically.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + collects + rare vinyl records + enthusiastically."
+            words: ["He", "tries", "new", "food", "every", "week"],
+            correctAnswer: "He tries new food every week.",
+            correctFeedback: "Excellent! 'He tries new food every week' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'He tries new food every week' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. Remember: He + tries (y→ies) + new food + every week.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + tries (y→ies) + new food + every week."
         }
     ]
 };
@@ -3542,102 +3542,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "celebrates", "birthdays", "with", "extended", "family"],
-            correctAnswer: "She celebrates birthdays with extended family.",
-            correctFeedback: "Excellent! 'She celebrates birthdays with extended family' is correct. Perfect family tradition!",
-            correctFeedbackRu: "Отлично! 'She celebrates birthdays with extended family' верно. Идеальная семейная традиция!",
-            incorrectFeedback: "Try again. Remember: She + celebrates + birthdays + with extended family.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + celebrates + birthdays + with extended family."
+            words: ["She", "loves", "her", "family", "very", "much"],
+            correctAnswer: "She loves her family very much.",
+            correctFeedback: "Excellent! 'She loves her family very much' is correct. Perfect family sentence!",
+            correctFeedbackRu: "Отлично! 'She loves her family very much' верно. Идеальное предложение о семье!",
+            incorrectFeedback: "Try again. Remember: She + loves + her family + very much.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + loves + her family + very much."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "supports", "his", "spouse", "unconditionally"],
-            correctAnswer: "He supports his spouse unconditionally.",
-            correctFeedback: "Perfect! 'He supports his spouse unconditionally' is correct. Great relationship commitment!",
-            correctFeedbackRu: "Идеально! 'He supports his spouse unconditionally' верно. Отличная преданность в отношениях!",
-            incorrectFeedback: "Not quite. The order is: He + supports + his spouse + unconditionally.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + supports + his spouse + unconditionally."
+            words: ["He", "helps", "his", "mother", "in", "the", "kitchen"],
+            correctAnswer: "He helps his mother in the kitchen.",
+            correctFeedback: "Perfect! 'He helps his mother in the kitchen' is correct. Great family help!",
+            correctFeedbackRu: "Идеально! 'He helps his mother in the kitchen' верно. Отличная семейная помощь!",
+            incorrectFeedback: "Not quite. The order is: He + helps + his mother + in the kitchen.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + helps + his mother + in the kitchen."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "organizes", "family", "reunions", "annually"],
-            correctAnswer: "She organizes family reunions annually.",
-            correctFeedback: "Great! 'She organizes family reunions annually' is correct. Perfect family coordination!",
-            correctFeedbackRu: "Отлично! 'She organizes family reunions annually' верно. Идеальная семейная координация!",
-            incorrectFeedback: "Try again. Remember: She + organizes + family reunions + annually.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + organizes + family reunions + annually."
+            words: ["She", "calls", "her", "sister", "every", "week"],
+            correctAnswer: "She calls her sister every week.",
+            correctFeedback: "Great! 'She calls her sister every week' is correct. Perfect family communication!",
+            correctFeedbackRu: "Отлично! 'She calls her sister every week' верно. Идеальное семейное общение!",
+            incorrectFeedback: "Try again. Remember: She + calls + her sister + every week.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + calls + her sister + every week."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "teaches", "his", "children", "valuable", "life", "lessons"],
-            correctAnswer: "He teaches his children valuable life lessons.",
-            correctFeedback: "Excellent! 'He teaches his children valuable life lessons' is correct. Perfect parenting approach!",
-            correctFeedbackRu: "Отлично! 'He teaches his children valuable life lessons' верно. Идеальный родительский подход!",
-            incorrectFeedback: "Not correct. The structure is: He + teaches + his children + valuable life lessons.",
-            incorrectFeedbackRu: "Неверно. Структура: He + teaches + his children + valuable life lessons."
+            words: ["He", "plays", "with", "his", "little", "brother"],
+            correctAnswer: "He plays with his little brother.",
+            correctFeedback: "Excellent! 'He plays with his little brother' is correct. Perfect family sentence!",
+            correctFeedbackRu: "Отлично! 'He plays with his little brother' верно. Идеальное предложение о семье!",
+            incorrectFeedback: "Not correct. The structure is: He + plays + with his little brother.",
+            incorrectFeedbackRu: "Неверно. Структура: He + plays + with his little brother."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "maintains", "close", "relationships", "with", "siblings"],
-            correctAnswer: "She maintains close relationships with siblings.",
-            correctFeedback: "Perfect! 'She maintains close relationships with siblings' is correct. Great family bonds!",
-            correctFeedbackRu: "Идеально! 'She maintains close relationships with siblings' верно. Отличные семейные связи!",
-            incorrectFeedback: "Try again. The order is: She + maintains + close relationships + with siblings.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + maintains + close relationships + with siblings."
+            words: ["She", "hugs", "her", "children", "every", "morning"],
+            correctAnswer: "She hugs her children every morning.",
+            correctFeedback: "Perfect! 'She hugs her children every morning' is correct. Great parental care!",
+            correctFeedbackRu: "Идеально! 'She hugs her children every morning' верно. Отличная родительская забота!",
+            incorrectFeedback: "Try again. The order is: She + hugs + her children + every morning.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + hugs + her children + every morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "creates", "memories", "with", "his", "grandchildren"],
-            correctAnswer: "He creates memories with his grandchildren.",
-            correctFeedback: "Great! 'He creates memories with his grandchildren' is correct. Perfect intergenerational bonding!",
-            correctFeedbackRu: "Отлично! 'He creates memories with his grandchildren' верно. Идеальная межпоколенческая связь!",
-            incorrectFeedback: "Not quite. Remember: He + creates + memories + with his grandchildren.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + creates + memories + with his grandchildren."
+            words: ["He", "reads", "stories", "to", "his", "son"],
+            correctAnswer: "He reads stories to his son.",
+            correctFeedback: "Great! 'He reads stories to his son' is correct. Perfect parental care!",
+            correctFeedbackRu: "Отлично! 'He reads stories to his son' верно. Идеальная родительская забота!",
+            incorrectFeedback: "Not quite. Remember: He + reads + stories + to his son.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + reads + stories + to his son."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "communicates", "openly", "with", "her", "teenagers"],
-            correctAnswer: "She communicates openly with her teenagers.",
-            correctFeedback: "Excellent! 'She communicates openly with her teenagers' is correct. Perfect parenting communication!",
-            correctFeedbackRu: "Отлично! 'She communicates openly with her teenagers' верно. Идеальная родительская коммуникация!",
-            incorrectFeedback: "Try again. The structure is: She + communicates + openly + with her teenagers.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + communicates + openly + with her teenagers."
+            words: ["She", "cooks", "dinner", "for", "her", "family"],
+            correctAnswer: "She cooks dinner for her family.",
+            correctFeedback: "Excellent! 'She cooks dinner for her family' is correct. Perfect family routine!",
+            correctFeedbackRu: "Отлично! 'She cooks dinner for her family' верно. Идеальная семейная рутина!",
+            incorrectFeedback: "Not correct. The structure is: She + cooks + dinner + for her family.",
+            incorrectFeedbackRu: "Неверно. Структура: She + cooks + dinner + for her family."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "resolves", "conflicts", "within", "the", "family"],
-            correctAnswer: "He resolves conflicts within the family.",
-            correctFeedback: "Perfect! 'He resolves conflicts within the family' is correct. Great family mediation skill!",
-            correctFeedbackRu: "Идеально! 'He resolves conflicts within the family' верно. Отличный навык семейного посредничества!",
-            incorrectFeedback: "Not right. Remember: He + resolves + conflicts + within the family.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + resolves + conflicts + within the family."
+            words: ["He", "walks", "his", "dog", "every", "day"],
+            correctAnswer: "He walks his dog every day.",
+            correctFeedback: "Perfect! 'He walks his dog every day' is correct. Great pet care routine!",
+            correctFeedbackRu: "Идеально! 'He walks his dog every day' верно. Отличная рутина ухода за питомцем!",
+            incorrectFeedback: "Not right. Remember: He + walks + his dog + every day.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + walks + his dog + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "encourages", "her", "partner's", "dreams", "consistently"],
-            correctAnswer: "She encourages her partner's dreams consistently.",
-            correctFeedback: "Great! 'She encourages her partner's dreams consistently' is correct. Perfect supportive relationship!",
-            correctFeedbackRu: "Отлично! 'She encourages her partner's dreams consistently' верно. Идеальные поддерживающие отношения!",
-            incorrectFeedback: "Try again. The order is: She + encourages + her partner's dreams + consistently.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + encourages + her partner's dreams + consistently."
+            words: ["She", "visits", "her", "grandmother", "on", "Sunday"],
+            correctAnswer: "She visits her grandmother on Sunday.",
+            correctFeedback: "Great! 'She visits her grandmother on Sunday' is correct. Perfect family tradition!",
+            correctFeedbackRu: "Отлично! 'She visits her grandmother on Sunday' верно. Идеальная семейная традиция!",
+            incorrectFeedback: "Try again. The order is: She + visits + her grandmother + on Sunday.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + visits + her grandmother + on Sunday."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "protects", "his", "family", "from", "harm"],
-            correctAnswer: "He protects his family from harm.",
-            correctFeedback: "Excellent! 'He protects his family from harm' is correct. Perfect family responsibility!",
-            correctFeedbackRu: "Отлично! 'He protects his family from harm' верно. Идеальная семейная ответственность!",
-            incorrectFeedback: "Not quite. Remember: He + protects + his family + from harm.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + protects + his family + from harm."
+            words: ["He", "carries", "his", "baby", "daughter"],
+            correctAnswer: "He carries his baby daughter.",
+            correctFeedback: "Excellent! 'He carries his baby daughter' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'He carries his baby daughter' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Not quite. Remember: He + carries (y→ies) + his baby daughter.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + carries (y→ies) + his baby daughter."
         }
     ]
 };
@@ -3650,102 +3650,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "streams", "music", "through", "wireless", "speakers"],
-            correctAnswer: "She streams music through wireless speakers.",
-            correctFeedback: "Excellent! 'She streams music through wireless speakers' is correct. Perfect modern audio setup!",
-            correctFeedbackRu: "Отлично! 'She streams music through wireless speakers' верно. Идеальная современная аудиосистема!",
-            incorrectFeedback: "Try again. Remember: She + streams + music + through wireless speakers.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + streams + music + through wireless speakers."
+            words: ["She", "uses", "her", "phone", "every", "day"],
+            correctAnswer: "She uses her phone every day.",
+            correctFeedback: "Excellent! 'She uses her phone every day' is correct. Perfect modern habit!",
+            correctFeedbackRu: "Отлично! 'She uses her phone every day' верно. Идеальная современная привычка!",
+            incorrectFeedback: "Try again. Remember: She + uses + her phone + every day.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + uses + her phone + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "programs", "smart", "home", "devices", "efficiently"],
-            correctAnswer: "He programs smart home devices efficiently.",
-            correctFeedback: "Perfect! 'He programs smart home devices efficiently' is correct. Great tech automation skill!",
-            correctFeedbackRu: "Идеально! 'He programs smart home devices efficiently' верно. Отличный навык технологической автоматизации!",
-            incorrectFeedback: "Not quite. The order is: He + programs + smart home devices + efficiently.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + programs + smart home devices + efficiently."
+            words: ["He", "plays", "games", "on", "his", "computer"],
+            correctAnswer: "He plays games on his computer.",
+            correctFeedback: "Perfect! 'He plays games on his computer' is correct. Great gaming habit!",
+            correctFeedbackRu: "Идеально! 'He plays games on his computer' верно. Отличная привычка игр!",
+            incorrectFeedback: "Not quite. The order is: He + plays + games + on his computer.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + plays + games + on his computer."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "synchronizes", "data", "across", "multiple", "devices"],
-            correctAnswer: "She synchronizes data across multiple devices.",
-            correctFeedback: "Great! 'She synchronizes data across multiple devices' is correct. Perfect digital organization!",
-            correctFeedbackRu: "Отлично! 'She synchronizes data across multiple devices' верно. Идеальная цифровая организация!",
-            incorrectFeedback: "Try again. Remember: She + synchronizes + data + across multiple devices.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + synchronizes + data + across multiple devices."
+            words: ["She", "sends", "messages", "to", "her", "friends"],
+            correctAnswer: "She sends messages to her friends.",
+            correctFeedback: "Great! 'She sends messages to her friends' is correct. Perfect communication habit!",
+            correctFeedbackRu: "Отлично! 'She sends messages to her friends' верно. Идеальная привычка общения!",
+            incorrectFeedback: "Try again. Remember: She + sends + messages + to her friends.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + sends + messages + to her friends."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "customizes", "software", "interfaces", "creatively"],
-            correctAnswer: "He customizes software interfaces creatively.",
-            correctFeedback: "Excellent! 'He customizes software interfaces creatively' is correct. Perfect personalization skill!",
-            correctFeedbackRu: "Отлично! 'He customizes software interfaces creatively' верно. Идеальный навык персонализации!",
-            incorrectFeedback: "Not correct. The structure is: He + customizes + software interfaces + creatively.",
-            incorrectFeedbackRu: "Неверно. Структура: He + customizes + software interfaces + creatively."
+            words: ["He", "watches", "videos", "on", "his", "phone"],
+            correctAnswer: "He watches videos on his phone.",
+            correctFeedback: "Excellent! 'He watches videos on his phone' is correct. Verbs ending in -ch add -es!",
+            correctFeedbackRu: "Отлично! 'He watches videos on his phone' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
+            incorrectFeedback: "Not correct. The structure is: He + watches + videos + on his phone.",
+            incorrectFeedbackRu: "Неверно. Структура: He + watches + videos + on his phone."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "monitors", "system", "performance", "continuously"],
-            correctAnswer: "She monitors system performance continuously.",
-            correctFeedback: "Perfect! 'She monitors system performance continuously' is correct. Great technical maintenance!",
-            correctFeedbackRu: "Идеально! 'She monitors system performance continuously' верно. Отличное техническое обслуживание!",
-            incorrectFeedback: "Try again. The order is: She + monitors + system performance + continuously.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + monitors + system performance + continuously."
+            words: ["She", "takes", "photos", "with", "her", "phone"],
+            correctAnswer: "She takes photos with her phone.",
+            correctFeedback: "Perfect! 'She takes photos with her phone' is correct. Great modern habit!",
+            correctFeedbackRu: "Идеально! 'She takes photos with her phone' верно. Отличная современная привычка!",
+            incorrectFeedback: "Try again. The order is: She + takes + photos + with her phone.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + takes + photos + with her phone."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "encrypts", "sensitive", "information", "automatically"],
-            correctAnswer: "He encrypts sensitive information automatically.",
-            correctFeedback: "Great! 'He encrypts sensitive information automatically' is correct. Perfect security practice!",
-            correctFeedbackRu: "Отлично! 'He encrypts sensitive information automatically' верно. Идеальная практика безопасности!",
-            incorrectFeedback: "Not quite. Remember: He + encrypts + sensitive information + automatically.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + encrypts + sensitive information + automatically."
+            words: ["He", "listens", "to", "music", "on", "his", "phone"],
+            correctAnswer: "He listens to music on his phone.",
+            correctFeedback: "Great! 'He listens to music on his phone' is correct. Perfect daily habit!",
+            correctFeedbackRu: "Отлично! 'He listens to music on his phone' верно. Идеальная ежедневная привычка!",
+            incorrectFeedback: "Not quite. Remember: He + listens + to music + on his phone.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + listens + to music + on his phone."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "optimizes", "network", "connectivity", "professionally"],
-            correctAnswer: "She optimizes network connectivity professionally.",
-            correctFeedback: "Excellent! 'She optimizes network connectivity professionally' is correct. Perfect IT expertise!",
-            correctFeedbackRu: "Отлично! 'She optimizes network connectivity professionally' верно. Идеальная IT экспертиза!",
-            incorrectFeedback: "Try again. The structure is: She + optimizes + network connectivity + professionally.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + optimizes + network connectivity + professionally."
+            words: ["She", "checks", "her", "email", "every", "morning"],
+            correctAnswer: "She checks her email every morning.",
+            correctFeedback: "Excellent! 'She checks her email every morning' is correct. Perfect morning habit!",
+            correctFeedbackRu: "Отлично! 'She checks her email every morning' верно. Идеальная утренняя привычка!",
+            incorrectFeedback: "Not correct. The structure is: She + checks + her email + every morning.",
+            incorrectFeedbackRu: "Неверно. Структура: She + checks + her email + every morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "debugs", "complex", "code", "systematically"],
-            correctAnswer: "He debugs complex code systematically.",
-            correctFeedback: "Perfect! 'He debugs complex code systematically' is correct. Great programming methodology!",
-            correctFeedbackRu: "Идеально! 'He debugs complex code systematically' верно. Отличная методология программирования!",
-            incorrectFeedback: "Not right. Remember: He + debugs + complex code + systematically.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + debugs + complex code + systematically."
+            words: ["He", "buys", "things", "on", "the", "internet"],
+            correctAnswer: "He buys things on the internet.",
+            correctFeedback: "Perfect! 'He buys things on the internet' is correct. Great modern shopping habit!",
+            correctFeedbackRu: "Идеально! 'He buys things on the internet' верно. Отличная современная привычка покупок!",
+            incorrectFeedback: "Not right. Remember: He + buys + things + on the internet.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + buys + things + on the internet."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "integrates", "artificial", "intelligence", "solutions"],
-            correctAnswer: "She integrates artificial intelligence solutions.",
-            correctFeedback: "Great! 'She integrates artificial intelligence solutions' is correct. Perfect cutting-edge technology!",
-            correctFeedbackRu: "Отлично! 'She integrates artificial intelligence solutions' верно. Идеальные передовые технологии!",
-            incorrectFeedback: "Try again. The order is: She + integrates + artificial intelligence solutions.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + integrates + artificial intelligence solutions."
+            words: ["She", "calls", "her", "friends", "on", "video", "chat"],
+            correctAnswer: "She calls her friends on video chat.",
+            correctFeedback: "Great! 'She calls her friends on video chat' is correct. Perfect video communication!",
+            correctFeedbackRu: "Отлично! 'She calls her friends on video chat' верно. Идеальное видео-общение!",
+            incorrectFeedback: "Try again. The order is: She + calls + her friends + on video chat.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + calls + her friends + on video chat."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "virtualizes", "computing", "resources", "effectively"],
-            correctAnswer: "He virtualizes computing resources effectively.",
-            correctFeedback: "Excellent! 'He virtualizes computing resources effectively' is correct. Perfect cloud computing skill!",
-            correctFeedbackRu: "Отлично! 'He virtualizes computing resources effectively' верно. Идеальный навык облачных вычислений!",
-            incorrectFeedback: "Not quite. Remember: He + virtualizes + computing resources + effectively.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + virtualizes + computing resources + effectively."
+            words: ["He", "fixes", "computers", "in", "a", "shop"],
+            correctAnswer: "He fixes computers in a shop.",
+            correctFeedback: "Excellent! 'He fixes computers in a shop' is correct. Verbs ending in -x add -es!",
+            correctFeedbackRu: "Отлично! 'He fixes computers in a shop' верно. Глаголы, оканчивающиеся на -x, добавляют -es!",
+            incorrectFeedback: "Not quite. Remember: He + fixes + computers + in a shop.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + fixes + computers + in a shop."
         }
     ]
 };
@@ -3758,102 +3758,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "navigates", "foreign", "cities", "confidently"],
-            correctAnswer: "She navigates foreign cities confidently.",
-            correctFeedback: "Excellent! 'She navigates foreign cities confidently' is correct. Perfect travel independence!",
-            correctFeedbackRu: "Отлично! 'She navigates foreign cities confidently' верно. Идеальная независимость в путешествиях!",
-            incorrectFeedback: "Try again. Remember: She + navigates + foreign cities + confidently.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + navigates + foreign cities + confidently."
+            words: ["She", "flies", "to", "Spain", "every", "summer"],
+            correctAnswer: "She flies to Spain every summer.",
+            correctFeedback: "Excellent! 'She flies to Spain every summer' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'She flies to Spain every summer' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. Remember: She + flies (y→ies) + to Spain + every summer.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + flies (y→ies) + to Spain + every summer."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "explores", "remote", "destinations", "adventurously"],
-            correctAnswer: "He explores remote destinations adventurously.",
-            correctFeedback: "Perfect! 'He explores remote destinations adventurously' is correct. Great adventure spirit!",
-            correctFeedbackRu: "Идеально! 'He explores remote destinations adventurously' верно. Отличный дух приключений!",
-            incorrectFeedback: "Not quite. The order is: He + explores + remote destinations + adventurously.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + explores + remote destinations + adventurously."
+            words: ["He", "drives", "to", "work", "every", "day"],
+            correctAnswer: "He drives to work every day.",
+            correctFeedback: "Perfect! 'He drives to work every day' is correct. Great transportation habit!",
+            correctFeedbackRu: "Идеально! 'He drives to work every day' верно. Отличная привычка передвижения!",
+            incorrectFeedback: "Not quite. The order is: He + drives + to work + every day.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + drives + to work + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "documents", "travel", "experiences", "thoroughly"],
-            correctAnswer: "She documents travel experiences thoroughly.",
-            correctFeedback: "Great! 'She documents travel experiences thoroughly' is correct. Perfect memory preservation!",
-            correctFeedbackRu: "Отлично! 'She documents travel experiences thoroughly' верно. Идеальное сохранение воспоминаний!",
-            incorrectFeedback: "Try again. Remember: She + documents + travel experiences + thoroughly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + documents + travel experiences + thoroughly."
+            words: ["She", "walks", "to", "school", "every", "morning"],
+            correctAnswer: "She walks to school every morning.",
+            correctFeedback: "Great! 'She walks to school every morning' is correct. Perfect transportation choice!",
+            correctFeedbackRu: "Отлично! 'She walks to school every morning' верно. Идеальный выбор транспорта!",
+            incorrectFeedback: "Try again. Remember: She + walks + to school + every morning.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + walks + to school + every morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "adapts", "to", "different", "time", "zones", "quickly"],
-            correctAnswer: "He adapts to different time zones quickly.",
-            correctFeedback: "Excellent! 'He adapts to different time zones quickly' is correct. Perfect travel adjustment!",
-            correctFeedbackRu: "Отлично! 'He adapts to different time zones quickly' верно. Идеальная адаптация к путешествиям!",
-            incorrectFeedback: "Not correct. The structure is: He + adapts + to different time zones + quickly.",
-            incorrectFeedbackRu: "Неверно. Структура: He + adapts + to different time zones + quickly."
+            words: ["He", "rides", "his", "bike", "to", "the", "park"],
+            correctAnswer: "He rides his bike to the park.",
+            correctFeedback: "Excellent! 'He rides his bike to the park' is correct. Perfect transportation method!",
+            correctFeedbackRu: "Отлично! 'He rides his bike to the park' верно. Идеальный способ передвижения!",
+            incorrectFeedback: "Not correct. The structure is: He + rides + his bike + to the park.",
+            incorrectFeedbackRu: "Неверно. Структура: He + rides + his bike + to the park."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "compares", "transportation", "options", "carefully"],
-            correctAnswer: "She compares transportation options carefully.",
-            correctFeedback: "Perfect! 'She compares transportation options carefully' is correct. Great planning strategy!",
-            correctFeedbackRu: "Идеально! 'She compares transportation options carefully' верно. Отличная стратегия планирования!",
-            incorrectFeedback: "Try again. The order is: She + compares + transportation options + carefully.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + compares + transportation options + carefully."
+            words: ["She", "takes", "the", "train", "to", "the", "city"],
+            correctAnswer: "She takes the train to the city.",
+            correctFeedback: "Perfect! 'She takes the train to the city' is correct. Great transportation choice!",
+            correctFeedbackRu: "Идеально! 'She takes the train to the city' верно. Отличный выбор транспорта!",
+            incorrectFeedback: "Try again. The order is: She + takes + the train + to the city.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + takes + the train + to the city."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "researches", "local", "customs", "beforehand"],
-            correctAnswer: "He researches local customs beforehand.",
-            correctFeedback: "Great! 'He researches local customs beforehand' is correct. Perfect cultural preparation!",
-            correctFeedbackRu: "Отлично! 'He researches local customs beforehand' верно. Идеальная культурная подготовка!",
-            incorrectFeedback: "Not quite. Remember: He + researches + local customs + beforehand.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + researches + local customs + beforehand."
+            words: ["He", "catches", "the", "bus", "every", "morning"],
+            correctAnswer: "He catches the bus every morning.",
+            correctFeedback: "Great! 'He catches the bus every morning' is correct. Verbs ending in -ch add -es!",
+            correctFeedbackRu: "Отлично! 'He catches the bus every morning' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
+            incorrectFeedback: "Not quite. Remember: He + catches + the bus + every morning.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + catches + the bus + every morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "budgets", "travel", "expenses", "wisely"],
-            correctAnswer: "She budgets travel expenses wisely.",
-            correctFeedback: "Excellent! 'She budgets travel expenses wisely' is correct. Perfect financial planning!",
-            correctFeedbackRu: "Отлично! 'She budgets travel expenses wisely' верно. Идеальное финансовое планирование!",
-            incorrectFeedback: "Try again. The structure is: She + budgets + travel expenses + wisely.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + budgets + travel expenses + wisely."
+            words: ["She", "packs", "her", "bag", "before", "a", "trip"],
+            correctAnswer: "She packs her bag before a trip.",
+            correctFeedback: "Excellent! 'She packs her bag before a trip' is correct. Perfect travel preparation!",
+            correctFeedbackRu: "Отлично! 'She packs her bag before a trip' верно. Идеальная подготовка к поездке!",
+            incorrectFeedback: "Try again. The structure is: She + packs + her bag + before a trip.",
+            incorrectFeedbackRu: "Попробуйте снова. Структура: She + packs + her bag + before a trip."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "discovers", "hidden", "gems", "spontaneously"],
-            correctAnswer: "He discovers hidden gems spontaneously.",
-            correctFeedback: "Perfect! 'He discovers hidden gems spontaneously' is correct. Great exploration spirit!",
-            correctFeedbackRu: "Идеально! 'He discovers hidden gems spontaneously' верно. Отличный дух исследования!",
-            incorrectFeedback: "Not right. Remember: He + discovers + hidden gems + spontaneously.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + discovers + hidden gems + spontaneously."
+            words: ["He", "buys", "a", "ticket", "at", "the", "station"],
+            correctAnswer: "He buys a ticket at the station.",
+            correctFeedback: "Perfect! 'He buys a ticket at the station' is correct. Great travel arrangement!",
+            correctFeedbackRu: "Идеально! 'He buys a ticket at the station' верно. Отличная организация поездки!",
+            incorrectFeedback: "Not right. Remember: He + buys + a ticket + at the station.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + buys + a ticket + at the station."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "exchanges", "currency", "at", "favorable", "rates"],
-            correctAnswer: "She exchanges currency at favorable rates.",
-            correctFeedback: "Great! 'She exchanges currency at favorable rates' is correct. Perfect money management!",
-            correctFeedbackRu: "Отлично! 'She exchanges currency at favorable rates' верно. Идеальное управление деньгами!",
-            incorrectFeedback: "Try again. The order is: She + exchanges + currency + at favorable rates.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + exchanges + currency + at favorable rates."
+            words: ["She", "waits", "for", "the", "plane", "at", "the", "airport"],
+            correctAnswer: "She waits for the plane at the airport.",
+            correctFeedback: "Great! 'She waits for the plane at the airport' is correct. Perfect travel moment!",
+            correctFeedbackRu: "Отлично! 'She waits for the plane at the airport' верно. Идеальный момент путешествия!",
+            incorrectFeedback: "Try again. The order is: She + waits + for the plane + at the airport.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + waits + for the plane + at the airport."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "connects", "with", "locals", "genuinely"],
-            correctAnswer: "He connects with locals genuinely.",
-            correctFeedback: "Excellent! 'He connects with locals genuinely' is correct. Perfect cultural immersion!",
-            correctFeedbackRu: "Отлично! 'He connects with locals genuinely' верно. Идеальное культурное погружение!",
-            incorrectFeedback: "Not quite. Remember: He + connects + with locals + genuinely.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + connects + with locals + genuinely."
+            words: ["He", "carries", "his", "suitcase", "to", "the", "taxi"],
+            correctAnswer: "He carries his suitcase to the taxi.",
+            correctFeedback: "Excellent! 'He carries his suitcase to the taxi' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'He carries his suitcase to the taxi' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Not quite. Remember: He + carries (y→ies) + his suitcase + to the taxi.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + carries (y→ies) + his suitcase + to the taxi."
         }
     ]
 };
@@ -3866,102 +3866,102 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "balances", "work", "and", "personal", "life"],
-            correctAnswer: "She balances work and personal life.",
-            correctFeedback: "Excellent! 'She balances work and personal life' is correct. Perfect life management!",
-            correctFeedbackRu: "Отлично! 'She balances work and personal life' верно. Идеальное управление жизнью!",
-            incorrectFeedback: "Try again. Remember: She + balances + work and personal life.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + balances + work and personal life."
+            words: ["She", "washes", "the", "dishes", "every", "day"],
+            correctAnswer: "She washes the dishes every day.",
+            correctFeedback: "Excellent! 'She washes the dishes every day' is correct. Verbs ending in -sh add -es!",
+            correctFeedbackRu: "Отлично! 'She washes the dishes every day' верно. Глаголы, оканчивающиеся на -sh, добавляют -es!",
+            incorrectFeedback: "Try again. Remember: She + washes (add -es) + the dishes + every day.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + washes (добавляем -es) + the dishes + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "inspires", "others", "through", "his", "actions"],
-            correctAnswer: "He inspires others through his actions.",
-            correctFeedback: "Perfect! 'He inspires others through his actions' is correct. Great leadership quality!",
-            correctFeedbackRu: "Идеально! 'He inspires others through his actions' верно. Отличное лидерское качество!",
-            incorrectFeedback: "Not quite. The order is: He + inspires + others + through his actions.",
-            incorrectFeedbackRu: "Не совсем так. Порядок: He + inspires + others + through his actions."
+            words: ["He", "goes", "to", "school", "every", "morning"],
+            correctAnswer: "He goes to school every morning.",
+            correctFeedback: "Perfect! 'He goes to school every morning' is correct. Verbs ending in -o add -es!",
+            correctFeedbackRu: "Идеально! 'He goes to school every morning' верно. Глаголы, оканчивающиеся на -o, добавляют -es!",
+            incorrectFeedback: "Not quite. The order is: He + goes (add -es) + to school + every morning.",
+            incorrectFeedbackRu: "Не совсем так. Порядок: He + goes (добавляем -es) + to school + every morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "overcomes", "challenges", "with", "determination"],
-            correctAnswer: "She overcomes challenges with determination.",
-            correctFeedback: "Great! 'She overcomes challenges with determination' is correct. Perfect resilience!",
-            correctFeedbackRu: "Отлично! 'She overcomes challenges with determination' верно. Идеальная стойкость!",
-            incorrectFeedback: "Try again. Remember: She + overcomes + challenges + with determination.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + overcomes + challenges + with determination."
+            words: ["She", "studies", "English", "at", "home"],
+            correctAnswer: "She studies English at home.",
+            correctFeedback: "Great! 'She studies English at home' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'She studies English at home' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. Remember: She + studies (y→ies) + English + at home.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + studies (y→ies) + English + at home."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "pursues", "excellence", "in", "everything"],
-            correctAnswer: "He pursues excellence in everything.",
-            correctFeedback: "Excellent! 'He pursues excellence in everything' is correct. Perfect dedication!",
-            correctFeedbackRu: "Отлично! 'He pursues excellence in everything' верно. Идеальная преданность!",
-            incorrectFeedback: "Not correct. The structure is: He + pursues + excellence + in everything.",
-            incorrectFeedbackRu: "Неверно. Структура: He + pursues + excellence + in everything."
+            words: ["He", "watches", "TV", "after", "dinner"],
+            correctAnswer: "He watches TV after dinner.",
+            correctFeedback: "Excellent! 'He watches TV after dinner' is correct. Verbs ending in -ch add -es!",
+            correctFeedbackRu: "Отлично! 'He watches TV after dinner' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
+            incorrectFeedback: "Not correct. The structure is: He + watches + TV + after dinner.",
+            incorrectFeedbackRu: "Неверно. Структура: He + watches + TV + after dinner."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "embraces", "new", "opportunities", "enthusiastically"],
-            correctAnswer: "She embraces new opportunities enthusiastically.",
-            correctFeedback: "Perfect! 'She embraces new opportunities enthusiastically' is correct. Great positive attitude!",
-            correctFeedbackRu: "Идеально! 'She embraces new opportunities enthusiastically' верно. Отличное позитивное отношение!",
-            incorrectFeedback: "Try again. The order is: She + embraces + new opportunities + enthusiastically.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + embraces + new opportunities + enthusiastically."
+            words: ["She", "plays", "the", "piano", "every", "day"],
+            correctAnswer: "She plays the piano every day.",
+            correctFeedback: "Perfect! 'She plays the piano every day' is correct. Vowel + y just adds -s!",
+            correctFeedbackRu: "Идеально! 'She plays the piano every day' верно. Гласная + y просто добавляет -s!",
+            incorrectFeedback: "Try again. The order is: She + plays + the piano + every day.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + plays + the piano + every day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "demonstrates", "integrity", "in", "difficult", "situations"],
-            correctAnswer: "He demonstrates integrity in difficult situations.",
-            correctFeedback: "Great! 'He demonstrates integrity in difficult situations' is correct. Perfect moral character!",
-            correctFeedbackRu: "Отлично! 'He demonstrates integrity in difficult situations' верно. Идеальный моральный характер!",
-            incorrectFeedback: "Not quite. Remember: He + demonstrates + integrity + in difficult situations.",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + demonstrates + integrity + in difficult situations."
+            words: ["He", "does", "his", "homework", "every", "evening"],
+            correctAnswer: "He does his homework every evening.",
+            correctFeedback: "Great! 'He does his homework every evening' is correct. Irregular verb 'do' becomes 'does'!",
+            correctFeedbackRu: "Отлично! 'He does his homework every evening' верно. Неправильный глагол 'do' становится 'does'!",
+            incorrectFeedback: "Not quite. Remember: He + does + his homework + every evening.",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + does + his homework + every evening."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "contributes", "positively", "to", "her", "community"],
-            correctAnswer: "She contributes positively to her community.",
-            correctFeedback: "Excellent! 'She contributes positively to her community' is correct. Perfect civic engagement!",
-            correctFeedbackRu: "Отлично! 'She contributes positively to her community' верно. Идеальное гражданское участие!",
-            incorrectFeedback: "Try again. The structure is: She + contributes + positively + to her community.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура: She + contributes + positively + to her community."
+            words: ["She", "has", "breakfast", "at", "eight", "o'clock"],
+            correctAnswer: "She has breakfast at eight o'clock.",
+            correctFeedback: "Excellent! 'She has breakfast at eight o'clock' is correct. Irregular verb 'have' becomes 'has'!",
+            correctFeedbackRu: "Отлично! 'She has breakfast at eight o'clock' верно. Неправильный глагол 'have' становится 'has'!",
+            incorrectFeedback: "Try again. The structure is: She + has + breakfast + at eight o'clock.",
+            incorrectFeedbackRu: "Попробуйте снова. Структура: She + has + breakfast + at eight o'clock."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "transforms", "ideas", "into", "reality"],
-            correctAnswer: "He transforms ideas into reality.",
-            correctFeedback: "Perfect! 'He transforms ideas into reality' is correct. Great innovation ability!",
-            correctFeedbackRu: "Идеально! 'He transforms ideas into reality' верно. Отличная способность к инновациям!",
-            incorrectFeedback: "Not right. Remember: He + transforms + ideas + into reality.",
-            incorrectFeedbackRu: "Неправильно. Помните: He + transforms + ideas + into reality."
+            words: ["He", "fixes", "his", "bike", "every", "weekend"],
+            correctAnswer: "He fixes his bike every weekend.",
+            correctFeedback: "Perfect! 'He fixes his bike every weekend' is correct. Verbs ending in -x add -es!",
+            correctFeedbackRu: "Идеально! 'He fixes his bike every weekend' верно. Глаголы, оканчивающиеся на -x, добавляют -es!",
+            incorrectFeedback: "Not right. Remember: He + fixes (add -es) + his bike + every weekend.",
+            incorrectFeedbackRu: "Неправильно. Помните: He + fixes (добавляем -es) + his bike + every weekend."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "influences", "positive", "change", "globally"],
-            correctAnswer: "She influences positive change globally.",
-            correctFeedback: "Great! 'She influences positive change globally' is correct. Perfect global impact!",
-            correctFeedbackRu: "Отлично! 'She influences positive change globally' верно. Идеальное глобальное влияние!",
-            incorrectFeedback: "Try again. The order is: She + influences + positive change + globally.",
-            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + influences + positive change + globally."
+            words: ["She", "carries", "her", "books", "to", "school"],
+            correctAnswer: "She carries her books to school.",
+            correctFeedback: "Great! 'She carries her books to school' is correct. Consonant + y becomes 'ies'!",
+            correctFeedbackRu: "Отлично! 'She carries her books to school' верно. Согласная + y становится 'ies'!",
+            incorrectFeedback: "Try again. The order is: She + carries (y→ies) + her books + to school.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок: She + carries (y→ies) + her books + to school."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "achieves", "remarkable", "success", "consistently"],
-            correctAnswer: "He achieves remarkable success consistently.",
-            correctFeedback: "Excellent! 'He achieves remarkable success consistently' is correct. Congratulations! You've completed all 10 pages of Present Simple Third Person Singular Sentence Building exercises!",
-            correctFeedbackRu: "Отлично! 'He achieves remarkable success consistently' верно. Поздравляем! Вы завершили все 10 страниц упражнений Sentence Building для Present Simple Third Person Singular!",
-            incorrectFeedback: "Not quite. Remember: He + achieves + remarkable success + consistently. Keep practicing these sentence patterns!",
-            incorrectFeedbackRu: "Не совсем так. Помните: He + achieves + remarkable success + consistently. Продолжайте практиковать эти модели предложений!"
+            words: ["He", "tries", "his", "best", "every", "day"],
+            correctAnswer: "He tries his best every day.",
+            correctFeedback: "Excellent! 'He tries his best every day' is correct. Congratulations! You've completed all 10 pages of Present Simple Third Person Singular Sentence Building exercises!",
+            correctFeedbackRu: "Отлично! 'He tries his best every day' верно. Поздравляем! Вы завершили все 10 страниц упражнений Sentence Building для Present Simple Third Person Singular!",
+            incorrectFeedback: "Not quite. Remember: He + tries (y→ies) + his best + every day. Keep practicing these sentence patterns!",
+            incorrectFeedbackRu: "Не совсем так. Помните: He + tries (y→ies) + his best + every day. Продолжайте практиковать эти модели предложений!"
         }
     ]
 };

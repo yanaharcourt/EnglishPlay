@@ -370,7 +370,7 @@ window.grammarExercises['questions']['i-wonder-if-page3'] = {
         {
             question: "Select the appropriate modal:",
             questionRu: "Выберите подходящий модальный глагол:",
-            sentence: "I wonder if I _____ have handled that situation differently.",
+            sentence: "I wonder if I _____ have handled that meeting in a completely different way — not that anything went wrong, I'm just curious about other approaches.",
             options: [
                 "could",
                 "should",
@@ -378,10 +378,10 @@ window.grammarExercises['questions']['i-wonder-if-page3'] = {
                 "would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Could have' expresses past possibility about alternative actions.",
-            correctFeedbackRu: "Отлично! 'Could have' выражает прошлую возможность об альтернативных действиях.",
-            incorrectFeedback: "You're spot on! 'Could have' is perfect for **wondering about different possibilities** in the past. 'Should have' implies regret, 'must have' is about certainty, and 'would have' is more hypothetical.",
-            incorrectFeedbackRu: "Вы попали в точку! 'Could have' идеально для **размышлений о разных возможностях** в прошлом. 'Should have' подразумевает сожаление, 'must have' о уверенности, а 'would have' более гипотетично."
+            correctFeedback: "Excellent! 'Could have' expresses past possibility about a hypothetical alternative, with no suggestion that anything actually went wrong.",
+            correctFeedbackRu: "Отлично! 'Could have' выражает прошлую возможность гипотетической альтернативы, без намёка на то, что что-то пошло не так.",
+            incorrectFeedback: "You're spot on! 'Could have' is perfect for **wondering about a hypothetical alternative purely out of curiosity** — the sentence tells us nothing went wrong, so there's no regret involved. 'Should have' would suggest the meeting was handled badly, which contradicts 'not that anything went wrong'. 'Must have' is about certainty, and 'would have' doesn't fit this grammar pattern.",
+            incorrectFeedbackRu: "Вы попали в точку! 'Could have' идеально для **размышлений о гипотетической альтернативе просто из любопытства** — предложение говорит нам, что ничего плохого не произошло, значит, сожаления здесь нет. 'Should have' предполагало бы, что встреча прошла плохо, что противоречит 'not that anything went wrong'. 'Must have' о уверенности, а 'would have' не подходит к этой грамматической конструкции."
         },
         {
             question: "Choose the correct tense:",
@@ -1957,13 +1957,13 @@ window.grammarExercises['questions']['i-wonder-if-gap-page3'] = {
         {
             question: "Fill in the blank with the correct modal combination:",
             questionRu: "Заполните пропуск правильной комбинацией модальных глаголов:",
-            sentence: "I wonder if I ____ handled that situation more diplomatically.",
+            sentence: "I wonder if I ____ handled that meeting in a completely different way — not that anything went wrong, I'm just curious.",
             correctAnswer: "could have",
             options: ["could have", "should have", "must have", "would have"],
-            correctFeedback: "Perfect! 'Could have' expresses past possibility about alternative approaches.",
-            correctFeedbackRu: "Отлично! 'Could have' выражает прошлую возможность об альтернативных подходах.",
-            incorrectFeedback: "Try again. Use 'could have' to wonder about different possibilities in past situations.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'could have' для размышлений о разных возможностях в прошлых ситуациях."
+            correctFeedback: "Perfect! 'Could have' expresses a hypothetical alternative out of pure curiosity, since the sentence makes clear nothing actually went wrong.",
+            correctFeedbackRu: "Отлично! 'Could have' выражает гипотетическую альтернативу из чистого любопытства, ведь предложение ясно говорит, что ничего плохого не произошло.",
+            incorrectFeedback: "Try again. Use 'could have' to wonder about a hypothetical alternative out of curiosity — 'should have' would only fit if something had actually gone wrong, which isn't the case here.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'could have' для размышлений о гипотетической альтернативе из любопытства — 'should have' подошло бы, только если бы что-то действительно пошло не так, а здесь это не так."
         },
         {
             question: "Complete the sentence with the correct verb combination:",
@@ -2834,7 +2834,7 @@ window.grammarExercises['questions']['i-wonder-if-gap-page10'] = {
         {
             question: "Fill in the blank with the correct modal combination:",
             questionRu: "Заполните пропуск правильной комбинацией модальных глаголов:",
-            sentence: "I wonder if we ____ ____ invested more time in learning digital skills earlier.",
+            sentence: "I wonder if we ____ invested more time in learning digital skills earlier.",
             correctAnswer: "should have",
             options: ["should have", "could have", "must have", "would have"],
             correctFeedback: "Great! 'Should have' expresses regret about past career development and skill-building choices.",
@@ -2845,7 +2845,7 @@ window.grammarExercises['questions']['i-wonder-if-gap-page10'] = {
         {
             question: "Complete the sentence with the correct verb combination:",
             questionRu: "Заполните предложение правильной комбинацией глаголов:",
-            sentence: "I wonder if the startup ____ ____ expanding internationally next year.",
+            sentence: "I wonder if the startup ____ expanding internationally next year.",
             correctAnswer: "will be",
             options: ["will be", "is", "was", "would be"],
             correctFeedback: "Excellent! 'Will be expanding' shows future continuous for planned business growth activities.",
@@ -2878,7 +2878,7 @@ window.grammarExercises['questions']['i-wonder-if-gap-page10'] = {
         {
             question: "Fill in the blank with the correct verb combination:",
             questionRu: "Заполните пропуск правильной комбинацией глаголов:",
-            sentence: "I wonder if my colleagues ____ ____ discussing the upcoming company restructuring.",
+            sentence: "I wonder if my colleagues ____ discussing the upcoming company restructuring.",
             correctAnswer: "have been",
             options: ["have been", "had been", "will be", "would be"],
             correctFeedback: "Excellent! 'Have been discussing' shows present perfect continuous for recent ongoing workplace conversations.",

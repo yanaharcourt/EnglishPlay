@@ -2506,7 +2506,7 @@ window.grammarExercises['pronouns']['emphasis-reflexive-gap-page7'] = {
             correctFeedback: "Perfect! 'Themselves' shows the streamers' independent success and audience engagement.",
             correctFeedbackRu: "Отлично! 'Themselves' показывает независимый успех стримеров и взаимодействие с аудиторией.",
             incorrectFeedback: "Try again. Use 'themselves' to emphasize the streamers personally grew their community.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'themselves', чтобы подчеркнуть, что стримеры лично выросли свое сообщество."
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'themselves', чтобы подчеркнуть, что стримеры лично вырастили свое сообщество."
         },
         {
             question: "Complete the sentence with the correct emphatic pronoun:",

@@ -649,10 +649,10 @@ window.grammarExercises['relative']['defining-relative-clauses-page6'] = {
                 "The city I was born is lovely."
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'The book I'm reading is fascinating' — 'that' has been omitted because it was the object of the relative clause ('I'm reading the book'). All the other sentences have errors because their pronouns were subjects.",
-            correctFeedbackRu: "Правильно! 'The book I'm reading is fascinating' — 'that' опущено, так как оно являлось дополнением придаточного ('I'm reading the book'). В остальных предложениях ошибки, потому что местоимения являлись подлежащими.",
-            incorrectFeedback: "Incorrect. Only option A is correct. In 'The book I'm reading', 'that' was the object and can be omitted. The other sentences drop subject pronouns which is ungrammatical.",
-            incorrectFeedbackRu: "Неправильно. Только вариант A правильный. В 'The book I'm reading' 'that' являлось дополнением и может быть опущено. В остальных предложениях опускаются местоимения-подлежащие, что грамматически неверно."
+            correctFeedback: "Correct! 'The book I'm reading is fascinating' — 'that' has been omitted because it was the object of the relative clause ('I'm reading the book'). The other sentences are wrong for different reasons: 'the woman lives here' drops a subject pronoun ('who'), 'the car engine broke down' drops a possessive ('whose'), and 'the city I was born' drops 'where' without keeping the preposition ('...I was born in').",
+            correctFeedbackRu: "Правильно! 'The book I'm reading is fascinating' — 'that' опущено, так как оно являлось дополнением придаточного ('I'm reading the book'). Остальные предложения неверны по разным причинам: в 'the woman lives here' опущено подлежащее ('who'), в 'the car engine broke down' опущено притяжательное 'whose', а в 'the city I was born' опущено 'where' без сохранения предлога ('...I was born in').",
+            incorrectFeedback: "Incorrect. Only option A is correct. In 'The book I'm reading', 'that' was the object and can be omitted. The others drop a subject pronoun, a possessive ('whose'), or an adverbial ('where') — none of which can simply be dropped.",
+            incorrectFeedbackRu: "Неправильно. Только вариант A правильный. В 'The book I'm reading' 'that' являлось дополнением и может быть опущено. В остальных случаях опущены подлежащее, притяжательное 'whose' или наречие 'where' — ни одно из них нельзя просто убрать."
         },
         {
             question: "Choose the version where omitting the pronoun is correct:",

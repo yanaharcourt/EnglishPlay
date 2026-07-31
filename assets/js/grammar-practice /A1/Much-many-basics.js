@@ -96,18 +96,18 @@ window.grammarExercises['articles']['much-many-basics-page1'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She has _____ friends at school.",
+            sentence: "How _____ friends does she have at school?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "well",
+                "long"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because friends are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что друзья исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Friends are people you can count - one friend, two friends, five friends. Use 'many' for countable nouns in positive sentences too.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Друзья - это люди, которых можно посчитать - один друг, два друга, пять друзей. Используйте 'many' для исчисляемых существительных и в положительных предложениях тоже."
+            incorrectFeedback: "Not quite! The answer is 'many'. Friends are people you can count - one friend, two friends, five friends. Use 'many' when asking about the number of countable things.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Друзья - это люди, которых можно посчитать - один друг, два друга, пять друзей. Используйте 'many', когда спрашиваете о количестве исчисляемых вещей."
         },
         {
             question: "Choose the correct word:",
@@ -233,18 +233,18 @@ window.grammarExercises['articles']['much-many-basics-page2'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "My sister has _____ toys in her bedroom.",
+            sentence: "How _____ toys does my sister have in her bedroom?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "new",
+                "big"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like toys.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как игрушки.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Toys are countable objects - one toy, two toys, ten toys. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Игрушки - исчисляемые объекты: одна игрушка, две игрушки, десять игрушек. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Toys are countable objects - one toy, two toys, ten toys. Use 'many' when asking about the number of countable objects.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Игрушки - исчисляемые объекты: одна игрушка, две игрушки, десять игрушек. Используйте 'many', когда спрашиваете о количестве исчисляемых объектов."
         },
         {
             question: "Choose the correct word:",
@@ -297,18 +297,18 @@ window.grammarExercises['articles']['much-many-basics-page2'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "We have _____ windows in our living room.",
+            sentence: "How _____ windows are there in our living room?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "large",
+                "clean"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because windows are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что окна исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Windows are countable objects - you can count them: one window, two windows, four windows. Use 'many' with countable nouns.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Окна - исчисляемые объекты, их можно посчитать: одно окно, два окна, четыре окна. Используйте 'many' с исчисляемыми существительными."
+            incorrectFeedback: "Not quite! The answer is 'many'. Windows are countable objects - you can count them: one window, two windows, four windows. Use 'many' when asking about the number of countable objects.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Окна - исчисляемые объекты, их можно посчитать: одно окно, два окна, четыре окна. Используйте 'many', когда спрашиваете о количестве исчисляемых объектов."
         },
         {
             question: "Choose the correct word:",
@@ -402,18 +402,18 @@ window.grammarExercises['articles']['much-many-basics-page3'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "Our teacher gives us _____ exercises every week.",
+            sentence: "How _____ exercises does our teacher give us every week?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "hard",
+                "easy"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like exercises.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как упражнения.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Exercises are countable tasks - one exercise, two exercises, ten exercises. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Упражнения - исчисляемые задания: одно упражнение, два упражнения, десять упражнений. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Exercises are countable tasks - one exercise, two exercises, ten exercises. Use 'many' when asking about the number of countable tasks.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Упражнения - исчисляемые задания: одно упражнение, два упражнения, десять упражнений. Используйте 'many', когда спрашиваете о количестве исчисляемых заданий."
         },
         {
             question: "Choose the correct word:",
@@ -466,18 +466,18 @@ window.grammarExercises['articles']['much-many-basics-page3'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "We have _____ tests this month.",
+            sentence: "How _____ tests do we have this month?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "hard",
+                "important"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because tests are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что тесты исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Tests are countable exams - one test, two tests, five tests. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Тесты - исчисляемые экзамены: один тест, два теста, пять тестов. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Tests are countable exams - one test, two tests, five tests. Use 'many' when asking about the number of countable exams.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Тесты - исчисляемые экзамены: один тест, два теста, пять тестов. Используйте 'many', когда спрашиваете о количестве исчисляемых экзаменов."
         },
         {
             question: "Choose the correct word:",
@@ -571,18 +571,18 @@ window.grammarExercises['articles']['much-many-basics-page4'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She bought _____ clothes at the mall yesterday.",
+            sentence: "How _____ clothes did she buy at the mall yesterday?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "expensive",
+                "nice"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like clothes.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как одежда.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Clothes are countable items - one shirt, two pants, five dresses. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Одежда - это исчисляемые предметы: одна рубашка, двое брюк, пять платьев. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Clothes are countable items - one shirt, two pants, five dresses. Use 'many' when asking about the number of countable items.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Одежда - это исчисляемые предметы: одна рубашка, двое брюк, пять платьев. Используйте 'many', когда спрашиваете о количестве исчисляемых предметов."
         },
         {
             question: "Choose the correct word:",
@@ -635,18 +635,18 @@ window.grammarExercises['articles']['much-many-basics-page4'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "We saw _____ tourists at the museum today.",
+            sentence: "How _____ tourists did we see at the museum today?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "foreign",
+                "young"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because tourists are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что туристы исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Tourists are people you can count - one tourist, two tourists, fifty tourists. Use 'many' with countable nouns when talking about people.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Туристы - это люди, которых можно посчитать: один турист, два туриста, пятьдесят туристов. Используйте 'many' с исчисляемыми существительными, когда говорите о людях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Tourists are people you can count - one tourist, two tourists, fifty tourists. Use 'many' when asking about the number of people.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Туристы - это люди, которых можно посчитать: один турист, два туриста, пятьдесят туристов. Используйте 'many', когда спрашиваете о количестве людей."
         },
         {
             question: "Choose the correct word:",
@@ -740,18 +740,18 @@ window.grammarExercises['articles']['much-many-basics-page5'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She collects _____ stickers from different countries.",
+            sentence: "How _____ stickers does she collect from different countries?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "colorful",
+                "small"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like stickers.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как наклейки.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Stickers are countable objects - one sticker, two stickers, hundreds of stickers. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Наклейки - исчисляемые объекты: одна наклейка, две наклейки, сотни наклеек. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Stickers are countable objects - one sticker, two stickers, hundreds of stickers. Use 'many' when asking about the number of countable objects.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Наклейки - исчисляемые объекты: одна наклейка, две наклейки, сотни наклеек. Используйте 'many', когда спрашиваете о количестве исчисляемых объектов."
         },
         {
             question: "Choose the correct word:",
@@ -804,18 +804,18 @@ window.grammarExercises['articles']['much-many-basics-page5'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "My brother has _____ trophies from swimming competitions.",
+            sentence: "How _____ trophies does my brother have from swimming competitions?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "shiny",
+                "big"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because trophies are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что трофеи исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Trophies are countable awards - one trophy, two trophies, five trophies. Use 'many' with countable objects in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Трофеи - исчисляемые награды: один трофей, два трофея, пять трофеев. Используйте 'many' с исчисляемыми объектами в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Trophies are countable awards - one trophy, two trophies, five trophies. Use 'many' when asking about the number of countable objects.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Трофеи - исчисляемые награды: один трофей, два трофея, пять трофеев. Используйте 'many', когда спрашиваете о количестве исчисляемых объектов."
         },
         {
             question: "Choose the correct word:",
@@ -909,18 +909,18 @@ window.grammarExercises['articles']['much-many-basics-page6'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "We saw _____ birds flying south for winter.",
+            sentence: "How _____ birds did we see flying south for winter?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "small",
+                "fast"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like birds.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как птицы.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Birds are countable animals - one bird, two birds, hundreds of birds. Use 'many' with countable nouns when talking about animals.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Птицы - исчисляемые животные: одна птица, две птицы, сотни птиц. Используйте 'many' с исчисляемыми существительными, когда говорите о животных."
+            incorrectFeedback: "Not quite! The answer is 'many'. Birds are countable animals - one bird, two birds, hundreds of birds. Use 'many' when asking about the number of countable animals.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Птицы - исчисляемые животные: одна птица, две птицы, сотни птиц. Используйте 'many', когда спрашиваете о количестве исчисляемых животных."
         },
         {
             question: "Choose the correct word:",
@@ -973,18 +973,18 @@ window.grammarExercises['articles']['much-many-basics-page6'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "The lake has _____ fish swimming near the surface.",
+            sentence: "How _____ fish are swimming near the surface of the lake?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "colorful",
+                "small"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because fish are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что рыбы исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Fish are countable animals - one fish, two fish, many fish. Use 'many' with countable nouns when talking about water animals.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Рыбы - исчисляемые животные: одна рыба, две рыбы, много рыб. Используйте 'many' с исчисляемыми существительными, когда говорите о водных животных."
+            incorrectFeedback: "Not quite! The answer is 'many'. Fish are countable animals - one fish, two fish, many fish. Use 'many' when asking about the number of countable animals.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Рыбы - исчисляемые животные: одна рыба, две рыбы, много рыб. Используйте 'many', когда спрашиваете о количестве исчисляемых животных."
         },
         {
             question: "Choose the correct word:",
@@ -1078,18 +1078,18 @@ window.grammarExercises['articles']['much-many-basics-page7'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "My dad bought _____ tickets for our family vacation.",
+            sentence: "How _____ tickets did my dad buy for our family vacation?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "expensive",
+                "cheap"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like tickets.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как билеты.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Tickets are countable items - one ticket, two tickets, five tickets. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Билеты - исчисляемые предметы: один билет, два билета, пять билетов. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Tickets are countable items - one ticket, two tickets, five tickets. Use 'many' when asking about the number of countable items.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Билеты - исчисляемые предметы: один билет, два билета, пять билетов. Используйте 'many', когда спрашиваете о количестве исчисляемых предметов."
         },
         {
             question: "Choose the correct word:",
@@ -1142,18 +1142,18 @@ window.grammarExercises['articles']['much-many-basics-page7'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She visited _____ countries during her European tour.",
+            sentence: "How _____ countries did she visit during her European tour?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "beautiful",
+                "far"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because countries are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что страны исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Countries are countable places - one country, two countries, ten countries. Use 'many' with countable geographical locations.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Страны - исчисляемые места: одна страна, две страны, десять стран. Используйте 'many' с исчисляемыми географическими местами."
+            incorrectFeedback: "Not quite! The answer is 'many'. Countries are countable places - one country, two countries, ten countries. Use 'many' when asking about the number of countable places.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Страны - исчисляемые места: одна страна, две страны, десять стран. Используйте 'many', когда спрашиваете о количестве исчисляемых мест."
         },
         {
             question: "Choose the correct word:",
@@ -1247,18 +1247,18 @@ window.grammarExercises['articles']['much-many-basics-page8'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "The doctor examined _____ patients this morning.",
+            sentence: "How _____ patients did the doctor examine this morning?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "sick",
+                "young"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like patients.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как пациенты.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Patients are countable people - one patient, two patients, twenty patients. Use 'many' with countable nouns when talking about people.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Пациенты - исчисляемые люди: один пациент, два пациента, двадцать пациентов. Используйте 'many' с исчисляемыми существительными, когда говорите о людях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Patients are countable people - one patient, two patients, twenty patients. Use 'many' when asking about the number of people.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Пациенты - исчисляемые люди: один пациент, два пациента, двадцать пациентов. Используйте 'many', когда спрашиваете о количестве людей."
         },
         {
             question: "Choose the correct word:",
@@ -1311,18 +1311,18 @@ window.grammarExercises['articles']['much-many-basics-page8'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She takes _____ vitamins every morning for good health.",
+            sentence: "How _____ vitamins does she take every morning for good health?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "small",
+                "different"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because vitamins are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что витамины исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Vitamins are countable pills or supplements - one vitamin, two vitamins, five vitamins. Use 'many' with countable medical items.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Витамины - исчисляемые таблетки или добавки: один витамин, два витамина, пять витаминов. Используйте 'many' с исчисляемыми медицинскими предметами."
+            incorrectFeedback: "Not quite! The answer is 'many'. Vitamins are countable pills or supplements - one vitamin, two vitamins, five vitamins. Use 'many' when asking about the number of countable medical items.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Витамины - исчисляемые таблетки или добавки: один витамин, два витамина, пять витаминов. Используйте 'many', когда спрашиваете о количестве исчисляемых медицинских предметов."
         },
         {
             question: "Choose the correct word:",
@@ -1416,18 +1416,18 @@ window.grammarExercises['articles']['much-many-basics-page9'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "My boss gave me _____ tasks to complete this week.",
+            sentence: "How _____ tasks did my boss give me to complete this week?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "difficult",
+                "urgent"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like tasks.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как задачи.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Tasks are countable jobs - one task, two tasks, five tasks. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Задачи - исчисляемые работы: одна задача, две задачи, пять задач. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Tasks are countable jobs - one task, two tasks, five tasks. Use 'many' when asking about the number of countable jobs.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Задачи - исчисляемые работы: одна задача, две задачи, пять задач. Используйте 'many', когда спрашиваете о количестве исчисляемых работ."
         },
         {
             question: "Choose the correct word:",
@@ -1480,18 +1480,18 @@ window.grammarExercises['articles']['much-many-basics-page9'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "She downloaded _____ apps on her new tablet.",
+            sentence: "How _____ apps did she download on her new tablet?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "useful",
+                "free"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because apps are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что приложения исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Apps are countable programs - one app, two apps, twenty apps. Use 'many' with countable digital items.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Приложения - исчисляемые программы: одно приложение, два приложения, двадцать приложений. Используйте 'many' с исчисляемыми цифровыми предметами."
+            incorrectFeedback: "Not quite! The answer is 'many'. Apps are countable programs - one app, two apps, twenty apps. Use 'many' when asking about the number of countable digital items.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Приложения - исчисляемые программы: одно приложение, два приложения, двадцать приложений. Используйте 'many', когда спрашиваете о количестве исчисляемых цифровых предметов."
         },
         {
             question: "Choose the correct word:",
@@ -1585,18 +1585,18 @@ window.grammarExercises['articles']['much-many-basics-page10'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "My little sister owns _____ dolls and toys.",
+            sentence: "How _____ dolls and toys does my little sister own?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "old",
+                "cute"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is used with countable nouns like dolls.",
             correctFeedbackRu: "Идеально! 'Many' используется с исчисляемыми существительными, такими как куклы.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Dolls are countable toys - one doll, two dolls, ten dolls. Use 'many' with countable nouns in positive sentences.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Куклы - исчисляемые игрушки: одна кукла, две куклы, десять кукол. Используйте 'many' с исчисляемыми существительными в положительных предложениях."
+            incorrectFeedback: "Not quite! The answer is 'many'. Dolls are countable toys - one doll, two dolls, ten dolls. Use 'many' when asking about the number of countable toys.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Куклы - исчисляемые игрушки: одна кукла, две куклы, десять кукол. Используйте 'many', когда спрашиваете о количестве исчисляемых игрушек."
         },
         {
             question: "Choose the correct word:",
@@ -1649,18 +1649,18 @@ window.grammarExercises['articles']['much-many-basics-page10'] = {
         {
             question: "Select the correct word:",
             questionRu: "Выберите правильное слово:",
-            sentence: "We visited _____ museums during our city tour.",
+            sentence: "How _____ museums did we visit during our city tour?",
             options: [
                 "many",
                 "much",
-                "a lot of",
-                "some"
+                "famous",
+                "old"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Many' is correct because museums are countable.",
             correctFeedbackRu: "Идеально! 'Many' правильно, потому что музеи исчисляемые.",
-            incorrectFeedback: "Not quite! The answer is 'many'. Museums are countable buildings - one museum, two museums, five museums. Use 'many' with countable places of entertainment.",
-            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Музеи - исчисляемые здания: один музей, два музея, пять музеев. Используйте 'many' с исчисляемыми местами развлечений."
+            incorrectFeedback: "Not quite! The answer is 'many'. Museums are countable buildings - one museum, two museums, five museums. Use 'many' when asking about the number of countable places.",
+            incorrectFeedbackRu: "Не совсем! Ответ - 'many'. Музеи - исчисляемые здания: один музей, два музея, пять музеев. Используйте 'many', когда спрашиваете о количестве исчисляемых мест."
         },
         {
             question: "Choose the correct word:",
@@ -2962,12 +2962,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["This", "soup", "has", "much", "flavor."],
-            correctAnswer: "This soup has much flavor.",
-            correctFeedback: "Perfect! 'This soup has much flavor.' is correct. Excellent positive use of 'much' with uncountable flavor!",
-            correctFeedbackRu: "Идеально! 'This soup has much flavor.' верно. Превосходное положительное использование 'much' с неисчисляемым вкусом!",
-            incorrectFeedback: "Try again. Remember: This + noun + has + much + uncountable noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: This + существительное + has + much + неисчисляемое существительное."
+            words: ["This", "soup", "has", "so", "much", "flavor."],
+            correctAnswer: "This soup has so much flavor.",
+            correctFeedback: "Perfect! 'This soup has so much flavor.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Идеально! 'This soup has so much flavor.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: This + noun + has + so much + uncountable noun.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: This + существительное + has + so much + неисчисляемое существительное."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3051,12 +3051,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["This", "room", "needs", "much", "cleaning", "today."],
-            correctAnswer: "This room needs much cleaning today.",
-            correctFeedback: "Excellent! 'This room needs much cleaning today.' is correct. Perfect use of 'much' with uncountable cleaning!",
-            correctFeedbackRu: "Отлично! 'This room needs much cleaning today.' верно. Идеальное использование 'much' с неисчисляемой уборкой!",
-            incorrectFeedback: "Try again. Remember: This + noun + needs + much + uncountable noun + time.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: This + существительное + needs + much + неисчисляемое существительное + время."
+            words: ["This", "room", "needs", "so", "much", "cleaning", "today."],
+            correctAnswer: "This room needs so much cleaning today.",
+            correctFeedback: "Excellent! 'This room needs so much cleaning today.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'This room needs so much cleaning today.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: This + noun + needs + so much + uncountable noun + time.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: This + существительное + needs + so much + неисчисляемое существительное + время."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3160,12 +3160,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Learning", "English", "requires", "much", "practice", "daily."],
-            correctAnswer: "Learning English requires much practice daily.",
-            correctFeedback: "Excellent! 'Learning English requires much practice daily.' is correct. Perfect use of 'much' with uncountable practice!",
-            correctFeedbackRu: "Отлично! 'Learning English requires much practice daily.' верно. Идеальное использование 'much' с неисчисляемой практикой!",
-            incorrectFeedback: "Try again. Remember: Learning + subject + verb + much + uncountable noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Learning + предмет + глагол + much + неисчисляемое существительное + наречие."
+            words: ["Learning", "English", "requires", "so", "much", "practice", "daily."],
+            correctAnswer: "Learning English requires so much practice daily.",
+            correctFeedback: "Excellent! 'Learning English requires so much practice daily.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Learning English requires so much practice daily.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Learning + subject + verb + so much + uncountable noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Learning + предмет + глагол + so much + неисчисляемое существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3269,12 +3269,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Online", "shopping", "saves", "much", "time", "daily."],
-            correctAnswer: "Online shopping saves much time daily.",
-            correctFeedback: "Excellent! 'Online shopping saves much time daily.' is correct. Perfect use of 'much' with uncountable time!",
-            correctFeedbackRu: "Отлично! 'Online shopping saves much time daily.' верно. Идеальное использование 'much' с неисчисляемым временем!",
-            incorrectFeedback: "Try again. Remember: Activity + verb + much + uncountable noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + much + неисчисляемое существительное + наречие."
+            words: ["Online", "shopping", "saves", "so", "much", "time", "daily."],
+            correctAnswer: "Online shopping saves so much time daily.",
+            correctFeedback: "Excellent! 'Online shopping saves so much time daily.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Online shopping saves so much time daily.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Activity + verb + so much + uncountable noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + so much + неисчисляемое существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3378,12 +3378,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Dancing", "brings", "much", "joy", "to", "people."],
-            correctAnswer: "Dancing brings much joy to people.",
-            correctFeedback: "Excellent! 'Dancing brings much joy to people.' is correct. Perfect use of 'much' with uncountable joy!",
-            correctFeedbackRu: "Отлично! 'Dancing brings much joy to people.' верно. Идеальное использование 'much' с неисчисляемой радостью!",
-            incorrectFeedback: "Try again. Remember: Activity + verb + much + uncountable noun + to + people.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + much + неисчисляемое существительное + to + people."
+            words: ["Dancing", "brings", "so", "much", "joy", "to", "people."],
+            correctAnswer: "Dancing brings so much joy to people.",
+            correctFeedback: "Excellent! 'Dancing brings so much joy to people.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Dancing brings so much joy to people.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Activity + verb + so much + uncountable noun + to + people.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + so much + неисчисляемое существительное + to + people."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3487,12 +3487,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Growing", "plants", "needs", "much", "sunlight", "daily."],
-            correctAnswer: "Growing plants needs much sunlight daily.",
-            correctFeedback: "Excellent! 'Growing plants needs much sunlight daily.' is correct. Perfect use of 'much' with uncountable sunlight!",
-            correctFeedbackRu: "Отлично! 'Growing plants needs much sunlight daily.' верно. Идеальное использование 'much' с неисчисляемым солнечным светом!",
-            incorrectFeedback: "Try again. Remember: Activity + verb + much + uncountable noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + much + неисчисляемое существительное + наречие."
+            words: ["Growing", "plants", "needs", "so", "much", "sunlight", "daily."],
+            correctAnswer: "Growing plants needs so much sunlight daily.",
+            correctFeedback: "Excellent! 'Growing plants needs so much sunlight daily.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Growing plants needs so much sunlight daily.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Activity + verb + so much + uncountable noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + so much + неисчисляемое существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3596,12 +3596,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Walking", "to", "work", "saves", "much", "money."],
-            correctAnswer: "Walking to work saves much money.",
-            correctFeedback: "Excellent! 'Walking to work saves much money.' is correct. Perfect use of 'much' with uncountable money!",
-            correctFeedbackRu: "Отлично! 'Walking to work saves much money.' верно. Идеальное использование 'much' с неисчисляемыми деньгами!",
-            incorrectFeedback: "Try again. Remember: Activity + verb + much + uncountable noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + much + неисчисляемое существительное."
+            words: ["Walking", "to", "work", "saves", "so", "much", "money."],
+            correctAnswer: "Walking to work saves so much money.",
+            correctFeedback: "Excellent! 'Walking to work saves so much money.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Walking to work saves so much money.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Activity + verb + so much + uncountable noun.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + so much + неисчисляемое существительное."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3665,12 +3665,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "need", "much", "sleep", "for", "growth."],
-            correctAnswer: "Children need much sleep for growth.",
-            correctFeedback: "Perfect! 'Children need much sleep for growth.' is correct. Great sentence with 'much' for uncountable sleep!",
-            correctFeedbackRu: "Идеально! 'Children need much sleep for growth.' верно. Отличное предложение с 'much' для неисчисляемого сна!",
-            incorrectFeedback: "Try again. Remember: Children + verb + much + uncountable noun + for + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Children + глагол + much + неисчисляемое существительное + for + существительное."
+            words: ["Children", "need", "so", "much", "sleep", "for", "growth."],
+            correctAnswer: "Children need so much sleep for growth.",
+            correctFeedback: "Perfect! 'Children need so much sleep for growth.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Идеально! 'Children need so much sleep for growth.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Children + verb + so much + uncountable noun + for + noun.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Children + глагол + so much + неисчисляемое существительное + for + существительное."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3705,12 +3705,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Jogging", "gives", "much", "energy", "to", "people."],
-            correctAnswer: "Jogging gives much energy to people.",
-            correctFeedback: "Excellent! 'Jogging gives much energy to people.' is correct. Perfect use of 'much' with uncountable energy!",
-            correctFeedbackRu: "Отлично! 'Jogging gives much energy to people.' верно. Идеальное использование 'much' с неисчисляемой энергией!",
-            incorrectFeedback: "Try again. Remember: Activity + verb + much + uncountable noun + to + people.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + much + неисчисляемое существительное + to + people."
+            words: ["Jogging", "gives", "so", "much", "energy", "to", "people."],
+            correctAnswer: "Jogging gives so much energy to people.",
+            correctFeedback: "Excellent! 'Jogging gives so much energy to people.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Jogging gives so much energy to people.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Activity + verb + so much + uncountable noun + to + people.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Деятельность + глагол + so much + неисчисляемое существительное + to + people."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3774,12 +3774,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Remote", "work", "saves", "much", "time", "daily."],
-            correctAnswer: "Remote work saves much time daily.",
-            correctFeedback: "Perfect! 'Remote work saves much time daily.' is correct. Great sentence with 'much' for uncountable time!",
-            correctFeedbackRu: "Идеально! 'Remote work saves much time daily.' верно. Отличное предложение с 'much' для неисчисляемого времени!",
-            incorrectFeedback: "Try again. Remember: Adjective + noun + verb + much + uncountable noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Прилагательное + существительное + глагол + much + неисчисляемое существительное + наречие."
+            words: ["Remote", "work", "saves", "so", "much", "time", "daily."],
+            correctAnswer: "Remote work saves so much time daily.",
+            correctFeedback: "Perfect! 'Remote work saves so much time daily.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Идеально! 'Remote work saves so much time daily.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Adjective + noun + verb + so much + uncountable noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Прилагательное + существительное + глагол + so much + неисчисляемое существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3814,12 +3814,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Learning", "new", "skills", "takes", "much", "effort."],
-            correctAnswer: "Learning new skills takes much effort.",
-            correctFeedback: "Excellent! 'Learning new skills takes much effort.' is correct. Perfect use of 'much' with uncountable effort!",
-            correctFeedbackRu: "Отлично! 'Learning new skills takes much effort.' верно. Идеальное использование 'much' с неисчисляемым усилием!",
-            incorrectFeedback: "Try again. Remember: Learning + adjective + noun + verb + much + uncountable noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Learning + прилагательное + существительное + глагол + much + неисчисляемое существительное."
+            words: ["Learning", "new", "skills", "takes", "so", "much", "effort."],
+            correctAnswer: "Learning new skills takes so much effort.",
+            correctFeedback: "Excellent! 'Learning new skills takes so much effort.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Learning new skills takes so much effort.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Learning + adjective + noun + verb + so much + uncountable noun.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Learning + прилагательное + существительное + глагол + so much + неисчисляемое существительное."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3923,12 +3923,12 @@ window.grammarExercises['articles']['much-many-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Playing", "chess", "develops", "much", "concentration", "naturally."],
-            correctAnswer: "Playing chess develops much concentration naturally.",
-            correctFeedback: "Excellent! 'Playing chess develops much concentration naturally.' is correct. Perfect use of 'much' with uncountable concentration!",
-            correctFeedbackRu: "Отлично! 'Playing chess develops much concentration naturally.' верно. Идеальное использование 'much' с неисчисляемой концентрацией!",
-            incorrectFeedback: "Try again. Remember: Playing + noun + verb + much + uncountable noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Playing + существительное + глагол + much + неисчисляемое существительное + наречие."
+            words: ["Playing", "chess", "develops", "so", "much", "concentration", "naturally."],
+            correctAnswer: "Playing chess develops so much concentration naturally.",
+            correctFeedback: "Excellent! 'Playing chess develops so much concentration naturally.' is correct. We add 'so' before 'much' with uncountable nouns in positive sentences!",
+            correctFeedbackRu: "Отлично! 'Playing chess develops so much concentration naturally.' верно. Мы добавляем 'so' перед 'much' с неисчисляемыми существительными в положительных предложениях!",
+            incorrectFeedback: "Try again. Remember: Playing + noun + verb + so much + uncountable noun + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: Playing + существительное + глагол + so much + неисчисляемое существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",

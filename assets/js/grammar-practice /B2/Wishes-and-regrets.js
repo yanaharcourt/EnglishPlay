@@ -411,13 +411,13 @@ window.grammarExercises['wishes']['wishes-page4'] = {
     {
       question: "Choose the correct form.",
       questionRu: "Выберите правильную форму.",
-      sentence: "I wish this course _____ so much homework — it's overwhelming.",
-      options: ["doesn't have", "didn't have", "wouldn't have", "hadn't have"],
+      sentence: "I wish my professor _____ giving us so much homework every week — it's overwhelming.",
+      options: ["stops", "stopped", "would stop", "had stopped"],
       correctAnswer: 2,
-      correctFeedback: "Correct! 'Wouldn't have' expresses frustration about a repeated aspect of something and a wish for it to change.",
-      correctFeedbackRu: "Правильно! 'Wouldn't have' выражает разочарование повторяющимся аспектом чего-то и желание изменить это.",
-      incorrectFeedback: "Incorrect. Expressing frustration about a recurring situation uses 'wish + wouldn't': 'wouldn't have'.",
-      incorrectFeedbackRu: "Неправильно. Выражение разочарования повторяющейся ситуацией использует 'wish + wouldn't': 'wouldn't have'."
+      correctFeedback: "Correct! 'Would stop' expresses frustration about someone's repeated behaviour — the professor keeps assigning too much homework, and you want that to change.",
+      correctFeedbackRu: "Правильно! 'Would stop' выражает разочарование повторяющимся поведением человека — профессор продолжает задавать слишком много домашней работы, и вы хотите, чтобы это изменилось.",
+      incorrectFeedback: "Incorrect. Frustration about someone's repeated action uses 'wish + would': 'would stop'.",
+      incorrectFeedbackRu: "Неправильно. Разочарование повторяющимся действием человека выражается через 'wish + would': 'would stop'."
     },
     {
       question: "Choose the correct form.",
@@ -1127,11 +1127,11 @@ window.grammarExercises['wishes']['wishes-page10'] = {
       questionRu: "Выберите правильную форму.",
       sentence: "I wish my new phone _____ so many problems from the start.",
       options: ["doesn't have", "didn't have", "wouldn't have", "hadn't had"],
-      correctAnswer: 2,
-      correctFeedback: "Correct! 'Wouldn't have' expresses frustration about the phone's ongoing problems and a wish for it to work properly.",
-      correctFeedbackRu: "Правильно! 'Wouldn't have' выражает разочарование постоянными проблемами телефона и желание, чтобы он работал правильно.",
-      incorrectFeedback: "Incorrect. Frustration about a device's recurring problems uses 'wish + wouldn't have'.",
-      incorrectFeedbackRu: "Неправильно. Разочарование повторяющимися проблемами устройства использует 'wish + wouldn't have'."
+      correctAnswer: 1,
+      correctFeedback: "Correct! 'Didn't have' (past simple) after 'wish' expresses a wish about a present situation you want to be different — the phone currently has many problems, and you wish it didn't.",
+      correctFeedbackRu: "Правильно! 'Didn't have' (прошедшее простое) после 'wish' выражает желание о том, чтобы текущая ситуация была другой — телефон сейчас имеет много проблем, и вы хотите, чтобы это было не так.",
+      incorrectFeedback: "Incorrect. A present wish about an ongoing state uses 'wish + past simple': 'didn't have'.",
+      incorrectFeedbackRu: "Неправильно. Желание об изменении текущего состояния выражается через 'wish + прошедшее простое': 'didn't have'."
     },
     {
       question: "Choose the correct form.",

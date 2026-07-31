@@ -494,7 +494,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-page3'] = {
         {
             question: "Choose the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "I ___ my wallet in the car.",
+            sentence: "I ___ my umbrella at the office.",
             options: [
                 "left",
                 "leave",
@@ -1291,7 +1291,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-page8'] = {
         {
             question: "Select the correct past simple form:",
             questionRu: "Выберите правильную форму прошедшего времени:",
-            sentence: "She ___ too much money on clothes.",
+            sentence: "She ___ too much money on video games.",
             options: [
                 "wasted",
                 "waste",

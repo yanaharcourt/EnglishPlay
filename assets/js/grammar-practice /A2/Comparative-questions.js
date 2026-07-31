@@ -102,11 +102,11 @@ window.grammarExercises['adjectives']['comparative-questions-page1'] = {
                 "Who",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What is more expensive?' works well when comparing general categories.",
-            correctFeedbackRu: "Отлично! 'What is more expensive?' хорошо работает при сравнении общих категорий.",
-            incorrectFeedback: "Close! 'What' is perfect here because we're comparing general things (coffee vs tea) rather than specific items.",
-            incorrectFeedbackRu: "Близко! 'What' здесь идеально, потому что мы сравниваем общие вещи (кофе против чая), а не конкретные предметы."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' is correct because specific options are named (coffee or tea) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Правильно! 'Which' правильно, потому что названы конкретные варианты (coffee or tea) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (coffee or tea). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (coffee or tea). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question structure:",
@@ -191,11 +191,11 @@ window.grammarExercises['adjectives']['comparative-questions-page2'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What do you think is better?' is perfect for asking opinions about comparisons.",
-            correctFeedbackRu: "Отлично! 'What do you think is better?' идеально для выяснения мнений о сравнениях.",
-            incorrectFeedback: "Try again! When asking for opinions about which thing is better, 'What do you think' is the most natural way to start the question.",
-            incorrectFeedbackRu: "Попробуйте снова! Когда спрашиваем мнение о том, что лучше, 'What do you think' - самый естественный способ начать вопрос."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' is right here since two specific options are given (online shopping or in-store shopping). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Отлично! 'Which' здесь верно, так как даны два конкретных варианта (online shopping or in-store shopping). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (online shopping or in-store shopping) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (online shopping or in-store shopping) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the correct question word:",
@@ -207,11 +207,11 @@ window.grammarExercises['adjectives']['comparative-questions-page2'] = {
                 "Who",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What costs more?' is ideal when comparing general categories of things.",
-            correctFeedbackRu: "Отлично! 'What costs more?' идеально при сравнении общих категорий вещей.",
-            incorrectFeedback: "Not quite! 'What' works best here because we're comparing types of vehicles in general, not specific models.",
-            incorrectFeedbackRu: "Не совсем! 'What' лучше всего работает здесь, потому что мы сравниваем типы транспорта в общем, а не конкретные модели."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' works because the question names particular options (a car or a motorcycle) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Идеально! 'Which' подходит, потому что в вопросе названы конкретные варианты (a car or a motorcycle) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (a car or a motorcycle) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (a car or a motorcycle) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Choose the best question structure:",
@@ -223,11 +223,11 @@ window.grammarExercises['adjectives']['comparative-questions-page2'] = {
                 "How",
                 "Why"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What would you prefer?' is perfect for asking about personal preferences.",
-            correctFeedbackRu: "Отлично! 'What would you prefer?' идеально для выяснения личных предпочтений.",
-            incorrectFeedback: "Think again! 'What would you prefer' is the most natural way to ask someone to choose between lifestyle options.",
-            incorrectFeedbackRu: "Подумайте еще раз! 'What would you prefer' - самый естественный способ попросить кого-то выбрать между вариантами образа жизни."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' is correct because specific options are named (living in the city or the countryside) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Великолепно! 'Which' правильно, потому что названы конкретные варианты (living in the city or the countryside) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (living in the city or the countryside). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (living in the city or the countryside). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Select the correct question word:",
@@ -255,11 +255,11 @@ window.grammarExercises['adjectives']['comparative-questions-page2'] = {
                 "How",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What takes longer?' is natural for comparing activities or skills.",
-            correctFeedbackRu: "Отлично! 'What takes longer?' естественно для сравнения действий или навыков.",
-            incorrectFeedback: "Try again! 'What' is perfect here because we're comparing activities (playing instruments) rather than specific objects.",
-            incorrectFeedbackRu: "Попробуйте снова! 'What' здесь идеально, потому что мы сравниваем действия (игру на инструментах), а не конкретные объекты."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' is right here since two specific options are given (playing piano or guitar). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Замечательно! 'Which' здесь верно, так как даны два конкретных варианта (playing piano or guitar). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (playing piano or guitar) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (playing piano or guitar) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the best question structure:",
@@ -287,11 +287,11 @@ window.grammarExercises['adjectives']['comparative-questions-page2'] = {
                 "Who",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What do you think requires more skill?' is perfect for opinion questions about comparisons.",
-            correctFeedbackRu: "Отлично! 'What do you think requires more skill?' идеально для вопросов мнения о сравнениях.",
-            incorrectFeedback: "Not quite! 'What do you think' is the most natural way to ask for someone's opinion when comparing activities.",
-            incorrectFeedbackRu: "Не совсем! 'What do you think' - самый естественный способ спросить чье-то мнение при сравнении действий."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' works because the question names particular options (cooking or baking) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Правильно! 'Which' подходит, потому что в вопросе названы конкретные варианты (cooking or baking) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (cooking or baking) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (cooking or baking) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the correct question structure:",
@@ -360,11 +360,11 @@ window.grammarExercises['adjectives']['comparative-questions-page3'] = {
                 "How",
                 "Why"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What do you find more challenging?' is perfect for asking about personal experiences with comparisons.",
-            correctFeedbackRu: "Отлично! 'What do you find more challenging?' идеально для выяснения личного опыта со сравнениями.",
-            incorrectFeedback: "Think again! 'What do you find' is the most natural way to ask about someone's personal experience when comparing situations.",
-            incorrectFeedbackRu: "Подумайте еще раз! 'What do you find' - самый естественный способ спросить о личном опыте при сравнении ситуаций."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' is correct because specific options are named (working from home or working in an office) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Отлично! 'Which' правильно, потому что названы конкретные варианты (working from home or working in an office) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (working from home or working in an office). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (working from home or working in an office). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Select the correct question word:",
@@ -392,11 +392,11 @@ window.grammarExercises['adjectives']['comparative-questions-page3'] = {
                 "How",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What would be more beneficial?' is perfect for comparing long-term options.",
-            correctFeedbackRu: "Отлично! 'What would be more beneficial?' идеально для сравнения долгосрочных вариантов.",
-            incorrectFeedback: "Try again! 'What would be' is the most natural way to ask about comparing future possibilities or choices.",
-            incorrectFeedbackRu: "Попробуйте снова! 'What would be' - самый естественный способ спросить о сравнении будущих возможностей или выборов."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' is right here since two specific options are given (getting a master's degree or gaining work experience). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Идеально! 'Which' здесь верно, так как даны два конкретных варианта (getting a master's degree or gaining work experience). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (getting a master's degree or gaining work experience) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (getting a master's degree or gaining work experience) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the correct question word:",
@@ -424,11 +424,11 @@ window.grammarExercises['adjectives']['comparative-questions-page3'] = {
                 "How",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What do you consider more important?' is perfect for asking about values and priorities.",
-            correctFeedbackRu: "Отлично! 'What do you consider more important?' идеально для выяснения ценностей и приоритетов.",
-            incorrectFeedback: "Close! 'What do you consider' is the most natural way to ask about someone's personal values when comparing abstract concepts.",
-            incorrectFeedbackRu: "Близко! 'What do you consider' - самый естественный способ спросить о личных ценностях при сравнении абстрактных понятий."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' works because the question names particular options (talent or hard work) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Великолепно! 'Which' подходит, потому что в вопросе названы конкретные варианты (talent or hard work) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (talent or hard work) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (talent or hard work) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the best question structure:",
@@ -472,11 +472,11 @@ window.grammarExercises['adjectives']['comparative-questions-page3'] = {
                 "How",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Wonderful! 'What do you think causes more stress?' is perfect for comparing causes of problems.",
-            correctFeedbackRu: "Замечательно! 'What do you think causes more stress?' идеально для сравнения причин проблем.",
-            incorrectFeedback: "Try again! 'What do you think causes' is the most natural way to ask opinions about comparing different sources of problems.",
-            incorrectFeedbackRu: "Попробуйте снова! 'What do you think causes' - самый естественный способ спросить мнение о сравнении разных источников проблем."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' is correct because specific options are named (work pressure or financial problems) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Замечательно! 'Which' правильно, потому что названы конкретные варианты (work pressure or financial problems) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (work pressure or financial problems). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (work pressure or financial problems). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question word:",
@@ -778,11 +778,11 @@ window.grammarExercises['adjectives']['comparative-questions-page5'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What performs worse' asks which type of animal handles heat poorly.",
-            correctFeedbackRu: "Отлично! 'What performs worse' спрашивает, какой тип животных плохо переносит жару.",
-            incorrectFeedback: "Not right. Use 'What' when comparing types of animals or things in general.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении типов животных или вещей в общем."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' is right here since two specific options are given (cats or dogs). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Правильно! 'Which' здесь верно, так как даны два конкретных варианта (cats or dogs). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (cats or dogs) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (cats or dogs) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Choose the correct question word:",
@@ -794,11 +794,11 @@ window.grammarExercises['adjectives']['comparative-questions-page5'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What works better' compares different learning methods in general.",
-            correctFeedbackRu: "Отлично! 'What works better' сравнивает разные методы обучения в общем.",
-            incorrectFeedback: "Incorrect. Use 'What' when comparing general methods or approaches.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих методов или подходов."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' works because the question names particular options (flashcards or reading books) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Отлично! 'Which' подходит, потому что в вопросе названы конкретные варианты (flashcards or reading books) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (flashcards or reading books) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (flashcards or reading books) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the correct question structure:",
@@ -883,11 +883,11 @@ window.grammarExercises['adjectives']['comparative-questions-page6'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What takes more time' compares different activities in general.",
-            correctFeedbackRu: "Отлично! 'What takes more time' сравнивает разные действия в общем.",
-            incorrectFeedback: "Incorrect. Use 'What' when comparing general activities or tasks.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или задач."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' is correct because specific options are named (preparing dinner or cleaning the house) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Идеально! 'Which' правильно, потому что названы конкретные варианты (preparing dinner or cleaning the house) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (preparing dinner or cleaning the house). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (preparing dinner or cleaning the house). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question structure:",
@@ -899,11 +899,11 @@ window.grammarExercises['adjectives']['comparative-questions-page6'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What has more calories' compares types of food in general.",
-            correctFeedbackRu: "Отлично! 'What has more calories' сравнивает типы еды в общем.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing general food types or categories.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении общих типов или категорий еды."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' is right here since two specific options are given (pizza or hamburger). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Великолепно! 'Which' здесь верно, так как даны два конкретных варианта (pizza or hamburger). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (pizza or hamburger) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (pizza or hamburger) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the correct question word:",
@@ -947,11 +947,11 @@ window.grammarExercises['adjectives']['comparative-questions-page6'] = {
                 "Who",
                 "Why"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What costs less' compares general types of transportation.",
-            correctFeedbackRu: "Отлично! 'What costs less' сравнивает общие типы транспорта.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general categories of vehicles.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих категорий транспортных средств."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' works because the question names particular options (a bicycle or a motorbike) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Замечательно! 'Which' подходит, потому что в вопросе названы конкретные варианты (a bicycle or a motorbike) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (a bicycle or a motorbike) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (a bicycle or a motorbike) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Choose the correct question word:",
@@ -979,11 +979,11 @@ window.grammarExercises['adjectives']['comparative-questions-page6'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What makes people happier' compares general concepts or factors.",
-            correctFeedbackRu: "Отлично! 'What makes people happier' сравнивает общие понятия или факторы.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing abstract concepts like money and health.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении абстрактных понятий как деньги и здоровье."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' is correct because specific options are named (money or good health) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Правильно! 'Which' правильно, потому что названы конкретные варианты (money or good health) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (money or good health). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (money or good health). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question word:",
@@ -1013,7 +1013,7 @@ window.grammarExercises['adjectives']['comparative-questions-page6'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Who learns faster' asks which age group has better learning ability.",
-            correctFeedbackRu: "Отлично! 'Who learns faster'ы спрашивает, какая возрастная группа лучше обучается.",
+            correctFeedbackRu: "Отлично! 'Who learns faster' спрашивает, какая возрастная группа лучше обучается.",
             incorrectFeedback: "Wrong. Use 'Who' when comparing different age groups of people.",
             incorrectFeedbackRu: "Неправильно. Используйте 'Who' при сравнении разных возрастных групп людей."
         }
@@ -1036,11 +1036,11 @@ window.grammarExercises['adjectives']['comparative-questions-page7'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'What is cheaper than X' asks about general shopping methods.",
-            correctFeedbackRu: "Правильно! 'What is cheaper than X' спрашивает об общих методах покупок.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general activities or methods.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или методов."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' is right here since two specific options are given (buying in stores or buying from catalogs). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Отлично! 'Which' здесь верно, так как даны два конкретных варианта (buying in stores or buying from catalogs). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (buying in stores or buying from catalogs) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (buying in stores or buying from catalogs) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the correct question word:",
@@ -1052,11 +1052,11 @@ window.grammarExercises['adjectives']['comparative-questions-page7'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What runs faster than X' compares different types of animals.",
-            correctFeedbackRu: "Отлично! 'What runs faster than X' сравнивает разные типы животных.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing types of animals or things.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении типов животных или вещей."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' works because the question names particular options (a cheetah or a horse) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Идеально! 'Which' подходит, потому что в вопросе названы конкретные варианты (a cheetah or a horse) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (a cheetah or a horse) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (a cheetah or a horse) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Choose the best question structure:",
@@ -1100,11 +1100,11 @@ window.grammarExercises['adjectives']['comparative-questions-page7'] = {
                 "Who",
                 "Why"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What grows taller than X' compares different types of plants.",
-            correctFeedbackRu: "Отлично! 'What grows taller than X' сравнивает разные типы растений.",
-            incorrectFeedback: "Wrong. Use 'What' when comparing general categories of plants or crops.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих категорий растений или культур."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' is correct because specific options are named (corn or wheat) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Великолепно! 'Which' правильно, потому что названы конкретные варианты (corn or wheat) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (corn or wheat). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (corn or wheat). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Select the best question structure:",
@@ -1132,11 +1132,11 @@ window.grammarExercises['adjectives']['comparative-questions-page7'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What lasts longer than X' compares different types of bags.",
-            correctFeedbackRu: "Отлично! 'What lasts longer than X' сравнивает разные типы сумок.",
-            incorrectFeedback: "Incorrect. Use 'What' when comparing types of objects or materials.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении типов объектов или материалов."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' is right here since two specific options are given (paper bags or cloth bags). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Замечательно! 'Which' здесь верно, так как даны два конкретных варианта (paper bags or cloth bags). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (paper bags or cloth bags) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (paper bags or cloth bags) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Select the correct question structure:",
@@ -1164,11 +1164,11 @@ window.grammarExercises['adjectives']['comparative-questions-page7'] = {
                 "Who",
                 "Why"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What costs more than X' compares different types of transportation.",
-            correctFeedbackRu: "Отлично! 'What costs more than X' сравнивает разные типы транспорта.",
-            incorrectFeedback: "Not correct. Use 'What' when comparing general categories of transport.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих категорий транспорта."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' works because the question names particular options (taxi or rental car) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Правильно! 'Which' подходит, потому что в вопросе названы конкретные варианты (taxi or rental car) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (taxi or rental car) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (taxi or rental car) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the correct comparative question:",
@@ -1205,11 +1205,11 @@ window.grammarExercises['adjectives']['comparative-questions-page8'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What do you prefer' asks about general food preferences.",
-            correctFeedbackRu: "Отлично! 'What do you prefer' спрашивает об общих пищевых предпочтениях.",
-            incorrectFeedback: "Not right. Use 'What do you prefer' when asking about general choices or preferences.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What do you prefer' когда спрашиваете об общих выборах или предпочтениях."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' is correct because specific options are named (cereal or toast) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Отлично! 'Which' правильно, потому что названы конкретные варианты (cereal or toast) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (cereal or toast). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (cereal or toast). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Select the correct question word:",
@@ -1221,11 +1221,11 @@ window.grammarExercises['adjectives']['comparative-questions-page8'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What drinks more water' compares different types of animals.",
-            correctFeedbackRu: "Отлично! 'What drinks more water' сравнивает разные типы животных.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing animal types or species.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении типов или видов животных."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' is right here since two specific options are given (elephants or hippos). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Идеально! 'Which' здесь верно, так как даны два конкретных варианта (elephants or hippos). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (elephants or hippos) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (elephants or hippos) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Choose the best question structure:",
@@ -1285,11 +1285,11 @@ window.grammarExercises['adjectives']['comparative-questions-page8'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What makes people feel more relaxed' compares general concepts.",
-            correctFeedbackRu: "Отлично! 'What makes people feel more relaxed' сравнивает общие понятия.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general concepts or abstract things.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих понятий или абстрактных вещей."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' works because the question names particular options (music or silence) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Великолепно! 'Which' подходит, потому что в вопросе названы конкретные варианты (music or silence) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (music or silence) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (music or silence) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Choose the correct question word:",
@@ -1317,11 +1317,11 @@ window.grammarExercises['adjectives']['comparative-questions-page8'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What gives you more energy' compares different types of drinks.",
-            correctFeedbackRu: "Отлично! 'What gives you more energy' сравнивает разные типы напитков.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing general types of beverages.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении общих типов напитков."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' is correct because specific options are named (coffee or tea) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Замечательно! 'Which' правильно, потому что названы конкретные варианты (coffee or tea) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (coffee or tea). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (coffee or tea). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question word:",
@@ -1349,11 +1349,11 @@ window.grammarExercises['adjectives']['comparative-questions-page8'] = {
                 "Who",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'What travels faster' compares different types of sea animals.",
-            correctFeedbackRu: "Отлично! 'What travels faster' сравнивает разные типы морских животных.",
-            incorrectFeedback: "Wrong. Use 'What' when comparing general types or species of animals.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих типов или видов животных."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' is right here since two specific options are given (dolphins or sharks). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Правильно! 'Which' здесь верно, так как даны два конкретных варианта (dolphins or sharks). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (dolphins or sharks) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (dolphins or sharks) — 'which' — правильный выбор, когда альтернативы уже указаны."
         }
     ]
 };
@@ -1374,11 +1374,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'What doesn't cost as much as X' compares general types of vehicles.",
-            correctFeedbackRu: "Правильно! 'What doesn't cost as much as X' сравнивает общие типы транспорта.",
-            incorrectFeedback: "Not right. Use 'What' with negative comparisons when comparing general categories.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' с отрицательными сравнениями при сравнении общих категорий."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' works because the question names particular options (a car, a bicycle or a motorcycle) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Отлично! 'Which' подходит, потому что в вопросе названы конкретные варианты (a car, a bicycle or a motorcycle) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (a car, a bicycle or a motorcycle) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (a car, a bicycle or a motorcycle) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the correct question word:",
@@ -1390,11 +1390,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'What isn't as tall as X' compares different types of animals.",
-            correctFeedbackRu: "Отлично! 'What isn't as tall as X' сравнивает разные типы животных.",
-            incorrectFeedback: "Wrong choice. Use 'What' in negative comparisons when comparing animal types.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' в отрицательных сравнениях при сравнении типов животных."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' is correct because specific options are named (a giraffe, an elephant or a horse) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Идеально! 'Which' правильно, потому что названы конкретные варианты (a giraffe, an elephant or a horse) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (a giraffe, an elephant or a horse). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (a giraffe, an elephant or a horse). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question structure:",
@@ -1422,11 +1422,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who", 
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What doesn't eat as much meat as X' compares different animal species.",
-            correctFeedbackRu: "Отлично! 'What doesn't eat as much meat as X' сравнивает разные виды животных.",
-            incorrectFeedback: "Not correct. Use 'What' in negative comparisons for general animal categories.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях для общих категорий животных."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' is right here since two specific options are given (lions, tigers or wolves). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Великолепно! 'Which' здесь верно, так как даны два конкретных варианта (lions, tigers or wolves). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (lions, tigers or wolves) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (lions, tigers or wolves) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Choose the correct comparative question:",
@@ -1454,11 +1454,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'What doesn't require as much practice as X' compares different types of skills.",
-            correctFeedbackRu: "Правильно! 'What doesn't require as much practice as X' сравнивает разные типы навыков.",
-            incorrectFeedback: "Not right. Use 'What' in negative comparisons for general skill categories.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях для общих категорий навыков."
+            correctAnswer: 1,
+            correctFeedback: "Wonderful! 'Which' works because the question names particular options (piano, singing or dancing) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Замечательно! 'Which' подходит, потому что в вопросе названы конкретные варианты (piano, singing or dancing) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (piano, singing or dancing) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (piano, singing or dancing) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Choose the correct question word:",
@@ -1486,11 +1486,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What doesn't sleep as long as X' compares different types of pets.",
-            correctFeedbackRu: "Отлично! 'What doesn't sleep as long as X' сравнивает разные типы домашних животных.",
-            incorrectFeedback: "Wrong choice. Use 'What' in negative comparisons for general pet categories.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' в отрицательных сравнениях для общих категорий домашних животных."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'Which' is correct because specific options are named (cats, dogs or hamsters) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Правильно! 'Which' правильно, потому что названы конкретные варианты (cats, dogs or hamsters) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (cats, dogs or hamsters). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (cats, dogs or hamsters). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Choose the best question word:",
@@ -1518,11 +1518,11 @@ window.grammarExercises['adjectives']['comparative-questions-page9'] = {
                 "Who",
                 "Where"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'What doesn't taste as sweet as X' compares different types of food.",
-            correctFeedbackRu: "Правильно! 'What doesn't taste as sweet as X' сравнивает разные типы еды.",
-            incorrectFeedback: "Wrong. Use 'What' in negative comparisons for general food categories.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях для общих категорий еды."
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Which' is right here since two specific options are given (chocolate, cake or ice cream). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Отлично! 'Which' здесь верно, так как даны два конкретных варианта (chocolate, cake or ice cream). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (chocolate, cake or ice cream) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (chocolate, cake or ice cream) — 'which' — правильный выбор, когда альтернативы уже указаны."
         }
     ]
 };
@@ -1575,11 +1575,11 @@ window.grammarExercises['adjectives']['comparative-questions-page10'] = {
                 "Who",
                 "How"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What requires more patience' compares different types of work activities.",
-            correctFeedbackRu: "Отлично! 'What requires more patience' сравнивает разные типы рабочих действий.",
-            incorrectFeedback: "Incorrect. Use 'What' when comparing general activities or job functions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или рабочих функций."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Which' works because the question names particular options (teaching children or caring for elderly people) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Идеально! 'Which' подходит, потому что в вопросе названы конкретные варианты (teaching children or caring for elderly people) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (teaching children or caring for elderly people) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (teaching children or caring for elderly people) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Select the correct question word:",
@@ -1639,11 +1639,11 @@ window.grammarExercises['adjectives']['comparative-questions-page10'] = {
                 "Who",
                 "When"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'What helps you concentrate better' compares different environmental conditions.",
-            correctFeedbackRu: "Отлично! 'What helps you concentrate better' сравнивает разные условия окружающей среды.",
-            incorrectFeedback: "Incorrect. Use 'What' when comparing general conditions or environmental factors.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих условий или факторов окружающей среды."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Which' is correct because specific options are named (classical music or complete silence) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Великолепно! 'Which' правильно, потому что названы конкретные варианты (classical music or complete silence) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (classical music or complete silence). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (classical music or complete silence). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Select the correct question structure:",
@@ -1731,12 +1731,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page1'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ is more expensive, coffee or tea?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "When"],
-            correctFeedback: "Great! 'What' is correct when comparing general categories of things.",
-            correctFeedbackRu: "Отлично! 'What' правильно при сравнении общих категорий вещей.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing general types or categories.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении общих типов или категорий."
+            correctFeedback: "Wonderful! 'Which' is right here since two specific options are given (coffee or tea). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Замечательно! 'Which' здесь верно, так как даны два конкретных варианта (coffee or tea). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (coffee or tea) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (coffee or tea) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -1764,12 +1764,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page1'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ makes people happier, money or friendship?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Perfect! 'What' is correct when comparing abstract concepts or general ideas.",
-            correctFeedbackRu: "Отлично! 'What' правильно при сравнении абстрактных понятий или общих идей.",
-            incorrectFeedback: "Wrong. Use 'What' when comparing general concepts like money and friendship.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих понятий как деньги и дружба."
+            correctFeedback: "Correct! 'Which' works because the question names particular options (money or friendship) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Правильно! 'Which' подходит, потому что в вопросе названы конкретные варианты (money or friendship) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (money or friendship) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (money or friendship) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -1797,12 +1797,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page1'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ gives you more energy, sleeping well or drinking coffee?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What' is correct when comparing general activities or actions.",
-            correctFeedbackRu: "Отлично! 'What' правильно при сравнении общих действий или активностей.",
-            incorrectFeedback: "Wrong choice. Use 'What' when comparing general activities like sleeping and drinking.",
-            incorrectFeedbackRu: "Неверный выбор. Используйте 'What' при сравнении общих действий как сон и питье."
+            correctFeedback: "Perfect! 'Which' is correct because specific options are named (sleeping well or drinking coffee) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Отлично! 'Which' правильно, потому что названы конкретные варианты (sleeping well or drinking coffee) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (sleeping well or drinking coffee). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (sleeping well or drinking coffee). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -1947,12 +1947,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page3'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you think is better, online learning or classroom learning?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you think' is correct when asking for opinions about general concepts.",
-            correctFeedbackRu: "Отлично! 'What do you think' правильно при вопросе мнения об общих понятиях.",
-            incorrectFeedback: "Try again. Use 'What do you think' when asking for opinions about general ideas.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What do you think' при вопросе мнения об общих идеях."
+            correctFeedback: "Excellent! 'Which' is right here since two specific options are given (online learning or classroom learning). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Идеально! 'Which' здесь верно, так как даны два конкретных варианта (online learning or classroom learning). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (online learning or classroom learning) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (online learning or classroom learning) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -1980,12 +1980,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page3'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ takes more time, cooking dinner or cleaning the house?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Why"],
-            correctFeedback: "Correct! 'What takes more time' is right when comparing general activities.",
-            correctFeedbackRu: "Правильно! 'What takes more time' верно при сравнении общих действий.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general activities or tasks.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих действий или задач."
+            correctFeedback: "Great! 'Which' works because the question names particular options (cooking dinner or cleaning the house) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Великолепно! 'Which' подходит, потому что в вопросе названы конкретные варианты (cooking dinner or cleaning the house) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (cooking dinner or cleaning the house) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (cooking dinner or cleaning the house) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2002,23 +2002,23 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page3'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ helps you sleep better, reading or watching TV?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Perfect! 'What helps you sleep better' is correct for comparing general activities.",
-            correctFeedbackRu: "Отлично! 'What helps you sleep better' правильно для сравнения общих действий.",
-            incorrectFeedback: "Not quite. Use 'What' when comparing general activities like reading and watching.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'What' при сравнении общих действий как чтение и просмотр."
+            correctFeedback: "Wonderful! 'Which' is correct because specific options are named (reading or watching TV) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Замечательно! 'Which' правильно, потому что названы конкретные варианты (reading or watching TV) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (reading or watching TV). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (reading or watching TV). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ needs more practice, playing piano or playing guitar?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "When"],
-            correctFeedback: "Great! 'What needs more practice' is correct when comparing general musical activities.",
-            correctFeedbackRu: "Отлично! 'What needs more practice' правильно при сравнении общих музыкальных действий.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general activities like playing instruments.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих действий как игра на инструментах."
+            correctFeedback: "Correct! 'Which' is right here since two specific options are given (playing piano or playing guitar). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Правильно! 'Which' здесь верно, так как даны два конкретных варианта (playing piano or playing guitar). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (playing piano or playing guitar) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (playing piano or playing guitar) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2035,12 +2035,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page3'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ costs less money, public transport or walking?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What costs less money' is correct for comparing general transportation methods.",
-            correctFeedbackRu: "Отлично! 'What costs less money' правильно для сравнения общих способов транспорта.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general methods of transportation.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих методов транспорта."
+            correctFeedback: "Perfect! 'Which' works because the question names particular options (public transport or walking) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Отлично! 'Which' подходит, потому что в вопросе названы конкретные варианты (public transport or walking) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (public transport or walking) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (public transport or walking) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2088,12 +2088,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page4'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ works better for headaches, medicine or rest?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What works better' is correct when comparing general treatment methods.",
-            correctFeedbackRu: "Отлично! 'What works better' правильно при сравнении общих методов лечения.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general methods or approaches.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих методов или подходов."
+            correctFeedback: "Excellent! 'Which' is correct because specific options are named (medicine or rest) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Идеально! 'Which' правильно, потому что названы конкретные варианты (medicine or rest) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (medicine or rest). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (medicine or rest). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2110,12 +2110,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page4'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ gets better results, studying alone or studying in groups?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What gets better results' is correct for comparing general study methods.",
-            correctFeedbackRu: "Отлично! 'What gets better results' правильно для сравнения общих методов обучения.",
-            incorrectFeedback: "Wrong. Use 'What' when comparing general activities or methods.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или методов."
+            correctFeedback: "Great! 'Which' is right here since two specific options are given (studying alone or studying in groups). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Великолепно! 'Which' здесь верно, так как даны два конкретных варианта (studying alone or studying in groups). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (studying alone or studying in groups) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (studying alone or studying in groups) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2132,12 +2132,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page4'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ performs worse in cold weather, cars or motorcycles?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What performs worse' is correct when comparing general vehicle types.",
-            correctFeedbackRu: "Отлично! 'What performs worse' правильно при сравнении общих типов транспорта.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general categories of vehicles.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих категорий транспорта."
+            correctFeedback: "Wonderful! 'Which' works because the question names particular options (cars or motorcycles) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Замечательно! 'Which' подходит, потому что в вопросе названы конкретные варианты (cars or motorcycles) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (cars or motorcycles) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (cars or motorcycles) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2185,12 +2185,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page5'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ doesn't cost as much as a house, a car or a bicycle?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What doesn't cost as much' is correct for comparing general item categories.",
-            correctFeedbackRu: "Отлично! 'What doesn't cost as much' правильно для сравнения общих категорий предметов.",
-            incorrectFeedback: "Try again. Use 'What' in negative comparisons when comparing general categories.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' в отрицательных сравнениях при сравнении общих категорий."
+            correctFeedback: "Correct! 'Which' is correct because specific options are named (a house, a car or a bicycle) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Правильно! 'Which' правильно, потому что названы конкретные варианты (a house, a car or a bicycle) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (a house, a car or a bicycle). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (a house, a car or a bicycle). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2207,12 +2207,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page5'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ isn't as healthy as vegetables, meat or bread?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What isn't as healthy' is correct when comparing general food categories.",
-            correctFeedbackRu: "Отлично! 'What isn't as healthy' правильно при сравнении общих категорий еды.",
-            incorrectFeedback: "Not right. Use 'What' in negative comparisons for general food types.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях для общих типов еды."
+            correctFeedback: "Perfect! 'Which' is right here since two specific options are given (vegetables, meat or bread). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Отлично! 'Which' здесь верно, так как даны два конкретных варианта (vegetables, meat or bread). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (vegetables, meat or bread) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (vegetables, meat or bread) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2229,12 +2229,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page5'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ doesn't need as much water as plants, animals or fish?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What doesn't need as much water' is correct for comparing general living categories.",
-            correctFeedbackRu: "Отлично! 'What doesn't need as much water' правильно для сравнения общих категорий живых существ.",
-            incorrectFeedback: "Wrong. Use 'What' in negative comparisons when comparing general categories of living things.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях при сравнении общих категорий живых существ."
+            correctFeedback: "Excellent! 'Which' works because the question names particular options (plants, animals or fish) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Идеально! 'Which' подходит, потому что в вопросе названы конкретные варианты (plants, animals or fish) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (plants, animals or fish) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (plants, animals or fish) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2251,12 +2251,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page5'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ doesn't last as long as books, magazines or newspapers?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What doesn't last as long' is correct when comparing general reading materials.",
-            correctFeedbackRu: "Отлично! 'What doesn't last as long' правильно при сравнении общих материалов для чтения.",
-            incorrectFeedback: "Try again. Use 'What' in negative comparisons for general categories of items.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' в отрицательных сравнениях для общих категорий предметов."
+            correctFeedback: "Great! 'Which' is correct because specific options are named (books, magazines or newspapers) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Великолепно! 'Which' правильно, потому что названы конкретные варианты (books, magazines or newspapers) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (books, magazines or newspapers). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (books, magazines or newspapers). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2273,12 +2273,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page5'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ doesn't make as much noise as cars, bicycles or trains?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What doesn't make as much noise' is correct for comparing general vehicle types.",
-            correctFeedbackRu: "Отлично! 'What doesn't make as much noise' правильно для сравнения общих типов транспорта.",
-            incorrectFeedback: "Not right. Use 'What' in negative comparisons when comparing general transportation types.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' в отрицательных сравнениях при сравнении общих типов транспорта."
+            correctFeedback: "Wonderful! 'Which' is right here since two specific options are given (cars, bicycles or trains). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Замечательно! 'Which' здесь верно, так как даны два конкретных варианта (cars, bicycles or trains). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (cars, bicycles or trains) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (cars, bicycles or trains) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2304,12 +2304,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page6'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you find more relaxing, listening to music or reading books?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you find more relaxing' is correct when asking about general activities.",
-            correctFeedbackRu: "Отлично! 'What do you find more relaxing' правильно при вопросе об общих действиях.",
-            incorrectFeedback: "Try again. Use 'What do you find' when asking about general activities or experiences.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What do you find' при вопросе об общих действиях или опыте."
+            correctFeedback: "Correct! 'Which' works because the question names particular options (listening to music or reading books) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Правильно! 'Which' подходит, потому что в вопросе названы конкретные варианты (listening to music or reading books) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (listening to music or reading books) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (listening to music or reading books) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2326,12 +2326,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page6'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ requires more concentration, driving or cooking?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What requires more concentration' is correct for comparing general activities.",
-            correctFeedbackRu: "Отлично! 'What requires more concentration' правильно для сравнения общих действий.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general activities or skills.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или навыков."
+            correctFeedback: "Perfect! 'Which' is correct because specific options are named (driving or cooking) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Отлично! 'Which' правильно, потому что названы конкретные варианты (driving or cooking) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (driving or cooking). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (driving or cooking). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2370,12 +2370,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page6'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ helps memory more, writing notes or typing on computer?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What helps memory more' is correct when comparing general learning methods.",
-            correctFeedbackRu: "Отлично! 'What helps memory more' правильно при сравнении общих методов обучения.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general methods or techniques.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих методов или техник."
+            correctFeedback: "Excellent! 'Which' is right here since two specific options are given (writing notes or typing on computer). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Идеально! 'Which' здесь верно, так как даны два конкретных варианта (writing notes or typing on computer). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (writing notes or typing on computer) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (writing notes or typing on computer) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2423,12 +2423,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page7'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ runs faster than a dog, a cat or a horse?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What runs faster than X' is correct when comparing different types of animals.",
-            correctFeedbackRu: "Отлично! 'What runs faster than X' правильно при сравнении разных типов животных.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general animal types with 'than' structure.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих типов животных со структурой 'than'."
+            correctFeedback: "Great! 'Which' works because the question names particular options (a cat or a horse) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Великолепно! 'Which' подходит, потому что в вопросе названы конкретные варианты (a cat or a horse) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (a cat or a horse) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (a cat or a horse) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2445,12 +2445,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page7'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ costs more than public transport, taxi or walking?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What costs more than X' is correct when comparing general transportation methods.",
-            correctFeedbackRu: "Отлично! 'What costs more than X' правильно при сравнении общих методов транспорта.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general methods or activities with 'than'.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих методов или действий со словом 'than'."
+            correctFeedback: "Wonderful! 'Which' is correct because specific options are named (taxi or walking) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Замечательно! 'Which' правильно, потому что названы конкретные варианты (taxi or walking) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (taxi or walking). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (taxi or walking). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2467,12 +2467,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page7'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ lasts longer than plastic, paper or glass?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What lasts longer than X' is correct when comparing different types of materials.",
-            correctFeedbackRu: "Отлично! 'What lasts longer than X' правильно при сравнении разных типов материалов.",
-            incorrectFeedback: "Wrong. Use 'What' when comparing general material types with 'than' structure.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих типов материалов со структурой 'than'."
+            correctFeedback: "Correct! 'Which' is right here since two specific options are given (paper or glass). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Правильно! 'Which' здесь верно, так как даны два конкретных варианта (paper or glass). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (paper or glass) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (paper or glass) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2489,12 +2489,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page7'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ grows taller than flowers, trees or grass?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What grows taller than X' is correct when comparing different types of plants.",
-            correctFeedbackRu: "Отлично! 'What grows taller than X' правильно при сравнении разных типов растений.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general plant categories with 'than'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих категорий растений со словом 'than'."
+            correctFeedback: "Perfect! 'Which' works because the question names particular options (trees or grass) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Отлично! 'Which' подходит, потому что в вопросе названы конкретные варианты (trees or grass) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (trees or grass) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (trees or grass) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2511,12 +2511,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page7'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ needs more practice than swimming, dancing or singing?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What needs more practice than X' is correct when comparing general activities.",
-            correctFeedbackRu: "Отлично! 'What needs more practice than X' правильно при сравнении общих действий.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general activities or skills with 'than'.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих действий или навыков со словом 'than'."
+            correctFeedback: "Excellent! 'Which' is correct because specific options are named (dancing or singing) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Идеально! 'Which' правильно, потому что названы конкретные варианты (dancing or singing) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (dancing or singing). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (dancing or singing). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2542,12 +2542,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page8'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you prefer for breakfast, eggs or cereal?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you prefer' is correct when asking about general food preferences.",
-            correctFeedbackRu: "Отлично! 'What do you prefer' правильно при вопросе об общих пищевых предпочтениях.",
-            incorrectFeedback: "Try again. Use 'What do you prefer' when asking about general choices or preferences.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What do you prefer' при вопросе об общих выборах или предпочтениях."
+            correctFeedback: "Great! 'Which' is right here since two specific options are given (eggs or cereal). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Великолепно! 'Which' здесь верно, так как даны два конкретных варианта (eggs or cereal). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (eggs or cereal) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (eggs or cereal) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2575,12 +2575,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page8'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ makes you feel more tired, working or studying?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Why"],
-            correctFeedback: "Correct! 'What makes you feel more tired' is right when comparing general activities.",
-            correctFeedbackRu: "Правильно! 'What makes you feel more tired' верно при сравнении общих действий.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general activities or actions.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих действий или активностей."
+            correctFeedback: "Wonderful! 'Which' works because the question names particular options (working or studying) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Замечательно! 'Which' подходит, потому что в вопросе названы конкретные варианты (working or studying) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (working or studying) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (working or studying) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2608,12 +2608,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page8'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ gives you more vitamins, eating fruit or taking pills?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What gives you more vitamins' is correct when comparing general health methods.",
-            correctFeedbackRu: "Отлично! 'What gives you more vitamins' правильно при сравнении общих методов здоровья.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general methods or approaches to health.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих методов или подходов к здоровью."
+            correctFeedback: "Correct! 'Which' is correct because specific options are named (eating fruit or taking pills) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Правильно! 'Which' правильно, потому что названы конкретные варианты (eating fruit or taking pills) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (eating fruit or taking pills). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (eating fruit or taking pills). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2641,12 +2641,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page8'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ keeps you warmer in winter, wearing layers or wearing one thick coat?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Perfect! 'What keeps you warmer' is correct when comparing general clothing methods.",
-            correctFeedbackRu: "Отлично! 'What keeps you warmer' правильно при сравнении общих методов одежды.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general methods or approaches to staying warm.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих методов или подходов к согреванию."
+            correctFeedback: "Perfect! 'Which' is right here since two specific options are given (wearing layers or wearing one thick coat). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Отлично! 'Which' здесь верно, так как даны два конкретных варианта (wearing layers or wearing one thick coat). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (wearing layers or wearing one thick coat) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (wearing layers or wearing one thick coat) — 'which' — правильный выбор, когда альтернативы уже указаны."
         }
     ]
 };
@@ -2661,12 +2661,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page9'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you think works better, teamwork or individual work?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you think works better' is correct when asking opinions about general concepts.",
-            correctFeedbackRu: "Отлично! 'What do you think works better' правильно при вопросе мнения об общих понятиях.",
-            incorrectFeedback: "Try again. Use 'What do you think' when asking for opinions about general ideas or concepts.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What do you think' при вопросе мнения об общих идеях или понятиях."
+            correctFeedback: "Excellent! 'Which' works because the question names particular options (teamwork or individual work) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Идеально! 'Which' подходит, потому что в вопросе названы конкретные варианты (teamwork or individual work) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (teamwork or individual work) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (teamwork or individual work) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2683,12 +2683,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page9'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you consider more important, health or wealth?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What do you consider more important' is correct when comparing abstract concepts.",
-            correctFeedbackRu: "Отлично! 'What do you consider more important' правильно при сравнении абстрактных понятий.",
-            incorrectFeedback: "Not right. Use 'What do you consider' when asking about values or abstract concepts.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What do you consider' при вопросе о ценностях или абстрактных понятиях."
+            correctFeedback: "Great! 'Which' is correct because specific options are named (health or wealth) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Великолепно! 'Which' правильно, потому что названы конкретные варианты (health or wealth) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (health or wealth). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (health or wealth). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2705,12 +2705,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page9'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you find more stressful, exams or job interviews?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you find more stressful' is correct for comparing general situations.",
-            correctFeedbackRu: "Отлично! 'What do you find more stressful' правильно для сравнения общих ситуаций.",
-            incorrectFeedback: "Wrong. Use 'What do you find' when comparing general situations or experiences.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What do you find' при сравнении общих ситуаций или опыта."
+            correctFeedback: "Wonderful! 'Which' is right here since two specific options are given (exams or job interviews). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Замечательно! 'Which' здесь верно, так как даны два конкретных варианта (exams or job interviews). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (exams or job interviews) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (exams or job interviews) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2727,12 +2727,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page9'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you believe is more valuable, experience or education?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What do you believe is more valuable' is correct for comparing abstract concepts.",
-            correctFeedbackRu: "Отлично! 'What do you believe is more valuable' правильно для сравнения абстрактных понятий.",
-            incorrectFeedback: "Try again. Use 'What do you believe' when comparing general concepts or values.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What do you believe' при сравнении общих понятий или ценностей."
+            correctFeedback: "Correct! 'Which' works because the question names particular options (experience or education) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Правильно! 'Which' подходит, потому что в вопросе названы конкретные варианты (experience or education) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (experience or education) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (experience or education) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2749,12 +2749,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page9'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you think is more challenging, learning a language or learning to drive?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "How"],
-            correctFeedback: "Excellent! 'What do you think is more challenging' is correct for comparing general activities.",
-            correctFeedbackRu: "Отлично! 'What do you think is more challenging' правильно для сравнения общих действий.",
-            incorrectFeedback: "Not right. Use 'What do you think' when comparing general activities or skills.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What do you think' при сравнении общих действий или навыков."
+            correctFeedback: "Perfect! 'Which' is correct because specific options are named (learning a language or learning to drive) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Отлично! 'Which' правильно, потому что названы конкретные варианты (learning a language or learning to drive) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (learning a language or learning to drive). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (learning a language or learning to drive). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2802,12 +2802,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page10'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ saves the environment more, recycling or using less energy?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What saves the environment more' is correct for comparing general environmental actions.",
-            correctFeedbackRu: "Отлично! 'What saves the environment more' правильно для сравнения общих экологических действий.",
-            incorrectFeedback: "Not right. Use 'What' when comparing general environmental activities or actions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What' при сравнении общих экологических действий или активностей."
+            correctFeedback: "Excellent! 'Which' is right here since two specific options are given (recycling or using less energy). 'Which' is used when the choices are already stated.",
+            correctFeedbackRu: "Идеально! 'Which' здесь верно, так как даны два конкретных варианта (recycling or using less energy). 'Which' используется, когда варианты уже названы.",
+            incorrectFeedback: "Try again. Use 'which' here since the sentence names specific options (recycling or using less energy) — 'which' is the right choice when alternatives are already stated.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which', так как в предложении названы конкретные варианты (recycling or using less energy) — 'which' — правильный выбор, когда альтернативы уже указаны."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2846,12 +2846,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page10'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ improves memory better, reading books or doing puzzles?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Great! 'What improves memory better' is correct when comparing general brain activities.",
-            correctFeedbackRu: "Отлично! 'What improves memory better' правильно при сравнении общих умственных действий.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general activities or methods for improving something.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих действий или методов для улучшения чего-то."
+            correctFeedback: "Great! 'Which' works because the question names particular options (reading books or doing puzzles) — that's exactly when we use 'which' instead of 'what'.",
+            correctFeedbackRu: "Великолепно! 'Which' подходит, потому что в вопросе названы конкретные варианты (reading books or doing puzzles) — именно тогда мы используем 'which', а не 'what'.",
+            incorrectFeedback: "Almost! The correct word is 'which' because two specific options are given (reading books or doing puzzles) — 'which' is used for choosing between named alternatives, not 'what'.",
+            incorrectFeedbackRu: "Почти! Правильное слово — 'which', потому что даны два конкретных варианта (reading books or doing puzzles) — 'which' используется для выбора между названными вариантами, а не 'what'."
         },
         {
             question: "Complete the sentence with the correct question word:",
@@ -2879,12 +2879,12 @@ window.grammarExercises['adjectives']['comparative-questions-gap-page10'] = {
             question: "Complete the sentence with the correct question word:",
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ creates more pollution, factories or cars?",
-            correctAnswer: "What",
+            correctAnswer: "Which",
             options: ["What", "Which", "Who", "Where"],
-            correctFeedback: "Perfect! 'What creates more pollution' is correct when comparing general pollution sources.",
-            correctFeedbackRu: "Отлично! 'What creates more pollution' правильно при сравнении общих источников загрязнения.",
-            incorrectFeedback: "Try again. Use 'What' when comparing general categories of things that cause something.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What' при сравнении общих категорий вещей, которые что-то вызывают."
+            correctFeedback: "Wonderful! 'Which' is correct because specific options are named (factories or cars) — we use 'which' to choose between stated alternatives.",
+            correctFeedbackRu: "Замечательно! 'Which' правильно, потому что названы конкретные варианты (factories or cars) — мы используем 'which', чтобы выбрать между указанными вариантами.",
+            incorrectFeedback: "Not quite. The answer is 'which' because specific options are named (factories or cars). We use 'which', not 'what', when choosing between stated alternatives.",
+            incorrectFeedbackRu: "Не совсем. Правильный ответ — 'which', потому что названы конкретные варианты (factories or cars). Мы используем 'which', а не 'what', при выборе между указанными вариантами."
         }
     ]
 };

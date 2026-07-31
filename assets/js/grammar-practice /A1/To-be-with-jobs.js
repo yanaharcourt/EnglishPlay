@@ -9,7 +9,7 @@ window.grammarExercises = window.grammarExercises || {};
 window.grammarExercises['to-be'] = window.grammarExercises['to-be'] || {};
 
 /* ============================================
-Page 1: Basic "to be" with jobs 
+Page 1: Basic "to be" with jobs
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
     title: "'To Be' with jobs - Basic Jobs and Professions",
@@ -17,55 +17,55 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
         {
             question: "Complete the sentence:",
             questionRu: "Дополните предложение:",
-            sentence: "Sarah ___ a talented architect.",
+            sentence: "I ___ a teacher.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'is' with singular subjects like 'Sarah'.",
-            correctFeedbackRu: "Правильно! Мы используем 'is' с подлежащими в единственном числе, как 'Sarah'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'Sarah', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'Sarah', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Choose the correct form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "I ___ a professional photographer.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You ___ a doctor.",
             options: [
-                "am",
-                "is",
                 "are",
+                "is",
+                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We always use 'am' with 'I' in professional contexts.",
-            correctFeedbackRu: "Правильно! Мы всегда используем 'am' с 'I' в профессиональных контекстах.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am'.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Select the appropriate verb:",
-            questionRu: "Выберите подходящий глагол:",
-            sentence: "The construction workers ___ very experienced.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "He ___ a nurse.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'workers', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'workers', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'workers', we need 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'workers', нужно 'are'."
+            correctFeedback: "Correct! We use 'is' with 'He'.",
+            correctFeedbackRu: "Правильно! С 'He' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is'."
         },
         {
-            question: "Complete with the right form:",
-            questionRu: "Дополните правильной формой:",
-            sentence: "My brother ___ a skilled mechanic.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "She ___ a dentist.",
             options: [
                 "is",
                 "are",
@@ -73,15 +73,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular family members like 'my brother', we use 'is'.",
-            correctFeedbackRu: "Правильно! С членами семьи в единственном числе, как 'my brother', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'my brother', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'my brother', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'She'.",
+            correctFeedbackRu: "Правильно! С 'She' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is'."
         },
         {
-            question: "Choose the correct option:",
-            questionRu: "Выберите правильный вариант:",
-            sentence: "We ___ dedicated teachers at this school.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "They ___ chefs.",
             options: [
                 "are",
                 "is",
@@ -89,15 +89,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'we', we always use 'are' in job descriptions.",
-            correctFeedbackRu: "Правильно! С 'we' мы всегда используем 'are' в описаниях профессий.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'They'.",
+            correctFeedbackRu: "Правильно! С 'They' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are'."
         },
         {
-            question: "Fill in the blank:",
-            questionRu: "Заполните пропуск:",
-            sentence: "The chef ___ preparing dinner tonight.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Tom ___ a waiter.",
             options: [
                 "is",
                 "are",
@@ -105,15 +105,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular job titles like 'the chef', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the chef', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the chef', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the chef', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'Tom'.",
+            correctFeedbackRu: "Правильно! С 'Tom' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Tom', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Tom' нужно использовать 'is'."
         },
         {
-            question: "Select the proper form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "You ___ an excellent dentist, Dr. Smith.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "We ___ drivers.",
             options: [
                 "are",
                 "is",
@@ -121,15 +121,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'you', we use 'are' when addressing professionals.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при обращении к профессионалам.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'We'.",
+            correctFeedbackRu: "Правильно! С 'We' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are'."
         },
         {
-            question: "Complete the statement:",
-            questionRu: "Завершите утверждение:",
-            sentence: "These firefighters ___ extremely brave.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You ___ a pilot.",
             options: [
                 "are",
                 "is",
@@ -137,15 +137,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural demonstratives like 'these firefighters', we use 'are'.",
-            correctFeedbackRu: "Правильно! С указательными местоимениями во множественном числе, как 'these firefighters', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'these firefighters', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'these firefighters', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Choose the right verb:",
-            questionRu: "Выберите правильный глагол:",
-            sentence: "Maria ___ a successful business owner.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Anna ___ a farmer.",
             options: [
                 "is",
                 "are",
@@ -153,15 +153,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With proper names like 'Maria', we use 'is'.",
-            correctFeedbackRu: "Правильно! С именами собственными, как 'Maria', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular proper names like 'Maria', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С именами собственными в единственном числе, как 'Maria', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'Anna'.",
+            correctFeedbackRu: "Правильно! С 'Anna' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Anna', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Anna' нужно использовать 'is'."
         },
         {
-            question: "Select the correct form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "The hospital nurses ___ working late shifts.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "My parents ___ singers.",
             options: [
                 "are",
                 "is",
@@ -169,10 +169,10 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural job descriptions like 'nurses', we use 'are'.",
-            correctFeedbackRu: "Правильно! С описаниями профессий во множественном числе, как 'nurses', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'nurses', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'nurses', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'My parents'.",
+            correctFeedbackRu: "Правильно! С 'My parents' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My parents', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My parents' нужно использовать 'are'."
         }
     ]
 };
@@ -181,12 +181,12 @@ window.grammarExercises['to-be']['to-be-with-jobs-page1'] = {
 Page 2: "to be" questions about jobs
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
-    title: "'To Be' with jobs - Job Interview Questions",
+    title: "'To Be' with jobs - Questions About Jobs",
     multipleChoice: [
         {
-            question: "Form the correct question:",
-            questionRu: "Составьте правильный вопрос:",
-            sentence: "___ you interested in this position?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ you a dentist?",
             options: [
                 "Are",
                 "Is",
@@ -194,15 +194,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'Are' with 'you' when asking about job interest.",
-            correctFeedbackRu: "Правильно! Мы используем 'Are' с 'you' при вопросах об интересе к работе.",
-            incorrectFeedback: "Incorrect. The correct form for 'you' is 'Are you interested?'",
-            incorrectFeedbackRu: "Неправильно. Правильная форма для 'you' - это 'Are you interested?'"
+            correctFeedback: "Correct! Questions with 'You' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'You' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are you a dentist?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the job question:",
-            questionRu: "Дополните вопрос о работе:",
-            sentence: "___ Mr. Johnson the new department head?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Tom a chef?",
             options: [
                 "Is",
                 "Are",
@@ -210,15 +210,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'Is' with singular names like 'Mr. Johnson'.",
-            correctFeedbackRu: "Правильно! Мы используем 'Is' с именами в единственном числе, как 'Mr. Johnson'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'Mr. Johnson', we use 'Is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'Mr. Johnson', мы используем 'Is'."
+            correctFeedback: "Correct! Questions with 'Tom' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Tom' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is Tom a chef?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Select the right question form:",
-            questionRu: "Выберите правильную форму вопроса:",
-            sentence: "___ the employees satisfied with their benefits?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ These people waiters?",
             options: [
                 "Are",
                 "Is",
@@ -226,15 +226,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the employees', we use 'Are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the employees', мы используем 'Are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the employees', we use 'Are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the employees', мы используем 'Are'."
+            correctFeedback: "Correct! Questions with 'These people' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'These people' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are These people waiters?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Choose the correct question word:",
-            questionRu: "Выберите правильное вопросительное слово:",
-            sentence: "___ she available for overtime work?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ My brother a driver?",
             options: [
                 "Is",
                 "Are",
@@ -242,79 +242,79 @@ window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'Is' with 'she' when asking about availability.",
-            correctFeedbackRu: "Правильно! Мы используем 'Is' с 'she' при вопросах о доступности.",
-            incorrectFeedback: "Incorrect. The correct form for 'she' is 'Is she available?'",
-            incorrectFeedbackRu: "Неправильно. Правильная форма для 'she' - это 'Is she available?'"
+            correctFeedback: "Correct! Questions with 'My brother' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My brother' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is My brother a driver?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Form the workplace question:",
-            questionRu: "Составьте вопрос о рабочем месте:",
-            sentence: "___ the office open on weekends?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ The students pilots?",
             options: [
-                "Is",
                 "Are",
+                "Is",
                 "Am",
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular locations like 'the office', we use 'Is'.",
-            correctFeedbackRu: "Правильно! С местами в единственном числе, как 'the office', мы используем 'Is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the office', we use 'Is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the office', мы используем 'Is'."
+            correctFeedback: "Correct! Questions with 'The students' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'The students' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are The students pilots?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the professional question:",
-            questionRu: "Дополните профессиональный вопрос:",
-            sentence: "___ we meeting the project deadline?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ I a farmer?",
             options: [
-                "Are",
-                "Is",
                 "Am",
+                "Is",
+                "Are",
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'we', we use 'Are' in project-related questions.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'Are' в вопросах о проектах.",
-            incorrectFeedback: "Incorrect. The correct form for 'we' is 'Are we meeting?'",
-            incorrectFeedbackRu: "Неправильно. Правильная форма для 'we' - это 'Are we meeting?'"
+            correctFeedback: "Correct! Questions with 'I' start with 'Am'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'I' начинаются с 'Am'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Am': 'Am I a farmer?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Am'."
         },
         {
-            question: "Select the appropriate question form:",
-            questionRu: "Выберите подходящую форму вопроса:",
-            sentence: "___ your colleagues coming to the conference?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ My sister a singer?",
             options: [
-                "Are",
                 "Is",
+                "Are",
                 "Am",
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'your colleagues', we use 'Are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'your colleagues', мы используем 'Are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'your colleagues', we use 'Are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'your colleagues', мы используем 'Are'."
+            correctFeedback: "Correct! Questions with 'My sister' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My sister' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is My sister a singer?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Choose the right question starter:",
-            questionRu: "Выберите правильное начало вопроса:",
-            sentence: "___ the manager reviewing our proposals?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Those men police officers?",
             options: [
-                "Is",
                 "Are",
+                "Is",
                 "Am",
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular job titles like 'the manager', we use 'Is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the manager', мы используем 'Is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the manager', we use 'Is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the manager', мы используем 'Is'."
+            correctFeedback: "Correct! Questions with 'Those men' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Those men' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are Those men police officers?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Form the interview question:",
-            questionRu: "Составьте вопрос для интервью:",
-            sentence: "___ you comfortable with flexible working hours?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ you a firefighter?",
             options: [
                 "Are",
                 "Is",
@@ -322,40 +322,40 @@ window.grammarExercises['to-be']['to-be-with-jobs-page2'] = {
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'Are' with 'you' in interview contexts.",
-            correctFeedbackRu: "Правильно! Мы используем 'Are' с 'you' в контексте интервью.",
-            incorrectFeedback: "Incorrect. The correct form for 'you' is 'Are you comfortable?'",
-            incorrectFeedbackRu: "Неправильно. Правильная форма для 'you' - это 'Are you comfortable?'"
+            correctFeedback: "Correct! Questions with 'You' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'You' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are you a firefighter?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the career question:",
-            questionRu: "Дополните вопрос о карьере:",
-            sentence: "___ these positions still vacant?",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ My friend a mechanic?",
             options: [
-                "Are",
                 "Is",
+                "Are",
                 "Am",
                 "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural demonstratives like 'these positions', we use 'Are'.",
-            correctFeedbackRu: "Правильно! С указательными местоимениями во множественном числе, как 'these positions', мы используем 'Are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'these positions', we use 'Are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'these positions', мы используем 'Are'."
+            correctFeedback: "Correct! Questions with 'My friend' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My friend' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is My friend a mechanic?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         }
     ]
 };
 
 /* ============================================
-Page 3: "to be" with workplace descriptions
+Page 3: "to be" describing people's jobs
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page3'] = {
-    title: "'To Be' with jobs - Workplace Descriptions",
+    title: "'To Be' with jobs - Describing People's Jobs",
     multipleChoice: [
         {
-            question: "Complete the workplace statement:",
-            questionRu: "Дополните утверждение о рабочем месте:",
-            sentence: "Our company ___ expanding rapidly this year.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "He, a driver, ___ very kind.",
             options: [
                 "is",
                 "are",
@@ -363,63 +363,63 @@ window.grammarExercises['to-be']['to-be-with-jobs-page3'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With collective nouns like 'our company', we use 'is'.",
-            correctFeedbackRu: "Правильно! С собирательными существительными, как 'our company', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With collective nouns like 'our company', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С собирательными существительными, как 'our company', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'He'.",
+            correctFeedbackRu: "Правильно! С 'He' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is'."
         },
         {
-            question: "Select the proper form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "The office environment ___ very friendly and welcoming.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "They, pilots, ___ very friendly.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the office environment', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the office environment', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the office environment', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the office environment', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'They'.",
+            correctFeedbackRu: "Правильно! С 'They' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are'."
         },
         {
-            question: "Choose the correct verb:",
-            questionRu: "Выберите правильный глагол:",
-            sentence: "All department heads ___ attending today's meeting.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "She, a farmer, ___ very busy.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'all department heads', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'all department heads', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'all department heads', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'all department heads', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'She'.",
+            correctFeedbackRu: "Правильно! С 'She' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is'."
         },
         {
-            question: "Fill in the appropriate form:",
-            questionRu: "Заполните подходящей формой:",
-            sentence: "The team leader ___ responsible for quality control.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I, a singer, ___ very tired.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular job titles like 'the team leader', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the team leader', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the team leader', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the team leader', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Complete the business statement:",
-            questionRu: "Дополните бизнес-утверждение:",
-            sentence: "My colleagues ___ extremely supportive and helpful.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "We, police officers, ___ very happy.",
             options: [
                 "are",
                 "is",
@@ -427,259 +427,259 @@ window.grammarExercises['to-be']['to-be-with-jobs-page3'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'my colleagues', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'my colleagues', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'my colleagues', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'my colleagues', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'We'.",
+            correctFeedbackRu: "Правильно! С 'We' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are'."
         },
         {
-            question: "Select the right form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "Working from home ___ becoming more popular nowadays.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You, a firefighter, ___ very helpful.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With gerund subjects like 'working from home', we use 'is'.",
-            correctFeedbackRu: "Правильно! С герундиальными подлежащими, как 'working from home', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With gerund subjects like 'working from home', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С герундиальными подлежащими, как 'working from home', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Choose the appropriate verb:",
-            questionRu: "Выберите подходящий глагол:",
-            sentence: "The new employees ___ adapting well to our corporate culture.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Tom, a mechanic, ___ very polite.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the new employees', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the new employees', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the new employees', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the new employees', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'Tom'.",
+            correctFeedbackRu: "Правильно! С 'Tom' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Tom', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Tom' нужно использовать 'is'."
         },
         {
-            question: "Complete the professional description:",
-            questionRu: "Дополните профессиональное описание:",
-            sentence: "Customer satisfaction ___ our top priority in this company.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "My parents, hairdressers, ___ very careful.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'customer satisfaction', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'customer satisfaction', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'customer satisfaction', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'customer satisfaction', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'My parents'.",
+            correctFeedbackRu: "Правильно! С 'My parents' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My parents', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My parents' нужно использовать 'are'."
         },
         {
-            question: "Fill in the correct form:",
-            questionRu: "Заполните правильной формой:",
-            sentence: "The office facilities ___ modern and well-equipped.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Anna, a shop assistant, ___ very hard-working.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the office facilities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the office facilities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the office facilities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the office facilities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'Anna'.",
+            correctFeedbackRu: "Правильно! С 'Anna' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Anna', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Anna' нужно использовать 'is'."
         },
         {
-            question: "Select the proper verb form:",
-            questionRu: "Выберите правильную форму глагола:",
-            sentence: "Professional development ___ essential for career growth.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "These people, cleaners, ___ very proud.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'professional development', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'professional development', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'professional development', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'professional development', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'These people'.",
+            correctFeedbackRu: "Правильно! С 'These people' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'These people', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'These people' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 4: "to be" with career goals and aspirations
+Page 4: "to be" with 'a'/'an' and jobs
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page4'] = {
-    title: "'To Be' with jobs - Career Goals and Aspirations",
+    title: "'To Be' with jobs - 'A' or 'An' with Jobs",
     multipleChoice: [
         {
-            question: "Complete the career statement:",
-            questionRu: "Дополните утверждение о карьере:",
-            sentence: "I ___ determined to become a software engineer.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "I am ___ singer.",
             options: [
-                "am",
-                "is",
-                "are",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! We use 'am' with 'I' when expressing career determination.",
-            correctFeedbackRu: "Правильно! Мы используем 'am' с 'I' при выражении карьерной решимости.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in career statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о карьере."
+            correctFeedback: "Correct! We use 'a' before 'singer' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'singer' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'singer', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'singer' нужно использовать 'a'."
         },
         {
-            question: "Select the right form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "Her career objectives ___ clearly defined and achievable.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "He is ___ police officer.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'her career objectives', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'her career objectives', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'her career objectives', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'her career objectives', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'police officer' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'police officer' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'police officer', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'police officer' нужно использовать 'a'."
         },
         {
-            question: "Choose the appropriate verb:",
-            questionRu: "Выберите подходящий глагол:",
-            sentence: "The promotion opportunity ___ exactly what I need right now.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "She is ___ firefighter.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the promotion opportunity', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the promotion opportunity', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the promotion opportunity', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the promotion opportunity', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'firefighter' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'firefighter' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'firefighter', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'firefighter' нужно использовать 'a'."
         },
         {
-            question: "Complete the aspiration statement:",
-            questionRu: "Дополните утверждение о стремлении:",
-            sentence: "We ___ committed to advancing our professional skills.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "You are ___ mechanic.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'we', we use 'are' when expressing professional commitment.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при выражении профессиональной приверженности.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in professional contexts.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в профессиональных контекстах."
+            correctFeedback: "Correct! We use 'a' before 'mechanic' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'mechanic' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'mechanic', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'mechanic' нужно использовать 'a'."
         },
         {
-            question: "Fill in the career goal statement:",
-            questionRu: "Заполните утверждение о карьерной цели:",
-            sentence: "His dream job ___ working as a marine biologist.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "Tom is ___ hairdresser.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'his dream job', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'his dream job', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'his dream job', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'his dream job', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'hairdresser' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'hairdresser' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'hairdresser', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'hairdresser' нужно использовать 'a'."
         },
         {
-            question: "Select the correct form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "Professional networking events ___ valuable for career development.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "I am ___ shop assistant.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'professional networking events', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'professional networking events', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'professional networking events', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'professional networking events', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'shop assistant' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'shop assistant' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'shop assistant', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'shop assistant' нужно использовать 'a'."
         },
         {
-            question: "Choose the right verb:",
-            questionRu: "Выберите правильный глагол:",
-            sentence: "My long-term vision ___ to establish my own consulting firm.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "Anna is ___ cleaner.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'my long-term vision', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'my long-term vision', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'my long-term vision', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'my long-term vision', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'cleaner' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'cleaner' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'cleaner', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'cleaner' нужно использовать 'a'."
         },
         {
-            question: "Complete the professional statement:",
-            questionRu: "Дополните профессиональное утверждение:",
-            sentence: "The candidates ___ eager to start their new positions.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "My brother is ___ builder.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the candidates', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the candidates', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the candidates', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the candidates', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'builder' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'builder' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'builder', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'builder' нужно использовать 'a'."
         },
         {
-            question: "Fill in the ambition statement:",
-            questionRu: "Заполните утверждение об амбициях:",
-            sentence: "Career advancement ___ important for personal fulfillment.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "You are ___ student.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'career advancement', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'career advancement', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'career advancement', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'career advancement', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'student' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'student' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'student', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'student' нужно использовать 'a'."
         },
         {
-            question: "Select the proper form:",
-            questionRu: "Выберите правильную форму:",
-            sentence: "You ___ destined for great success in your field.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "My sister is ___ engineer.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "an",
+                "a",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'you', we use 'are' when expressing future success predictions.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при выражении предсказаний будущего успеха.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in success predictions.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в предсказаниях успеха."
+            correctFeedback: "Correct! We use 'an' before 'engineer' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'engineer' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'engineer', we use 'an', not 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'engineer' нужно использовать 'an'."
         }
     ]
 };
@@ -688,12 +688,12 @@ window.grammarExercises['to-be']['to-be-with-jobs-page4'] = {
 Page 5: "to be" with negative job statements
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
-    title: "'To Be' with jobs - Negative Statements About Work",
+    title: "'To Be' with jobs - Negative Statements About Jobs",
     multipleChoice: [
         {
-            question: "Complete the negative statement:",
-            questionRu: "Дополните отрицательное утверждение:",
-            sentence: "The secretary ___ not available for meetings today.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "He ___ not a mechanic.",
             options: [
                 "is",
                 "are",
@@ -701,15 +701,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the secretary', we use 'is not'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the secretary', мы используем 'is not'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the secretary', we use 'is not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the secretary', мы используем 'is not'."
+            correctFeedback: "Correct! With 'He', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'He' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is not'."
         },
         {
-            question: "Select the correct negative form:",
-            questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "These apprentices ___ not ready for independent work yet.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "They ___ not hairdressers.",
             options: [
                 "are",
                 "is",
@@ -717,15 +717,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'these apprentices', we use 'are not'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'these apprentices', мы используем 'are not'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'these apprentices', we use 'are not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'these apprentices', мы используем 'are not'."
+            correctFeedback: "Correct! With 'They', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'They' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are not'."
         },
         {
-            question: "Choose the appropriate negative form:",
-            questionRu: "Выберите подходящую отрицательную форму:",
-            sentence: "I ___ not interested in relocating for this position.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "I ___ not a shop assistant.",
             options: [
                 "am",
                 "is",
@@ -733,15 +733,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'I', we use 'am not' in negative job preferences.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am not' в отрицательных предпочтениях по работе.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am not' in negative statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am not' в отрицательных утверждениях."
+            correctFeedback: "Correct! With 'I', the negative is 'am not'.",
+            correctFeedbackRu: "Правильно! С 'I' отрицание — 'am not'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am not'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am not'."
         },
         {
-            question: "Fill in the negative workplace statement:",
-            questionRu: "Заполните отрицательное утверждение о рабочем месте:",
-            sentence: "The supervisor ___ not satisfied with the project timeline.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "She ___ not a cleaner.",
             options: [
                 "is",
                 "are",
@@ -749,15 +749,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular job titles like 'the supervisor', we use 'is not'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the supervisor', мы используем 'is not'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the supervisor', we use 'is not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the supervisor', мы используем 'is not'."
+            correctFeedback: "Correct! With 'She', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'She' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is not'."
         },
         {
-            question: "Complete the negative career statement:",
-            questionRu: "Дополните отрицательное утверждение о карьере:",
-            sentence: "We ___ not planning to hire additional staff this quarter.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "You ___ not a builder.",
             options: [
                 "are",
                 "is",
@@ -765,47 +765,47 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'we', we use 'are not' in negative planning statements.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are not' в отрицательных утверждениях о планах.",
-            incorrectFeedback: "Incorrect. With 'we', we use 'are not' in negative statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы используем 'are not' в отрицательных утверждениях."
+            correctFeedback: "Correct! With 'You', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'You' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are not'."
         },
         {
-            question: "Select the right negative form:",
-            questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "The freelance designer ___ not working on our project anymore.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "We ___ not students.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the freelance designer', we use 'is not'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the freelance designer', мы используем 'is not'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the freelance designer', we use 'is not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the freelance designer', мы используем 'is not'."
+            correctFeedback: "Correct! With 'We', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'We' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are not'."
         },
         {
-            question: "Choose the correct negative statement:",
-            questionRu: "Выберите правильное отрицательное утверждение:",
-            sentence: "You ___ not qualified for this senior management role.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "Tom ___ not an engineer.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With 'you', we use 'are not' in qualification statements.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are not' в утверждениях о квалификации.",
-            incorrectFeedback: "Incorrect. With 'you', we use 'are not' in negative statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы используем 'are not' в отрицательных утверждениях."
+            correctFeedback: "Correct! With 'Tom', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'Tom' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'Tom', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'Tom' нужно использовать 'is not'."
         },
         {
-            question: "Fill in the workplace negative:",
-            questionRu: "Заполните отрицание о рабочем месте:",
-            sentence: "The company policies ___ not flexible regarding remote work.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "My parents ___ not artists.",
             options: [
                 "are",
                 "is",
@@ -813,31 +813,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the company policies', we use 'are not'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the company policies', мы используем 'are not'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the company policies', we use 'are not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the company policies', мы используем 'are not'."
+            correctFeedback: "Correct! With 'My parents', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'My parents' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'My parents', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'My parents' нужно использовать 'are not'."
         },
         {
-            question: "Complete the professional negative:",
-            questionRu: "Дополните профессиональное отрицание:",
-            sentence: "His work performance ___ not meeting our expectations.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "I ___ not an actor.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'his work performance', we use 'is not'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'his work performance', мы используем 'is not'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'his work performance', we use 'is not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'his work performance', мы используем 'is not'."
+            correctFeedback: "Correct! With 'I', the negative is 'am not'.",
+            correctFeedbackRu: "Правильно! С 'I' отрицание — 'am not'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am not'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am not'."
         },
         {
-            question: "Select the appropriate negative form:",
-            questionRu: "Выберите подходящую отрицательную форму:",
-            sentence: "The training sessions ___ not mandatory for experienced employees.",
+            question: "Complete the negative sentence:",
+            questionRu: "Дополните отрицательное предложение:",
+            sentence: "You ___ not a teacher.",
             options: [
                 "are",
                 "is",
@@ -845,24 +845,24 @@ window.grammarExercises['to-be']['to-be-with-jobs-page5'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'the training sessions', we use 'are not'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the training sessions', мы используем 'are not'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the training sessions', we use 'are not'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the training sessions', мы используем 'are not'."
+            correctFeedback: "Correct! With 'You', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'You' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are not'."
         }
     ]
 };
 
 /* ============================================
-Page 6: "to be" with job skills and qualifications
+Page 6: "to be" with groups of workers
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page6'] = {
-    title: "'To Be' with jobs - Skills and Qualifications",
+    title: "'To Be' with jobs - Talking About Groups of Workers",
     multipleChoice: [
         {
-            question: "Complete the skills statement:",
-            questionRu: "Дополните утверждение о навыках:",
-            sentence: "Communication skills ___ essential for customer service representatives.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The teachers ___ very kind.",
             options: [
                 "are",
                 "is",
@@ -870,31 +870,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page6'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'communication skills', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'communication skills', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'communication skills', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'communication skills', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The teachers'.",
+            correctFeedbackRu: "Правильно! С 'The teachers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The teachers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The teachers' нужно использовать 'are'."
         },
         {
-            question: "Fill in the qualification statement:",
-            questionRu: "Заполните утверждение о квалификации:",
-            sentence: "A bachelor's degree ___ required for this engineering position.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The doctors ___ very friendly.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'a bachelor's degree', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'a bachelor's degree', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'a bachelor's degree', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'a bachelor's degree', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The doctors'.",
+            correctFeedbackRu: "Правильно! С 'The doctors' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The doctors', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The doctors' нужно использовать 'are'."
         },
         {
-            question: "Select the correct form for abilities:",
-            questionRu: "Выберите правильную форму для способностей:",
-            sentence: "Problem-solving abilities ___ highly valued in our organization.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The nurses ___ very busy.",
             options: [
                 "are",
                 "is",
@@ -902,31 +902,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page6'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'problem-solving abilities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'problem-solving abilities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'problem-solving abilities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'problem-solving abilities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The nurses'.",
+            correctFeedbackRu: "Правильно! С 'The nurses' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The nurses', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The nurses' нужно использовать 'are'."
         },
         {
-            question: "Choose the appropriate verb for experience:",
-            questionRu: "Выберите подходящий глагол для опыта:",
-            sentence: "Five years of experience ___ preferred for this managerial role.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The engineers ___ very tired.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With time expressions like 'five years of experience', we use 'is'.",
-            correctFeedbackRu: "Правильно! С выражениями времени, как 'five years of experience', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With time expressions like 'five years of experience', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С выражениями времени, как 'five years of experience', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The engineers'.",
+            correctFeedbackRu: "Правильно! С 'The engineers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The engineers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The engineers' нужно использовать 'are'."
         },
         {
-            question: "Complete the competency statement:",
-            questionRu: "Дополните утверждение о компетенции:",
-            sentence: "Leadership qualities ___ crucial for team coordinators.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The chefs ___ very happy.",
             options: [
                 "are",
                 "is",
@@ -934,47 +934,47 @@ window.grammarExercises['to-be']['to-be-with-jobs-page6'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'leadership qualities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'leadership qualities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'leadership qualities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'leadership qualities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The chefs'.",
+            correctFeedbackRu: "Правильно! С 'The chefs' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The chefs', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The chefs' нужно использовать 'are'."
         },
         {
-            question: "Fill in the certification requirement:",
-            questionRu: "Заполните требование к сертификации:",
-            sentence: "Professional certification ___ mandatory for safety inspectors.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The drivers ___ very helpful.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'professional certification', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'professional certification', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'professional certification', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'professional certification', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The drivers'.",
+            correctFeedbackRu: "Правильно! С 'The drivers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The drivers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The drivers' нужно использовать 'are'."
         },
         {
-            question: "Select the right form for expertise:",
-            questionRu: "Выберите правильную форму для экспертизы:",
-            sentence: "Technical expertise ___ what distinguishes senior developers.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The pilots ___ very polite.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'technical expertise', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'technical expertise', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'technical expertise', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'technical expertise', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The pilots'.",
+            correctFeedbackRu: "Правильно! С 'The pilots' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The pilots', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The pilots' нужно использовать 'are'."
         },
         {
-            question: "Choose the correct verb for languages:",
-            questionRu: "Выберите правильный глагол для языков:",
-            sentence: "Foreign languages ___ an advantage in international business.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The farmers ___ very careful.",
             options: [
                 "are",
                 "is",
@@ -982,56 +982,56 @@ window.grammarExercises['to-be']['to-be-with-jobs-page6'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'foreign languages', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'foreign languages', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'foreign languages', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'foreign languages', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The farmers'.",
+            correctFeedbackRu: "Правильно! С 'The farmers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The farmers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The farmers' нужно использовать 'are'."
         },
         {
-            question: "Complete the training statement:",
-            questionRu: "Дополните утверждение о тренинге:",
-            sentence: "On-the-job training ___ provided for all new recruits.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The artists ___ very hard-working.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'on-the-job training', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'on-the-job training', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'on-the-job training', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'on-the-job training', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The artists'.",
+            correctFeedbackRu: "Правильно! С 'The artists' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The artists', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The artists' нужно использовать 'are'."
         },
         {
-            question: "Fill in the professional skills statement:",
-            questionRu: "Заполните утверждение о профессиональных навыках:",
-            sentence: "Analytical thinking ___ fundamental for data analysts.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The mechanics ___ very proud.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'analytical thinking', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'analytical thinking', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'analytical thinking', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'analytical thinking', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The mechanics'.",
+            correctFeedbackRu: "Правильно! С 'The mechanics' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The mechanics', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The mechanics' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 7: "to be" with workplace conditions and benefits
+Page 7: "to be" with workplaces and locations
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page7'] = {
-    title: "'To Be' with jobs - Workplace Conditions",
+    title: "'To Be' with jobs - Where People Work",
     multipleChoice: [
         {
-            question: "Complete the benefits statement:",
-            questionRu: "Дополните утверждение о льготах:",
-            sentence: "Health insurance ___ included in our comprehensive benefits package.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "He, a waiter, ___ at the hospital now.",
             options: [
                 "is",
                 "are",
@@ -1039,15 +1039,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page7'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'health insurance', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'health insurance', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'health insurance', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'health insurance', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'He'.",
+            correctFeedbackRu: "Правильно! С 'He' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is'."
         },
         {
-            question: "Fill in the working hours statement:",
-            questionRu: "Заполните утверждение о рабочих часах:",
-            sentence: "Flexible working hours ___ available for senior staff members.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "They, drivers, ___ at the school now.",
             options: [
                 "are",
                 "is",
@@ -1055,31 +1055,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page7'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'flexible working hours', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'flexible working hours', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'flexible working hours', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'flexible working hours', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'They'.",
+            correctFeedbackRu: "Правильно! С 'They' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are'."
         },
         {
-            question: "Select the correct form for vacation policy:",
-            questionRu: "Выберите правильную форму для политики отпусков:",
-            sentence: "Paid vacation time ___ generous at this corporation.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I, a pilot, ___ in the kitchen now.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'paid vacation time', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'paid vacation time', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'paid vacation time', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'paid vacation time', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Choose the appropriate verb for salary:",
-            questionRu: "Выберите подходящий глагол для зарплаты:",
-            sentence: "The starting salary ___ competitive compared to industry standards.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "She, a farmer, ___ at the garage now.",
             options: [
                 "is",
                 "are",
@@ -1087,15 +1087,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page7'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the starting salary', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the starting salary', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the starting salary', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the starting salary', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'She'.",
+            correctFeedbackRu: "Правильно! С 'She' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is'."
         },
         {
-            question: "Complete the workspace statement:",
-            questionRu: "Дополните утверждение о рабочем пространстве:",
-            sentence: "Modern office facilities ___ designed for employee comfort.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You, a singer, ___ at the airport now.",
             options: [
                 "are",
                 "is",
@@ -1103,289 +1103,289 @@ window.grammarExercises['to-be']['to-be-with-jobs-page7'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'modern office facilities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'modern office facilities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'modern office facilities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'modern office facilities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Fill in the retirement plan statement:",
-            questionRu: "Заполните утверждение о пенсионном плане:",
-            sentence: "The retirement plan ___ one of the best features of working here.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "We, police officers, ___ on the farm now.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the retirement plan', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the retirement plan', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the retirement plan', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the retirement plan', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'We'.",
+            correctFeedbackRu: "Правильно! С 'We' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are'."
         },
         {
-            question: "Select the right form for bonuses:",
-            questionRu: "Выберите правильную форму для бонусов:",
-            sentence: "Performance bonuses ___ awarded quarterly to outstanding employees.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Tom, a firefighter, ___ at the shop now.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'performance bonuses', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'performance bonuses', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'performance bonuses', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'performance bonuses', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'Tom'.",
+            correctFeedbackRu: "Правильно! С 'Tom' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Tom', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Tom' нужно использовать 'is'."
         },
         {
-            question: "Choose the correct verb for work environment:",
-            questionRu: "Выберите правильный глагол для рабочей среды:",
-            sentence: "The work environment ___ collaborative and supportive.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "My parents, mechanics, ___ at the station now.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the work environment', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the work environment', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the work environment', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the work environment', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'My parents'.",
+            correctFeedbackRu: "Правильно! С 'My parents' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My parents', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My parents' нужно использовать 'are'."
         },
         {
-            question: "Complete the professional development statement:",
-            questionRu: "Дополните утверждение о профессиональном развитии:",
-            sentence: "Training opportunities ___ abundant for ambitious employees.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Anna, a hairdresser, ___ in the office now.",
             options: [
-                "are",
                 "is",
+                "are",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'training opportunities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'training opportunities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'training opportunities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'training opportunities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'Anna'.",
+            correctFeedbackRu: "Правильно! С 'Anna' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Anna', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Anna' нужно использовать 'is'."
         },
         {
-            question: "Fill in the job security statement:",
-            questionRu: "Заполните утверждение о стабильности работы:",
-            sentence: "Job security ___ important for employees with families.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I, a shop assistant, ___ at the salon now.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'job security', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'job security', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'job security', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'job security', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         }
     ]
 };
 
 /* ============================================
-Page 8: "to be" with job interviews and applications 
+Page 8: "to be" with more job questions
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page8'] = {
-    title: "'To Be' with jobs - Job Interviews and Applications",
+    title: "'To Be' with jobs - More Questions About Jobs",
     multipleChoice: [
         {
-            question: "Complete the interview preparation statement:",
-            questionRu: "Дополните утверждение о подготовке к интервью:",
-            sentence: "Mock interviews ___ helpful for building confidence before the real thing.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ My friend a student?",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "Is",
+                "Are",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'mock interviews', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'mock interviews', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'mock interviews', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'mock interviews', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'My friend' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My friend' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is My friend a student?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Fill in the application process statement:",
-            questionRu: "Заполните утверждение о процессе подачи заявления:",
-            sentence: "The application deadline ___ approaching quickly this month.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ My friends engineers?",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "Are",
+                "Is",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the application deadline', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the application deadline', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the application deadline', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the application deadline', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'My friends' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My friends' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are My friends engineers?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Select the correct form for references:",
-            questionRu: "Выберите правильную форму для рекомендаций:",
-            sentence: "Professional references ___ required for all final candidates.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ I an artist?",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "Am",
+                "Is",
+                "Are",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'professional references', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'professional references', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'professional references', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'professional references', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'I' start with 'Am'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'I' начинаются с 'Am'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Am': 'Am I an artist?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Am'."
         },
         {
-            question: "Choose the appropriate verb for cover letters:",
-            questionRu: "Выберите подходящий глагол для сопроводительных писем:",
-            sentence: "A well-written cover letter ___ essential for making a good first impression.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ you an actor?",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "Are",
+                "Is",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'a well-written cover letter', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'a well-written cover letter', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'a well-written cover letter', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'a well-written cover letter', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'You' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'You' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are you an actor?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the interview scheduling statement:",
-            questionRu: "Дополните утверждение о планировании интервью:",
-            sentence: "Follow-up interviews ___ scheduled for next week with top candidates.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Mr. Lee a teacher?",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "Is",
+                "Are",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'follow-up interviews', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'follow-up interviews', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'follow-up interviews', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'follow-up interviews', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'Mr. Lee' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Mr. Lee' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is Mr. Lee a teacher?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Fill in the resume statement:",
-            questionRu: "Заполните утверждение о резюме:",
-            sentence: "Your resume ___ impressive and shows excellent career progression.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Her brothers doctors?",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "Are",
+                "Is",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'your resume', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'your resume', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'your resume', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'your resume', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'Her brothers' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Her brothers' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are Her brothers doctors?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Select the right form for recruitment:",
-            questionRu: "Выберите правильную форму для найма:",
-            sentence: "The recruitment process ___ more competitive than expected this year.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Mrs. Brown a nurse?",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "Is",
+                "Are",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the recruitment process', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the recruitment process', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the recruitment process', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the recruitment process', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'Mrs. Brown' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Mrs. Brown' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is Mrs. Brown a nurse?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Choose the correct verb for background checks:",
-            questionRu: "Выберите правильный глагол для проверки анкетных данных:",
-            sentence: "Background checks ___ standard procedure for security-sensitive positions.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ His sisters dentists?",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "Are",
+                "Is",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'background checks', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'background checks', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'background checks', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'background checks', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'His sisters' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'His sisters' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are': 'Are His sisters dentists?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the hiring decision statement:",
-            questionRu: "Дополните утверждение о решении по найму:",
-            sentence: "The final hiring decision ___ based on multiple assessment criteria.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ I a chef?",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "Am",
+                "Is",
+                "Are",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'the final hiring decision', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the final hiring decision', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the final hiring decision', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the final hiring decision', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'I' start with 'Am'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'I' начинаются с 'Am'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Am': 'Am I a chef?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Am'."
         },
         {
-            question: "Fill in the candidate evaluation statement:",
-            questionRu: "Заполните утверждение об оценке кандидата:",
-            sentence: "Technical assessments ___ part of our comprehensive evaluation process.",
+            question: "Form the question:",
+            questionRu: "Составьте вопрос:",
+            sentence: "___ Her father a waiter?",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "Is",
+                "Are",
+                "Am",
+                "Be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'technical assessments', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'technical assessments', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'technical assessments', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'technical assessments', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'Her father' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Her father' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is': 'Is Her father a waiter?'",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         }
     ]
 };
 
 /* ============================================
-Page 9: "to be" with teamwork and collaboration 
+Page 9: "to be" talking about your own job
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
-    title: "'To Be' with jobs - Teamwork and Collaboration",
+    title: "'To Be' with jobs - Talking About My Job and Yours",
     multipleChoice: [
         {
-            question: "Complete the team dynamics statement:",
-            questionRu: "Дополните утверждение о командной динамике:",
-            sentence: "Effective communication ___ the foundation of successful teamwork.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I ___ a nurse.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'effective communication', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'effective communication', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'effective communication', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'effective communication', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Fill in the project collaboration statement:",
-            questionRu: "Заполните утверждение о сотрудничестве в проекте:",
-            sentence: "Cross-departmental meetings ___ essential for project coordination.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You ___ a dentist.",
             options: [
                 "are",
                 "is",
@@ -1393,15 +1393,15 @@ window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'cross-departmental meetings', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'cross-departmental meetings', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'cross-departmental meetings', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'cross-departmental meetings', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Select the correct form for team building:",
-            questionRu: "Выберите правильную форму для командообразования:",
-            sentence: "Team building activities ___ organized monthly to improve workplace relationships.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "These people ___ chefs.",
             options: [
                 "are",
                 "is",
@@ -1409,47 +1409,47 @@ window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'team building activities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'team building activities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'team building activities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'team building activities', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'These people'.",
+            correctFeedbackRu: "Правильно! С 'These people' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'These people', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'These people' нужно использовать 'are'."
         },
         {
-            question: "Choose the appropriate verb for group projects:",
-            questionRu: "Выберите подходящий глагол для групповых проектов:",
-            sentence: "Collaborative problem-solving ___ more effective than individual efforts.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I ___ a waiter.",
             options: [
+                "am",
                 "is",
                 "are",
-                "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With gerund subjects like 'collaborative problem-solving', we use 'is'.",
-            correctFeedbackRu: "Правильно! С герундиальными подлежащими, как 'collaborative problem-solving', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With gerund subjects like 'collaborative problem-solving', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С герундиальными подлежащими, как 'collaborative problem-solving', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Complete the delegation statement:",
-            questionRu: "Дополните утверждение о делегировании:",
-            sentence: "Task delegation ___ crucial for managing large-scale projects efficiently.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You ___ a driver.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'task delegation', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'task delegation', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'task delegation', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'task delegation', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Fill in the team performance statement:",
-            questionRu: "Заполните утверждение о командной эффективности:",
-            sentence: "Regular performance reviews ___ beneficial for team improvement.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "The students ___ pilots.",
             options: [
                 "are",
                 "is",
@@ -1457,31 +1457,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'regular performance reviews', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'regular performance reviews', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'regular performance reviews', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'regular performance reviews', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The students'.",
+            correctFeedbackRu: "Правильно! С 'The students' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The students', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The students' нужно использовать 'are'."
         },
         {
-            question: "Select the right form for conflict resolution:",
-            questionRu: "Выберите правильную форму для разрешения конфликтов:",
-            sentence: "Conflict resolution skills ___ valuable assets in any professional environment.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "I ___ a farmer.",
             options: [
-                "are",
-                "is",
                 "am",
+                "is",
+                "are",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'conflict resolution skills', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'conflict resolution skills', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'conflict resolution skills', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'conflict resolution skills', мы используем 'are'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
-            question: "Choose the correct verb for brainstorming:",
-            questionRu: "Выберите правильный глагол для мозгового штурма:",
-            sentence: "Brainstorming sessions ___ scheduled every Friday afternoon.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "You ___ a singer.",
             options: [
                 "are",
                 "is",
@@ -1489,31 +1489,31 @@ window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'brainstorming sessions', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'brainstorming sessions', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'brainstorming sessions', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'brainstorming sessions', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
-            question: "Complete the workplace synergy statement:",
-            questionRu: "Дополните утверждение о рабочей синергии:",
-            sentence: "Team synergy ___ achieved when everyone contributes their unique strengths.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "Those men ___ police officers.",
             options: [
-                "is",
                 "are",
+                "is",
                 "am",
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'team synergy', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'team synergy', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'team synergy', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'team synergy', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'Those men'.",
+            correctFeedbackRu: "Правильно! С 'Those men' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'Those men', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'Those men' нужно использовать 'are'."
         },
         {
-            question: "Fill in the collaborative tools statement:",
-            questionRu: "Заполните утверждение о средствах сотрудничества:",
-            sentence: "Digital collaboration platforms ___ transforming how remote teams work together.",
+            question: "Complete the sentence:",
+            questionRu: "Дополните предложение:",
+            sentence: "My friends ___ firefighters.",
             options: [
                 "are",
                 "is",
@@ -1521,179 +1521,179 @@ window.grammarExercises['to-be']['to-be-with-jobs-page9'] = {
                 "be"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'digital collaboration platforms', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'digital collaboration platforms', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'digital collaboration platforms', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'digital collaboration platforms', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'My friends'.",
+            correctFeedbackRu: "Правильно! С 'My friends' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My friends', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friends' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 10: "to be" with professional growth and development 
+Page 10: "to be" with 'a'/'an' review
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-page10'] = {
-    title: "'To Be' with jobs - Professional Growth",
+    title: "'To Be' with jobs - 'A' or 'An' Review",
     multipleChoice: [
         {
-            question: "Complete the career advancement statement:",
-            questionRu: "Дополните утверждение о карьерном росте:",
-            sentence: "Continuous learning ___ the key to staying relevant in today's job market.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "My friend is ___ cleaner.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With gerund subjects like 'continuous learning', we use 'is'.",
-            correctFeedbackRu: "Правильно! С герундиальными подлежащими, как 'continuous learning', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With gerund subjects like 'continuous learning', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С герундиальными подлежащими, как 'continuous learning', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'cleaner' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'cleaner' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'cleaner', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'cleaner' нужно использовать 'a'."
         },
         {
-            question: "Fill in the skill development statement:",
-            questionRu: "Заполните утверждение о развитии навыков:",
-            sentence: "Online courses ___ becoming increasingly popular for professional development.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "I am ___ builder.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'online courses', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'online courses', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'online courses', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'online courses', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'builder' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'builder' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'builder', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'builder' нужно использовать 'a'."
         },
         {
-            question: "Select the correct form for mentorship:",
-            questionRu: "Выберите правильную форму для наставничества:",
-            sentence: "A good mentor ___ invaluable for navigating complex career decisions.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "Mr. Lee is ___ student.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'a good mentor', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'a good mentor', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'a good mentor', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'a good mentor', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'student' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'student' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'student', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'student' нужно использовать 'a'."
         },
         {
-            question: "Choose the appropriate verb for conferences:",
-            questionRu: "Выберите подходящий глагол для конференций:",
-            sentence: "Industry conferences ___ excellent opportunities for professional networking.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "You are ___ engineer.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "an",
+                "a",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'industry conferences', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'industry conferences', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'industry conferences', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'industry conferences', мы используем 'are'."
+            correctFeedback: "Correct! We use 'an' before 'engineer' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'engineer' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'engineer', we use 'an', not 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'engineer' нужно использовать 'an'."
         },
         {
-            question: "Complete the specialization statement:",
-            questionRu: "Дополните утверждение о специализации:",
-            sentence: "Career specialization ___ often more beneficial than trying to be a generalist.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "Mrs. Brown is ___ artist.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "an",
+                "a",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With abstract singular subjects like 'career specialization', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'career specialization', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'career specialization', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'career specialization', мы используем 'is'."
+            correctFeedback: "Correct! We use 'an' before 'artist' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'artist' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'artist', we use 'an', not 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'artist' нужно использовать 'an'."
         },
         {
-            question: "Fill in the professional portfolio statement:",
-            questionRu: "Заполните утверждение о профессиональном портфолио:",
-            sentence: "Portfolio projects ___ concrete evidence of your capabilities and achievements.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "I am ___ actor.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "an",
+                "a",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'portfolio projects', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'portfolio projects', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'portfolio projects', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'portfolio projects', мы используем 'are'."
+            correctFeedback: "Correct! We use 'an' before 'actor' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'actor' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'actor', we use 'an', not 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'actor' нужно использовать 'an'."
         },
         {
-            question: "Select the right form for career transitions:",
-            questionRu: "Выберите правильную форму для карьерных переходов:",
-            sentence: "Career transitions ___ challenging but often lead to greater satisfaction.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "Her father is ___ teacher.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With plural subjects like 'career transitions', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'career transitions', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'career transitions', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'career transitions', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'teacher' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'teacher' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'teacher', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'teacher' нужно использовать 'a'."
         },
         {
-            question: "Choose the correct verb for professional associations:",
-            questionRu: "Выберите правильный глагол для профессиональных ассоциаций:",
-            sentence: "Membership in professional associations ___ beneficial for career advancement.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "You are ___ doctor.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With singular subjects like 'membership', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'membership', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'membership', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'membership', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'doctor' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'doctor' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'doctor', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'doctor' нужно использовать 'a'."
         },
         {
-            question: "Complete the innovation statement:",
-            questionRu: "Дополните утверждение об инновациях:",
-            sentence: "Creative thinking and innovation ___ highly valued in modern workplaces.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "He is ___ nurse.",
             options: [
-                "are",
-                "is",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With compound subjects like 'creative thinking and innovation', we use 'are'.",
-            correctFeedbackRu: "Правильно! С составными подлежащими, как 'creative thinking and innovation', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With compound subjects like 'creative thinking and innovation', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С составными подлежащими, как 'creative thinking and innovation', мы используем 'are'."
+            correctFeedback: "Correct! We use 'a' before 'nurse' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'nurse' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'nurse', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'nurse' нужно использовать 'a'."
         },
         {
-            question: "Fill in the work-life balance statement:",
-            questionRu: "Заполните утверждение о балансе работы и жизни:",
-            sentence: "Achieving work-life balance ___ essential for long-term career sustainability.",
+            question: "Choose 'a' or 'an':",
+            questionRu: "Выберите 'a' или 'an':",
+            sentence: "She is ___ dentist.",
             options: [
-                "is",
-                "are",
-                "am",
-                "be"
+                "a",
+                "an",
+                "the",
+                "some"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! With gerund subjects like 'achieving work-life balance', we use 'is'.",
-            correctFeedbackRu: "Правильно! С герундиальными подлежащими, как 'achieving work-life balance', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With gerund subjects like 'achieving work-life balance', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С герундиальными подлежащими, как 'achieving work-life balance', мы используем 'is'."
+            correctFeedback: "Correct! We use 'a' before 'dentist' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'dentist' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'dentist', we use 'a', not 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'dentist' нужно использовать 'a'."
         }
     ]
 };
@@ -1715,1183 +1715,1183 @@ window.grammarExercises['to-be']['to-be-with-jobs-gap-page1'] = {
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "My cousin ____ a veterinarian at the animal clinic.",
+            sentence: "He ____ a doctor.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular family members like 'my cousin', we use 'is'.",
-            correctFeedbackRu: "Правильно! С членами семьи в единственном числе, как 'my cousin', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'my cousin', we need to use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'my cousin', нужно использовать 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The flight attendants ____ preparing for departure.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural job titles like 'the flight attendants', we use 'are'.",
-            correctFeedbackRu: "Правильно! С должностями во множественном числе, как 'the flight attendants', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the flight attendants', we need to use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the flight attendants', нужно использовать 'are'."
+            correctFeedback: "Correct! We use 'is' with 'He'.",
+            correctFeedbackRu: "Правильно! С 'He' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ excited to start my new job as a graphic designer.",
+            sentence: "They ____ nurses.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'They'.",
+            correctFeedbackRu: "Правильно! С 'They' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I ____ a dentist.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we always use 'am' when expressing feelings about work.",
-            correctFeedbackRu: "Правильно! С 'I' мы всегда используем 'am' при выражении чувств о работе.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in personal statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в личных утверждениях."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The pharmacist ____ knowledgeable about all medications.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the pharmacist', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the pharmacist', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the pharmacist', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the pharmacist', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ perfectly suited for this marketing position.",
-            correctAnswer: "are",
+            sentence: "She ____ a chef.",
+            correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when discussing job suitability.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при обсуждении пригодности для работы.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in professional contexts.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в профессиональных контекстах."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The restaurant staff ____ busy during lunch hours.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With collective plural subjects like 'the restaurant staff', we use 'are'.",
-            correctFeedbackRu: "Правильно! С собирательными подлежащими во множественном числе, как 'the restaurant staff', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With collective plural subjects like 'the restaurant staff', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С собирательными подлежащими во множественном числе, как 'the restaurant staff', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'She'.",
+            correctFeedbackRu: "Правильно! С 'She' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This electrician ____ certified to work on high-voltage systems.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this electrician', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this electrician', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this electrician', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this electrician', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ planning to hire additional security guards.",
+            sentence: "You ____ a waiter.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing hiring plans.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении планов найма.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in planning statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях о планах."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The tour guide ____ fluent in three different languages.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the tour guide', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the tour guide', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the tour guide', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the tour guide', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The construction crew ____ working overtime to finish the project.",
+            sentence: "We ____ drivers.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With collective plural subjects like 'the construction crew', we use 'are'.",
-            correctFeedbackRu: "Правильно! С собирательными подлежащими во множественном числе, как 'the construction crew', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With collective plural subjects like 'the construction crew', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С собирательными подлежащими во множественном числе, как 'the construction crew', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'We'.",
+            correctFeedbackRu: "Правильно! С 'We' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "Tom ____ a pilot.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'Tom'.",
+            correctFeedbackRu: "Правильно! С 'Tom' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Tom', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Tom' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I ____ a farmer.",
+            correctAnswer: "am",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "Anna ____ a singer.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'Anna'.",
+            correctFeedbackRu: "Правильно! С 'Anna' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Anna', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Anna' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "My parents ____ police officers.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'My parents'.",
+            correctFeedbackRu: "Правильно! С 'My parents' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My parents', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My parents' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 2: "to be" with job responsibilities - Fill in the Gaps
+Page 2: "to be" with family and friends' jobs - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page2'] = {
-    title: "'To Be' with jobs - Job Responsibilities and Duties",
+    title: "'To Be' with jobs - Family and Friends' Jobs",
     fillGaps: [
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The accountant ____ responsible for managing financial records.",
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "My mother ____ a chef.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the accountant', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the accountant', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the accountant', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the accountant', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'My mother'.",
+            correctFeedbackRu: "Правильно! С 'My mother' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My mother', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My mother' нужно использовать 'is'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Customer service representatives ____ trained to handle complaints professionally.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural job titles like 'customer service representatives', we use 'are'.",
-            correctFeedbackRu: "Правильно! С должностями во множественном числе, как 'customer service representatives', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'customer service representatives', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'customer service representatives', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ in charge of training new employees this month.",
-            correctAnswer: "am",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when describing work responsibilities.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при описании рабочих обязанностей.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in responsibility statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях об обязанностях."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The laboratory technician ____ careful when handling dangerous chemicals.",
+            sentence: "My father ____ a waiter.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the laboratory technician', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the laboratory technician', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the laboratory technician', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the laboratory technician', мы используем 'is'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ expected to arrive at work punctually every day.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when stating work expectations.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при изложении рабочих ожиданий.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in expectation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях об ожиданиях."
+            correctFeedback: "Correct! We use 'is' with 'My father'.",
+            correctFeedbackRu: "Правильно! С 'My father' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My father', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My father' нужно использовать 'is'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The maintenance workers ____ skilled at repairing industrial equipment.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural job titles like 'the maintenance workers', we use 'are'.",
-            correctFeedbackRu: "Правильно! С должностями во множественном числе, как 'the maintenance workers', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the maintenance workers', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the maintenance workers', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This surgeon ____ performing three operations today.",
+            sentence: "My uncle ____ a driver.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this surgeon', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this surgeon', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this surgeon', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this surgeon', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'My uncle'.",
+            correctFeedbackRu: "Правильно! С 'My uncle' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My uncle', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My uncle' нужно использовать 'is'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ committed to providing excellent customer service.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when expressing commitments.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при выражении обязательств.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in commitment statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях об обязательствах."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The project coordinator ____ organizing weekly team meetings.",
+            sentence: "My aunt ____ a pilot.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the project coordinator', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the project coordinator', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the project coordinator', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the project coordinator', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'My aunt'.",
+            correctFeedbackRu: "Правильно! С 'My aunt' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My aunt', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My aunt' нужно использовать 'is'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The sales team ____ focused on achieving quarterly targets.",
+            sentence: "My cousin ____ a farmer.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'My cousin'.",
+            correctFeedbackRu: "Правильно! С 'My cousin' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My cousin', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My cousin' нужно использовать 'is'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "My grandparents ____ singers.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With collective plural subjects like 'the sales team', we use 'are'.",
-            correctFeedbackRu: "Правильно! С собирательными подлежащими во множественном числе, как 'the sales team', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With collective plural subjects like 'the sales team', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С собирательными подлежащими во множественном числе, как 'the sales team', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'My grandparents'.",
+            correctFeedbackRu: "Правильно! С 'My grandparents' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My grandparents', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My grandparents' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "Our neighbors ____ police officers.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'Our neighbors'.",
+            correctFeedbackRu: "Правильно! С 'Our neighbors' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'Our neighbors', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'Our neighbors' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "My brothers ____ firefighters.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'My brothers'.",
+            correctFeedbackRu: "Правильно! С 'My brothers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My brothers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My brothers' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "Her mother ____ a mechanic.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'Her mother'.",
+            correctFeedbackRu: "Правильно! С 'Her mother' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Her mother', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Her mother' нужно использовать 'is'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "His father ____ a hairdresser.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'His father'.",
+            correctFeedbackRu: "Правильно! С 'His father' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'His father', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'His father' нужно использовать 'is'."
         }
     ]
 };
 
 /* ============================================
-Page 3: "to be" with workplace conditions - Fill in the Gaps
+Page 3: "to be" with workplaces - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page3'] = {
-    title: "'To Be' with jobs - Working Conditions",
+    title: "'To Be' with jobs - Where Are They?",
     fillGaps: [
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The working conditions ____ excellent at this technology company.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the working conditions', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the working conditions', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the working conditions', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the working conditions', мы используем 'are'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The office atmosphere ____ relaxed and creative.",
+            sentence: "My brother, a pilot, ____ at the garage now.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the office atmosphere', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the office atmosphere', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the office atmosphere', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the office atmosphere', мы используем 'is'."
+            correctFeedback: "Correct! We use 'is' with 'My brother'.",
+            correctFeedbackRu: "Правильно! С 'My brother' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My brother', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My brother' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ comfortable with the flexible schedule they offer.",
+            sentence: "These people, farmers, ____ at the airport now.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'These people'.",
+            correctFeedbackRu: "Правильно! С 'These people' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'These people', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'These people' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I, a singer, ____ on the farm now.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when expressing comfort with work arrangements.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при выражении комфорта с рабочими условиями.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in comfort statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о комфорте."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The cafeteria food ____ nutritious and reasonably priced.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With uncountable subjects like 'the cafeteria food', we use 'is'.",
-            correctFeedbackRu: "Правильно! С неисчисляемыми подлежащими, как 'the cafeteria food', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With uncountable subjects like 'the cafeteria food', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С неисчисляемыми подлежащими, как 'the cafeteria food', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ welcome to use the gym facilities during breaks.",
-            correctAnswer: "are",
+            sentence: "My sister, a police officer, ____ at the shop now.",
+            correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when offering workplace amenities.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при предложении рабочих удобств.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in welcome statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в приветственных утверждениях."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The parking spaces ____ reserved for employees only.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the parking spaces', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the parking spaces', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the parking spaces', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the parking spaces', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'My sister'.",
+            correctFeedbackRu: "Правильно! С 'My sister' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My sister', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My sister' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This building ____ equipped with state-of-the-art security systems.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this building', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this building', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this building', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this building', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ satisfied with the new air conditioning system.",
+            sentence: "You, a firefighter, ____ at the station now.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when expressing satisfaction.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при выражении удовлетворения.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in satisfaction statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях об удовлетворении."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The break room ____ furnished with comfortable seating areas.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the break room', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the break room', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the break room', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the break room', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The conference rooms ____ available for booking online.",
+            sentence: "The students, mechanics, ____ in the office now.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the conference rooms', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the conference rooms', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the conference rooms', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the conference rooms', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The students'.",
+            correctFeedbackRu: "Правильно! С 'The students' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The students', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The students' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "My friend, a hairdresser, ____ at the salon now.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'My friend'.",
+            correctFeedbackRu: "Правильно! С 'My friend' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My friend', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friend' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "Those men, shop assistants, ____ at the hospital now.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'Those men'.",
+            correctFeedbackRu: "Правильно! С 'Those men' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'Those men', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'Those men' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "Mr. Lee, a cleaner, ____ at the school now.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'Mr. Lee'.",
+            correctFeedbackRu: "Правильно! С 'Mr. Lee' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Mr. Lee', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Mr. Lee' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I, a builder, ____ in the kitchen now.",
+            correctAnswer: "am",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         }
     ]
 };
 
 /* ============================================
-Page 4: "to be" with career development - Fill in the Gaps
+Page 4: "to be" with 'a'/'an' and jobs - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page4'] = {
-    title: "'To Be' with jobs - Career Development and Progress",
+    title: "'To Be' with jobs - 'A' or 'An' with Jobs",
     fillGaps: [
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Professional certifications ____ important for advancement in this field.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'professional certifications', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'professional certifications', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'professional certifications', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'professional certifications', мы используем 'are'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "I am ____ firefighter.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'firefighter' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'firefighter' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'firefighter', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'firefighter' нужно использовать 'a'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The training program ____ designed to improve leadership skills.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the training program', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the training program', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the training program', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the training program', мы используем 'is'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "He is ____ mechanic.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'mechanic' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'mechanic' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'mechanic', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'mechanic' нужно использовать 'a'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ considering pursuing an MBA degree next year.",
-            correctAnswer: "am",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when discussing future educational plans.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при обсуждении будущих образовательных планов.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in planning statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о планах."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "She is ____ hairdresser.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'hairdresser' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'hairdresser' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'hairdresser', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'hairdresser' нужно использовать 'a'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The mentorship opportunities ____ available to all junior employees.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the mentorship opportunities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the mentorship opportunities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the mentorship opportunities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the mentorship opportunities', мы используем 'are'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "You are ____ shop assistant.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'shop assistant' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'shop assistant' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'shop assistant', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'shop assistant' нужно использовать 'a'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ eligible for promotion after completing the required courses.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when discussing eligibility requirements.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при обсуждении требований к соответствию.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in eligibility statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях о соответствии."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "Tom is ____ cleaner.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'cleaner' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'cleaner' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'cleaner', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'cleaner' нужно использовать 'a'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Networking events ____ scheduled monthly for career development.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'networking events', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'networking events', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'networking events', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'networking events', мы используем 'are'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "I am ____ builder.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'builder' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'builder' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'builder', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'builder' нужно использовать 'a'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This workshop ____ focused on developing communication skills.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this workshop', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this workshop', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this workshop', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this workshop', мы используем 'is'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "Anna is ____ student.",
+            correctAnswer: "a",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'a' before 'student' because it starts with a consonant sound.",
+            correctFeedbackRu: "Правильно! Перед 'student' мы используем 'a'.",
+            incorrectFeedback: "Incorrect. Before 'student', we use 'a'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'student' нужно использовать 'a'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ investing in employee development programs this year.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing company investments.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении инвестиций компании.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in investment statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях об инвестициях."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "My brother is ____ engineer.",
+            correctAnswer: "an",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'an' before 'engineer' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'engineer' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'engineer', we use 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'engineer' нужно использовать 'an'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The career counselor ____ helping employees identify growth opportunities.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular job titles like 'the career counselor', we use 'is'.",
-            correctFeedbackRu: "Правильно! С должностями в единственном числе, как 'the career counselor', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the career counselor', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the career counselor', мы используем 'is'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "You are ____ artist.",
+            correctAnswer: "an",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'an' before 'artist' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'artist' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'artist', we use 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'artist' нужно использовать 'an'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Skill-building seminars ____ offered quarterly to all departments.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'skill-building seminars', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'skill-building seminars', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'skill-building seminars', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'skill-building seminars', мы используем 'are'."
+            question: "Complete the sentence with 'a' or 'an':",
+            questionRu: "Заполните предложение словом 'a' или 'an':",
+            sentence: "My sister is ____ actor.",
+            correctAnswer: "an",
+            options: ["a", "an", "the", "some"],
+            correctFeedback: "Correct! We use 'an' before 'actor' because it starts with a vowel sound.",
+            correctFeedbackRu: "Правильно! Перед 'actor' мы используем 'an'.",
+            incorrectFeedback: "Incorrect. Before 'actor', we use 'an'.",
+            incorrectFeedbackRu: "Неправильно. Перед 'actor' нужно использовать 'an'."
         }
     ]
 };
 
 /* ============================================
-Page 5: "to be" with workplace challenges - Fill in the Gaps
+Page 5: "to be" with negative job statements - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page5'] = {
-    title: "'To Be' with jobs - Workplace Challenges",
+    title: "'To Be' with jobs - Negative Statements",
     fillGaps: [
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Workplace stress ____ a common issue in fast-paced industries.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "My friend ____ not a shop assistant.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'workplace stress', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'workplace stress', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'workplace stress', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'workplace stress', мы используем 'is'."
+            correctFeedback: "Correct! With 'My friend', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'My friend' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'My friend', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friend' нужно использовать 'is not'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The deadlines ____ challenging but achievable with proper planning.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "My friends ____ not cleaners.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the deadlines', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the deadlines', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the deadlines', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the deadlines', мы используем 'are'."
+            correctFeedback: "Correct! With 'My friends', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'My friends' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'My friends', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friends' нужно использовать 'are not'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ struggling to balance multiple projects simultaneously.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "I ____ not a builder.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when expressing current difficulties.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при выражении текущих трудностей.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in struggle statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о трудностях."
+            correctFeedback: "Correct! With 'I', the negative is 'am not'.",
+            correctFeedbackRu: "Правильно! С 'I' отрицание — 'am not'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am not'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am not'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The budget constraints ____ limiting our ability to expand the team.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the budget constraints', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the budget constraints', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the budget constraints', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the budget constraints', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ overwhelmed by the workload this quarter.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when describing emotional states.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при описании эмоциональных состояний.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in emotional state descriptions.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в описаниях эмоциональных состояний."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Technical difficulties ____ causing delays in the software development.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'technical difficulties', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'technical difficulties', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'technical difficulties', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'technical difficulties', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This problem ____ requiring immediate attention from senior management.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "Mr. Lee ____ not a student.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this problem', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this problem', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this problem', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this problem', мы используем 'is'."
+            correctFeedback: "Correct! With 'Mr. Lee', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'Mr. Lee' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'Mr. Lee', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'Mr. Lee' нужно использовать 'is not'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ facing unprecedented challenges in the current market.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "You ____ not an engineer.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing collective challenges.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении коллективных вызовов.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in challenge statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях о вызовах."
+            correctFeedback: "Correct! With 'You', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'You' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are not'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The solution ____ more complex than initially anticipated.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "Her brothers ____ not artists.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! With 'Her brothers', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'Her brothers' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'Her brothers', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'Her brothers' нужно использовать 'are not'."
+        },
+        {
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "Mrs. Brown ____ not an actor.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the solution', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the solution', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the solution', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the solution', мы используем 'is'."
+            correctFeedback: "Correct! With 'Mrs. Brown', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'Mrs. Brown' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'Mrs. Brown', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'Mrs. Brown' нужно использовать 'is not'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Resource limitations ____ preventing us from implementing new initiatives.",
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "His sisters ____ not teachers.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'resource limitations', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'resource limitations', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'resource limitations', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'resource limitations', мы используем 'are'."
+            correctFeedback: "Correct! With 'His sisters', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'His sisters' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'His sisters', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'His sisters' нужно использовать 'are not'."
+        },
+        {
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "I ____ not a doctor.",
+            correctAnswer: "am",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! With 'I', the negative is 'am not'.",
+            correctFeedbackRu: "Правильно! С 'I' отрицание — 'am not'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am not'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am not'."
+        },
+        {
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "You ____ not a nurse.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! With 'You', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'You' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are not'."
         }
     ]
 };
 
 /* ============================================
-Page 6: "to be" with job satisfaction and motivation - Fill in the Gaps
+Page 6: "to be" with feelings about jobs - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page6'] = {
-    title: "'To Be' with jobs - Job Satisfaction and Motivation",
+    title: "'To Be' with jobs - How People Feel About Their Job",
     fillGaps: [
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Employee satisfaction ____ directly linked to productivity levels.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'employee satisfaction', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'employee satisfaction', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'employee satisfaction', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'employee satisfaction', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The recognition programs ____ motivating employees to perform better.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'the recognition programs', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'the recognition programs', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'the recognition programs', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'the recognition programs', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ passionate about contributing to meaningful projects.",
+            sentence: "I, a builder, ____ very tired.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when expressing personal passion.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при выражении личной страсти.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in passion statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о страсти."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The work-life balance ____ excellent at this progressive company.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the work-life balance', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the work-life balance', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the work-life balance', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the work-life balance', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ valued for your innovative ideas and creative solutions.",
-            correctAnswer: "are",
+            sentence: "Her father, a student, ____ very happy.",
+            correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when expressing appreciation.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при выражении признательности.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in appreciation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях признательности."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Incentive bonuses ____ distributed based on individual performance.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'incentive bonuses', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'incentive bonuses', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'incentive bonuses', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'incentive bonuses', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'Her father'.",
+            correctFeedbackRu: "Правильно! С 'Her father' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Her father', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Her father' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This achievement ____ inspiring other team members to excel.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this achievement', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this achievement', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this achievement', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this achievement', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ grateful for the supportive management team.",
+            sentence: "The workers, engineers, ____ very helpful.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when expressing gratitude.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при выражении благодарности.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in gratitude expressions.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в выражениях благодарности."
+            correctFeedback: "Correct! We use 'are' with 'The workers'.",
+            correctFeedbackRu: "Правильно! С 'The workers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The workers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The workers' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The company culture ____ promoting creativity and innovation.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the company culture', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the company culture', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the company culture', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the company culture', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Personal achievements ____ celebrated and recognized by management.",
+            sentence: "You, an artist, ____ very polite.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'personal achievements', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'personal achievements', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'personal achievements', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'personal achievements', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "He, an actor, ____ very careful.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'He'.",
+            correctFeedbackRu: "Правильно! С 'He' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'He', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'He' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "They, teachers, ____ very hard-working.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'They'.",
+            correctFeedbackRu: "Правильно! С 'They' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I, a doctor, ____ very proud.",
+            correctAnswer: "am",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "She, a nurse, ____ very kind.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'is' with 'She'.",
+            correctFeedbackRu: "Правильно! С 'She' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "We, dentists, ____ very friendly.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'We'.",
+            correctFeedbackRu: "Правильно! С 'We' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'We', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'We' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "You, a chef, ____ very busy.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 7: "to be" with industry sectors - Fill in the Gaps
+Page 7: "to be" with types of jobs - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page7'] = {
-    title: "'To Be' with jobs - Industry Sectors",
+    title: "'To Be' with jobs - Types of Jobs",
     fillGaps: [
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The automotive industry ____ experiencing rapid technological changes.",
-            correctAnswer: "is",
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "The doctors ____ very helpful.",
+            correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular industry names like 'the automotive industry', we use 'is'.",
-            correctFeedbackRu: "Правильно! С названиями отраслей в единственном числе, как 'the automotive industry', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the automotive industry', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the automotive industry', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The doctors'.",
+            correctFeedbackRu: "Правильно! С 'The doctors' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The doctors', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The doctors' нужно использовать 'are'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Healthcare professionals ____ in high demand across all regions.",
+            sentence: "The nurses ____ very polite.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural professional groups like 'healthcare professionals', we use 'are'.",
-            correctFeedbackRu: "Правильно! С профессиональными группами во множественном числе, как 'healthcare professionals', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'healthcare professionals', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'healthcare professionals', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ interested in exploring opportunities in renewable energy.",
-            correctAnswer: "am",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when expressing career interests.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при выражении карьерных интересов.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in interest statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях об интересах."
+            correctFeedback: "Correct! We use 'are' with 'The nurses'.",
+            correctFeedbackRu: "Правильно! С 'The nurses' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The nurses', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The nurses' нужно использовать 'are'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The finance sector ____ known for its competitive salary packages.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular sector names like 'the finance sector', we use 'is'.",
-            correctFeedbackRu: "Правильно! С названиями секторов в единственном числе, как 'the finance sector', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the finance sector', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the finance sector', мы используем 'is'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ well-suited for a career in digital marketing.",
+            sentence: "The chefs ____ very careful.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when discussing career suitability.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при обсуждении карьерной пригодности.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in suitability statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях о пригодности."
+            correctFeedback: "Correct! We use 'are' with 'The chefs'.",
+            correctFeedbackRu: "Правильно! С 'The chefs' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The chefs', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The chefs' нужно использовать 'are'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Biotechnology companies ____ leading innovations in medical research.",
+            sentence: "The drivers ____ very hard-working.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural company types like 'biotechnology companies', we use 'are'.",
-            correctFeedbackRu: "Правильно! С типами компаний во множественном числе, как 'biotechnology companies', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'biotechnology companies', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'biotechnology companies', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This manufacturing plant ____ employing over 500 skilled workers.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this manufacturing plant', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this manufacturing plant', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this manufacturing plant', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this manufacturing plant', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The drivers'.",
+            correctFeedbackRu: "Правильно! С 'The drivers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The drivers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The drivers' нужно использовать 'are'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ expanding our operations into the telecommunications field.",
+            sentence: "The pilots ____ very proud.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing business expansion.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении расширения бизнеса.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in expansion statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях о расширении."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The entertainment industry ____ creating numerous job opportunities.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular industry names like 'the entertainment industry', we use 'is'.",
-            correctFeedbackRu: "Правильно! С названиями отраслей в единственном числе, как 'the entertainment industry', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the entertainment industry', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the entertainment industry', мы используем 'is'."
+            correctFeedback: "Correct! We use 'are' with 'The pilots'.",
+            correctFeedbackRu: "Правильно! С 'The pilots' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The pilots', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The pilots' нужно использовать 'are'."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
             questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Environmental consultants ____ becoming increasingly important for businesses.",
+            sentence: "The farmers ____ very kind.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural job titles like 'environmental consultants', we use 'are'.",
-            correctFeedbackRu: "Правильно! С должностями во множественном числе, как 'environmental consultants', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'environmental consultants', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'environmental consultants', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The farmers'.",
+            correctFeedbackRu: "Правильно! С 'The farmers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The farmers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The farmers' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "The singers ____ very friendly.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'The singers'.",
+            correctFeedbackRu: "Правильно! С 'The singers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The singers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The singers' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "The mechanics ____ very busy.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'The mechanics'.",
+            correctFeedbackRu: "Правильно! С 'The mechanics' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The mechanics', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The mechanics' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "The builders ____ very tired.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'The builders'.",
+            correctFeedbackRu: "Правильно! С 'The builders' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The builders', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The builders' нужно использовать 'are'."
+        },
+        {
+            question: "Fill in the blank with the correct form of 'to be':",
+            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
+            sentence: "The cleaners ____ very happy.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'The cleaners'.",
+            correctFeedbackRu: "Правильно! С 'The cleaners' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The cleaners', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The cleaners' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 8: "to be" with remote work and modern employment - Fill in the Gaps
+Page 8: "to be" with job questions - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page8'] = {
-    title: "'To Be' with jobs - Remote Work",
+    title: "'To Be' with jobs - Questions About Jobs",
     fillGaps: [
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Remote work ____ transforming traditional office environments.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'remote work', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'remote work', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'remote work', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'remote work', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Virtual meetings ____ scheduled throughout the week for different projects.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ you an engineer?",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'virtual meetings', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'virtual meetings', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'virtual meetings', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'virtual meetings', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'You' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'You' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ adapting well to the hybrid work model.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ Tom an artist?",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'Tom' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Tom' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ My parents actors?",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'My parents' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My parents' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ I a teacher?",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when describing adaptation processes.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при описании процессов адаптации.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in adaptation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях об адаптации."
+            correctFeedback: "Correct! Questions with 'I' start with 'Am'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'I' начинаются с 'Am'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Am'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Am'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Digital collaboration tools ____ essential for distributed teams.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'digital collaboration tools', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'digital collaboration tools', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'digital collaboration tools', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'digital collaboration tools', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ responsible for maintaining work-life boundaries at home.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when assigning responsibilities.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при назначении ответственности.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in responsibility assignments.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' при назначении ответственности."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Freelance opportunities ____ growing in the creative industries.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'freelance opportunities', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'freelance opportunities', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'freelance opportunities', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'freelance opportunities', мы используем 'are'."
-        },
-        {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This co-working space ____ designed for independent professionals.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ Anna a doctor?",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this co-working space', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this co-working space', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this co-working space', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this co-working space', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'Anna' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'Anna' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ implementing flexible scheduling policies for all employees.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ These people nurses?",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing policy implementation.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении внедрения политики.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in implementation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях о внедрении."
+            correctFeedback: "Correct! Questions with 'These people' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'These people' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         },
         {
-            question: "Complete the sentence with the correct form of 'to be':",
-            questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "The gig economy ____ providing alternative employment options.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ you a dentist?",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'You' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'You' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ My brother a chef?",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular economic concepts like 'the gig economy', we use 'is'.",
-            correctFeedbackRu: "Правильно! С экономическими понятиями в единственном числе, как 'the gig economy', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the gig economy', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the gig economy', мы используем 'is'."
+            correctFeedback: "Correct! Questions with 'My brother' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My brother' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         },
         {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Online portfolio platforms ____ helping professionals showcase their work.",
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ The students waiters?",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'online portfolio platforms', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'online portfolio platforms', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'online portfolio platforms', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'online portfolio platforms', мы используем 'are'."
+            correctFeedback: "Correct! Questions with 'The students' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'The students' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ My sister a driver?",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'My sister' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'My sister' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
         }
     ]
 };
 
 /* ============================================
-Page 9: "to be" with professional ethics and conduct - Fill in the Gaps
+Page 9: "to be" with groups of people - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page9'] = {
-    title: "'To Be' with jobs - Professional Ethics and Conduct",
+    title: "'To Be' with jobs - Talking About Groups of People",
     fillGaps: [
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Professional integrity ____ fundamental to building trust with clients.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'professional integrity', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'professional integrity', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'professional integrity', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'professional integrity', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Ethical guidelines ____ clearly outlined in the employee handbook.",
+            sentence: "Those men ____ actors.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'ethical guidelines', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'ethical guidelines', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'ethical guidelines', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'ethical guidelines', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'Those men'.",
+            correctFeedbackRu: "Правильно! С 'Those men' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'Those men', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'Those men' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ committed to maintaining confidentiality in all business dealings.",
+            sentence: "You ____ a teacher.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "My friends ____ doctors.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'My friends'.",
+            correctFeedbackRu: "Правильно! С 'My friends' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'My friends', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friends' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I ____ a nurse.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when expressing ethical commitments.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при выражении этических обязательств.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in commitment statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях об обязательствах."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "The code of conduct ____ applicable to all staff members.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular subjects like 'the code of conduct', we use 'is'.",
-            correctFeedbackRu: "Правильно! С подлежащими в единственном числе, как 'the code of conduct', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'the code of conduct', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'the code of conduct', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ expected to report any ethical violations immediately.",
+            sentence: "Her brothers ____ dentists.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when stating professional expectations.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при изложении профессиональных ожиданий.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in expectation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях об ожиданиях."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Workplace harassment policies ____ strictly enforced by management.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'workplace harassment policies', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'workplace harassment policies', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'workplace harassment policies', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'workplace harassment policies', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'Her brothers'.",
+            correctFeedbackRu: "Правильно! С 'Her brothers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'Her brothers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'Her brothers' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This training session ____ mandatory for all new hires.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this training session', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this training session', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this training session', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this training session', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ promoting a culture of transparency and accountability.",
+            sentence: "You ____ a chef.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing cultural promotion.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении продвижения культуры.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in cultural promotion statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях о продвижении культуры."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Fair treatment ____ guaranteed for all employees regardless of background.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'fair treatment', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'fair treatment', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'fair treatment', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'fair treatment', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Anti-discrimination measures ____ implemented across all departments.",
+            sentence: "His sisters ____ waiters.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'anti-discrimination measures', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'anti-discrimination measures', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'anti-discrimination measures', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'anti-discrimination measures', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'His sisters'.",
+            correctFeedbackRu: "Правильно! С 'His sisters' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'His sisters', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'His sisters' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "The workers ____ drivers.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'The workers'.",
+            correctFeedbackRu: "Правильно! С 'The workers' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The workers', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The workers' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I ____ a pilot.",
+            correctAnswer: "am",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "You ____ a farmer.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         }
     ]
 };
 
 /* ============================================
-Page 10: "to be" with future career trends - Fill in the Gaps
+Page 10: "to be" mixed review - Fill in the Gaps
 ============================================ */
 window.grammarExercises['to-be']['to-be-with-jobs-gap-page10'] = {
-    title: "'To Be' with jobs - Future Career Trends",
+    title: "'To Be' with jobs - Mixed Practice",
     fillGaps: [
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Artificial intelligence ____ reshaping the future of many professions.",
+            sentence: "My friend ____ a hairdresser.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'artificial intelligence', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'artificial intelligence', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'artificial intelligence', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'artificial intelligence', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Green jobs ____ emerging as sustainable alternatives to traditional roles.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural subjects like 'green jobs', we use 'are'.",
-            correctFeedbackRu: "Правильно! С подлежащими во множественном числе, как 'green jobs', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'green jobs', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'green jobs', мы используем 'are'."
+            correctFeedback: "Correct! We use 'is' with 'My friend'.",
+            correctFeedbackRu: "Правильно! С 'My friend' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'My friend', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'My friend' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "I ____ preparing for a career in cybersecurity and data protection.",
+            sentence: "These people ____ shop assistants.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! We use 'are' with 'These people'.",
+            correctFeedbackRu: "Правильно! С 'These people' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'These people', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'These people' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the sentence with the correct form of 'to be':",
+            questionRu: "Заполните предложение правильной формой глагола 'to be':",
+            sentence: "I ____ a cleaner.",
             correctAnswer: "am",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'I', we use 'am' when discussing future career preparations.",
-            correctFeedbackRu: "Правильно! С 'I' мы используем 'am' при обсуждении подготовки к будущей карьере.",
-            incorrectFeedback: "Incorrect. With 'I', we always use 'am' in preparation statements.",
-            incorrectFeedbackRu: "Неправильно. С 'I' мы всегда используем 'am' в утверждениях о подготовке."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Automation technology ____ changing manufacturing job requirements.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With singular technology concepts like 'automation technology', we use 'is'.",
-            correctFeedbackRu: "Правильно! С технологическими понятиями в единственном числе, как 'automation technology', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'automation technology', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'automation technology', мы используем 'is'."
+            correctFeedback: "Correct! We use 'am' with 'I'.",
+            correctFeedbackRu: "Правильно! С 'I' мы используем 'am'.",
+            incorrectFeedback: "Incorrect. With 'I', we use 'am'.",
+            incorrectFeedbackRu: "Неправильно. С 'I' нужно использовать 'am'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "You ____ well-positioned to succeed in the digital economy.",
+            sentence: "You ____ a builder.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'you', we use 'are' when discussing positioning for success.",
-            correctFeedbackRu: "Правильно! С 'you' мы используем 'are' при обсуждении позиционирования для успеха.",
-            incorrectFeedback: "Incorrect. With 'you', we always use 'are' in positioning statements.",
-            incorrectFeedbackRu: "Неправильно. С 'you' мы всегда используем 'are' в утверждениях о позиционировании."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Data scientists ____ increasingly sought after by tech companies.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural job titles like 'data scientists', we use 'are'.",
-            correctFeedbackRu: "Правильно! С должностями во множественном числе, как 'data scientists', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'data scientists', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'data scientists', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'You'.",
+            correctFeedbackRu: "Правильно! С 'You' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'You', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'You' нужно использовать 'are'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "This virtual reality platform ____ revolutionizing training methodologies.",
+            sentence: "Mr. Lee ____ a student.",
             correctAnswer: "is",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With demonstrative singular subjects like 'this virtual reality platform', we use 'is'.",
-            correctFeedbackRu: "Правильно! С указательными подлежащими в единственном числе, как 'this virtual reality platform', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular subjects like 'this virtual reality platform', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими в единственном числе, как 'this virtual reality platform', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "We ____ investing in reskilling programs for future workforce needs.",
-            correctAnswer: "are",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With 'we', we use 'are' when discussing investment strategies.",
-            correctFeedbackRu: "Правильно! С 'we' мы используем 'are' при обсуждении инвестиционных стратегий.",
-            incorrectFeedback: "Incorrect. With 'we', we always use 'are' in investment statements.",
-            incorrectFeedbackRu: "Неправильно. С 'we' мы всегда используем 'are' в утверждениях об инвестициях."
+            correctFeedback: "Correct! We use 'is' with 'Mr. Lee'.",
+            correctFeedbackRu: "Правильно! С 'Mr. Lee' мы используем 'is'.",
+            incorrectFeedback: "Incorrect. With 'Mr. Lee', we use 'is'.",
+            incorrectFeedbackRu: "Неправильно. С 'Mr. Lee' нужно использовать 'is'."
         },
         {
             question: "Complete the sentence with the correct form of 'to be':",
             questionRu: "Заполните предложение правильной формой глагола 'to be':",
-            sentence: "Machine learning expertise ____ becoming a valuable asset across industries.",
-            correctAnswer: "is",
-            options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With abstract singular subjects like 'machine learning expertise', we use 'is'.",
-            correctFeedbackRu: "Правильно! С абстрактными подлежащими в единственном числе, как 'machine learning expertise', мы используем 'is'.",
-            incorrectFeedback: "Incorrect. With singular abstract subjects like 'machine learning expertise', we use 'is'.",
-            incorrectFeedbackRu: "Неправильно. С абстрактными подлежащими в единственном числе, как 'machine learning expertise', мы используем 'is'."
-        },
-        {
-            question: "Fill in the blank with the correct form of 'to be':",
-            questionRu: "Заполните пропуск правильной формой глагола 'to be':",
-            sentence: "Space exploration careers ____ attracting ambitious young professionals.",
+            sentence: "The students ____ engineers.",
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
-            correctFeedback: "Correct! With plural career types like 'space exploration careers', we use 'are'.",
-            correctFeedbackRu: "Правильно! С типами карьеры во множественном числе, как 'space exploration careers', мы используем 'are'.",
-            incorrectFeedback: "Incorrect. With plural subjects like 'space exploration careers', we use 'are'.",
-            incorrectFeedbackRu: "Неправильно. С подлежащими во множественном числе, как 'space exploration careers', мы используем 'are'."
+            correctFeedback: "Correct! We use 'are' with 'The students'.",
+            correctFeedbackRu: "Правильно! С 'The students' мы используем 'are'.",
+            incorrectFeedback: "Incorrect. With 'The students', we use 'are'.",
+            incorrectFeedbackRu: "Неправильно. С 'The students' нужно использовать 'are'."
+        },
+        {
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "She ____ not a nurse.",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! With 'She', the negative is 'is not'.",
+            correctFeedbackRu: "Правильно! С 'She' отрицание — 'is not'.",
+            incorrectFeedback: "Incorrect. With 'She', we use 'is not'.",
+            incorrectFeedbackRu: "Неправильно. С 'She' нужно использовать 'is not'."
+        },
+        {
+            question: "Complete the negative sentence with the correct form of 'to be':",
+            questionRu: "Заполните отрицательное предложение правильной формой глагола 'to be':",
+            sentence: "They ____ not farmers.",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! With 'They', the negative is 'are not'.",
+            correctFeedbackRu: "Правильно! С 'They' отрицание — 'are not'.",
+            incorrectFeedback: "Incorrect. With 'They', we use 'are not'.",
+            incorrectFeedbackRu: "Неправильно. С 'They' нужно использовать 'are not'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ he a pilot?",
+            correctAnswer: "is",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'He' start with 'Is'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'He' начинаются с 'Is'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Is'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Is'."
+        },
+        {
+            question: "Complete the question with the correct form of 'to be':",
+            questionRu: "Заполните вопрос правильной формой глагола 'to be':",
+            sentence: "____ they students?",
+            correctAnswer: "are",
+            options: ["am", "is", "are", "be"],
+            correctFeedback: "Correct! Questions with 'They' start with 'Are'.",
+            correctFeedbackRu: "Правильно! Вопросы с 'They' начинаются с 'Are'.",
+            incorrectFeedback: "Incorrect. The question starts with 'Are'.",
+            incorrectFeedbackRu: "Неправильно. Вопрос начинается с 'Are'."
         }
     ]
 };

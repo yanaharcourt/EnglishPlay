@@ -578,9 +578,6 @@ window.grammarExercises['passive']['past-passive-page5'] = {
         {
             question: "Select the right form:",
             questionRu: "Выберите нужную форму:",
-            sentence: "World War II _____ in 1945.",
-            options: ["was ended", "ended", "was end", "were ended"],
-            correctAnswer: 1, // Note: active is often used, but "was ended" can be used in specific contexts. Let's use a better passive example.
             sentence: "The Treaty of Versailles _____ in 1919.",
             options: ["was signed", "were signed", "signed", "was sign"],
             correctAnswer: 0,
@@ -1387,7 +1384,7 @@ window.grammarExercises['passive']['past-passive-gap-page2'] = {
             question: "Complete the sentence with the correct Past Passive form:",
             questionRu: "Дополните предложение правильной формой Past Passive:",
             sentence: "The 'Mona Lisa' ____ by Leonardo da Vinci.",
-            options: ["was painted", "was painted", "painted", "were painted"],
+            options: ["was painted", "was paint", "painted", "were painted"],
             correctAnswer: "was painted",
             correctFeedback: "Correct! Even though 'paint' is regular, the structure 'was' + V3 is essential.",
             correctFeedbackRu: "Правильно! Хотя 'paint' — правильный глагол, структура 'was' + V3 обязательна.",

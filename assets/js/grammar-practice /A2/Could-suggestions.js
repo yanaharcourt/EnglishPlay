@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* ===========================Multiple Choice Exercises========================== */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['modals'] = window.grammarExercises['modals'] || {};
 
 /* ============================================
 Page 1: Could for suggestions - Basic Suggestions

@@ -1110,18 +1110,18 @@ window.grammarExercises['pronouns']['indefinite-pronouns-page7'] = {
         {
             question: "Select the best option:",
             questionRu: "Выберите лучший вариант:",
-            sentence: "I forgot to pack _____ warm for this cold mountain trip.",
+            sentence: "I packed _____ warm, just in case it gets cold on the mountain.",
             options: [
-                "anything",
                 "something",
+                "anything",
                 "everything",
                 "nothing"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Great! 'Something' fits because you mean that you forgot to bring a warm item for the cold mountain trip.",
-            correctFeedbackRu: "Отлично! 'Something' подходит, потому что имеется в виду, что вы забыли взять какую-то тёплую вещь для холодной поездки в горы.",
-            incorrectFeedback: "Try once more! **'Something' is correct.** We use 'something' to talk about an unspecified thing. Here it means you forgot to pack a warm item. 'Anything' is usually used in questions or negatives, 'everything' doesn't make sense here, and 'nothing' would mean you intentionally packed no warm clothes.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! **Правильный ответ — 'something'.** 'Something' используется, когда речь идёт о какой-то неопределённой вещи. Здесь это значит, что вы забыли взять тёплую вещь. 'Anything' обычно используется в вопросах или отрицаниях, 'everything' здесь не подходит по смыслу, а 'nothing' означало бы, что вы намеренно не взяли тёплую одежду."
+            correctAnswer: 0,
+            correctFeedback: "Great! 'Something' fits because this is a positive statement - you packed one specific warm item, just in case.",
+            correctFeedbackRu: "Отлично! 'Something' подходит, потому что это утвердительное предложение - вы взяли одну конкретную тёплую вещь на всякий случай.",
+            incorrectFeedback: "Try once more! **'Something' is correct.** This is a positive statement (I packed...), so we use 'something' for an unspecified item. 'Anything' is used in questions and negatives ('I didn't pack anything warm'), 'everything' would mean all your warm clothes, and 'nothing' contradicts the fact that you did pack an item.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! **Правильный ответ — 'something'.** Это утвердительное предложение (I packed...), поэтому мы используем 'something' для неопределённого предмета. 'Anything' используется в вопросах и отрицаниях ('I didn't pack anything warm'), 'everything' означало бы всю тёплую одежду, а 'nothing' противоречит тому, что вы всё же взяли вещь."
         },
         {
             question: "Choose the correct word:",
@@ -2484,13 +2484,13 @@ window.grammarExercises['pronouns']['indefinite-pronouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct indefinite pronoun:",
             questionRu: "Заполните предложение правильным неопределенным местоимением:",
-            sentence: "I forgot to pack ____ warm for this cold beach vacation.",
+            sentence: "I packed ____ warm, just in case the beach gets cold at night.",
             correctAnswer: "something",
-            options: ["anything", "something", "everything", "nothing"],
-            correctFeedback: "Great! 'Something warm' is correct because you forgot to pack a warm item for the trip.",
-            correctFeedbackRu: "Отлично! 'Something warm' подходит, потому что вы забыли взять какую-то тёплую вещь для поездки.",
-            incorrectFeedback: "Try again! **'Something' is correct.** We use 'something' in affirmative sentences when we mean an unspecified thing. Here it means you forgot to pack a warm item.",
-            incorrectFeedbackRu: "Попробуйте снова! **Правильный ответ — 'something'.** 'Something' используется в утвердительных предложениях, когда речь идёт о какой-то неопределённой вещи. Здесь это означает, что вы забыли взять тёплую вещь."
+            options: ["something", "anything", "everything", "nothing"],
+            correctFeedback: "Great! 'Something warm' is correct because this is a positive statement - you packed one specific warm item, just in case.",
+            correctFeedbackRu: "Отлично! 'Something warm' подходит, потому что это утвердительное предложение - вы взяли одну конкретную тёплую вещь на всякий случай.",
+            incorrectFeedback: "Try again! **'Something' is correct.** This is a positive statement (I packed...), so we use 'something' for an unspecified item. 'Anything' belongs in questions and negatives ('I didn't pack anything warm'), not here.",
+            incorrectFeedbackRu: "Попробуйте снова! **Правильный ответ — 'something'.** Это утвердительное предложение (I packed...), поэтому мы используем 'something' для неопределённого предмета. 'Anything' используется в вопросах и отрицаниях ('I didn't pack anything warm'), а не здесь."
         },
         {
             question: "Complete the sentence with the correct indefinite pronoun:",

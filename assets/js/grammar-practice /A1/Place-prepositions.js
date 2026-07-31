@@ -350,13 +350,13 @@ window.grammarExercises['connectors']['place-prepositions-page3'] = {
         {
             question: "Choose the correct preposition:",
             questionRu: "Выберите правильный предлог:",
-            sentence: "I saw her ____ the supermarket.",
+            sentence: "I saw her standing ____ the supermarket, waiting for a taxi.",
             options: ["at", "on", "in", "to"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'At the supermarket' — when you are at a destination, use 'at'. ('In the supermarket' is also possible when inside.)",
-            correctFeedbackRu: "Правильно! 'At the supermarket' — когда вы находитесь в месте назначения, используйте 'at'. ('In the supermarket' тоже возможно, когда внутри.)",
-            incorrectFeedback: "Try again. Use 'at' for destinations: at the supermarket, at the cinema, at the hospital.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'at' для мест назначения: at the supermarket, at the cinema, at the hospital."
+            correctFeedback: "Correct! 'At the supermarket' — she is standing outside, at this point, not inside the building.",
+            correctFeedbackRu: "Правильно! 'At the supermarket' — она стоит снаружи, у этого места, а не внутри здания.",
+            incorrectFeedback: "Try again. She is standing outside, at this point — use 'at the supermarket'.",
+            incorrectFeedbackRu: "Попробуйте снова. Она стоит снаружи, у этого места — используйте 'at the supermarket'."
         }
     ]
 };
@@ -522,13 +522,13 @@ window.grammarExercises['connectors']['place-prepositions-page5'] = {
         {
             question: "Choose the correct preposition:",
             questionRu: "Выберите правильный предлог:",
-            sentence: "The shoes are ____ the door.",
+            sentence: "The suitcase is ____ the bed.",
             options: ["under", "on", "in", "at"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Under the door' — wait, actually this would be unusual. But if a mat is under the door, that's correct. More naturally: shoes LEFT under a bench near the door.",
-            correctFeedbackRu: "Правильно! Если обувь под ковриком у двери, это правильно.",
-            incorrectFeedback: "Try again. If the shoes are below something, use 'under'.",
-            incorrectFeedbackRu: "Попробуйте снова. Если обувь находится под чем-то, используйте 'under'."
+            correctFeedback: "Correct! 'Under the bed' — the suitcase is below the bed, in the space underneath it.",
+            correctFeedbackRu: "Правильно! 'Under the bed' — чемодан находится под кроватью, в пространстве под ней.",
+            incorrectFeedback: "Try again. The suitcase is in the space below the bed — use 'under the bed'.",
+            incorrectFeedbackRu: "Попробуйте снова. Чемодан находится в пространстве под кроватью — используйте 'under the bed'."
         },
         {
             question: "Choose the correct preposition:",
@@ -846,13 +846,13 @@ window.grammarExercises['connectors']['place-prepositions-page8'] = {
         {
             question: "Choose the correct preposition:",
             questionRu: "Выберите правильный предлог:",
-            sentence: "She is ____ the cinema, watching a film.",
+            sentence: "She sells tickets ____ the cinema.",
             options: ["at", "in", "on", "by"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'At the cinema' means she is there as a destination. ('In the cinema' = inside the cinema building — both are possible.)",
-            correctFeedbackRu: "Правильно! 'At the cinema' означает, что она там как в месте назначения. ('In the cinema' = внутри здания кинотеатра — оба варианта возможны.)",
-            incorrectFeedback: "Try again. Use 'at' for destinations: at the cinema, at the theatre.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'at' для мест назначения: at the cinema, at the theatre."
+            correctFeedback: "Correct! 'At the cinema' — we use 'at' for someone's workplace: at the cinema, at the bank, at school.",
+            correctFeedbackRu: "Правильно! 'At the cinema' — мы используем 'at' для места работы: at the cinema, at the bank, at school.",
+            incorrectFeedback: "Try again. Use 'at' for a workplace: at the cinema.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'at' для места работы: at the cinema."
         },
         {
             question: "Choose the correct preposition:",
@@ -1186,8 +1186,8 @@ window.grammarExercises['connectors']['place-prepositions-page10'] = {
             sentence: "I am staying ____ a hotel near the beach.",
             options: ["at", "in", "on", "by"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Staying at a hotel' — we say 'at a hotel' as a destination. ('In the hotel' = inside the building — both are used.)",
-            correctFeedbackRu: "Правильно! 'Staying at a hotel' — мы говорим 'at a hotel' как место назначения. ('In the hotel' = внутри здания — оба используются.)",
+            correctFeedback: "Correct! 'Staying at a hotel' is a fixed expression — we always say 'at a hotel', like 'at home' or 'at work'.",
+            correctFeedbackRu: "Правильно! 'Staying at a hotel' — устойчивое выражение — мы всегда говорим 'at a hotel', как 'at home' или 'at work'.",
             incorrectFeedback: "Try again. A hotel is a destination — use 'at a hotel'.",
             incorrectFeedbackRu: "Попробуйте снова. Отель — место назначения — используйте 'at a hotel'."
         }
@@ -2158,13 +2158,13 @@ window.grammarExercises['connectors']['place-prepositions-gap-page9'] = {
         {
             question: "Complete the sentence with the correct preposition:",
             questionRu: "Заполните предложение правильным предлогом:",
-            sentence: "She is sitting ____ the café, reading a book.",
+            sentence: "There are ten tables ____ the café.",
             correctAnswer: "in",
             options: ["in", "at", "on", "by"],
-            correctFeedback: "Correct! 'In the café' — she is inside the café building. Use 'in' when you are physically inside a place.",
-            correctFeedbackRu: "Правильно! 'In the café' — она находится внутри здания кафе. Используйте 'in', когда физически находитесь внутри места.",
-            incorrectFeedback: "Try again. She is inside the café — use 'in the café'. (Both 'in' and 'at' are possible, but 'in' emphasises being inside.)",
-            incorrectFeedbackRu: "Попробуйте снова. Она внутри кафе — используйте 'in the café'."
+            correctFeedback: "Correct! 'In the café' — the tables are located inside the café building. Use 'in' for things inside a building.",
+            correctFeedbackRu: "Правильно! 'In the café' — столики находятся внутри здания кафе. Используйте 'in' для вещей внутри здания.",
+            incorrectFeedback: "Try again. The tables are inside the building — use 'in the café'.",
+            incorrectFeedbackRu: "Попробуйте снова. Столики находятся внутри здания — используйте 'in the café'."
         },
         {
             question: "Complete the sentence with the correct preposition:",
@@ -2183,8 +2183,8 @@ window.grammarExercises['connectors']['place-prepositions-gap-page9'] = {
             sentence: "He works ____ the bank.",
             correctAnswer: "at",
             options: ["at", "in", "on", "by"],
-            correctFeedback: "Correct! 'At the bank' — use 'at' for a workplace destination. ('In the bank' = physically inside.)",
-            correctFeedbackRu: "Правильно! 'At the bank' — используйте 'at' для рабочего места как цели. ('In the bank' = физически внутри.)",
+            correctFeedback: "Correct! 'At the bank' — we use 'at' for someone's workplace: at the bank, at school, at the hospital.",
+            correctFeedbackRu: "Правильно! 'At the bank' — мы используем 'at' для места работы: at the bank, at school, at the hospital.",
             incorrectFeedback: "Try again. The bank is a workplace destination — use 'at the bank'.",
             incorrectFeedbackRu: "Попробуйте снова. Банк — рабочее место как цель — используйте 'at the bank'."
         },
@@ -2213,13 +2213,13 @@ window.grammarExercises['connectors']['place-prepositions-gap-page9'] = {
         {
             question: "Complete the sentence with the correct preposition:",
             questionRu: "Заполните предложение правильным предлогом:",
-            sentence: "She is eating ____ the restaurant.",
+            sentence: "The kitchen is ____ the restaurant.",
             correctAnswer: "in",
             options: ["in", "at", "on", "by"],
-            correctFeedback: "Correct! 'In the restaurant' — she is inside the restaurant building. ('At the restaurant' is also natural for the destination.)",
-            correctFeedbackRu: "Правильно! 'In the restaurant' — она находится внутри здания ресторана. ('At the restaurant' тоже естественно для места назначения.)",
-            incorrectFeedback: "Try again. She is inside the restaurant — use 'in the restaurant'.",
-            incorrectFeedbackRu: "Попробуйте снова. Она находится внутри ресторана — используйте 'in the restaurant'."
+            correctFeedback: "Correct! 'In the restaurant' — the kitchen is a room inside the restaurant building.",
+            correctFeedbackRu: "Правильно! 'In the restaurant' — кухня — комната внутри здания ресторана.",
+            incorrectFeedback: "Try again. The kitchen is inside the building — use 'in the restaurant'.",
+            incorrectFeedbackRu: "Попробуйте снова. Кухня находится внутри здания — используйте 'in the restaurant'."
         },
         {
             question: "Complete the sentence with the correct preposition:",
@@ -2238,8 +2238,8 @@ window.grammarExercises['connectors']['place-prepositions-gap-page9'] = {
             sentence: "He is waiting ____ the hospital for news.",
             correctAnswer: "at",
             options: ["at", "in", "on", "under"],
-            correctFeedback: "Correct! 'At the hospital' — the hospital is a destination. ('In the hospital' = staying as a patient.)",
-            correctFeedbackRu: "Правильно! 'At the hospital' — больница — место назначения. ('In the hospital' = находиться как пациент.)",
+            correctFeedback: "Correct! 'At the hospital' — he is there as a visitor, waiting for news, not staying as a patient.",
+            correctFeedbackRu: "Правильно! 'At the hospital' — он там как посетитель, ждёт новостей, а не находится как пациент.",
             incorrectFeedback: "Try again. He is at the hospital waiting (not staying) — use 'at the hospital'.",
             incorrectFeedbackRu: "Попробуйте снова. Он ждёт в больнице (не как пациент) — используйте 'at the hospital'."
         },

@@ -334,7 +334,7 @@ window.grammarExercises['adjectives']['superlatives-page2'] = {
             sentence: "He's _ teacher at our school.",
             options: [
                 "the most popular",
-                "the popularast",
+                "the popularest",
                 "more popular",
                 "popular"
             ],
@@ -1204,7 +1204,7 @@ window.grammarExercises['adjectives']['superlatives-page8'] = {
             sentence: "Swimming is _ activity at the sports center.",
             options: [
                 "the most popular",
-                "the popularast",
+                "the popularest",
                 "more popular",
                 "popular"
             ],
@@ -1920,7 +1920,7 @@ window.grammarExercises['adjectives']['superlatives-gap-page2'] = {
             questionRu: "Заполните предложение превосходной степенью:",
             sentence: "He's ____ teacher at our school.",
             correctAnswer: "the most popular",
-            options: ["the most popular", "the popularast", "more popular", "popular"],
+            options: ["the most popular", "the popularest", "more popular", "popular"],
             correctFeedback: "Correct! 'The most popular' is right. Multi-syllable adjectives use 'the most'.",
             correctFeedbackRu: "Правильно! 'The most popular' верно. Многосложные прилагательные используют 'the most'.",
             incorrectFeedback: "Incorrect. 'Popular' requires 'the most' for superlative form.",
@@ -2546,7 +2546,7 @@ window.grammarExercises['adjectives']['superlatives-gap-page8'] = {
             questionRu: "Заполните предложение превосходной степенью:",
             sentence: "Swimming is ____ activity at the sports center.",
             correctAnswer: "the most popular",
-            options: ["the most popular", "the popularast", "more popular", "popular"],
+            options: ["the most popular", "the popularest", "more popular", "popular"],
             correctFeedback: "Correct! 'The most popular' is right. Multi-syllable adjectives use 'the most'.",
             correctFeedbackRu: "Правильно! 'The most popular' верно. Многосложные прилагательные используют 'the most'.",
             incorrectFeedback: "Wrong. 'Popular' needs 'the most' for superlative form.",

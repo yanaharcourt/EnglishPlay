@@ -2931,8 +2931,8 @@ window.grammarExercises['connectors']['advanced-place-prepositions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "library", "is", "first", "turning", "on", "the", "left", "after", "the", "post", "office."],
-            correctAnswer: "The library is first turning on the left after the post office.",
+            words: ["The", "library", "is", "the", "first", "turning", "on", "the", "left", "after", "the", "post", "office."],
+            correctAnswer: "The library is the first turning on the left after the post office.",
             correctFeedback: "Correct! 'On the left' is the standard phrase used when giving directions.",
             correctFeedbackRu: "Отлично! 'On the left' — стандартная фраза, используемая при указании направлений.",
             incorrectFeedback: "Try again. For directions, use 'on the left / on the right'. 'To the left' is also possible but less common.",

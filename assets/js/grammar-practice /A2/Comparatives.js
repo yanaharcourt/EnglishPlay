@@ -468,16 +468,16 @@ window.grammarExercises['adjectives']['comparatives-page3'] = {
             questionRu: "Выберите правильную сравнительную форму:",
             sentence: "This path is _____ than the main road.",
             options: [
-                "narrower",
-                "more narrow",
-                "narrowest",
-                "most narrow"
+                "rougher",
+                "more rough",
+                "roughest",
+                "most rough"
             ],
             correctAnswer: 0,
-            correctFeedback: "Wonderful! 'Narrower' is correct because 'narrow' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Замечательно! 'Narrower' правильно, потому что 'narrow' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Almost! The answer is 'narrower'. 'Narrow' is interesting because it can actually take either '-er' or 'more narrow', but **narrower** is much more common and sounds more natural. It's like **simpler** (not 'more simple'), **cleverer** (not 'more clever'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Почти! Ответ — 'narrower'. 'Narrow' интересно тем, что может принимать либо '-er', либо 'more narrow', но **narrower** намного более распространённо и звучит более естественно. Это как **simpler** (не 'more simple'), **cleverer** (не 'more clever'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Wonderful! 'Rougher' is correct because 'rough' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Замечательно! 'Rougher' правильно, потому что 'rough' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Almost! The answer is 'rougher'. 'Rough' is a simple, short adjective that just gets '-er' at the end. 'More rough' sounds unnatural because we only use 'more' with longer adjectives. It's like **tougher**, **smoother**, **harder** - all the basic texture words work this way!",
+            incorrectFeedbackRu: "Почти! Ответ — 'rougher'. 'Rough' — простое, короткое прилагательное, которое просто получает '-er' в конце. 'More rough' звучит неестественно, потому что мы используем 'more' только с длинными прилагательными. Это как **tougher**, **smoother**, **harder** - все базовые слова текстуры работают именно так!"
         },
         {
             question: "Choose the correct comparative form:",
@@ -669,16 +669,16 @@ window.grammarExercises['adjectives']['comparatives-page4'] = {
             questionRu: "Выберите правильную сравнительную структуру:",
             sentence: "This neighborhood is _____ than the city center.",
             options: [
-                "quieter",
-                "more quiet",
-                "quietest",
-                "most quiet"
+                "cleaner",
+                "more clean",
+                "cleanest",
+                "most clean"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Quieter' is correct because 'quiet' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Идеально! 'Quieter' правильно, потому что 'quiet' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again! The answer is 'quieter'. 'Quiet' is interesting because it can actually take either '-er' or 'more quiet', but **quieter** is much more common and sounds more natural. It's like **simpler** (not 'more simple'), **gentler** (not 'more gentle'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'quieter'. 'Quiet' интересно тем, что может принимать либо '-er', либо 'more quiet', но **quieter** намного более распространённо и звучит более естественно. Это как **simpler** (не 'more simple'), **gentler** (не 'more gentle'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Perfect! 'Cleaner' is correct because 'clean' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Идеально! 'Cleaner' правильно, потому что 'clean' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Try again! The answer is 'cleaner'. 'Clean' is a simple, short adjective that just gets '-er' at the end. 'More clean' sounds awkward because we only use 'more' with longer adjectives. It's like **greener**, **safer**, **calmer** - all the basic descriptive words work this way!",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'cleaner'. 'Clean' — простое, короткое прилагательное, которое просто получает '-er' в конце. 'More clean' звучит неуклюже, потому что мы используем 'more' только с длинными прилагательными. Это как **greener**, **safer**, **calmer** - все базовые описательные слова работают именно так!"
         }
     ]
 };
@@ -790,16 +790,16 @@ window.grammarExercises['adjectives']['comparatives-page5'] = {
             questionRu: "Выберите правильную сравнительную форму:",
             sentence: "His explanation was _____ than the teacher's.",
             options: [
-                "clearer",
-                "more clear",
-                "clearest",
-                "most clear"
+                "briefer",
+                "more brief",
+                "briefest",
+                "most brief"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Clearer' is correct because 'clear' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Идеально! 'Clearer' правильно, потому что 'clear' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again! The answer is 'clearer'. 'Clear' is interesting because it can actually take either '-er' or 'more clear', but **clearer** is much more common and sounds more natural. It's like **simpler** (not 'more simple'), **cleverer** (not 'more clever'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'clearer'. 'Clear' интересно тем, что может принимать либо '-er', либо 'more clear', но **clearer** намного более распространённо и звучит более естественно. Это как **simpler** (не 'more simple'), **cleverer** (не 'more clever'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Perfect! 'Briefer' is correct because 'brief' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Идеально! 'Briefer' правильно, потому что 'brief' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Try again! The answer is 'briefer'. 'Brief' is a simple, short adjective that just gets '-er' at the end. 'More brief' sounds unnatural because we only use 'more' with longer adjectives. It's like **shorter**, **quicker**, **plainer** - all the basic descriptive words work this way!",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'briefer'. 'Brief' — простое, короткое прилагательное, которое просто получает '-er' в конце. 'More brief' звучит неестественно, потому что мы используем 'more' только с длинными прилагательными. Это как **shorter**, **quicker**, **plainer** - все базовые описательные слова работают именно так!"
         },
         {
             question: "Select the correct comparative:",
@@ -1217,16 +1217,16 @@ window.grammarExercises['adjectives']['comparatives-page8'] = {
             questionRu: "Выберите правильную сравнительную форму:",
             sentence: "Swimming is _____ for your joints than running on concrete.",
             options: [
-                "gentler",
-                "more gentle",
-                "gentlest",
-                "most gentle"
+                "safer",
+                "more safe",
+                "safest",
+                "most safe"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Gentler' is correct because 'gentle' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Отлично! 'Gentler' правильно, потому что 'gentle' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Keep trying! The answer is 'gentler'. 'Gentle' is interesting because it can actually take either '-er' or 'more gentle', but **gentler** is much more common and sounds more natural. It's like **simpler** (not 'more simple'), **humbler** (not 'more humble'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Продолжайте попытки! Ответ — 'gentler'. 'Gentle' интересно тем, что может принимать либо '-er', либо 'more gentle', но **gentler** намного более распространённо и звучит более естественно. Это как **simpler** (не 'more simple'), **humbler** (не 'more humble'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Great! 'Safer' is correct because 'safe' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Отлично! 'Safer' правильно, потому что 'safe' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Keep trying! The answer is 'safer'. 'Safe' is a simple, short adjective that just gets '-er' at the end. 'More safe' sounds unnatural because we only use 'more' with longer adjectives. It's like **kinder**, **wiser**, **calmer** - all the basic descriptive words work this way!",
+            incorrectFeedbackRu: "Продолжайте попытки! Ответ — 'safer'. 'Safe' — простое, короткое прилагательное, которое просто получает '-er' в конце. 'More safe' звучит неестественно, потому что мы используем 'more' только с длинными прилагательными. Это как **kinder**, **wiser**, **calmer** - все базовые описательные слова работают именно так!"
         },
         {
             question: "Choose the correct comparative structure:",
@@ -1297,16 +1297,16 @@ window.grammarExercises['adjectives']['comparatives-page8'] = {
             questionRu: "Выберите правильную сравнительную форму:",
             sentence: "Learning a new skill becomes _____ with regular practice.",
             options: [
-                "simpler",
-                "more simple",
-                "simplest",
-                "most simple"
+                "easier",
+                "more easy",
+                "easiest",
+                "most easy"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Simpler' is correct because 'simple' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Идеально! 'Simpler' правильно, потому что 'simple' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again! The answer is 'simpler'. 'Simple' is interesting because it can actually take either '-er' or 'more simple', but **simpler** is much more common and sounds more natural. It's like **gentler** (not 'more gentle'), **humbler** (not 'more humble'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'simpler'. 'Simple' интересно тем, что может принимать либо '-er', либо 'more simple', но **simpler** намного более распространённо и звучит более естественно. Это как **gentler** (не 'more gentle'), **humbler** (не 'more humble'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Perfect! 'Easier' is correct because 'easy' changes to 'easier' when the 'y' becomes 'i' and we add '-er'.",
+            correctFeedbackRu: "Идеально! 'Easier' правильно, потому что 'easy' превращается в 'easier', когда 'y' становится 'i' и мы добавляем '-er'.",
+            incorrectFeedback: "Try again! The answer is 'easier'. 'Easy' changes 'y' to 'i' and adds '-er' when comparing. 'More easy' sounds unnatural because we don't use 'more' with these shorter adjectives. It's like **happier**, **busier**, **heavier** - they all change the 'y' to 'i' and add '-er'!",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'easier'. 'Easy' меняет 'y' на 'i' и добавляет '-er' при сравнении. 'More easy' звучит неестественно, потому что мы не используем 'more' с этими более короткими прилагательными. Это как **happier**, **busier**, **heavier** - все они меняют 'y' на 'i' и добавляют '-er'!"
         },
         {
             question: "Select the correct comparative:",
@@ -1571,16 +1571,16 @@ window.grammarExercises['adjectives']['comparatives-page10'] = {
             questionRu: "Выберите правильную сравнительную структуру:",
             sentence: "Remote work policies are becoming _____ in many companies.",
             options: [
-                "more common",
-                "commoner",
-                "most common",
-                "commonest"
+                "more flexible",
+                "flexibler",
+                "most flexible",
+                "flexiblest"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'More common' is correct because 'common' can take either '-er' or 'more', but 'more' is preferred in this context.",
-            correctFeedbackRu: "Идеально! 'More common' правильно, потому что 'common' может принимать либо '-er', либо 'more', но 'more' предпочтительнее в этом контексте.",
-            incorrectFeedback: "Try again! The answer is 'more common'. While 'common' can sometimes take '-er', in formal contexts like business, **more common** sounds much more professional and natural. It's like **more frequent**, **more widespread**, **more typical** - all the business-related adjectives work better with 'more'!",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'more common'. Хотя 'common' иногда может принимать '-er', в формальных контекстах как бизнес, **more common** звучит намного более профессионально и естественно. Это как **more frequent**, **more widespread**, **more typical** - все бизнес-прилагательные лучше работают с 'more'!"
+            correctFeedback: "Perfect! 'More flexible' is correct because 'flexible' is a long adjective that needs 'more' before it.",
+            correctFeedbackRu: "Идеально! 'More flexible' правильно, потому что 'flexible' — длинное прилагательное, которое требует 'more' перед ним.",
+            incorrectFeedback: "Try again! The answer is 'more flexible'. 'Flexible' is a long adjective that needs 'more' - 'flexibler' would sound really strange! Think about it - we use 'more' with all the longer workplace adjectives like **more productive**, **more efficient**, **more reliable**!",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Ответ — 'more flexible'. 'Flexible' — длинное прилагательное, которое требует 'more' - 'flexibler' звучало бы очень странно! Подумайте об этом - мы используем 'more' со всеми длинными прилагательными о работе как **more productive**, **more efficient**, **more reliable**!"
         },
         {
             question: "Select the correct comparative form:",
@@ -1619,16 +1619,16 @@ window.grammarExercises['adjectives']['comparatives-page10'] = {
             questionRu: "Выберите правильную сравнительную структуру:",
             sentence: "Social media makes staying connected _____ than before.",
             options: [
-                "simpler",
-                "more simple",
-                "simplest",
-                "most simple"
+                "faster",
+                "more fast",
+                "fastest",
+                "most fast"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Simpler' is correct because 'simple' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Отлично! 'Simpler' правильно, потому что 'simple' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Keep going! The answer is 'simpler'. 'Simple' is interesting because it can actually take either '-er' or 'more simple', but **simpler** is much more common and sounds more natural. It's like **gentler** (not 'more gentle'), **cleverer** (not 'more clever'). Some two-syllable adjectives work both ways, but the '-er' form usually sounds better!",
-            incorrectFeedbackRu: "Продолжайте! Ответ — 'simpler'. 'Simple' интересно тем, что может принимать либо '-er', либо 'more simple', но **simpler** намного более распространённо и звучит более естественно. Это как **gentler** (не 'more gentle'), **cleverer** (не 'more clever'). Некоторые двусложные прилагательные работают и так, и так, но форма с '-er' обычно звучит лучше!"
+            correctFeedback: "Great! 'Faster' is correct because 'fast' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Отлично! 'Faster' правильно, потому что 'fast' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Keep going! The answer is 'faster'. 'Fast' is a simple, short adjective that just gets '-er' at the end. 'More fast' sounds unnatural because we only use 'more' with longer adjectives. It's like **easier**, **quicker**, **closer** - all the basic descriptive words work this way!",
+            incorrectFeedbackRu: "Продолжайте! Ответ — 'faster'. 'Fast' — простое, короткое прилагательное, которое просто получает '-er' в конце. 'More fast' звучит неестественно, потому что мы используем 'more' только с длинными прилагательными. Это как **easier**, **quicker**, **closer** - все базовые описательные слова работают именно так!"
         },
         {
             question: "Choose the correct comparative form:",
@@ -2371,12 +2371,12 @@ window.grammarExercises['adjectives']['comparatives-gap-page6'] = {
             question: "Complete the sentence with the correct comparative form:",
             questionRu: "Заполните предложение правильной сравнительной формой:",
             sentence: "Social media makes staying connected ____ than before.",
-            correctAnswer: "simpler",
-            options: ["simpler", "more simple", "simplest", "simple"],
-            correctFeedback: "Great! 'Simpler' is correct because 'simple' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Отлично! 'Simpler' правильно, потому что 'simple' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again. Use 'simpler' because for two-syllable adjectives like 'simple', '-er' is preferred over 'more'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'simpler', потому что для двусложных прилагательных как 'simple', '-er' предпочтительнее чем 'more'."
+            correctAnswer: "faster",
+            options: ["faster", "more fast", "fastest", "fast"],
+            correctFeedback: "Great! 'Faster' is correct because 'fast' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Отлично! 'Faster' правильно, потому что 'fast' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Try again. Use 'faster' because 'fast' is a short adjective that takes '-er', not 'more'.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'faster', потому что 'fast' — короткое прилагательное, которое принимает '-er', а не 'more'."
         },
         {
             question: "Complete the sentence with the correct comparative form:",
@@ -2554,12 +2554,12 @@ window.grammarExercises['adjectives']['comparatives-gap-page8'] = {
             question: "Complete the sentence with the correct comparative form:",
             questionRu: "Заполните предложение правильной сравнительной формой:",
             sentence: "Swimming is ____ for your joints than running on concrete.",
-            correctAnswer: "gentler",
-            options: ["gentler", "more gentle", "gentlest", "gentle"],
-            correctFeedback: "Perfect! 'Gentler' is correct because 'gentle' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Идеально! 'Gentler' правильно, потому что 'gentle' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Not quite. Use 'gentler' because for two-syllable adjectives like 'gentle', '-er' is preferred over 'more'.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'gentler', потому что для двусложных прилагательных как 'gentle', '-er' предпочтительнее чем 'more'."
+            correctAnswer: "safer",
+            options: ["safer", "more safe", "safest", "safe"],
+            correctFeedback: "Perfect! 'Safer' is correct because 'safe' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Идеально! 'Safer' правильно, потому что 'safe' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Not quite. Use 'safer' because 'safe' is a short adjective that takes '-er', not 'more'.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'safer', потому что 'safe' — короткое прилагательное, которое принимает '-er', а не 'more'."
         },
         {
             question: "Complete the sentence with the correct comparative form:",
@@ -2609,12 +2609,12 @@ window.grammarExercises['adjectives']['comparatives-gap-page8'] = {
             question: "Complete the sentence with the correct comparative form:",
             questionRu: "Заполните предложение правильной сравнительной формой:",
             sentence: "Learning a new skill becomes ____ with regular practice.",
-            correctAnswer: "simpler",
-            options: ["simpler", "more simple", "simplest", "simple"],
-            correctFeedback: "Great! 'Simpler' is correct because 'simple' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Отлично! 'Simpler' правильно, потому что 'simple' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again. Use 'simpler' because for two-syllable adjectives like 'simple', '-er' is preferred over 'more'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'simpler', потому что для двусложных прилагательных как 'simple', '-er' предпочтительнее чем 'more'."
+            correctAnswer: "easier",
+            options: ["easier", "more easy", "easiest", "easy"],
+            correctFeedback: "Great! 'Easier' is correct because 'easy' changes to 'easier' when the 'y' becomes 'i' and we add '-er'.",
+            correctFeedbackRu: "Отлично! 'Easier' правильно, потому что 'easy' превращается в 'easier', когда 'y' становится 'i' и мы добавляем '-er'.",
+            incorrectFeedback: "Try again. Use 'easier' because 'easy' changes 'y' to 'i' and adds '-er', not 'more'.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'easier', потому что 'easy' меняет 'y' на 'i' и добавляет '-er', а не 'more'."
         },
         {
             question: "Complete the sentence with the correct comparative form:",
@@ -2803,12 +2803,12 @@ window.grammarExercises['adjectives']['comparatives-gap-page10'] = {
             question: "Complete the sentence with the correct comparative form:",
             questionRu: "Заполните предложение правильной сравнительной формой:",
             sentence: "Remote work policies are becoming ____ in many companies.",
-            correctAnswer: "more common",
-            options: ["more common", "commoner", "most common", "common"],
-            correctFeedback: "Great! 'More common' is correct because in formal contexts, 'more common' is preferred over 'commoner'.",
-            correctFeedbackRu: "Отлично! 'More common' правильно, потому что в формальных контекстах 'more common' предпочтительнее чем 'commoner'.",
-            incorrectFeedback: "Try again. Use 'more common' because in business contexts, 'more' is preferred with 'common'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'more common', потому что в деловых контекстах 'more' предпочтительнее с 'common'."
+            correctAnswer: "more flexible",
+            options: ["more flexible", "flexibler", "most flexible", "flexible"],
+            correctFeedback: "Great! 'More flexible' is correct because 'flexible' is a long adjective that needs 'more' before it.",
+            correctFeedbackRu: "Отлично! 'More flexible' правильно, потому что 'flexible' — длинное прилагательное, которое требует 'more' перед ним.",
+            incorrectFeedback: "Try again. Use 'more flexible' because 'flexible' is a long adjective that takes 'more', not '-er'.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'more flexible', потому что 'flexible' — длинное прилагательное, которое требует 'more', а не '-er'."
         },
         {
             question: "Complete the sentence with the correct comparative form:",
@@ -2847,12 +2847,12 @@ window.grammarExercises['adjectives']['comparatives-gap-page10'] = {
             question: "Complete the sentence with the correct comparative form:",
             questionRu: "Заполните предложение правильной сравнительной формой:",
             sentence: "His explanation was ____ than the teacher's.",
-            correctAnswer: "clearer",
-            options: ["clearer", "more clear", "clearest", "clear"],
-            correctFeedback: "Great! 'Clearer' is correct because 'clear' can take either '-er' or 'more', but '-er' is more common.",
-            correctFeedbackRu: "Отлично! 'Clearer' правильно, потому что 'clear' может принимать либо '-er', либо 'more', но '-er' более распространённо.",
-            incorrectFeedback: "Try again. Use 'clearer' because for two-syllable adjectives like 'clear', '-er' is preferred over 'more'.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'clearer', потому что для двусложных прилагательных как 'clear', '-er' предпочтительнее чем 'more'."
+            correctAnswer: "briefer",
+            options: ["briefer", "more brief", "briefest", "brief"],
+            correctFeedback: "Great! 'Briefer' is correct because 'brief' is a short adjective that just adds '-er' for comparisons.",
+            correctFeedbackRu: "Отлично! 'Briefer' правильно, потому что 'brief' — короткое прилагательное, которое просто добавляет '-er' для сравнения.",
+            incorrectFeedback: "Try again. Use 'briefer' because 'brief' is a short adjective that takes '-er', not 'more'.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'briefer', потому что 'brief' — короткое прилагательное, которое принимает '-er', а не 'more'."
         },
         {
             question: "Complete the sentence with the correct comparative form:",

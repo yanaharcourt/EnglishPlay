@@ -2612,11 +2612,11 @@ window.grammarExercises['tenses']['present-continuous-current-actions-gap-page8'
             questionRu: "Заполните предложение правильной формой:",
             sentence: "The forest fire is ____ across the mountain range.",
             correctAnswer: "spreading",
-            options: ["spread", "spreading", "spreads", "spread"],
+            options: ["spread", "spreading", "spreads", "spreaded"],
             correctFeedback: "Perfect! 'The forest fire is spreading' describes current wildfire movement.",
             correctFeedbackRu: "Идеально! 'The forest fire is spreading' описывает текущее движение лесного пожара.",
-            incorrectFeedback: "Try again. Present continuous uses am/is/are + verb-ing.",
-            incorrectFeedbackRu: "Попробуйте снова. Настоящее длительное время использует am/is/are + глагол-ing."
+            incorrectFeedback: "Incorrect. 'Spread' is an irregular verb, but present continuous still just adds -ing: 'is spreading', not 'spreaded'.",
+            incorrectFeedbackRu: "Неправильно. Глагол 'spread' неправильный, но в настоящем длительном времени просто добавляется -ing: 'is spreading', а не 'spreaded'."
         },
         {
             question: "Fill in the blank with the correct verb form:",

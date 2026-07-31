@@ -105,13 +105,13 @@ window.grammarExercises['modals']['permission-can-may-page1'] = {
                 "Can",
                 "Should",
                 "Would",
-                "Could"
+                "Must"
             ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Can we open the window?' is the most direct way to ask for permission in everyday situations.",
             correctFeedbackRu: "Правильно! 'Can we open the window?' - самый прямой способ спросить разрешение в повседневных ситуациях.",
-            incorrectFeedback: "Use 'Can' for permission. 'Should' suggests advice, 'Would' is for polite requests, 'Could' is more polite but 'Can' is more common.",
-            incorrectFeedbackRu: "Используйте 'Can' для разрешения. 'Should' предлагает совет, 'Would' для вежливых просьб, 'Could' более вежливо, но 'Can' более распространено."
+            incorrectFeedback: "Use 'Can' for permission. 'Should' gives advice, 'Would' is for polite offers, and 'Must' shows obligation, not permission.",
+            incorrectFeedbackRu: "Используйте 'Can' для разрешения. 'Should' дает совет, 'Would' для вежливых предложений, а 'Must' показывает обязательство, а не разрешение."
         },
         {
             question: "Choose the correct modal verb:",
@@ -1718,46 +1718,46 @@ window.grammarExercises['modals']['permission-can-may-gap-page1'] = {
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I open the window? It's very hot in here.",
-            correctAnswer: "Can",
-            options: ["Can", "May", "Could", "Should"],
-            correctFeedback: "Excellent! 'Can' is correct for informal permission requests in everyday situations.",
-            correctFeedbackRu: "Отлично! 'Can' правильно для неформальных просьб разрешения в повседневных ситуациях.",
-            incorrectFeedback: "Try again. Use 'Can' for casual permission requests. 'May' is more formal.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для обычных просьб разрешения. 'May' более формально."
-        },
-        {
-            question: "Complete the sentence with 'can' or 'may':",
-            questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I have a glass of water, please?",
+            sentence: "Hey Jake, ____ I open the window? It's very hot in here.",
             correctAnswer: "Can",
             options: ["Can", "May", "Must", "Should"],
-            correctFeedback: "Perfect! 'Can' is the most natural choice for polite requests in everyday situations.",
-            correctFeedbackRu: "Идеально! 'Can' - самый естественный выбор для вежливых просьб в повседневных ситуациях.",
-            incorrectFeedback: "Use 'Can' for common polite requests. This is a standard expression.",
-            incorrectFeedbackRu: "Используйте 'Can' для обычных вежливых просьб. Это стандартное выражение."
+            correctFeedback: "Excellent! 'Can' matches the casual greeting 'Hey Jake' - this is a request to a friend, so the informal form fits best.",
+            correctFeedbackRu: "Отлично! 'Can' соответствует неформальному приветствию 'Hey Jake' - это просьба к другу, поэтому подходит неформальная форма.",
+            incorrectFeedback: "Try again. Since this is said to a friend ('Hey Jake'), use the casual 'Can'. 'May' sounds too formal here, and 'Must'/'Should' don't ask for permission at all.",
+            incorrectFeedbackRu: "Попробуйте снова. Поскольку это сказано другу ('Hey Jake'), используйте неформальное 'Can'. 'May' звучит здесь слишком формально, а 'Must'/'Should' вообще не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we sit at this table?",
+            sentence: "Mom, ____ I have a glass of water, please?",
+            correctAnswer: "Can",
+            options: ["Can", "May", "Must", "Should"],
+            correctFeedback: "Perfect! 'Can' is the natural, casual choice when a child asks a parent ('Mom') for something.",
+            correctFeedbackRu: "Идеально! 'Can' - естественный, неформальный выбор, когда ребенок просит что-то у родителя ('Mom').",
+            incorrectFeedback: "Try again. Speaking to 'Mom' is informal, so use 'Can'. 'May' would sound unusually formal here, and 'Must'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение к 'Mom' неформально, поэтому используйте 'Can'. 'May' звучало бы здесь необычно формально, а 'Must'/'Should' не выражают просьбу разрешения."
+        },
+        {
+            question: "Complete the sentence with 'can' or 'may':",
+            questionRu: "Заполните предложение словом 'can' или 'may':",
+            sentence: "Hey, ____ we sit at this table? It looks free.",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Are"],
-            correctFeedback: "Correct! 'Can' is appropriate for asking permission to use public seating.",
-            correctFeedbackRu: "Правильно! 'Can' подходит для просьбы разрешения использовать общественные места для сидения.",
-            incorrectFeedback: "Try again. Use 'Can' for permission to sit in public places like restaurants.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для разрешения сесть в общественных местах, таких как рестораны."
+            correctFeedback: "Correct! 'Can' fits this casual 'Hey' greeting between friends looking for a table.",
+            correctFeedbackRu: "Правильно! 'Can' подходит к этому неформальному приветствию 'Hey' между друзьями, ищущими стол.",
+            incorrectFeedback: "Try again. The casual 'Hey' signals an informal request, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Are' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Неформальное 'Hey' указывает на неформальную просьбу, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Are' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I speak to you for a moment?",
+            sentence: "____ I speak to you for a moment, sir?",
             correctAnswer: "May",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Excellent! 'May' is more polite and formal for requesting someone's time.",
-            correctFeedbackRu: "Отлично! 'May' более вежливо и формально для просьбы чьего-то времени.",
-            incorrectFeedback: "Use 'May' for polite, formal requests to speak with someone.",
-            incorrectFeedbackRu: "Используйте 'May' для вежливых, формальных просьб поговорить с кем-то."
+            correctFeedback: "Excellent! 'May' matches the formal address 'sir' - this is a polite, formal request for someone's time.",
+            correctFeedbackRu: "Отлично! 'May' соответствует формальному обращению 'sir' - это вежливая, формальная просьба уделить время.",
+            incorrectFeedback: "Try again. Addressing someone as 'sir' is formal, so use 'May'. 'Can' would sound too casual here, and 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение 'sir' формально, поэтому используйте 'May'. 'Can' звучало бы здесь слишком неформально, а 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
@@ -1773,13 +1773,13 @@ window.grammarExercises['modals']['permission-can-may-gap-page1'] = {
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we take a photo together?",
+            sentence: "____ we take a photo together, guys?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Do"],
-            correctFeedback: "Correct! 'Can' is natural for requesting permission for photos with friends.",
-            correctFeedbackRu: "Правильно! 'Can' естественно для просьбы разрешения сфотографироваться с друзьями.",
-            incorrectFeedback: "Use 'Can' for casual permission requests like taking photos.",
-            incorrectFeedbackRu: "Используйте 'Can' для обычных просьб разрешения, таких как фотографирование."
+            correctFeedback: "Correct! 'Can' fits this casual request among friends ('guys').",
+            correctFeedbackRu: "Правильно! 'Can' подходит для этой неформальной просьбы среди друзей ('guys').",
+            incorrectFeedback: "Try again. Talking to friends ('guys') is informal, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Do' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение к друзьям ('guys') неформально, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Do' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
@@ -1837,112 +1837,112 @@ window.grammarExercises['modals']['permission-can-may-gap-page2'] = {
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I borrow a pen from you?",
+            sentence: "Hey Maria, ____ I borrow a pen from you?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Perfect! 'Can' is natural for borrowing everyday items from classmates or colleagues.",
-            correctFeedbackRu: "Идеально! 'Can' естественно для заимствования повседневных предметов у одноклассников или коллег.",
-            incorrectFeedback: "Try again. Use 'Can' for casual requests to borrow things.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для обычных просьб одолжить что-то."
+            correctFeedback: "Perfect! 'Can' fits this casual request to a classmate ('Hey Maria').",
+            correctFeedbackRu: "Идеально! 'Can' подходит для этой неформальной просьбы к однокласснице ('Hey Maria').",
+            incorrectFeedback: "Try again. Talking to a classmate ('Hey Maria') is casual, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение к однокласснице ('Hey Maria') неформально, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I submit this assignment tomorrow?",
+            sentence: "____ I submit this assignment tomorrow, Professor Lee?",
             correctAnswer: "May",
             options: ["Can", "May", "Must", "Should"],
-            correctFeedback: "Excellent! 'May' is more formal and appropriate for academic requests to teachers.",
-            correctFeedbackRu: "Отлично! 'May' более формально и подходяще для академических просьб к учителям.",
-            incorrectFeedback: "Use 'May' for formal requests to teachers about assignments and deadlines.",
-            incorrectFeedbackRu: "Используйте 'May' для формальных просьб к учителям о заданиях и сроках."
+            correctFeedback: "Excellent! 'May' matches the formal address 'Professor Lee' - this is a respectful academic request.",
+            correctFeedbackRu: "Отлично! 'May' соответствует формальному обращению 'Professor Lee' - это уважительная академическая просьба.",
+            incorrectFeedback: "Try again. Addressing a teacher as 'Professor Lee' is formal, so use 'May'. 'Can' would sound too casual here, and 'Must'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение 'Professor Lee' формально, поэтому используйте 'May'. 'Can' звучало бы здесь слишком неформально, а 'Must'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we work in groups for this project?",
+            sentence: "____ we work in groups for this project, guys?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Are"],
-            correctFeedback: "Correct! 'Can' is appropriate for asking about work arrangements with classmates.",
-            correctFeedbackRu: "Правильно! 'Can' подходит для вопросов о рабочих договоренностях с одноклассниками.",
-            incorrectFeedback: "Try again. Use 'Can' for permission about group work and collaboration.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для разрешения на групповую работу и сотрудничество."
+            correctFeedback: "Correct! 'Can' fits this casual question to classmates ('guys').",
+            correctFeedbackRu: "Правильно! 'Can' подходит для этого неформального вопроса к одноклассникам ('guys').",
+            incorrectFeedback: "Try again. Talking to classmates ('guys') is informal, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Are' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение к одноклассникам ('guys') неформально, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Are' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I share my presentation with the class?",
+            sentence: "____ I share my presentation with the class, Mrs. Green?",
             correctAnswer: "May",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Perfect! 'May' is formal and polite for requesting to present to the class.",
-            correctFeedbackRu: "Идеально! 'May' формально и вежливо для просьбы презентовать классу.",
-            incorrectFeedback: "Use 'May' for formal classroom presentations and academic activities.",
-            incorrectFeedbackRu: "Используйте 'May' для формальных классных презентаций и академических мероприятий."
+            correctFeedback: "Perfect! 'May' matches the formal address 'Mrs. Green' - this is a polite request to present to the class.",
+            correctFeedbackRu: "Идеально! 'May' соответствует формальному обращению 'Mrs. Green' - это вежливая просьба выступить перед классом.",
+            incorrectFeedback: "Try again. Addressing a teacher as 'Mrs. Green' is formal, so use 'May'. 'Can' would sound too casual here, and 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение 'Mrs. Green' формально, поэтому используйте 'May'. 'Can' звучало бы здесь слишком неформально, а 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I use the computer in the lab?",
+            sentence: "Hey, ____ I use the computer in the lab?",
             correctAnswer: "Can",
             options: ["Can", "May", "Must", "Need"],
-            correctFeedback: "Excellent! 'Can' is correct for asking permission to use school equipment.",
-            correctFeedbackRu: "Отлично! 'Can' правильно для просьбы разрешения использовать школьное оборудование.",
-            incorrectFeedback: "Try again. Use 'Can' for permission to use shared facilities like computer labs.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для разрешения использовать общие удобства, такие как компьютерные лаборатории."
+            correctFeedback: "Excellent! 'Can' fits this casual 'Hey' question between classmates about using shared equipment.",
+            correctFeedbackRu: "Отлично! 'Can' подходит для этого неформального вопроса 'Hey' между одноклассниками об использовании общего оборудования.",
+            incorrectFeedback: "Try again. The casual 'Hey' signals an informal request, so use 'Can'. 'May' would sound too formal here, and 'Must'/'Need' express obligation, not permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Неформальное 'Hey' указывает на неформальную просьбу, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Must'/'Need' выражают обязательство, а не разрешение."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we have extra time to finish this test?",
+            sentence: "____ we have extra time to finish this test, Professor?",
             correctAnswer: "May",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Correct! 'May' is appropriately formal for requesting extensions from teachers.",
-            correctFeedbackRu: "Правильно! 'May' подходяще формально для просьбы продления времени у учителей.",
-            incorrectFeedback: "Use 'May' for formal requests about test time and academic deadlines.",
-            incorrectFeedbackRu: "Используйте 'May' для формальных просьб о времени тестирования и академических сроках."
+            correctFeedback: "Correct! 'May' matches the formal address 'Professor' - this is a respectful request for extra time.",
+            correctFeedbackRu: "Правильно! 'May' соответствует формальному обращению 'Professor' - это уважительная просьба о дополнительном времени.",
+            incorrectFeedback: "Try again. Addressing a teacher as 'Professor' is formal, so use 'May'. 'Can' would sound too casual here, and 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение 'Professor' формально, поэтому используйте 'May'. 'Can' звучало бы здесь слишком неформально, а 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I check my email during break?",
+            sentence: "Hey, ____ I check my email during break?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Am"],
-            correctFeedback: "Perfect! 'Can' is casual and appropriate for personal activities during breaks.",
-            correctFeedbackRu: "Идеально! 'Can' неформально и подходяще для личных дел во время перерывов.",
-            incorrectFeedback: "Try again. Use 'Can' for casual permission during break times.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для обычного разрешения во время перерывов."
+            correctFeedback: "Perfect! 'Can' fits this casual 'Hey' question to a coworker or classmate about a personal activity during break.",
+            correctFeedbackRu: "Идеально! 'Can' подходит для этого неформального вопроса 'Hey' коллеге или однокласснику о личном деле во время перерыва.",
+            incorrectFeedback: "Try again. The casual 'Hey' signals an informal request, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Am' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Неформальное 'Hey' указывает на неформальную просьбу, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Am' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we schedule a meeting for next week?",
+            sentence: "Hey Tom, ____ we schedule a meeting for next week?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Are"],
-            correctFeedback: "Excellent! 'Can' is appropriate for planning meetings with colleagues.",
-            correctFeedbackRu: "Отлично! 'Can' подходит для планирования встреч с коллегами.",
-            incorrectFeedback: "Use 'Can' for permission to arrange meetings and appointments.",
-            incorrectFeedbackRu: "Используйте 'Can' для разрешения организовать встречи и назначения."
+            correctFeedback: "Excellent! 'Can' fits this casual request to a coworker ('Hey Tom') about planning a meeting.",
+            correctFeedbackRu: "Отлично! 'Can' подходит для этой неформальной просьбы к коллеге ('Hey Tom') о планировании встречи.",
+            incorrectFeedback: "Try again. Talking to a coworker ('Hey Tom') is casual, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Are' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение к коллеге ('Hey Tom') неформально, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Are' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I ask you about the homework assignment?",
+            sentence: "____ I ask you about the homework assignment, Professor Kim?",
             correctAnswer: "May",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Correct! 'May' is polite and formal for asking teachers about assignments.",
-            correctFeedbackRu: "Правильно! 'May' вежливо и формально для вопросов учителям о заданиях.",
-            incorrectFeedback: "Use 'May' for polite questions to teachers about schoolwork.",
-            incorrectFeedbackRu: "Используйте 'May' для вежливых вопросов учителям о школьной работе."
+            correctFeedback: "Correct! 'May' matches the formal address 'Professor Kim' - this is a polite question to a teacher.",
+            correctFeedbackRu: "Правильно! 'May' соответствует формальному обращению 'Professor Kim' - это вежливый вопрос учителю.",
+            incorrectFeedback: "Try again. Addressing a teacher as 'Professor Kim' is formal, so use 'May'. 'Can' would sound too casual here, and 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Обращение 'Professor Kim' формально, поэтому используйте 'May'. 'Can' звучало бы здесь слишком неформально, а 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ we leave our books in the classroom?",
+            sentence: "Hey, ____ we leave our books in the classroom?",
             correctAnswer: "Can",
             options: ["Can", "May", "Will", "Do"],
-            correctFeedback: "Perfect! 'Can' is appropriate for asking about storing personal items at school.",
-            correctFeedbackRu: "Идеально! 'Can' подходит для вопросов о хранении личных вещей в школе.",
-            incorrectFeedback: "Try again. Use 'Can' for permission to store things in shared spaces.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Can' для разрешения хранить вещи в общих пространствах."
+            correctFeedback: "Perfect! 'Can' fits this casual 'Hey' question to a classmate about storing personal items at school.",
+            correctFeedbackRu: "Идеально! 'Can' подходит для этого неформального вопроса 'Hey' однокласснику о хранении личных вещей в школе.",
+            incorrectFeedback: "Try again. The casual 'Hey' signals an informal request, so use 'Can'. 'May' would sound too formal here, and 'Will'/'Do' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Неформальное 'Hey' указывает на неформальную просьбу, поэтому используйте 'Can'. 'May' звучало бы здесь слишком формально, а 'Will'/'Do' не выражают просьбу разрешения."
         }
     ]
 };
@@ -2097,13 +2097,13 @@ window.grammarExercises['modals']['permission-can-may-gap-page4'] = {
         {
             question: "Complete the sentence with 'can' or 'may':",
             questionRu: "Заполните предложение словом 'can' или 'may':",
-            sentence: "____ I ask where the restroom is, please?",
+            sentence: "Excuse me, ____ I ask where the restroom is, please?",
             correctAnswer: "May",
             options: ["Can", "May", "Will", "Should"],
-            correctFeedback: "Correct! 'May' is polite and formal for asking strangers for directions.",
-            correctFeedbackRu: "Правильно! 'May' вежливо и формально для вопросов незнакомцам о направлениях.",
-            incorrectFeedback: "Use 'May' for polite requests to strangers in public places.",
-            incorrectFeedbackRu: "Используйте 'May' для вежливых просьб к незнакомцам в общественных местах."
+            correctFeedback: "Correct! 'Excuse me... May I' is the polite, formal way to ask a stranger for directions.",
+            correctFeedbackRu: "Правильно! 'Excuse me... May I' - вежливый, формальный способ спросить у незнакомца дорогу.",
+            incorrectFeedback: "Try again. Starting with 'Excuse me' signals a formal request to a stranger, so use 'May'. 'Will'/'Should' don't ask for permission.",
+            incorrectFeedbackRu: "Попробуйте снова. Начало с 'Excuse me' указывает на формальную просьбу к незнакомцу, поэтому используйте 'May'. 'Will'/'Should' не выражают просьбу разрешения."
         },
         {
             question: "Complete the sentence with 'can' or 'may':",

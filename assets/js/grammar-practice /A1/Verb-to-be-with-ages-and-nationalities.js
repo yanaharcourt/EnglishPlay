@@ -1856,7 +1856,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-gap-page2'] 
             correctFeedback: "Correct! With 'they', we use 'are' for nationality.",
             correctFeedbackRu: "Правильно! С 'they' мы используем 'are' для национальности.",
             incorrectFeedback: "Incorrect. With 'they', we need to use 'are' for nationality.",
-            incorrectFeedbackRu: "Неправильно. С 'they' нужно используют 'are' для национальности."
+            incorrectFeedbackRu: "Неправильно. С 'they' нужно использовать 'are' для национальности."
         },
         {
             question: "Fill in the blank with the correct form of 'to be':",
@@ -2839,7 +2839,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-gap-page10']
             correctAnswer: "are",
             options: ["am", "is", "are", "be"],
             correctFeedback: "Perfect! With 'participants' (plural), we use 'are' for readiness statements.",
-            correctFeedbackRu: "Отлично! С 'participants' (множественное число) мы используем 'are' для утверждений о готовности. Вы завершили все упражнения Fill in the Gaps!",
+            correctFeedbackRu: "Отлично! С 'participants' (множественное число) мы используем 'are' для утверждений о готовности.",
             incorrectFeedback: "Incorrect. With 'participants', we need to use 'are' for group readiness.",
             incorrectFeedbackRu: "Неправильно. С 'participants' нужно использовать 'are' для готовности группы."
         }
@@ -3856,7 +3856,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
             questionRu: "Составьте предложение, полностью представляющее кого-то другого:",
             words: ["This", "is", "my", "friend", "Alex", "he", "is", "31", "and", "very", "talented"],
             correctAnswer: "This is my friend Alex, he is 31 and very talented.",
-            correctFeedback: "Perfect! 'My friend is 22 and she is from Japan.' — use 'is' with singular subjects.",
+            correctFeedback: "Perfect! 'This is my friend Alex, he is 31 and very talented' introduces someone with their relationship, name, age, and a quality — all using 'is' for singular subjects.",
             correctFeedbackRu: "Идеально! Это представляет кого-то с отношением, именем, возрастом и качествами.",
             incorrectFeedback: "Use: This is my + relationship + name, he is + age + and + adjective.",
             incorrectFeedbackRu: "Используйте: This is my + отношение + имя, he is + возраст + and + прилагательное."
@@ -3937,7 +3937,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
             words: ["Together", "we", "are", "stronger", "regardless", "of", "our", "ages", "or", "origins"],
             correctAnswer: "Together, we are stronger regardless of our ages or origins.",
             correctFeedback: "Excellent! This is a perfect conclusion celebrating unity in diversity.",
-            correctFeedbackRu: "Отлично! Это идеальное заключение, празднующее единство в разнообразии. Вы завершили все 10 страниц упражнений Sentence Building!",
+            correctFeedbackRu: "Отлично! Это идеальное заключение, празднующее единство в разнообразии.",
             incorrectFeedback: "Remember: Together, we + are + stronger + regardless of + our differences.",
             incorrectFeedbackRu: "Помните: Together, we + are + stronger + regardless of + our differences."
         }

@@ -1248,16 +1248,16 @@ window.grammarExercises['adjectives']['adjective-order-page8'] = {
             questionRu: "Выберите правильный порядок прилагательных:",
             sentence: "The curator displayed _____ armor in the medieval section.",
             options: [
-                "iron English authentic battle",
-                "authentic battle English iron",
-                "battle authentic English iron",
-                "English iron authentic battle"
+                "iron old impressive",
+                "impressive old iron",
+                "old iron impressive",
+                "iron impressive old"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Authentic battle English iron' follows the correct order: opinion (authentic) + purpose (battle) + origin (English) + material (iron).",
-            correctFeedbackRu: "Отлично! 'Authentic battle English iron' следует правильному порядку: мнение (authentic) + назначение (battle) + происхождение (English) + материал (iron).",
-            incorrectFeedback: "Not quite! The order is opinion + purpose + origin + material. 'Authentic' expresses genuineness judgment, 'battle' describes intended use, 'English' indicates manufacturing origin, and 'iron' specifies metal type.",
-            incorrectFeedbackRu: "Не совсем! Порядок: мнение + назначение + происхождение + материал. 'Authentic' выражает суждение о подлинности, 'battle' описывает предназначенное использование, 'English' указывает происхождение производства, а 'iron' уточняет тип металла."
+            correctFeedback: "Perfect! 'Impressive old iron' follows the correct order: opinion (impressive) + age (old) + material (iron).",
+            correctFeedbackRu: "Отлично! 'Impressive old iron' следует правильному порядку: мнение (impressive) + возраст (old) + материал (iron).",
+            incorrectFeedback: "Not quite! The order is opinion + age + material. 'Impressive' expresses your judgment about the armor, 'old' tells us its age, and 'iron' identifies what it's made from.",
+            incorrectFeedbackRu: "Не совсем! Порядок: мнение + возраст + материал. 'Impressive' выражает ваше суждение о доспехах, 'old' говорит нам их возраст, а 'iron' определяет, из чего они сделаны."
         },
         {
             question: "Select the correct adjective sequence:",
@@ -1294,18 +1294,18 @@ window.grammarExercises['adjectives']['adjective-order-page8'] = {
         {
             question: "Pick the correct adjective order:",
             questionRu: "Выберите правильный порядок прилагательных:",
-            sentence: "The clockmaker repaired _____ timepieces for collectors.",
+            sentence: "The shop sold _____ bracelets to visitors during the festival.",
             options: [
-                "gold Swiss intricate pocket",
-                "intricate pocket Swiss gold",
-                "pocket intricate Swiss gold",
-                "Swiss gold intricate pocket"
+                "silver local pretty beaded",
+                "pretty beaded local silver",
+                "beaded pretty local silver",
+                "local silver pretty beaded"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Intricate pocket Swiss gold' is right: opinion (intricate) + type (pocket) + origin (Swiss) + material (gold).",
-            correctFeedbackRu: "Отлично! 'Intricate pocket Swiss gold' правильно: мнение (intricate) + тип (pocket) + происхождение (Swiss) + материал (gold).",
-            incorrectFeedback: "Try once more! The sequence is opinion + type + origin + material. 'Intricate' shows craftsmanship assessment, 'pocket' describes watch style, 'Swiss' indicates manufacturing origin, and 'gold' specifies metal.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Последовательность: мнение + тип + происхождение + материал. 'Intricate' показывает оценку мастерства, 'pocket' описывает стиль часов, 'Swiss' указывает происхождение производства, а 'gold' уточняет металл."
+            correctFeedback: "Perfect! 'Pretty beaded local silver' is right: opinion (pretty) + type (beaded) + origin (local) + material (silver).",
+            correctFeedbackRu: "Отлично! 'Pretty beaded local silver' правильно: мнение (pretty) + тип (beaded) + происхождение (local) + материал (silver).",
+            incorrectFeedback: "Try once more! The sequence is opinion + type + origin + material. 'Pretty' shows appearance assessment, 'beaded' describes the bracelet style, 'local' indicates where it was made, and 'silver' specifies metal.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Последовательность: мнение + тип + происхождение + материал. 'Pretty' показывает оценку внешнего вида, 'beaded' описывает стиль браслета, 'local' указывает, где он сделан, а 'silver' уточняет металл."
         },
         {
             question: "Choose the proper sequence:",
@@ -1479,34 +1479,34 @@ window.grammarExercises['adjectives']['adjective-order-page9'] = {
         {
             question: "Choose the proper sequence:",
             questionRu: "Выберите правильную последовательность:",
-            sentence: "The dentist uses _____ tools for root canal procedures.",
+            sentence: "The tailor uses _____ needles for delicate embroidery.",
             options: [
-                "stainless flexible endodontic tiny",
-                "tiny flexible endodontic stainless",
-                "flexible endodontic tiny stainless",
-                "endodontic stainless tiny flexible"
+                "steel flexible sewing tiny",
+                "tiny flexible sewing steel",
+                "flexible sewing tiny steel",
+                "sewing steel tiny flexible"
             ],
             correctAnswer: 1,
-            correctFeedback: "Wonderful! 'Tiny flexible endodontic stainless' follows the rule: size (tiny) + texture (flexible) + purpose (endodontic) + material (stainless).",
-            correctFeedbackRu: "Замечательно! 'Tiny flexible endodontic stainless' следует правилу: размер (tiny) + текстура (flexible) + назначение (endodontic) + материал (stainless).",
-            incorrectFeedback: "Not quite! The order is size + texture + purpose + material. 'Tiny' describes dimensions, 'flexible' indicates bendability, 'endodontic' specifies dental specialty use, and 'stainless' identifies steel type.",
-            incorrectFeedbackRu: "Не совсем! Порядок: размер + текстура + назначение + материал. 'Tiny' описывает размеры, 'flexible' указывает на гибкость, 'endodontic' уточняет использование в эндодонтии, а 'stainless' определяет тип стали."
+            correctFeedback: "Wonderful! 'Tiny flexible sewing steel' follows the rule: size (tiny) + texture (flexible) + purpose (sewing) + material (steel).",
+            correctFeedbackRu: "Замечательно! 'Tiny flexible sewing steel' следует правилу: размер (tiny) + текстура (flexible) + назначение (sewing) + материал (steel).",
+            incorrectFeedback: "Not quite! The order is size + texture + purpose + material. 'Tiny' describes dimensions, 'flexible' indicates bendability, 'sewing' specifies what the needles are used for, and 'steel' identifies the material.",
+            incorrectFeedbackRu: "Не совсем! Порядок: размер + текстура + назначение + материал. 'Tiny' описывает размеры, 'flexible' указывает на гибкость, 'sewing' уточняет назначение иголок, а 'steel' определяет материал."
         },
         {
             question: "Select the correct order:",
             questionRu: "Выберите правильный порядок:",
-            sentence: "The physicist calibrated _____ detectors in the particle accelerator.",
+            sentence: "The technician installed _____ detectors in the office building.",
             options: [
-                "silicon sensitive radiation high-tech",
-                "sensitive high-tech radiation silicon",
-                "high-tech radiation sensitive silicon",
-                "radiation silicon sensitive high-tech"
+                "plastic sensitive fire high-tech",
+                "sensitive high-tech fire plastic",
+                "high-tech fire sensitive plastic",
+                "fire plastic sensitive high-tech"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Sensitive high-tech radiation silicon' is correct: opinion (sensitive) + age/style (high-tech) + purpose (radiation) + material (silicon).",
-            correctFeedbackRu: "Отлично! 'Sensitive high-tech radiation silicon' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (radiation) + материал (silicon).",
-            incorrectFeedback: "Try again! The pattern is opinion + age/style + purpose + material. 'Sensitive' describes detection quality, 'high-tech' indicates modern technology level, 'radiation' explains detection type, and 'silicon' specifies semiconductor material.",
-            incorrectFeedbackRu: "Попробуйте снова! Схема: мнение + возраст/стиль + назначение + материал. 'Sensitive' описывает качество обнаружения, 'high-tech' указывает уровень современных технологий, 'radiation' объясняет тип обнаружения, а 'silicon' уточняет полупроводниковый материал."
+            correctFeedback: "Excellent! 'Sensitive high-tech fire plastic' is correct: opinion (sensitive) + age/style (high-tech) + purpose (fire) + material (plastic).",
+            correctFeedbackRu: "Отлично! 'Sensitive high-tech fire plastic' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (fire) + материал (plastic).",
+            incorrectFeedback: "Try again! The pattern is opinion + age/style + purpose + material. 'Sensitive' describes detection quality, 'high-tech' indicates modern technology level, 'fire' explains what the detectors are for, and 'plastic' specifies the material.",
+            incorrectFeedbackRu: "Попробуйте снова! Схема: мнение + возраст/стиль + назначение + материал. 'Sensitive' описывает качество обнаружения, 'high-tech' указывает уровень современных технологий, 'fire' объясняет назначение датчиков, а 'plastic' уточняет материал."
         },
         {
             question: "Choose the right adjective arrangement:",
@@ -1529,48 +1529,48 @@ window.grammarExercises['adjectives']['adjective-order-page9'] = {
             questionRu: "Выберите правильную последовательность:",
             sentence: "The optometrist examined eyes through _____ lenses.",
             options: [
-                "glass corrective clear prescription",
-                "clear prescription corrective glass",
-                "prescription corrective clear glass",
-                "corrective glass clear prescription"
+                "glass round clear",
+                "clear round glass",
+                "round glass clear",
+                "glass clear round"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Clear prescription corrective glass' is right: appearance (clear) + type (prescription) + purpose (corrective) + material (glass).",
-            correctFeedbackRu: "Отлично! 'Clear prescription corrective glass' правильно: внешний вид (clear) + тип (prescription) + назначение (corrective) + материал (glass).",
-            incorrectFeedback: "Not quite! Remember: appearance + type + purpose + material. 'Clear' describes transparency, 'prescription' indicates customization type, 'corrective' explains vision function, and 'glass' specifies optical material.",
-            incorrectFeedbackRu: "Не совсем! Помните: внешний вид + тип + назначение + материал. 'Clear' описывает прозрачность, 'prescription' указывает тип индивидуализации, 'corrective' объясняет функцию зрения, а 'glass' уточняет оптический материал."
+            correctFeedback: "Perfect! 'Clear round glass' is right: appearance (clear) + shape (round) + material (glass).",
+            correctFeedbackRu: "Отлично! 'Clear round glass' правильно: внешний вид (clear) + форма (round) + материал (glass).",
+            incorrectFeedback: "Not quite! Remember: appearance + shape + material. 'Clear' describes how transparent the lenses are, 'round' describes their shape, and 'glass' identifies the material.",
+            incorrectFeedbackRu: "Не совсем! Помните: внешний вид + форма + материал. 'Clear' описывает, насколько прозрачны линзы, 'round' описывает их форму, а 'glass' определяет материал."
         },
         {
             question: "Choose the correct order:",
             questionRu: "Выберите правильный порядок:",
-            sentence: "The programmer developed software using _____ algorithms.",
+            sentence: "She bought a _____ laptop for her studies.",
             options: [
-                "binary efficient machine-learning advanced",
-                "efficient advanced machine-learning binary",
-                "advanced machine-learning efficient binary",
-                "machine-learning binary efficient advanced"
+                "Japanese new fast",
+                "fast new Japanese",
+                "new fast Japanese",
+                "Japanese fast new"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Efficient advanced machine-learning binary' follows the rule: opinion (efficient) + age/level (advanced) + purpose (machine-learning) + type (binary).",
-            correctFeedbackRu: "Отлично! 'Efficient advanced machine-learning binary' следует правилу: мнение (efficient) + возраст/уровень (advanced) + назначение (machine-learning) + тип (binary).",
-            incorrectFeedback: "Try once more! The correct order is opinion + age/level + purpose + type. 'Efficient' shows performance quality, 'advanced' indicates complexity level, 'machine-learning' describes application area, and 'binary' specifies computational type.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! Правильный порядок: мнение + возраст/уровень + назначение + тип. 'Efficient' показывает качество производительности, 'advanced' указывает уровень сложности, 'machine-learning' описывает область применения, а 'binary' уточняет вычислительный тип."
+            correctFeedback: "Excellent! 'Fast new Japanese' follows the rule: opinion (fast) + age (new) + origin (Japanese).",
+            correctFeedbackRu: "Отлично! 'Fast new Japanese' следует правилу: мнение (fast) + возраст (new) + происхождение (Japanese).",
+            incorrectFeedback: "Try once more! The correct order is opinion + age + origin. 'Fast' shows your opinion about its performance, 'new' tells us it was recently made, and 'Japanese' tells us where it was made.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Правильный порядок: мнение + возраст + происхождение. 'Fast' показывает ваше мнение о его производительности, 'new' говорит, что он недавно сделан, а 'Japanese' говорит, где он сделан."
         },
         {
             question: "Select the right order:",
             questionRu: "Выберите правильный порядок:",
-            sentence: "The astronomer observed stars through _____ telescopes.",
+            sentence: "The hiker used a _____ flashlight for the camping trip.",
             options: [
-                "aluminum reflector powerful space",
-                "powerful space reflector aluminum",
-                "space reflector powerful aluminum",
-                "reflector aluminum powerful space"
+                "aluminum LED powerful outdoor",
+                "powerful outdoor LED aluminum",
+                "outdoor LED powerful aluminum",
+                "LED aluminum powerful outdoor"
             ],
             correctAnswer: 1,
-            correctFeedback: "Wonderful! 'Powerful space reflector aluminum' is correct: opinion (powerful) + location (space) + type (reflector) + material (aluminum).",
-            correctFeedbackRu: "Замечательно! 'Powerful space reflector aluminum' правильно: мнение (powerful) + местоположение (space) + тип (reflector) + материал (aluminum).",
-            incorrectFeedback: "Almost! The pattern is opinion + location + type + material. 'Powerful' expresses magnification capability, 'space' indicates operational environment, 'reflector' describes optical design, and 'aluminum' specifies construction material.",
-            incorrectFeedbackRu: "Почти! Схема: мнение + местоположение + тип + материал. 'Powerful' выражает способность увеличения, 'space' указывает операционную среду, 'reflector' описывает оптический дизайн, а 'aluminum' уточняет строительный материал."
+            correctFeedback: "Wonderful! 'Powerful outdoor LED aluminum' is correct: opinion (powerful) + location (outdoor) + type (LED) + material (aluminum).",
+            correctFeedbackRu: "Замечательно! 'Powerful outdoor LED aluminum' правильно: мнение (powerful) + местоположение (outdoor) + тип (LED) + материал (aluminum).",
+            incorrectFeedback: "Almost! The pattern is opinion + location + type + material. 'Powerful' expresses brightness, 'outdoor' indicates where it's used, 'LED' describes the light type, and 'aluminum' specifies construction material.",
+            incorrectFeedbackRu: "Почти! Схема: мнение + местоположение + тип + материал. 'Powerful' выражает яркость, 'outdoor' указывает, где он используется, 'LED' описывает тип освещения, а 'aluminum' уточняет строительный материал."
         }
     ]
 };
@@ -1616,18 +1616,18 @@ window.grammarExercises['adjectives']['adjective-order-page10'] = {
         {
             question: "Choose the right order:",
             questionRu: "Выберите правильный порядок:",
-            sentence: "The watchmaker assembled _____ components inside the timepiece.",
+            sentence: "The toymaker assembled _____ gears inside the wind-up toy car.",
             options: [
-                "brass Swiss tiny intricate",
-                "tiny intricate Swiss brass",
-                "intricate tiny Swiss brass",
-                "Swiss brass tiny intricate"
+                "metal German tiny precise",
+                "tiny precise German metal",
+                "precise tiny German metal",
+                "German metal tiny precise"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Tiny intricate Swiss brass' follows the pattern: size (tiny) + opinion (intricate) + origin (Swiss) + material (brass).",
-            correctFeedbackRu: "Отлично! 'Tiny intricate Swiss brass' следует схеме: размер (tiny) + мнение (intricate) + происхождение (Swiss) + материал (brass).",
-            incorrectFeedback: "Not correct! The order is size + opinion + origin + material. 'Tiny' describes dimensions, 'intricate' expresses complexity assessment, 'Swiss' indicates manufacturing origin, and 'brass' specifies metal composition.",
-            incorrectFeedbackRu: "Неправильно! Порядок: размер + мнение + происхождение + материал. 'Tiny' описывает размеры, 'intricate' выражает оценку сложности, 'Swiss' указывает происхождение производства, а 'brass' уточняет металлический состав."
+            correctFeedback: "Great! 'Tiny precise German metal' follows the pattern: size (tiny) + opinion (precise) + origin (German) + material (metal).",
+            correctFeedbackRu: "Отлично! 'Tiny precise German metal' следует схеме: размер (tiny) + мнение (precise) + происхождение (German) + материал (metal).",
+            incorrectFeedback: "Not correct! The order is size + opinion + origin + material. 'Tiny' describes dimensions, 'precise' expresses quality assessment, 'German' indicates manufacturing origin, and 'metal' specifies material composition.",
+            incorrectFeedbackRu: "Неправильно! Порядок: размер + мнение + происхождение + материал. 'Tiny' описывает размеры, 'precise' выражает оценку качества, 'German' указывает происхождение производства, а 'metal' уточняет материал."
         },
         {
             question: "Pick the correct adjective order:",
@@ -1664,34 +1664,34 @@ window.grammarExercises['adjectives']['adjective-order-page10'] = {
         {
             question: "Select the correct order:",
             questionRu: "Выберите правильный порядок:",
-            sentence: "The photographer used _____ lenses for the wildlife documentary.",
+            sentence: "The photographer used a _____ lens for the family photos.",
             options: [
-                "glass Japanese professional telephoto",
-                "professional telephoto Japanese glass",
-                "telephoto professional Japanese glass",
-                "Japanese glass professional telephoto"
+                "glass Japanese professional zoom",
+                "professional zoom Japanese glass",
+                "zoom professional Japanese glass",
+                "Japanese glass professional zoom"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Professional telephoto Japanese glass' is correct: opinion (professional) + type (telephoto) + origin (Japanese) + material (glass).",
-            correctFeedbackRu: "Отлично! 'Professional telephoto Japanese glass' правильно: мнение (professional) + тип (telephoto) + происхождение (Japanese) + материал (glass).",
-            incorrectFeedback: "Try again! The pattern is opinion + type + origin + material. 'Professional' expresses quality level, 'telephoto' describes optical design, 'Japanese' indicates manufacturing origin, and 'glass' specifies optical material.",
-            incorrectFeedbackRu: "Попробуйте снова! Схема: мнение + тип + происхождение + материал. 'Professional' выражает уровень качества, 'telephoto' описывает оптический дизайн, 'Japanese' указывает происхождение производства, а 'glass' уточняет оптический материал."
+            correctFeedback: "Excellent! 'Professional zoom Japanese glass' is correct: opinion (professional) + type (zoom) + origin (Japanese) + material (glass).",
+            correctFeedbackRu: "Отлично! 'Professional zoom Japanese glass' правильно: мнение (professional) + тип (zoom) + происхождение (Japanese) + материал (glass).",
+            incorrectFeedback: "Try again! The pattern is opinion + type + origin + material. 'Professional' expresses quality level, 'zoom' describes the lens type, 'Japanese' indicates manufacturing origin, and 'glass' specifies optical material.",
+            incorrectFeedbackRu: "Попробуйте снова! Схема: мнение + тип + происхождение + материал. 'Professional' выражает уровень качества, 'zoom' описывает тип объектива, 'Japanese' указывает происхождение производства, а 'glass' уточняет оптический материал."
         },
         {
             question: "Choose the right adjective arrangement:",
             questionRu: "Выберите правильное расположение прилагательных:",
-            sentence: "The baker shaped dough in _____ molds for special occasions.",
+            sentence: "The baker used _____ molds to make cookies for the party.",
             options: [
-                "silicone heart-shaped decorative pink",
-                "decorative pink heart-shaped silicone",
-                "heart-shaped decorative pink silicone",
-                "pink silicone decorative heart-shaped"
+                "plastic heart-shaped pink",
+                "pink heart-shaped plastic",
+                "heart-shaped pink plastic",
+                "plastic pink heart-shaped"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great job! 'Decorative pink heart-shaped silicone' follows the pattern: opinion (decorative) + color (pink) + shape (heart-shaped) + material (silicone).",
-            correctFeedbackRu: "Отличная работа! 'Decorative pink heart-shaped silicone' следует схеме: мнение (decorative) + цвет (pink) + форма (heart-shaped) + материал (silicone).",
-            incorrectFeedback: "Close! The order is opinion + color + shape + material. 'Decorative' expresses aesthetic purpose, 'pink' indicates color choice, 'heart-shaped' describes geometric form, and 'silicone' specifies synthetic material.",
-            incorrectFeedbackRu: "Близко! Порядок: мнение + цвет + форма + материал. 'Decorative' выражает эстетическую цель, 'pink' указывает выбор цвета, 'heart-shaped' описывает геометрическую форму, а 'silicone' уточняет синтетический материал."
+            correctFeedback: "Great job! 'Pink heart-shaped plastic' follows the pattern: color (pink) + shape (heart-shaped) + material (plastic).",
+            correctFeedbackRu: "Отличная работа! 'Pink heart-shaped plastic' следует схеме: цвет (pink) + форма (heart-shaped) + материал (plastic).",
+            incorrectFeedback: "Close! The order is color + shape + material. 'Pink' tells us the color, 'heart-shaped' describes the shape, and 'plastic' identifies the material.",
+            incorrectFeedbackRu: "Близко! Порядок: цвет + форма + материал. 'Pink' говорит нам цвет, 'heart-shaped' описывает форму, а 'plastic' определяет материал."
         },
         {
             question: "Pick the correct sequence:",
@@ -2590,12 +2590,12 @@ window.grammarExercises['adjectives']['adjective-order-gap-page8'] = {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
             sentence: "The curator displayed ____ armor in the medieval section.",
-            correctAnswer: "authentic battle English iron",
-            options: ["authentic battle English iron", "iron English battle authentic", "battle authentic English iron", "English iron authentic battle"],
-            correctFeedback: "Excellent! 'Authentic battle English iron' follows the order: opinion (authentic) + purpose (battle) + origin (English) + material (iron).",
-            correctFeedbackRu: "Отлично! 'Authentic battle English iron' следует порядку: мнение (authentic) + назначение (battle) + происхождение (English) + материал (iron).",
-            incorrectFeedback: "Try again. The correct order is opinion + purpose + origin + material. Genuineness judgment first, military function second, manufacturing source third, metal type fourth.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: мнение + назначение + происхождение + материал. Суждение о подлинности первым, военная функция второй, источник производства третьим, тип металла четвёртым."
+            correctAnswer: "impressive old iron",
+            options: ["impressive old iron", "iron old impressive", "old iron impressive", "iron impressive old"],
+            correctFeedback: "Excellent! 'Impressive old iron' follows the order: opinion (impressive) + age (old) + material (iron).",
+            correctFeedbackRu: "Отлично! 'Impressive old iron' следует порядку: мнение (impressive) + возраст (old) + материал (iron).",
+            incorrectFeedback: "Try again. The correct order is opinion + age + material. Your judgment first, historical age second, metal type third.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: мнение + возраст + материал. Ваше суждение первым, исторический возраст вторым, тип металла третьим."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
@@ -2622,13 +2622,13 @@ window.grammarExercises['adjectives']['adjective-order-gap-page8'] = {
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The clockmaker repaired ____ timepieces for collectors.",
-            correctAnswer: "intricate pocket Swiss gold",
-            options: ["intricate pocket Swiss gold", "gold Swiss pocket intricate", "pocket intricate Swiss gold", "Swiss gold intricate pocket"],
-            correctFeedback: "Excellent! 'Intricate pocket Swiss gold' is right: opinion (intricate) + type (pocket) + origin (Swiss) + material (gold).",
-            correctFeedbackRu: "Отлично! 'Intricate pocket Swiss gold' правильно: мнение (intricate) + тип (pocket) + происхождение (Swiss) + материал (gold).",
-            incorrectFeedback: "Not correct. Use opinion + type + origin + material. Craftsmanship quality first, watch style second, manufacturing source third, precious metal fourth.",
-            incorrectFeedbackRu: "Неправильно. Используйте мнение + тип + происхождение + материал. Качество мастерства первым, стиль часов вторым, источник производства третьим, драгоценный металл четвёртым."
+            sentence: "The shop sold ____ bracelets to visitors during the festival.",
+            correctAnswer: "pretty beaded local silver",
+            options: ["pretty beaded local silver", "silver local beaded pretty", "beaded pretty local silver", "local silver pretty beaded"],
+            correctFeedback: "Excellent! 'Pretty beaded local silver' is right: opinion (pretty) + type (beaded) + origin (local) + material (silver).",
+            correctFeedbackRu: "Отлично! 'Pretty beaded local silver' правильно: мнение (pretty) + тип (beaded) + происхождение (local) + материал (silver).",
+            incorrectFeedback: "Not correct. Use opinion + type + origin + material. Appearance judgment first, bracelet style second, place of origin third, precious metal fourth.",
+            incorrectFeedbackRu: "Неправильно. Используйте мнение + тип + происхождение + материал. Оценка внешнего вида первой, стиль браслета вторым, место происхождения третьим, драгоценный металл четвёртым."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
@@ -2752,24 +2752,24 @@ window.grammarExercises['adjectives']['adjective-order-gap-page9'] = {
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The dentist uses ____ tools for root canal procedures.",
-            correctAnswer: "tiny flexible endodontic stainless",
-            options: ["tiny flexible endodontic stainless", "stainless endodontic flexible tiny", "flexible endodontic tiny stainless", "endodontic stainless tiny flexible"],
-            correctFeedback: "Wonderful! 'Tiny flexible endodontic stainless' follows the rule: size (tiny) + texture (flexible) + purpose (endodontic) + material (stainless).",
-            correctFeedbackRu: "Замечательно! 'Tiny flexible endodontic stainless' следует правилу: размер (tiny) + текстура (flexible) + назначение (endodontic) + материал (stainless).",
-            incorrectFeedback: "Try again. Remember: size + texture + purpose + material. Tool dimensions first, bendability second, dental specialty third, steel type fourth.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: размер + текстура + назначение + материал. Размеры инструмента первыми, гибкость второй, стоматологическая специальность третьей, тип стали четвёртым."
+            sentence: "The tailor uses ____ needles for delicate embroidery.",
+            correctAnswer: "tiny flexible sewing steel",
+            options: ["tiny flexible sewing steel", "steel sewing flexible tiny", "flexible sewing tiny steel", "sewing steel tiny flexible"],
+            correctFeedback: "Wonderful! 'Tiny flexible sewing steel' follows the rule: size (tiny) + texture (flexible) + purpose (sewing) + material (steel).",
+            correctFeedbackRu: "Замечательно! 'Tiny flexible sewing steel' следует правилу: размер (tiny) + текстура (flexible) + назначение (sewing) + материал (steel).",
+            incorrectFeedback: "Try again. Remember: size + texture + purpose + material. Needle dimensions first, bendability second, sewing purpose third, steel type fourth.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: размер + текстура + назначение + материал. Размеры иголки первыми, гибкость второй, назначение шитья третьим, тип стали четвёртым."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The physicist calibrated ____ detectors in the particle accelerator.",
-            correctAnswer: "sensitive high-tech radiation silicon",
-            options: ["sensitive high-tech radiation silicon", "silicon radiation high-tech sensitive", "high-tech radiation sensitive silicon", "radiation silicon sensitive high-tech"],
-            correctFeedback: "Perfect! 'Sensitive high-tech radiation silicon' is correct: opinion (sensitive) + age/style (high-tech) + purpose (radiation) + material (silicon).",
-            correctFeedbackRu: "Отлично! 'Sensitive high-tech radiation silicon' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (radiation) + материал (silicon).",
-            incorrectFeedback: "Not quite right. The pattern is opinion + age/style + purpose + material. Detection quality first, technology level second, measurement type third, semiconductor material fourth.",
-            incorrectFeedbackRu: "Не совсем. Схема: мнение + возраст/стиль + назначение + материал. Качество обнаружения первым, уровень технологии вторым, тип измерения третьим, полупроводниковый материал четвёртым."
+            sentence: "The technician installed ____ detectors in the office building.",
+            correctAnswer: "sensitive high-tech fire plastic",
+            options: ["sensitive high-tech fire plastic", "plastic fire high-tech sensitive", "high-tech fire sensitive plastic", "fire plastic sensitive high-tech"],
+            correctFeedback: "Perfect! 'Sensitive high-tech fire plastic' is correct: opinion (sensitive) + age/style (high-tech) + purpose (fire) + material (plastic).",
+            correctFeedbackRu: "Отлично! 'Sensitive high-tech fire plastic' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (fire) + материал (plastic).",
+            incorrectFeedback: "Not quite right. The pattern is opinion + age/style + purpose + material. Detection quality first, technology level second, purpose third, material fourth.",
+            incorrectFeedbackRu: "Не совсем. Схема: мнение + возраст/стиль + назначение + материал. Качество обнаружения первым, уровень технологии вторым, назначение третьим, материал четвёртым."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
@@ -2786,34 +2786,34 @@ window.grammarExercises['adjectives']['adjective-order-gap-page9'] = {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
             sentence: "The optometrist examined eyes through ____ lenses.",
-            correctAnswer: "clear prescription corrective glass",
-            options: ["clear prescription corrective glass", "glass corrective prescription clear", "prescription corrective clear glass", "corrective glass clear prescription"],
-            correctFeedback: "Excellent! 'Clear prescription corrective glass' is right: appearance (clear) + type (prescription) + purpose (corrective) + material (glass).",
-            correctFeedbackRu: "Отлично! 'Clear prescription corrective glass' правильно: внешний вид (clear) + тип (prescription) + назначение (corrective) + материал (glass).",
-            incorrectFeedback: "Almost! Remember: appearance + type + purpose + material. Transparency first, customization type second, vision function third, optical material fourth.",
-            incorrectFeedbackRu: "Почти! Помните: внешний вид + тип + назначение + материал. Прозрачность первой, тип индивидуализации вторым, функция зрения третьей, оптический материал четвёртым."
+            correctAnswer: "clear round glass",
+            options: ["clear round glass", "glass round clear", "round glass clear", "glass clear round"],
+            correctFeedback: "Excellent! 'Clear round glass' is right: appearance (clear) + shape (round) + material (glass).",
+            correctFeedbackRu: "Отлично! 'Clear round glass' правильно: внешний вид (clear) + форма (round) + материал (glass).",
+            incorrectFeedback: "Almost! Remember: appearance + shape + material. Transparency first, shape second, optical material third.",
+            incorrectFeedbackRu: "Почти! Помните: внешний вид + форма + материал. Прозрачность первой, форма второй, оптический материал третьим."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The programmer developed software using ____ algorithms.",
-            correctAnswer: "efficient advanced machine-learning binary",
-            options: ["efficient advanced machine-learning binary", "binary machine-learning advanced efficient", "advanced machine-learning efficient binary", "machine-learning binary efficient advanced"],
-            correctFeedback: "Wonderful! 'Efficient advanced machine-learning binary' follows the correct order: opinion (efficient) + age/level (advanced) + purpose (machine-learning) + type (binary).",
-            correctFeedbackRu: "Замечательно! 'Efficient advanced machine-learning binary' следует правильному порядку: мнение (efficient) + возраст/уровень (advanced) + назначение (machine-learning) + тип (binary).",
-            incorrectFeedback: "Try once more. The order is opinion + age/level + purpose + type. Performance quality first, complexity level second, application area third, computational type fourth.",
-            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: мнение + возраст/уровень + назначение + тип. Качество производительности первым, уровень сложности вторым, область применения третьей, вычислительный тип четвёртым."
+            sentence: "She bought a ____ laptop for her studies.",
+            correctAnswer: "fast new Japanese",
+            options: ["fast new Japanese", "Japanese new fast", "new fast Japanese", "Japanese fast new"],
+            correctFeedback: "Wonderful! 'Fast new Japanese' follows the correct order: opinion (fast) + age (new) + origin (Japanese).",
+            correctFeedbackRu: "Замечательно! 'Fast new Japanese' следует правильному порядку: мнение (fast) + возраст (new) + происхождение (Japanese).",
+            incorrectFeedback: "Try once more. The order is opinion + age + origin. Performance opinion first, how new it is second, country of manufacture third.",
+            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: мнение + возраст + происхождение. Мнение о производительности первым, насколько он новый вторым, страна производства третьей."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The astronomer observed stars through ____ telescopes.",
-            correctAnswer: "powerful space reflector aluminum",
-            options: ["powerful space reflector aluminum", "aluminum reflector space powerful", "space reflector powerful aluminum", "reflector aluminum powerful space"],
-            correctFeedback: "Perfect! 'Powerful space reflector aluminum' is correct: opinion (powerful) + location (space) + type (reflector) + material (aluminum).",
-            correctFeedbackRu: "Отлично! 'Powerful space reflector aluminum' правильно: мнение (powerful) + местоположение (space) + тип (reflector) + материал (aluminum).",
-            incorrectFeedback: "Not quite. Use opinion + location + type + material. Magnification capability first, operational environment second, optical design third, construction material fourth.",
-            incorrectFeedbackRu: "Не совсем. Используйте мнение + местоположение + тип + материал. Способность увеличения первой, операционная среда второй, оптический дизайн третьим, строительный материал четвёртым."
+            sentence: "The hiker used a ____ flashlight for the camping trip.",
+            correctAnswer: "powerful outdoor LED aluminum",
+            options: ["powerful outdoor LED aluminum", "aluminum LED outdoor powerful", "outdoor LED powerful aluminum", "LED aluminum powerful outdoor"],
+            correctFeedback: "Perfect! 'Powerful outdoor LED aluminum' is correct: opinion (powerful) + location (outdoor) + type (LED) + material (aluminum).",
+            correctFeedbackRu: "Отлично! 'Powerful outdoor LED aluminum' правильно: мнение (powerful) + местоположение (outdoor) + тип (LED) + материал (aluminum).",
+            incorrectFeedback: "Not quite. Use opinion + location + type + material. Brightness first, where it's used second, light type third, construction material fourth.",
+            incorrectFeedbackRu: "Не совсем. Используйте мнение + местоположение + тип + материал. Яркость первой, место использования вторым, тип освещения третьим, строительный материал четвёртым."
         }
     ]
 };
@@ -2849,13 +2849,13 @@ window.grammarExercises['adjectives']['adjective-order-gap-page10'] = {
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The watchmaker assembled ____ components inside the timepiece.",
-            correctAnswer: "tiny intricate Swiss brass",
-            options: ["tiny intricate Swiss brass", "brass Swiss intricate tiny", "intricate tiny Swiss brass", "Swiss brass tiny intricate"],
-            correctFeedback: "Great! 'Tiny intricate Swiss brass' follows the pattern: size (tiny) + opinion (intricate) + origin (Swiss) + material (brass).",
-            correctFeedbackRu: "Отлично! 'Tiny intricate Swiss brass' следует схеме: размер (tiny) + мнение (intricate) + происхождение (Swiss) + материал (brass).",
-            incorrectFeedback: "Try once more. The order is size + opinion + origin + material. Component dimensions first, complexity assessment second, manufacturing source third, metal composition fourth.",
-            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: размер + мнение + происхождение + материал. Размеры компонента первыми, оценка сложности второй, источник производства третьим, металлический состав четвёртым."
+            sentence: "The toymaker assembled ____ gears inside the wind-up toy car.",
+            correctAnswer: "tiny precise German metal",
+            options: ["tiny precise German metal", "metal German precise tiny", "precise tiny German metal", "German metal tiny precise"],
+            correctFeedback: "Great! 'Tiny precise German metal' follows the pattern: size (tiny) + opinion (precise) + origin (German) + material (metal).",
+            correctFeedbackRu: "Отлично! 'Tiny precise German metal' следует схеме: размер (tiny) + мнение (precise) + происхождение (German) + материал (metal).",
+            incorrectFeedback: "Try once more. The order is size + opinion + origin + material. Gear dimensions first, quality assessment second, manufacturing source third, material fourth.",
+            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: размер + мнение + происхождение + материал. Размеры шестерёнки первыми, оценка качества второй, источник производства третьим, материал четвёртым."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
@@ -2882,24 +2882,24 @@ window.grammarExercises['adjectives']['adjective-order-gap-page10'] = {
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The photographer used ____ lenses for the wildlife documentary.",
-            correctAnswer: "professional telephoto Japanese glass",
-            options: ["professional telephoto Japanese glass", "glass Japanese telephoto professional", "telephoto professional Japanese glass", "Japanese glass professional telephoto"],
-            correctFeedback: "Perfect! 'Professional telephoto Japanese glass' is correct: opinion (professional) + type (telephoto) + origin (Japanese) + material (glass).",
-            correctFeedbackRu: "Отлично! 'Professional telephoto Japanese glass' правильно: мнение (professional) + тип (telephoto) + происхождение (Japanese) + материал (glass).",
-            incorrectFeedback: "Not quite right. The pattern is opinion + type + origin + material. Quality level first, optical design second, manufacturing source third, optical material fourth.",
-            incorrectFeedbackRu: "Не совсем. Схема: мнение + тип + происхождение + материал. Уровень качества первым, оптический дизайн вторым, источник производства третьим, оптический материал четвёртым."
+            sentence: "The photographer used a ____ lens for the family photos.",
+            correctAnswer: "professional zoom Japanese glass",
+            options: ["professional zoom Japanese glass", "glass Japanese zoom professional", "zoom professional Japanese glass", "Japanese glass professional zoom"],
+            correctFeedback: "Perfect! 'Professional zoom Japanese glass' is correct: opinion (professional) + type (zoom) + origin (Japanese) + material (glass).",
+            correctFeedbackRu: "Отлично! 'Professional zoom Japanese glass' правильно: мнение (professional) + тип (zoom) + происхождение (Japanese) + материал (glass).",
+            incorrectFeedback: "Not quite right. The pattern is opinion + type + origin + material. Quality level first, lens type second, manufacturing source third, optical material fourth.",
+            incorrectFeedbackRu: "Не совсем. Схема: мнение + тип + происхождение + материал. Уровень качества первым, тип объектива вторым, источник производства третьим, оптический материал четвёртым."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
             questionRu: "Заполните предложение правильным порядком прилагательных:",
-            sentence: "The baker shaped dough in ____ molds for special occasions.",
-            correctAnswer: "decorative pink heart-shaped silicone",
-            options: ["decorative pink heart-shaped silicone", "silicone heart-shaped pink decorative", "heart-shaped decorative pink silicone", "pink silicone decorative heart-shaped"],
-            correctFeedback: "Great job! 'Decorative pink heart-shaped silicone' follows the order: opinion (decorative) + color (pink) + shape (heart-shaped) + material (silicone).",
-            correctFeedbackRu: "Отличная работа! 'Decorative pink heart-shaped silicone' следует порядку: мнение (decorative) + цвет (pink) + форма (heart-shaped) + материал (silicone).",
-            incorrectFeedback: "Close! Use opinion + color + shape + material. Aesthetic purpose first, appearance second, geometric form third, synthetic material fourth.",
-            incorrectFeedbackRu: "Близко! Используйте мнение + цвет + форма + материал. Эстетическая цель первой, внешний вид вторым, геометрическая форма третьей, синтетический материал четвёртым."
+            sentence: "The baker used ____ molds to make cookies for the party.",
+            correctAnswer: "pink heart-shaped plastic",
+            options: ["pink heart-shaped plastic", "plastic heart-shaped pink", "heart-shaped pink plastic", "plastic pink heart-shaped"],
+            correctFeedback: "Great job! 'Pink heart-shaped plastic' follows the order: color (pink) + shape (heart-shaped) + material (plastic).",
+            correctFeedbackRu: "Отличная работа! 'Pink heart-shaped plastic' следует порядку: цвет (pink) + форма (heart-shaped) + материал (plastic).",
+            incorrectFeedback: "Close! Use color + shape + material. Color choice first, geometric form second, synthetic material third.",
+            incorrectFeedbackRu: "Близко! Используйте цвет + форма + материал. Выбор цвета первым, геометрическая форма второй, синтетический материал третьим."
         },
         {
             question: "Complete the sentence with the correct adjective order:",
@@ -3712,12 +3712,12 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "curator", "displayed", "authentic", "battle", "English", "iron", "armor", "in", "the", "medieval", "section."],
-            correctAnswer: "The curator displayed authentic battle English iron armor in the medieval section.",
-            correctFeedback: "Excellent! 'The curator displayed authentic battle English iron armor in the medieval section.' follows the order: opinion (authentic) + purpose (battle) + origin (English) + material (iron).",
-            correctFeedbackRu: "Отлично! 'The curator displayed authentic battle English iron armor in the medieval section.' следует порядку: мнение (authentic) + назначение (battle) + происхождение (English) + материал (iron).",
-            incorrectFeedback: "Try again. The correct order is opinion + purpose + origin + material. Genuineness judgment first, military function second, manufacturing source third, metal type fourth.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: мнение + назначение + происхождение + материал. Суждение о подлинности первым, военная функция второй, источник производства третьим, тип металла четвёртым."
+            words: ["The", "curator", "displayed", "impressive", "old", "iron", "armor", "in", "the", "medieval", "section."],
+            correctAnswer: "The curator displayed impressive old iron armor in the medieval section.",
+            correctFeedback: "Excellent! 'The curator displayed impressive old iron armor in the medieval section.' follows the order: opinion (impressive) + age (old) + material (iron).",
+            correctFeedbackRu: "Отлично! 'The curator displayed impressive old iron armor in the medieval section.' следует порядку: мнение (impressive) + возраст (old) + материал (iron).",
+            incorrectFeedback: "Try again. The correct order is opinion + age + material. Judgment first, historical age second, metal type third.",
+            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: мнение + возраст + материал. Суждение первым, исторический возраст вторым, тип металла третьим."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3742,12 +3742,12 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "clockmaker", "repaired", "intricate", "pocket", "Swiss", "gold", "timepieces", "for", "collectors."],
-            correctAnswer: "The clockmaker repaired intricate pocket Swiss gold timepieces for collectors.",
-            correctFeedback: "Excellent! 'The clockmaker repaired intricate pocket Swiss gold timepieces for collectors.' is right: opinion (intricate) + type (pocket) + origin (Swiss) + material (gold).",
-            correctFeedbackRu: "Отлично! 'The clockmaker repaired intricate pocket Swiss gold timepieces for collectors.' правильно: мнение (intricate) + тип (pocket) + происхождение (Swiss) + материал (gold).",
-            incorrectFeedback: "Not correct. Use opinion + type + origin + material. Craftsmanship quality first, watch style second, manufacturing source third, precious metal fourth.",
-            incorrectFeedbackRu: "Неправильно. Используйте мнение + тип + происхождение + материал. Качество мастерства первым, стиль часов вторым, источник производства третьим, драгоценный металл четвёртым."
+            words: ["The", "shop", "sold", "pretty", "beaded", "local", "silver", "bracelets", "to", "visitors", "during", "the", "festival."],
+            correctAnswer: "The shop sold pretty beaded local silver bracelets to visitors during the festival.",
+            correctFeedback: "Excellent! 'The shop sold pretty beaded local silver bracelets to visitors during the festival.' is right: opinion (pretty) + type (beaded) + origin (local) + material (silver).",
+            correctFeedbackRu: "Отлично! 'The shop sold pretty beaded local silver bracelets to visitors during the festival.' правильно: мнение (pretty) + тип (beaded) + происхождение (local) + материал (silver).",
+            incorrectFeedback: "Not correct. Use opinion + type + origin + material. Appearance judgment first, bracelet style second, place of origin third, precious metal fourth.",
+            incorrectFeedbackRu: "Неправильно. Используйте мнение + тип + происхождение + материал. Оценка внешнего вида первой, стиль браслета вторым, место происхождения третьим, драгоценный металл четвёртым."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3861,22 +3861,22 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "dentist", "uses", "tiny", "flexible", "endodontic", "stainless", "tools", "for", "root", "canal", "procedures."],
-            correctAnswer: "The dentist uses tiny flexible endodontic stainless tools for root canal procedures.",
-            correctFeedback: "Wonderful! 'The dentist uses tiny flexible endodontic stainless tools for root canal procedures.' follows the rule: size (tiny) + texture (flexible) + purpose (endodontic) + material (stainless).",
-            correctFeedbackRu: "Замечательно! 'The dentist uses tiny flexible endodontic stainless tools for root canal procedures.' следует правилу: размер (tiny) + текстура (flexible) + назначение (endodontic) + материал (stainless).",
-            incorrectFeedback: "Try again. Remember: size + texture + purpose + material. Tool dimensions first, bendability second, dental specialty third, steel type fourth.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: размер + текстура + назначение + материал. Размеры инструмента первыми, гибкость второй, стоматологическая специальность третьей, тип стали четвёртым."
+            words: ["The", "tailor", "uses", "tiny", "flexible", "sewing", "steel", "needles", "for", "delicate", "embroidery."],
+            correctAnswer: "The tailor uses tiny flexible sewing steel needles for delicate embroidery.",
+            correctFeedback: "Wonderful! 'The tailor uses tiny flexible sewing steel needles for delicate embroidery.' follows the rule: size (tiny) + texture (flexible) + purpose (sewing) + material (steel).",
+            correctFeedbackRu: "Замечательно! 'The tailor uses tiny flexible sewing steel needles for delicate embroidery.' следует правилу: размер (tiny) + текстура (flexible) + назначение (sewing) + материал (steel).",
+            incorrectFeedback: "Try again. Remember: size + texture + purpose + material. Needle dimensions first, bendability second, sewing purpose third, steel type fourth.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: размер + текстура + назначение + материал. Размеры иголки первыми, гибкость второй, назначение шитья третьим, тип стали четвёртым."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "physicist", "calibrated", "sensitive", "high-tech", "radiation", "silicon", "detectors", "in", "the", "particle", "accelerator."],
-            correctAnswer: "The physicist calibrated sensitive high-tech radiation silicon detectors in the particle accelerator.",
-            correctFeedback: "Perfect! 'The physicist calibrated sensitive high-tech radiation silicon detectors in the particle accelerator.' is correct: opinion (sensitive) + age/style (high-tech) + purpose (radiation) + material (silicon).",
-            correctFeedbackRu: "Отлично! 'The physicist calibrated sensitive high-tech radiation silicon detectors in the particle accelerator.' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (radiation) + материал (silicon).",
-            incorrectFeedback: "Not quite right. The pattern is opinion + age/style + purpose + material. Detection quality first, technology level second, measurement type third, semiconductor material fourth.",
-            incorrectFeedbackRu: "Не совсем. Схема: мнение + возраст/стиль + назначение + материал. Качество обнаружения первым, уровень технологии вторым, тип измерения третьим, полупроводниковый материал четвёртым."
+            words: ["The", "technician", "installed", "sensitive", "high-tech", "fire", "plastic", "detectors", "in", "the", "office", "building."],
+            correctAnswer: "The technician installed sensitive high-tech fire plastic detectors in the office building.",
+            correctFeedback: "Perfect! 'The technician installed sensitive high-tech fire plastic detectors in the office building.' is correct: opinion (sensitive) + age/style (high-tech) + purpose (fire) + material (plastic).",
+            correctFeedbackRu: "Отлично! 'The technician installed sensitive high-tech fire plastic detectors in the office building.' правильно: мнение (sensitive) + возраст/стиль (high-tech) + назначение (fire) + материал (plastic).",
+            incorrectFeedback: "Not quite right. The pattern is opinion + age/style + purpose + material. Detection quality first, technology level second, purpose third, material fourth.",
+            incorrectFeedbackRu: "Не совсем. Схема: мнение + возраст/стиль + назначение + материал. Качество обнаружения первым, уровень технологии вторым, назначение третьим, материал четвёртым."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3891,32 +3891,32 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "optometrist", "examined", "eyes", "through", "clear", "prescription", "corrective", "glass", "lenses."],
-            correctAnswer: "The optometrist examined eyes through clear prescription corrective glass lenses.",
-            correctFeedback: "Excellent! 'The optometrist examined eyes through clear prescription corrective glass lenses.' is right: appearance (clear) + type (prescription) + purpose (corrective) + material (glass).",
-            correctFeedbackRu: "Отлично! 'The optometrist examined eyes through clear prescription corrective glass lenses.' правильно: внешний вид (clear) + тип (prescription) + назначение (corrective) + материал (glass).",
-            incorrectFeedback: "Almost! Remember: appearance + type + purpose + material. Transparency first, customization type second, vision function third, optical material fourth.",
-            incorrectFeedbackRu: "Почти! Помните: внешний вид + тип + назначение + материал. Прозрачность первой, тип индивидуализации вторым, функция зрения третьей, оптический материал четвёртым."
+            words: ["The", "optometrist", "examined", "eyes", "through", "clear", "round", "glass", "lenses."],
+            correctAnswer: "The optometrist examined eyes through clear round glass lenses.",
+            correctFeedback: "Excellent! 'The optometrist examined eyes through clear round glass lenses.' is right: appearance (clear) + shape (round) + material (glass).",
+            correctFeedbackRu: "Отлично! 'The optometrist examined eyes through clear round glass lenses.' правильно: внешний вид (clear) + форма (round) + материал (glass).",
+            incorrectFeedback: "Almost! Remember: appearance + shape + material. Transparency first, shape second, optical material third.",
+            incorrectFeedbackRu: "Почти! Помните: внешний вид + форма + материал. Прозрачность первой, форма второй, оптический материал третьим."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "programmer", "developed", "software", "using", "efficient", "advanced", "machine-learning", "binary", "algorithms."],
-            correctAnswer: "The programmer developed software using efficient advanced machine-learning binary algorithms.",
-            correctFeedback: "Wonderful! 'The programmer developed software using efficient advanced machine-learning binary algorithms.' follows the correct order: opinion (efficient) + age/level (advanced) + purpose (machine-learning) + type (binary).",
-            correctFeedbackRu: "Замечательно! 'The programmer developed software using efficient advanced machine-learning binary algorithms.' следует правильному порядку: мнение (efficient) + возраст/уровень (advanced) + назначение (machine-learning) + тип (binary).",
-            incorrectFeedback: "Try once more. The order is opinion + age/level + purpose + type. Performance quality first, complexity level second, application area third, computational type fourth.",
-            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: мнение + возраст/уровень + назначение + тип. Качество производительности первым, уровень сложности вторым, область применения третьей, вычислительный тип четвёртым."
+            words: ["She", "bought", "a", "fast", "new", "Japanese", "laptop", "for", "her", "studies."],
+            correctAnswer: "She bought a fast new Japanese laptop for her studies.",
+            correctFeedback: "Wonderful! 'She bought a fast new Japanese laptop for her studies.' follows the correct order: opinion (fast) + age (new) + origin (Japanese).",
+            correctFeedbackRu: "Замечательно! 'She bought a fast new Japanese laptop for her studies.' следует правильному порядку: мнение (fast) + возраст (new) + происхождение (Japanese).",
+            incorrectFeedback: "Try once more. The order is opinion + age + origin. Performance opinion first, how new it is second, country of manufacture third.",
+            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: мнение + возраст + происхождение. Мнение о производительности первым, насколько он новый вторым, страна производства третьей."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "astronomer", "observed", "stars", "through", "powerful", "space", "reflector", "aluminum", "telescopes."],
-            correctAnswer: "The astronomer observed stars through powerful space reflector aluminum telescopes.",
-            correctFeedback: "Perfect! 'The astronomer observed stars through powerful space reflector aluminum telescopes.' is correct: opinion (powerful) + location (space) + type (reflector) + material (aluminum).",
-            correctFeedbackRu: "Отлично! 'The astronomer observed stars through powerful space reflector aluminum telescopes.' правильно: мнение (powerful) + местоположение (space) + тип (reflector) + материал (aluminum).",
-            incorrectFeedback: "Not quite. Use opinion + location + type + material. Magnification capability first, operational environment second, optical design third, construction material fourth.",
-            incorrectFeedbackRu: "Не совсем. Используйте мнение + местоположение + тип + материал. Способность увеличения первой, операционная среда второй, оптический дизайн третьим, строительный материал четвёртым."
+            words: ["The", "hiker", "used", "a", "powerful", "outdoor", "LED", "aluminum", "flashlight", "for", "the", "camping", "trip."],
+            correctAnswer: "The hiker used a powerful outdoor LED aluminum flashlight for the camping trip.",
+            correctFeedback: "Perfect! 'The hiker used a powerful outdoor LED aluminum flashlight for the camping trip.' is correct: opinion (powerful) + location (outdoor) + type (LED) + material (aluminum).",
+            correctFeedbackRu: "Отлично! 'The hiker used a powerful outdoor LED aluminum flashlight for the camping trip.' правильно: мнение (powerful) + местоположение (outdoor) + тип (LED) + материал (aluminum).",
+            incorrectFeedback: "Not quite. Use opinion + location + type + material. Brightness first, where it's used second, light type third, construction material fourth.",
+            incorrectFeedbackRu: "Не совсем. Используйте мнение + местоположение + тип + материал. Яркость первой, место использования вторым, тип освещения третьим, строительный материал четвёртым."
         }
     ]
 };
@@ -3950,12 +3950,12 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "watchmaker", "assembled", "tiny", "intricate", "Swiss", "brass", "components", "inside", "the", "timepiece."],
-            correctAnswer: "The watchmaker assembled tiny intricate Swiss brass components inside the timepiece.",
-            correctFeedback: "Great! 'The watchmaker assembled tiny intricate Swiss brass components inside the timepiece.' follows the pattern: size (tiny) + opinion (intricate) + origin (Swiss) + material (brass).",
-            correctFeedbackRu: "Отлично! 'The watchmaker assembled tiny intricate Swiss brass components inside the timepiece.' следует схеме: размер (tiny) + мнение (intricate) + происхождение (Swiss) + материал (brass).",
-            incorrectFeedback: "Try once more. The order is size + opinion + origin + material. Component dimensions first, complexity assessment second, manufacturing source third, metal composition fourth.",
-            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: размер + мнение + происхождение + материал. Размеры компонента первыми, оценка сложности второй, источник производства третьим, металлический состав четвёртым."
+            words: ["The", "toymaker", "assembled", "tiny", "precise", "German", "metal", "gears", "inside", "the", "wind-up", "toy", "car."],
+            correctAnswer: "The toymaker assembled tiny precise German metal gears inside the wind-up toy car.",
+            correctFeedback: "Great! 'The toymaker assembled tiny precise German metal gears inside the wind-up toy car.' follows the pattern: size (tiny) + opinion (precise) + origin (German) + material (metal).",
+            correctFeedbackRu: "Отлично! 'The toymaker assembled tiny precise German metal gears inside the wind-up toy car.' следует схеме: размер (tiny) + мнение (precise) + происхождение (German) + материал (metal).",
+            incorrectFeedback: "Try once more. The order is size + opinion + origin + material. Gear dimensions first, quality assessment second, manufacturing source third, material fourth.",
+            incorrectFeedbackRu: "Попробуйте ещё раз. Порядок: размер + мнение + происхождение + материал. Размеры шестерёнки первыми, оценка качества второй, источник производства третьим, материал четвёртым."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3980,22 +3980,22 @@ window.grammarExercises['adjectives']['adjective-order-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "photographer", "used", "professional", "telephoto", "Japanese", "glass", "lenses", "for", "the", "wildlife", "documentary."],
-            correctAnswer: "The photographer used professional telephoto Japanese glass lenses for the wildlife documentary.",
-            correctFeedback: "Perfect! 'The photographer used professional telephoto Japanese glass lenses for the wildlife documentary.' is correct: opinion (professional) + type (telephoto) + origin (Japanese) + material (glass).",
-            correctFeedbackRu: "Отлично! 'The photographer used professional telephoto Japanese glass lenses for the wildlife documentary.' правильно: мнение (professional) + тип (telephoto) + происхождение (Japanese) + материал (glass).",
-            incorrectFeedback: "Not quite right. The pattern is opinion + type + origin + material. Quality level first, optical design second, manufacturing source third, optical material fourth.",
-            incorrectFeedbackRu: "Не совсем. Схема: мнение + тип + происхождение + материал. Уровень качества первым, оптический дизайн вторым, источник производства третьим, оптический материал четвёртым."
+            words: ["The", "photographer", "used", "a", "professional", "zoom", "Japanese", "glass", "lens", "for", "the", "family", "photos."],
+            correctAnswer: "The photographer used a professional zoom Japanese glass lens for the family photos.",
+            correctFeedback: "Perfect! 'The photographer used a professional zoom Japanese glass lens for the family photos.' is correct: opinion (professional) + type (zoom) + origin (Japanese) + material (glass).",
+            correctFeedbackRu: "Отлично! 'The photographer used a professional zoom Japanese glass lens for the family photos.' правильно: мнение (professional) + тип (zoom) + происхождение (Japanese) + материал (glass).",
+            incorrectFeedback: "Not quite right. The pattern is opinion + type + origin + material. Quality level first, lens type second, manufacturing source third, optical material fourth.",
+            incorrectFeedbackRu: "Не совсем. Схема: мнение + тип + происхождение + материал. Уровень качества первым, тип объектива вторым, источник производства третьим, оптический материал четвёртым."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "baker", "shaped", "dough", "in", "decorative", "pink", "heart-shaped", "silicone", "molds", "for", "special", "occasions."],
-            correctAnswer: "The baker shaped dough in decorative pink heart-shaped silicone molds for special occasions.",
-            correctFeedback: "Great job! 'The baker shaped dough in decorative pink heart-shaped silicone molds for special occasions.' follows the order: opinion (decorative) + color (pink) + shape (heart-shaped) + material (silicone).",
-            correctFeedbackRu: "Отличная работа! 'The baker shaped dough in decorative pink heart-shaped silicone molds for special occasions.' следует порядку: мнение (decorative) + цвет (pink) + форма (heart-shaped) + материал (silicone).",
-            incorrectFeedback: "Close! Use opinion + color + shape + material. Aesthetic purpose first, appearance second, geometric form third, synthetic material fourth.",
-            incorrectFeedbackRu: "Близко! Используйте мнение + цвет + форма + материал. Эстетическая цель первой, внешний вид вторым, геометрическая форма третьей, синтетический материал четвёртым."
+            words: ["The", "baker", "used", "pink", "heart-shaped", "plastic", "molds", "to", "make", "cookies", "for", "the", "party."],
+            correctAnswer: "The baker used pink heart-shaped plastic molds to make cookies for the party.",
+            correctFeedback: "Great job! 'The baker used pink heart-shaped plastic molds to make cookies for the party.' follows the order: color (pink) + shape (heart-shaped) + material (plastic).",
+            correctFeedbackRu: "Отличная работа! 'The baker used pink heart-shaped plastic molds to make cookies for the party.' следует порядку: цвет (pink) + форма (heart-shaped) + материал (plastic).",
+            incorrectFeedback: "Close! Use color + shape + material. Color choice first, geometric form second, synthetic material third.",
+            incorrectFeedbackRu: "Близко! Используйте цвет + форма + материал. Выбор цвета первым, геометрическая форма второй, синтетический материал третьим."
         },
         {
             question: "Form a correct sentence using these words:",

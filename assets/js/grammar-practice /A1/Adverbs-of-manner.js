@@ -363,7 +363,7 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page3'] = {
             ],
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Kindly' describes how she helps others with care.",
-            correctFeedbackRu: "Отлично! 'Kindly' описывает, как она помогает другим добро.",
+            correctFeedbackRu: "Отлично! 'Kindly' описывает, как она по-доброму помогает другим.",
             incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she helps. 'Kindly' means with care and compassion. 'Kind' is an adjective, 'kindness' is a noun, and 'generous' is an adjective.",
             incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она помогает. 'Kindly' означает с заботой и состраданием. 'Kind' - прилагательное, 'kindness' - существительное, а 'generous' - прилагательное."
         },
@@ -684,179 +684,179 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page4'] = {
 };
 
 /* ============================================
-Page 5: Adverbs of Manner - Work and Learning
+Page 5: Adverbs of Manner - Games and Play
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-page5'] = {
-    title: "Adverbs of Manner - Work and Learning",
+    title: "Adverbs of Manner - Games and Play",
     multipleChoice: [
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She types _.",
+            sentence: "The children play _.",
+            options: [
+                "happy",
+                "happily",
+                "happiness",
+                "glad"
+            ],
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Happily' describes how the children play with joy.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как дети играют радостно.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how the children play. 'Happily' means with joy. 'Happy' is an adjective, 'happiness' is a noun, and 'glad' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как играют дети. 'Happily' означает радостно. 'Happy' - прилагательное, 'happiness' - существительное, а 'glad' - прилагательное."
+        },
+        {
+            question: "Select the correct adverb:",
+            questionRu: "Выберите правильное наречие:",
+            sentence: "She draws a picture _.",
+            options: [
+                "careful",
+                "carefully",
+                "care",
+                "careless"
+            ],
+            correctAnswer: 1,
+            correctFeedback: "Perfect! 'Carefully' describes how she draws with attention.",
+            correctFeedbackRu: "Отлично! 'Carefully' описывает, как она рисует внимательно.",
+            incorrectFeedback: "Try again! We need an adverb to show how she draws. 'Carefully' means with attention and care. 'Careful' is an adjective, 'care' is a noun, and 'careless' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы показать, как она рисует. 'Carefully' говорит нам, что она рисует внимательно и осторожно. 'Careful' - прилагательное, 'care' - существительное, а 'careless' - прилагательное с противоположным значением."
+        },
+        {
+            question: "Choose the correct adverb:",
+            questionRu: "Выберите правильное наречие:",
+            sentence: "He answers the question _.",
             options: [
                 "quick",
                 "quickly",
                 "speed",
-                "fast"
+                "quickness"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Quickly' describes how she types at a fast pace.",
-            correctFeedbackRu: "Отлично! 'Quickly' описывает, как она печатает быстро.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she types. 'Quickly' means at a fast pace. 'Quick' is an adjective, 'speed' is a noun, and while 'fast' can be an adverb, 'quickly' is more common for this action.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она печатает. 'Quickly' означает быстро. 'Quick' - прилагательное, 'speed' - существительное, а хотя 'fast' может быть наречием, 'quickly' более употребимо для этого действия."
+            correctFeedback: "Great! 'Quickly' describes how he answers at a fast pace.",
+            correctFeedbackRu: "Отлично! 'Quickly' описывает, как он отвечает быстро.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how he answers. 'Quickly' means at a fast pace. 'Quick' is an adjective, 'speed' is a noun, and 'quickness' is a noun.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как он отвечает. 'Quickly' означает быстро. 'Quick' - прилагательное, 'speed' - существительное, а 'quickness' - существительное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He solves math problems _.",
+            sentence: "They clean their room _.",
             options: [
-                "logical",
-                "logically",
-                "logic",
-                "reason"
+                "tidy",
+                "tidily",
+                "tidiness",
+                "messy"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Logically' describes how he solves problems using reason.",
-            correctFeedbackRu: "Отлично! 'Logically' описывает, как он решает задачи логично.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he solves problems. 'Logically' means using clear reasoning and thinking. 'Logical' is an adjective, 'logic' is a noun, and 'reason' is a noun or verb.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он решает задачи. 'Logically' означает используя ясное рассуждение и мышление. 'Logical' - прилагательное, 'logic' - существительное, а 'reason' - существительное или глагол."
+            correctFeedback: "Excellent! 'Tidily' describes how they clean in a neat way.",
+            correctFeedbackRu: "Отлично! 'Tidily' описывает, как они убирают аккуратно.",
+            incorrectFeedback: "Almost there! We need an adverb to describe how they clean. 'Tidily' means in a neat, organized way. 'Tidy' is an adjective, 'tidiness' is a noun, and 'messy' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как они убирают. 'Tidily' означает аккуратно, организованно. 'Tidy' - прилагательное, 'tidiness' - существительное, а 'messy' - прилагательное с противоположным значением."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She presents her project _.",
+            sentence: "She reads her book _.",
             options: [
-                "confident",
-                "confidently",
-                "confidence",
-                "sure"
+                "quiet",
+                "quietly",
+                "quietness",
+                "loud"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Confidently' describes how she presents without doubt.",
-            correctFeedbackRu: "Отлично! 'Confidently' описывает, как она представляет уверенно.",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she presents. 'Confidently' means without doubt or fear. 'Confident' is an adjective, 'confidence' is a noun, and 'sure' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она представляет. 'Confidently' означает без сомнений или страха. 'Confident' - прилагательное, 'confidence' - существительное, а 'sure' - прилагательное."
+            correctFeedback: "Perfect! 'Quietly' describes how she reads without noise.",
+            correctFeedbackRu: "Отлично! 'Quietly' описывает, как она читает тихо.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she reads. 'Quietly' means without making noise. 'Quiet' is an adjective, 'quietness' is a noun, and 'loud' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она читает. 'Quietly' означает без шума. 'Quiet' - прилагательное, 'quietness' - существительное, а 'loud' - прилагательное с противоположным значением."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He organizes his desk _.",
+            sentence: "He listens to his teacher _.",
             options: [
-                "systematic",
-                "systematically",
-                "system",
-                "order"
+                "careful",
+                "carefully",
+                "care",
+                "attention"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Systematically' describes how he organizes in an orderly way.",
-            correctFeedbackRu: "Отлично! 'Systematically' описывает, как он организует систематично.",
-            incorrectFeedback: "Almost there! We need an adverb to describe how he organizes. 'Systematically' means in an orderly, planned way. 'Systematic' is an adjective, 'system' is a noun, and 'order' is a noun or verb.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он организует. 'Systematically' означает упорядоченно, планомерно. 'Systematic' - прилагательное, 'system' - существительное, а 'order' - существительное или глагол."
+            correctFeedback: "Great! 'Carefully' describes how he listens with attention.",
+            correctFeedbackRu: "Отлично! 'Carefully' описывает, как он слушает внимательно.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he listens. 'Carefully' means with full attention. 'Careful' is an adjective, 'care' is a noun, and 'attention' is a noun.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он слушает. 'Carefully' означает внимательно. 'Careful' - прилагательное, 'care' - существительное, а 'attention' - существительное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "They discuss the topic _.",
+            sentence: "They finish their homework _.",
             options: [
-                "active",
-                "actively",
-                "activity",
-                "participate"
+                "easy",
+                "easily",
+                "ease",
+                "difficult"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Actively' describes how they discuss with engagement.",
-            correctFeedbackRu: "Отлично! 'Actively' описывает, как они обсуждают активно.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how they discuss. 'Actively' means with energy and engagement. 'Active' is an adjective, 'activity' is a noun, and 'participate' is a verb.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как они обсуждают. 'Actively' означает с энергией и вовлеченностью. 'Active' - прилагательное, 'activity' - существительное, а 'participate' - глагол."
+            correctFeedback: "Excellent! 'Easily' describes how they finish without trouble.",
+            correctFeedbackRu: "Отлично! 'Easily' описывает, как они заканчивают легко.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how they finish. 'Easily' means without trouble. 'Easy' is an adjective, 'ease' is a noun, and 'difficult' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как они заканчивают. 'Easily' означает легко, без труда. 'Easy' - прилагательное, 'ease' - существительное, а 'difficult' - прилагательное с противоположным значением."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She reviews her notes _.",
+            sentence: "She writes her name _.",
             options: [
-                "thorough",
-                "thoroughly",
-                "complete",
-                "detail"
+                "neat",
+                "neatly",
+                "neatness",
+                "messy"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Thoroughly' describes how she reviews completely and carefully.",
-            correctFeedbackRu: "Отлично! 'Thoroughly' описывает, как она просматривает тщательно и полностью.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how she reviews. 'Thoroughly' means completely and carefully. 'Thorough' is an adjective, 'complete' is an adjective or verb, and 'detail' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как она просматривает. 'Thoroughly' означает полностью и внимательно. 'Thorough' - прилагательное, 'complete' - прилагательное или глагол, а 'detail' - существительное."
+            correctFeedback: "Perfect! 'Neatly' describes how she writes in a tidy way.",
+            correctFeedbackRu: "Отлично! 'Neatly' описывает, как она пишет аккуратно.",
+            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she writes. 'Neatly' means in a tidy way. 'Neat' is an adjective, 'neatness' is a noun, and 'messy' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она пишет. 'Neatly' означает аккуратно. 'Neat' - прилагательное, 'neatness' - существительное, а 'messy' - прилагательное с противоположным значением."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He follows instructions _.",
+            sentence: "The farmer works _.",
             options: [
-                "exact",
-                "exactly",
-                "precise",
-                "accuracy"
+                "hard",
+                "hardly",
+                "hardness",
+                "harden"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Excellent! 'Exactly' describes how he follows instructions precisely.",
-            correctFeedbackRu: "Отлично! 'Exactly' описывает, как он следует инструкциям точно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how he follows instructions. 'Exactly' means precisely and correctly. 'Exact' is an adjective, 'precise' is an adjective, and 'accuracy' is a noun.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как он следует инструкциям. 'Exactly' означает точно и правильно. 'Exact' - прилагательное, 'precise' - прилагательное, а 'accuracy' - существительное."
+            correctAnswer: 0,
+            correctFeedback: "Great! 'Hard' is an adverb that describes how the farmer works with effort.",
+            correctFeedbackRu: "Отлично! 'Hard' - это наречие, которое описывает, как фермер работает с усилием.",
+            incorrectFeedback: "Be careful! 'Hard' can be both an adjective and an adverb. Here it means he works with effort. 'Hardly' means 'almost not', 'hardness' is a noun, and 'harden' is a verb.",
+            incorrectFeedbackRu: "Будьте осторожны! 'Hard' может быть и прилагательным, и наречием. Здесь это означает, что он работает с усилием. 'Hardly' означает 'почти не', 'hardness' - существительное, а 'harden' - глагол."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She completes tasks _.",
+            sentence: "They play together _.",
             options: [
-                "efficient",
-                "efficiently",
-                "effectiveness",
-                "productive"
+                "nice",
+                "nicely",
+                "niceness",
+                "mean"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Efficiently' describes how she completes tasks without waste.",
-            correctFeedbackRu: "Отлично! 'Efficiently' описывает, как она выполняет задачи эффективно.",
-            incorrectFeedback: "Try again! We need an adverb to describe how she completes tasks. 'Efficiently' means without wasting time or effort. 'Efficient' is an adjective, 'effectiveness' is a noun, and 'productive' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как она выполняет задачи. 'Efficiently' означает не тратя времени или усилий впустую. 'Efficient' - прилагательное, 'effectiveness' - существительное, а 'productive' - прилагательное."
-        },
-        {
-            question: "Choose the correct adverb:",
-            questionRu: "Выберите правильное наречие:",
-            sentence: "He takes notes _.",
-            options: [
-                "detail",
-                "detailed",
-                "detailedly",
-                "carefully"
-            ],
-            correctAnswer: 3,
-            correctFeedback: "Great! 'Carefully' describes how he takes notes with attention.",
-            correctFeedbackRu: "Отлично! 'Carefully' описывает, как он делает записи внимательно.",
-            incorrectFeedback: "Good thinking! 'Carefully' is the best adverb here - it means with attention and care. 'Detail' is a noun, 'detailed' is an adjective, and 'detailedly' is awkward and rarely used.",
-            incorrectFeedbackRu: "Хорошая мысль! 'Carefully' - лучшее наречие здесь - оно означает с вниманием и заботой. 'Detail' - существительное, 'detailed' - прилагательное, а 'detailedly' неловко и редко используется."
-        },
-        {
-            question: "Select the correct adverb:",
-            questionRu: "Выберите правильное наречие:",
-            sentence: "They collaborate _.",
-            options: [
-                "effective",
-                "effectively",
-                "teamwork",
-                "cooperation"
-            ],
-            correctAnswer: 1,
-            correctFeedback: "Excellent! 'Effectively' describes how they collaborate successfully.",
-            correctFeedbackRu: "Отлично! 'Effectively' описывает, как они сотрудничают эффективно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how they collaborate. 'Effectively' means in a successful way that produces results. 'Effective' is an adjective, 'teamwork' is a noun, and 'cooperation' is a noun.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как они сотрудничают. 'Effectively' означает успешно, с результатами. 'Effective' - прилагательное, 'teamwork' - существительное, а 'cooperation' - существительное."
+            correctFeedback: "Excellent! 'Nicely' describes how they play in a friendly way.",
+            correctFeedbackRu: "Отлично! 'Nicely' описывает, как они играют дружно.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how they play. 'Nicely' means in a friendly, pleasant way. 'Nice' is an adjective, 'niceness' is a noun, and 'mean' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как они играют. 'Nicely' означает дружно, приятно. 'Nice' - прилагательное, 'niceness' - существительное, а 'mean' - прилагательное с противоположным значением."
         }
     ]
 };
 
 /* ============================================
-Page 6: Adverbs of Manner - Communication and Emotions
+Page 6: Adverbs of Manner - Feelings and Talking
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-page6'] = {
-    title: "Adverbs of Manner - Communication and Emotions",
+    title: "Adverbs of Manner - Feelings and Talking",
     multipleChoice: [
         {
             question: "Choose the correct adverb:",
@@ -895,32 +895,32 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page6'] = {
             questionRu: "Выберите правильное наречие:",
             sentence: "She nods _.",
             options: [
-                "agreement",
-                "agree",
-                "agreeable",
-                "approvingly"
+                "happy",
+                "happy",
+                "happiness",
+                "happily"
             ],
             correctAnswer: 3,
-            correctFeedback: "Great! 'Approvingly' describes how she nods to show agreement.",
-            correctFeedbackRu: "Отлично! 'Approvingly' описывает, как она кивает одобрительно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she nods. 'Approvingly' means in a way that shows approval or agreement. 'Agreement' is a noun, 'agree' is a verb, and 'agreeable' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она кивает. 'Approvingly' означает таким образом, который показывает одобрение или согласие. 'Agreement' - существительное, 'agree' - глагол, а 'agreeable' - прилагательное."
+            correctFeedback: "Great! 'Happily' describes how she nods to show she is pleased.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как она кивает радостно.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she nods. 'Happily' means in a way that shows joy. 'Happy' is an adjective, and 'happiness' is a noun.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она кивает. 'Happily' означает радостно. 'Happy' - прилагательное, а 'happiness' - существительное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He responds _.",
+            sentence: "He answers _.",
             options: [
-                "immediate",
-                "immediately",
-                "instant",
-                "quick"
+                "quick",
+                "quickly",
+                "quickness",
+                "fast"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Immediately' describes how he responds without delay.",
-            correctFeedbackRu: "Отлично! 'Immediately' описывает, как он отвечает немедленно.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he responds. 'Immediately' means without any delay. 'Immediate' is an adjective, 'instant' is an adjective or noun, and 'quick' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он отвечает. 'Immediately' означает без задержки. 'Immediate' - прилагательное, 'instant' - прилагательное или существительное, а 'quick' - прилагательное."
+            correctFeedback: "Perfect! 'Quickly' describes how he answers without delay.",
+            correctFeedbackRu: "Отлично! 'Quickly' описывает, как он отвечает быстро.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he answers. 'Quickly' means without any delay. 'Quick' is an adjective, 'quickness' is a noun, and 'fast' can also be an adverb but 'quickly' is more common here.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он отвечает. 'Quickly' означает без задержки. 'Quick' - прилагательное, 'quickness' - существительное, а 'fast' тоже может быть наречием, но 'quickly' более употребимо здесь."
         },
         {
             question: "Choose the correct adverb:",
@@ -973,50 +973,50 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page6'] = {
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He argues _.",
+            sentence: "He talks _.",
             options: [
-                "passionate",
-                "passionately",
-                "passion",
-                "emotional"
+                "loud",
+                "loudly",
+                "loudness",
+                "noisy"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Passionately' describes how he argues with strong feelings.",
-            correctFeedbackRu: "Отлично! 'Passionately' описывает, как он спорит страстно.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he argues. 'Passionately' means with strong feelings and emotion. 'Passionate' is an adjective, 'passion' is a noun, and 'emotional' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он спорит. 'Passionately' означает с сильными чувствами и эмоциями. 'Passionate' - прилагательное, 'passion' - существительное, а 'emotional' - прилагательное."
+            correctFeedback: "Excellent! 'Loudly' describes how he talks with high volume.",
+            correctFeedbackRu: "Отлично! 'Loudly' описывает, как он говорит громко.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he talks. 'Loudly' means with high volume. 'Loud' is an adjective, 'loudness' is a noun, and 'noisy' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он говорит. 'Loudly' означает громко. 'Loud' - прилагательное, 'loudness' - существительное, а 'noisy' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She complains _.",
+            sentence: "She smiles _.",
             options: [
-                "constant",
-                "constantly",
-                "continue",
-                "always"
+                "sweet",
+                "sweetly",
+                "sweetness",
+                "kind"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Constantly' describes how she complains all the time.",
-            correctFeedbackRu: "Отлично! 'Constantly' описывает, как она жалуется постоянно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she complains. 'Constantly' means all the time without stopping. 'Constant' is an adjective, 'continue' is a verb, and 'always' is an adverb of frequency, not manner.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она жалуется. 'Constantly' означает все время без остановки. 'Constant' - прилагательное, 'continue' - глагол, а 'always' - наречие частоты, а не образа действия."
+            correctFeedback: "Great! 'Sweetly' describes how she smiles in a pleasant way.",
+            correctFeedbackRu: "Отлично! 'Sweetly' описывает, как она мило улыбается.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she smiles. 'Sweetly' means in a pleasant, warm way. 'Sweet' is an adjective, 'sweetness' is a noun, and 'kind' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она улыбается. 'Sweetly' означает мило, тепло. 'Sweet' - прилагательное, 'sweetness' - существительное, а 'kind' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He congratulates _.",
+            sentence: "He says thank you _.",
             options: [
-                "sincere",
-                "sincerely",
-                "honest",
-                "truth"
+                "polite",
+                "politely",
+                "politeness",
+                "rude"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Sincerely' describes how he congratulates with genuine feeling.",
-            correctFeedbackRu: "Отлично! 'Sincerely' описывает, как он поздравляет искренне.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he congratulates. 'Sincerely' means with genuine, honest feeling. 'Sincere' is an adjective, 'honest' is an adjective, and 'truth' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он поздравляет. 'Sincerely' означает с искренним, честным чувством. 'Sincere' - прилагательное, 'honest' - прилагательное, а 'truth' - существительное."
+            correctFeedback: "Perfect! 'Politely' describes how he says thank you with good manners.",
+            correctFeedbackRu: "Отлично! 'Politely' описывает, как он вежливо говорит спасибо.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he says thank you. 'Politely' means with good manners. 'Polite' is an adjective, 'politeness' is a noun, and 'rude' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он говорит спасибо. 'Politely' означает вежливо. 'Polite' - прилагательное, 'politeness' - существительное, а 'rude' - прилагательное с противоположным значением."
         }
     ]
 };
@@ -1032,64 +1032,64 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page7'] = {
             questionRu: "Выберите правильное наречие:",
             sentence: "She cleans the house _.",
             options: [
-                "regular",
-                "regularly",
-                "routine",
-                "daily"
+                "quick",
+                "quickly",
+                "quickness",
+                "slow"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Regularly' describes how she cleans on a consistent schedule.",
-            correctFeedbackRu: "Отлично! 'Regularly' описывает, как она убирает регулярно.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she cleans. 'Regularly' means on a consistent schedule. 'Regular' is an adjective, 'routine' is a noun, and 'daily' is an adverb of frequency, not manner.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она убирает. 'Regularly' означает по постоянному расписанию. 'Regular' - прилагательное, 'routine' - существительное, а 'daily' - наречие частоты, а не образа действия."
+            correctFeedback: "Excellent! 'Quickly' describes how she cleans at a fast pace.",
+            correctFeedbackRu: "Отлично! 'Quickly' описывает, как она убирает быстро.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she cleans. 'Quickly' means at a fast pace. 'Quick' is an adjective, 'quickness' is a noun, and 'slow' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она убирает. 'Quickly' означает быстро. 'Quick' - прилагательное, 'quickness' - существительное, а 'slow' - прилагательное с противоположным значением."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "He washes dishes _.",
             options: [
-                "thorough",
-                "thoroughly",
-                "complete",
-                "finish"
+                "careful",
+                "carefully",
+                "care",
+                "careless"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Thoroughly' describes how he washes dishes completely.",
-            correctFeedbackRu: "Отлично! 'Thoroughly' описывает, как он моет посуду тщательно.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he washes dishes. 'Thoroughly' means completely and carefully. 'Thorough' is an adjective, 'complete' is an adjective or verb, and 'finish' is a verb.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он моет посуду. 'Thoroughly' означает полностью и внимательно. 'Thorough' - прилагательное, 'complete' - прилагательное или глагол, а 'finish' - глагол."
+            correctFeedback: "Perfect! 'Carefully' describes how he washes dishes with attention.",
+            correctFeedbackRu: "Отлично! 'Carefully' описывает, как он моет посуду внимательно.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he washes dishes. 'Carefully' means with attention and care. 'Careful' is an adjective, 'care' is a noun, and 'careless' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он моет посуду. 'Carefully' означает внимательно и осторожно. 'Careful' - прилагательное, 'care' - существительное, а 'careless' - прилагательное с противоположным значением."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She arranges flowers _.",
+            sentence: "She arranges the flowers _.",
             options: [
-                "creative",
-                "creatively",
-                "art",
-                "beautiful"
+                "nice",
+                "nicely",
+                "niceness",
+                "ugly"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Creatively' describes how she arranges flowers with imagination.",
-            correctFeedbackRu: "Отлично! 'Creatively' описывает, как она расставляет цветы творчески.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she arranges flowers. 'Creatively' means with imagination and artistic skill. 'Creative' is an adjective, 'art' is a noun, and 'beautiful' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она расставляет цветы. 'Creatively' означает с воображением и художественным мастерством. 'Creative' - прилагательное, 'art' - существительное, а 'beautiful' - прилагательное."
+            correctFeedback: "Great! 'Nicely' describes how she arranges the flowers in a pleasant way.",
+            correctFeedbackRu: "Отлично! 'Nicely' описывает, как она красиво расставляет цветы.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she arranges flowers. 'Nicely' means in a pleasant, attractive way. 'Nice' is an adjective, 'niceness' is a noun, and 'ugly' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она расставляет цветы. 'Nicely' означает приятно, красиво. 'Nice' - прилагательное, 'niceness' - существительное, а 'ugly' - прилагательное с противоположным значением."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He fixes the car _.",
+            sentence: "He fixes the bike _.",
             options: [
-                "skill",
-                "skilled",
-                "skillfully",
-                "expert"
+                "good",
+                "well",
+                "goodness",
+                "bad"
             ],
-            correctAnswer: 2,
-            correctFeedback: "Excellent! 'Skillfully' describes how he fixes the car with expertise.",
-            correctFeedbackRu: "Отлично! 'Skillfully' описывает, как он чинит машину искусно.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he fixes the car. 'Skillfully' means with expertise and ability. 'Skill' is a noun, 'skilled' is an adjective, and 'expert' is a noun or adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он чинит машину. 'Skillfully' означает с экспертизой и способностью. 'Skill' - существительное, 'skilled' - прилагательное, а 'expert' - существительное или прилагательное."
+            correctAnswer: 1,
+            correctFeedback: "Excellent! 'Well' is the special adverb form of 'good' and describes how he fixes the bike.",
+            correctFeedbackRu: "Отлично! 'Well' - это особая форма наречия от 'good' и описывает, как он чинит велосипед.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he fixes the bike. 'Well' is the irregular adverb form of 'good' (not 'goodly'). 'Good' is an adjective, 'goodness' is a noun, and 'bad' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он чинит велосипед. 'Well' - это неправильная форма наречия от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodness' - существительное, а 'bad' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
@@ -1112,64 +1112,64 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page7'] = {
             questionRu: "Выберите правильное наречие:",
             sentence: "He paints the wall _.",
             options: [
-                "even",
-                "evenly",
-                "smooth",
-                "equal"
+                "beautiful",
+                "beautifully",
+                "beauty",
+                "ugly"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Evenly' describes how he paints in a uniform way.",
-            correctFeedbackRu: "Отлично! 'Evenly' описывает, как он красит равномерно.",
-            incorrectFeedback: "Almost there! We need an adverb to describe how he paints. 'Evenly' means in a uniform, balanced way. 'Even' is an adjective or adverb meaning 'flat', 'smooth' is an adjective, and 'equal' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он красит. 'Evenly' означает единообразно, сбалансированно. 'Even' - прилагательное или наречие, означающее 'ровный', 'smooth' - прилагательное, а 'equal' - прилагательное."
+            correctFeedback: "Great! 'Beautifully' describes how he paints the wall.",
+            correctFeedbackRu: "Отлично! 'Beautifully' описывает, как он красиво красит стену.",
+            incorrectFeedback: "Almost there! We need an adverb to describe how he paints. 'Beautifully' means in a beautiful way. 'Beautiful' is an adjective, 'beauty' is a noun, and 'ugly' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он красит. 'Beautifully' означает красиво. 'Beautiful' - прилагательное, 'beauty' - существительное, а 'ugly' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She folds laundry _.",
+            sentence: "She folds the laundry _.",
             options: [
                 "neat",
                 "neatly",
                 "order",
-                "tidy"
+                "messy"
             ],
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Neatly' describes how she folds laundry in an organized way.",
             correctFeedbackRu: "Отлично! 'Neatly' описывает, как она складывает белье аккуратно.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she folds laundry. 'Neatly' means in an organized, tidy way. 'Neat' is an adjective, 'order' is a noun, and 'tidy' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она складывает белье. 'Neatly' означает организованно, аккуратно. 'Neat' - прилагательное, 'order' - существительное, а 'tidy' - прилагательное."
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she folds laundry. 'Neatly' means in an organized, tidy way. 'Neat' is an adjective, 'order' is a noun, and 'messy' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она складывает белье. 'Neatly' означает организованно, аккуратно. 'Neat' - прилагательное, 'order' - существительное, а 'messy' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "He cuts the grass _.",
             options: [
-                "precise",
-                "precisely",
-                "exact",
-                "accurate"
+                "quick",
+                "quickly",
+                "quickness",
+                "speed"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Precisely' describes how he cuts grass with exactness.",
-            correctFeedbackRu: "Отлично! 'Precisely' описывает, как он стрижет траву точно.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he cuts grass. 'Precisely' means with exactness and accuracy. 'Precise' is an adjective, 'exact' is an adjective, and 'accurate' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он стрижет траву. 'Precisely' означает с точностью и аккуратностью. 'Precise' - прилагательное, 'exact' - прилагательное, а 'accurate' - прилагательное."
+            correctFeedback: "Perfect! 'Quickly' describes how he cuts grass at a fast pace.",
+            correctFeedbackRu: "Отлично! 'Quickly' описывает, как он быстро стрижет траву.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he cuts grass. 'Quickly' means at a fast pace. 'Quick' is an adjective, 'quickness' is a noun, and 'speed' is a noun.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он стрижет траву. 'Quickly' означает быстро. 'Quick' - прилагательное, 'quickness' - существительное, а 'speed' - существительное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "She decorates the room _.",
             options: [
-                "taste",
-                "tasteful",
-                "tastefully",
-                "style"
+                "happy",
+                "happily",
+                "happiness",
+                "sad"
             ],
-            correctAnswer: 2,
-            correctFeedback: "Great! 'Tastefully' describes how she decorates with good style.",
-            correctFeedbackRu: "Отлично! 'Tastefully' описывает, как она украшает со вкусом.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she decorates. 'Tastefully' means with good style and judgment. 'Taste' is a noun, 'tasteful' is an adjective, and 'style' is a noun.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она украшает. 'Tastefully' означает со вкусом и суждением. 'Taste' - существительное, 'tasteful' - прилагательное, а 'style' - существительное."
+            correctAnswer: 1,
+            correctFeedback: "Great! 'Happily' describes how she decorates the room with joy.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как она с радостью украшает комнату.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she decorates. 'Happily' means with joy. 'Happy' is an adjective, 'happiness' is a noun, and 'sad' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она украшает. 'Happily' означает радостно. 'Happy' - прилагательное, 'happiness' - существительное, а 'sad' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
@@ -1191,15 +1191,15 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page7'] = {
 };
 
 /* ============================================
-Page 8: Adverbs of Manner - Professional and Academic Settings
+Page 8: Adverbs of Manner - A Day at School
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-page8'] = {
-    title: "Adverbs of Manner - Professional and Academic Settings",
+    title: "Adverbs of Manner - A Day at School",
     multipleChoice: [
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She presents her ideas _.",
+            sentence: "She shares her ideas _.",
             options: [
                 "confident",
                 "confidently",
@@ -1207,47 +1207,47 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page8'] = {
                 "sure"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Confidently' describes how she presents with self-assurance.",
-            correctFeedbackRu: "Отлично! 'Confidently' описывает, как она представляет уверенно.",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she presents. 'Confidently' means with self-assurance and certainty. 'Confident' is an adjective, 'confidence' is a noun, and 'sure' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она представляет. 'Confidently' означает с уверенностью в себе. 'Confident' - прилагательное, 'confidence' - существительное, а 'sure' - прилагательное."
+            correctFeedback: "Perfect! 'Confidently' describes how she shares her ideas without doubt.",
+            correctFeedbackRu: "Отлично! 'Confidently' описывает, как она делится идеями уверенно.",
+            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she shares her ideas. 'Confidently' means without doubt or fear. 'Confident' is an adjective, 'confidence' is a noun, and 'sure' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она делится идеями. 'Confidently' означает без сомнений. 'Confident' - прилагательное, 'confidence' - существительное, а 'sure' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He analyzes the data _.",
+            sentence: "He checks his homework _.",
             options: [
-                "thorough",
-                "thoroughly",
-                "complete",
+                "careful",
+                "carefully",
+                "care",
                 "detail"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Thoroughly' describes how he analyzes with complete attention.",
-            correctFeedbackRu: "Отлично! 'Thoroughly' описывает, как он анализирует тщательно.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he analyzes. 'Thoroughly' means with complete attention and care. 'Thorough' is an adjective, 'complete' is an adjective, and 'detail' is a noun.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он анализирует. 'Thoroughly' означает с полным вниманием и заботой. 'Thorough' - прилагательное, 'complete' - прилагательное, а 'detail' - существительное."
+            correctFeedback: "Excellent! 'Carefully' describes how he checks his homework with attention.",
+            correctFeedbackRu: "Отлично! 'Carefully' описывает, как он внимательно проверяет домашнее задание.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he checks his homework. 'Carefully' means with attention and care. 'Careful' is an adjective, 'care' is a noun, and 'detail' is a noun.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он проверяет домашнее задание. 'Carefully' означает внимательно. 'Careful' - прилагательное, 'care' - существительное, а 'detail' - существительное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She manages the team _.",
+            sentence: "She helps her classmates _.",
             options: [
-                "effective",
-                "effectively",
-                "efficiency",
-                "productive"
+                "kind",
+                "kindly",
+                "kindness",
+                "unkind"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Effectively' describes how she manages to get good results.",
-            correctFeedbackRu: "Отлично! 'Effectively' описывает, как она управляет эффективно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she manages. 'Effectively' means in a way that produces good results. 'Effective' is an adjective, 'efficiency' is a noun, and 'productive' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она управляет. 'Effectively' означает таким образом, что дает хорошие результаты. 'Effective' - прилагательное, 'efficiency' - существительное, а 'productive' - прилагательное."
+            correctFeedback: "Great! 'Kindly' describes how she helps with kindness.",
+            correctFeedbackRu: "Отлично! 'Kindly' описывает, как она добро помогает одноклассникам.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she helps. 'Kindly' means in a kind, caring way. 'Kind' is an adjective, 'kindness' is a noun, and 'unkind' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она помогает. 'Kindly' означает по-доброму. 'Kind' - прилагательное, 'kindness' - существительное, а 'unkind' - прилагательное с противоположным значением."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He explains complex concepts _.",
+            sentence: "He explains the story _.",
             options: [
                 "simple",
                 "simply",
@@ -1263,107 +1263,107 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page8'] = {
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She negotiates _.",
+            sentence: "She sings the song _.",
             options: [
-                "skillful",
-                "skillfully",
-                "talent",
-                "expert"
+                "beautiful",
+                "beautifully",
+                "beauty",
+                "ugly"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Skillfully' describes how she negotiates with expertise.",
-            correctFeedbackRu: "Отлично! 'Skillfully' описывает, как она ведет переговоры искусно.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she negotiates. 'Skillfully' means with expertise and ability. 'Skillful' is an adjective, 'talent' is a noun, and 'expert' is a noun or adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она ведет переговоры. 'Skillfully' означает с экспертизой и способностью. 'Skillful' - прилагательное, 'talent' - существительное, а 'expert' - существительное или прилагательное."
+            correctFeedback: "Excellent! 'Beautifully' describes how she sings in a lovely way.",
+            correctFeedbackRu: "Отлично! 'Beautifully' описывает, как она красиво поет.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she sings. 'Beautifully' means in a lovely way. 'Beautiful' is an adjective, 'beauty' is a noun, and 'ugly' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она поет. 'Beautifully' означает красиво. 'Beautiful' - прилагательное, 'beauty' - существительное, а 'ugly' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He responds to criticism _.",
+            sentence: "He listens to the teacher _.",
             options: [
-                "professional",
-                "professionally",
-                "business",
-                "formal"
+                "polite",
+                "politely",
+                "politeness",
+                "rude"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Professionally' describes how he responds in a work-appropriate way.",
-            correctFeedbackRu: "Отлично! 'Professionally' описывает, как он отвечает профессионально.",
-            incorrectFeedback: "Almost there! We need an adverb to describe how he responds. 'Professionally' means in a work-appropriate, skilled manner. 'Professional' is an adjective, 'business' is a noun, and 'formal' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он отвечает. 'Professionally' означает подходящим для работы, квалифицированным образом. 'Professional' - прилагательное, 'business' - существительное, а 'formal' - прилагательное."
+            correctFeedback: "Great! 'Politely' describes how he listens with good manners.",
+            correctFeedbackRu: "Отлично! 'Politely' описывает, как он вежливо слушает.",
+            incorrectFeedback: "Almost there! We need an adverb to describe how he listens. 'Politely' means with good manners. 'Polite' is an adjective, 'politeness' is a noun, and 'rude' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он слушает. 'Politely' означает вежливо. 'Polite' - прилагательное, 'politeness' - существительное, а 'rude' - прилагательное с противоположным значением."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She organizes meetings _.",
+            sentence: "She organizes her desk _.",
             options: [
-                "systematic",
-                "systematically",
-                "method",
-                "order"
+                "neat",
+                "neatly",
+                "order",
+                "messy"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Systematically' describes how she organizes in an orderly way.",
-            correctFeedbackRu: "Отлично! 'Systematically' описывает, как она организует систематично.",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she organizes. 'Systematically' means in an orderly, planned way. 'Systematic' is an adjective, 'method' is a noun, and 'order' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она организует. 'Systematically' означает упорядоченно, планомерно. 'Systematic' - прилагательное, 'method' - существительное, а 'order' - существительное."
+            correctFeedback: "Perfect! 'Neatly' describes how she organizes her desk in a tidy way.",
+            correctFeedbackRu: "Отлично! 'Neatly' описывает, как она аккуратно организует стол.",
+            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she organizes. 'Neatly' means in a tidy, orderly way. 'Neat' is an adjective, 'order' is a noun, and 'messy' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она организует. 'Neatly' означает аккуратно. 'Neat' - прилагательное, 'order' - существительное, а 'messy' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He completes his assignments _.",
+            sentence: "He arrives at school _.",
             options: [
-                "punctual",
-                "punctually",
-                "time",
-                "schedule"
+                "early",
+                "early",
+                "earliness",
+                "late"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Excellent! 'Punctually' describes how he completes work on time.",
-            correctFeedbackRu: "Отлично! 'Punctually' описывает, как он выполняет работу пунктуально.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he completes assignments. 'Punctually' means exactly on time. 'Punctual' is an adjective, 'time' is a noun, and 'schedule' is a noun.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он выполняет задания. 'Punctually' означает точно вовремя. 'Punctual' - прилагательное, 'time' - существительное, а 'schedule' - существительное."
+            correctAnswer: 0,
+            correctFeedback: "Excellent! 'Early' is an adverb (the same form as the adjective) that describes how he arrives at school.",
+            correctFeedbackRu: "Отлично! 'Early' - это наречие (та же форма, что и прилагательное), которое описывает, как он приходит в школу.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he arrives. 'Early' is special - it is the same for adjective and adverb. 'Earliness' is a noun, and 'late' is an adjective meaning the opposite.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он приходит. 'Early' особенное - оно одинаково для прилагательного и наречия. 'Earliness' - существительное, а 'late' - прилагательное с противоположным значением."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She collaborates with colleagues _.",
+            sentence: "She works with her group _.",
             options: [
-                "cooperative",
-                "cooperatively",
-                "teamwork",
-                "together"
+                "happy",
+                "happily",
+                "happiness",
+                "sad"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Cooperatively' describes how she collaborates with others.",
-            correctFeedbackRu: "Отлично! 'Cooperatively' описывает, как она сотрудничает с другими.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she collaborates. 'Cooperatively' means in a helpful, working-together manner. 'Cooperative' is an adjective, 'teamwork' is a noun, and 'together' is an adverb but doesn't fit this context as well.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она сотрудничает. 'Cooperatively' означает полезно, работая вместе. 'Cooperative' - прилагательное, 'teamwork' - существительное, а 'together' - наречие, но не подходит к этому контексту."
+            correctFeedback: "Great! 'Happily' describes how she works with her group with joy.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как она радостно работает в группе.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she works with her group. 'Happily' means with joy. 'Happy' is an adjective, 'happiness' is a noun, and 'sad' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она работает в группе. 'Happily' означает радостно. 'Happy' - прилагательное, 'happiness' - существительное, а 'sad' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He delivers presentations _.",
+            sentence: "He reads his story _.",
             options: [
-                "dynamic",
-                "dynamically",
-                "energy",
-                "power"
+                "loud",
+                "loudly",
+                "loudness",
+                "quiet"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Dynamically' describes how he delivers with energy and engagement.",
-            correctFeedbackRu: "Отлично! 'Dynamically' описывает, как он выступает динамично.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he delivers presentations. 'Dynamically' means with energy and engagement. 'Dynamic' is an adjective, 'energy' is a noun, and 'power' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он проводит презентации. 'Dynamically' означает с энергией и вовлеченностью. 'Dynamic' - прилагательное, 'energy' - существительное, а 'power' - существительное."
+            correctFeedback: "Perfect! 'Loudly' describes how he reads with high volume.",
+            correctFeedbackRu: "Отлично! 'Loudly' описывает, как он читает громко.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he reads. 'Loudly' means with high volume. 'Loud' is an adjective, 'loudness' is a noun, and 'quiet' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он читает. 'Loudly' означает громко. 'Loud' - прилагательное, 'loudness' - существительное, а 'quiet' - прилагательное."
         }
     ]
 };
 
 /* ============================================
-Page 9: Adverbs of Manner - Social Interactions and Relationships
+Page 9: Adverbs of Manner - Friends and Family
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-page9'] = {
-    title: "Adverbs of Manner - Social Interactions and Relationships",
+    title: "Adverbs of Manner - Friends and Family",
     multipleChoice: [
         {
             question: "Choose the correct adverb:",
@@ -1384,18 +1384,18 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page9'] = {
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He apologizes _.",
+            sentence: "He says sorry _.",
             options: [
                 "sincere",
                 "sincerely",
                 "honest",
-                "truth"
+                "true"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Sincerely' describes how he apologizes with genuine feeling.",
-            correctFeedbackRu: "Отлично! 'Sincerely' описывает, как он извиняется искренне.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he apologizes. 'Sincerely' means with genuine, honest feeling. 'Sincere' is an adjective, 'honest' is an adjective, and 'truth' is a noun.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он извиняется. 'Sincerely' означает с искренним, честным чувством. 'Sincere' - прилагательное, 'honest' - прилагательное, а 'truth' - существительное."
+            correctFeedback: "Excellent! 'Sincerely' describes how he says sorry with genuine feeling.",
+            correctFeedbackRu: "Отлично! 'Sincerely' описывает, как он искренне говорит извините.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he says sorry. 'Sincerely' means with genuine, honest feeling. 'Sincere' is an adjective, 'honest' is an adjective, and 'true' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он извиняется. 'Sincerely' означает с искренним, честным чувством. 'Sincere' - прилагательное, 'honest' - прилагательное, а 'true' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
@@ -1416,55 +1416,55 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page9'] = {
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He expresses his opinion _.",
+            sentence: "He speaks to his grandmother _.",
             options: [
-                "respectful",
-                "respectfully",
                 "polite",
-                "manner"
+                "politely",
+                "politeness",
+                "rude"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Respectfully' describes how he expresses opinions with respect.",
-            correctFeedbackRu: "Отлично! 'Respectfully' описывает, как он выражает мнения уважительно.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he expresses his opinion. 'Respectfully' means with respect and consideration. 'Respectful' is an adjective, 'polite' is an adjective, and 'manner' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он выражает мнение. 'Respectfully' означает с уважением и внимательностью. 'Respectful' - прилагательное, 'polite' - прилагательное, а 'manner' - существительное."
+            correctFeedback: "Perfect! 'Politely' describes how he speaks with respect.",
+            correctFeedbackRu: "Отлично! 'Politely' описывает, как он вежливо разговаривает.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he speaks. 'Politely' means with respect and good manners. 'Polite' is an adjective, 'politeness' is a noun, and 'rude' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он разговаривает. 'Politely' означает с уважением. 'Polite' - прилагательное, 'politeness' - существительное, а 'rude' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She supports her team _.",
+            sentence: "She cheers for her brother _.",
             options: [
-                "enthusiastic",
-                "enthusiastically",
-                "energy",
-                "excited"
+                "happy",
+                "happily",
+                "happiness",
+                "sad"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Enthusiastically' describes how she supports with great energy.",
-            correctFeedbackRu: "Отлично! 'Enthusiastically' описывает, как она поддерживает с энтузиазмом.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she supports. 'Enthusiastically' means with great energy and excitement. 'Enthusiastic' is an adjective, 'energy' is a noun, and 'excited' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она поддерживает. 'Enthusiastically' означает с большой энергией и волнением. 'Enthusiastic' - прилагательное, 'energy' - существительное, а 'excited' - прилагательное."
+            correctFeedback: "Excellent! 'Happily' describes how she cheers with joy.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как она радостно болеет за брата.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she cheers. 'Happily' means with joy. 'Happy' is an adjective, 'happiness' is a noun, and 'sad' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она болеет. 'Happily' означает радостно. 'Happy' - прилагательное, 'happiness' - существительное, а 'sad' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He handles conflicts _.",
+            sentence: "He plays with his little brother _.",
             options: [
-                "diplomatic",
-                "diplomatically",
-                "peace",
-                "calm"
+                "nice",
+                "nicely",
+                "niceness",
+                "mean"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Diplomatically' describes how he handles conflicts with tact.",
-            correctFeedbackRu: "Отлично! 'Diplomatically' описывает, как он решает конфликты дипломатично.",
-            incorrectFeedback: "Almost there! We need an adverb to describe how he handles conflicts. 'Diplomatically' means with tact and skill. 'Diplomatic' is an adjective, 'peace' is a noun, and 'calm' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он решает конфликты. 'Diplomatically' означает с тактом и умением. 'Diplomatic' - прилагательное, 'peace' - существительное, а 'calm' - прилагательное."
+            correctFeedback: "Great! 'Nicely' describes how he plays in a friendly way.",
+            correctFeedbackRu: "Отлично! 'Nicely' описывает, как он дружно играет с младшим братом.",
+            incorrectFeedback: "Almost there! We need an adverb to describe how he plays. 'Nicely' means in a friendly, pleasant way. 'Nice' is an adjective, 'niceness' is a noun, and 'mean' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он играет. 'Nicely' означает дружно, приятно. 'Nice' - прилагательное, 'niceness' - существительное, а 'mean' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She celebrates achievements _.",
+            sentence: "She celebrates her birthday _.",
             options: [
                 "joyful",
                 "joyfully",
@@ -1480,219 +1480,219 @@ window.grammarExercises['adjectives']['adverbs-of-manner-page9'] = {
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He shares his experiences _.",
+            sentence: "He tells the story _.",
             options: [
-                "open",
-                "openly",
                 "honest",
-                "direct"
+                "honestly",
+                "honesty",
+                "false"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Openly' describes how he shares without hiding anything.",
-            correctFeedbackRu: "Отлично! 'Openly' описывает, как он делится открыто.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he shares experiences. 'Openly' means without hiding anything, honestly. 'Open' is an adjective, 'honest' is an adjective, and 'direct' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он делится опытом. 'Openly' означает ничего не скрывая, честно. 'Open' - прилагательное, 'honest' - прилагательное, а 'direct' - прилагательное."
+            correctFeedback: "Excellent! 'Honestly' describes how he tells the story truthfully.",
+            correctFeedbackRu: "Отлично! 'Honestly' описывает, как он честно рассказывает историю.",
+            incorrectFeedback: "Try again! We need an adverb to describe how he tells the story. 'Honestly' means truthfully, without hiding anything. 'Honest' is an adjective, 'honesty' is a noun, and 'false' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он рассказывает историю. 'Honestly' означает честно, ничего не скрывая. 'Honest' - прилагательное, 'honesty' - существительное, а 'false' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She encourages others _.",
+            sentence: "She hugs her grandmother _.",
             options: [
-                "positive",
-                "positively",
-                "optimistic",
-                "hopeful"
+                "gentle",
+                "gently",
+                "gentleness",
+                "rough"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Positively' describes how she encourages in an uplifting way.",
-            correctFeedbackRu: "Отлично! 'Positively' описывает, как она поощряет позитивно.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she encourages. 'Positively' means in an uplifting, optimistic way. 'Positive' is an adjective, 'optimistic' is an adjective, and 'hopeful' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она поощряет. 'Positively' означает воодушевляюще, оптимистично. 'Positive' - прилагательное, 'optimistic' - прилагательное, а 'hopeful' - прилагательное."
+            correctFeedback: "Great! 'Gently' describes how she hugs in a soft way.",
+            correctFeedbackRu: "Отлично! 'Gently' описывает, как она нежно обнимает бабушку.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she hugs. 'Gently' means in a soft, careful way. 'Gentle' is an adjective, 'gentleness' is a noun, and 'rough' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она обнимает. 'Gently' означает мягко, осторожно. 'Gentle' - прилагательное, 'gentleness' - существительное, а 'rough' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He builds relationships _.",
+            sentence: "He gets to know his new neighbors _.",
             options: [
-                "gradual",
-                "gradually",
                 "slow",
-                "steady"
+                "slowly",
+                "slowness",
+                "quick"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Gradually' describes how he builds relationships step by step.",
-            correctFeedbackRu: "Отлично! 'Gradually' описывает, как он строит отношения постепенно.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he builds relationships. 'Gradually' means step by step, over time. 'Gradual' is an adjective, 'slow' is an adjective, and 'steady' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он строит отношения. 'Gradually' означает шаг за шагом, со временем. 'Gradual' - прилагательное, 'slow' - прилагательное, а 'steady' - прилагательное."
+            correctFeedback: "Perfect! 'Slowly' describes how he gets to know them step by step.",
+            correctFeedbackRu: "Отлично! 'Slowly' описывает, как он постепенно знакомится с новыми соседями.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how he gets to know his neighbors. 'Slowly' means step by step, over time. 'Slow' is an adjective, 'slowness' is a noun, and 'quick' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он знакомится с соседями. 'Slowly' означает шаг за шагом, со временем. 'Slow' - прилагательное, 'slowness' - существительное, а 'quick' - прилагательное."
         }
     ]
 };
 
 /* ============================================
-Page 10: Adverbs of Manner - Advanced Expressions and Complex Situations
+Page 10: Adverbs of Manner - Everyday Life
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-page10'] = {
-    title: "Adverbs of Manner - Advanced Expressions and Complex Situations",
+    title: "Adverbs of Manner - Everyday Life",
     multipleChoice: [
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She negotiates business deals _.",
+            sentence: "The children eat their dinner _.",
             options: [
-                "strategic",
-                "strategically",
-                "strategy",
-                "plan"
+                "quick",
+                "quickly",
+                "quickness",
+                "slow"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Strategically' describes how she negotiates with careful planning.",
-            correctFeedbackRu: "Отлично! 'Strategically' описывает, как она ведет переговоры стратегически.",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she negotiates. 'Strategically' means with careful planning and thinking ahead. 'Strategic' is an adjective, 'strategy' is a noun, and 'plan' is a noun or verb.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она ведет переговоры. 'Strategically' означает с тщательным планированием и предвидением. 'Strategic' - прилагательное, 'strategy' - существительное, а 'plan' - существительное или глагол."
+            correctFeedback: "Perfect! 'Quickly' describes how the children eat at a fast pace.",
+            correctFeedbackRu: "Отлично! 'Quickly' описывает, как дети быстро едят ужин.",
+            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how the children eat. 'Quickly' means at a fast pace. 'Quick' is an adjective, 'quickness' is a noun, and 'slow' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как едят дети. 'Quickly' означает быстро. 'Quick' - прилагательное, 'quickness' - существительное, а 'slow' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "The scientist observes the experiment _.",
+            sentence: "The cat sleeps _.",
             options: [
-                "objective",
-                "objectively",
-                "observation",
-                "neutral"
+                "quiet",
+                "quietly",
+                "quietness",
+                "loud"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Objectively' describes how the scientist observes without personal bias or emotion, based on facts. This is essential in scientific research for accurate results.",
-            correctFeedbackRu: "Отлично! 'Objectively' описывает, как ученый наблюдает объективно, без личных предубеждений или эмоций, основываясь на фактах. Это важно в научных исследованиях для точных результатов.",
-            incorrectFeedback: "Try again! We need an adverb to describe how the scientist observes. 'Objectively' means without personal bias or emotion, based on facts. 'Objective' is an adjective, 'observation' is a noun, and 'neutral' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как ученый наблюдает. 'Objectively' означает без личных предубеждений или эмоций, основываясь на фактах. 'Objective' - прилагательное, 'observation' - существительное, а 'neutral' - прилагательное."
+            correctFeedback: "Perfect! 'Quietly' describes how the cat sleeps without making noise.",
+            correctFeedbackRu: "Отлично! 'Quietly' описывает, как кот спит тихо.",
+            incorrectFeedback: "Try again! We need an adverb to describe how the cat sleeps. 'Quietly' means without making noise. 'Quiet' is an adjective, 'quietness' is a noun, and 'loud' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как спит кот. 'Quietly' означает тихо. 'Quiet' - прилагательное, 'quietness' - существительное, а 'loud' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "The pilot lands the plane _.",
+            sentence: "The boy rides his bike _.",
             options: [
                 "safe",
                 "safely",
                 "safety",
-                "secure"
+                "danger"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Safely' describes how the pilot lands without danger or risk to passengers. You've completed all 10 exercises in this page!",
-            correctFeedbackRu: "Отлично! 'Safely' описывает, как пилот приземляет самолет безопасно, без опасности или риска для пассажиров. Вы завершили все 10 упражнений на этой странице!",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how the pilot lands. 'Safely' means without danger or risk. 'Safe' is an adjective, 'safety' is a noun, and 'secure' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как пилот приземляется. 'Safely' означает безопасно, без опасности или риска. 'Safe' - прилагательное, 'safety' - существительное, а 'secure' - прилагательное."
+            correctFeedback: "Excellent! 'Safely' describes how the boy rides without danger or risk. You've completed all 10 exercises on this page!",
+            correctFeedbackRu: "Отлично! 'Safely' описывает, как мальчик безопасно катается на велосипеде. Вы завершили все 10 упражнений на этой странице!",
+            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how the boy rides. 'Safely' means without danger or risk. 'Safe' is an adjective, 'safety' is a noun, and 'danger' is a noun.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как катается мальчик. 'Safely' означает безопасно. 'Safe' - прилагательное, 'safety' - существительное, а 'danger' - существительное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He manages his team _.",
+            sentence: "She cooks dinner _.",
             options: [
-                "diplomatic",
-                "diplomatically",
-                "diplomacy",
-                "peaceful"
+                "good",
+                "well",
+                "goodness",
+                "bad"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Diplomatically' describes how he manages with tact and skill.",
-            correctFeedbackRu: "Отлично! 'Diplomatically' описывает, как он управляет дипломатично.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he manages. 'Diplomatically' means with tact, skill, and sensitivity. 'Diplomatic' is an adjective, 'diplomacy' is a noun, and 'peaceful' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он управляет. 'Diplomatically' означает с тактом, умением и чувствительностью. 'Diplomatic' - прилагательное, 'diplomacy' - существительное, а 'peaceful' - прилагательное."
+            correctFeedback: "Excellent! 'Well' is the irregular adverb form of 'good' and describes how she cooks.",
+            correctFeedbackRu: "Отлично! 'Well' - это неправильная форма наречия от 'good', которая описывает, как она готовит.",
+            incorrectFeedback: "Try again! We need an adverb to describe how she cooks. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodness' is a noun, and 'bad' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как она готовит. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodness' - существительное, а 'bad' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She approaches difficult problems _.",
+            sentence: "He tries new things _.",
             options: [
-                "systematic",
-                "systematically",
-                "system",
-                "method"
+                "easy",
+                "easily",
+                "ease",
+                "hard"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Systematically' describes how she approaches problems with order and method.",
-            correctFeedbackRu: "Отлично! 'Systematically' описывает, как она подходит к проблемам систематически.",
-            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she approaches problems. 'Systematically' means in an organized, step-by-step way. 'Systematic' is an adjective, 'system' is a noun, and 'method' is a noun.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она подходит к проблемам. 'Systematically' означает организованно, поэтапно. 'Systematic' - прилагательное, 'system' - существительное, а 'method' - существительное."
+            correctFeedback: "Great! 'Easily' describes how he tries new things without difficulty.",
+            correctFeedbackRu: "Отлично! 'Easily' описывает, как он легко пробует новое.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how he tries new things. 'Easily' means without difficulty. 'Easy' is an adjective, 'ease' is a noun, and 'hard' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как он пробует новое. 'Easily' означает легко, без труда. 'Easy' - прилагательное, 'ease' - существительное, а 'hard' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He responds to criticism _.",
+            sentence: "She listens to her friend _.",
             options: [
-                "mature",
-                "maturely",
-                "adult",
-                "wise"
+                "patient",
+                "patiently",
+                "patience",
+                "calm"
             ],
             correctAnswer: 1,
-            correctFeedback: "Perfect! 'Maturely' describes how he responds with wisdom and emotional balance.",
-            correctFeedbackRu: "Отлично! 'Maturely' описывает, как он отвечает зрело.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how he responds. 'Maturely' means with wisdom, responsibility, and emotional balance. 'Mature' is an adjective, 'adult' is a noun or adjective, and 'wise' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как он отвечает. 'Maturely' означает с мудростью, ответственностью и эмоциональным равновесием. 'Mature' - прилагательное, 'adult' - существительное или прилагательное, а 'wise' - прилагательное."
+            correctFeedback: "Perfect! 'Patiently' describes how she listens without rushing.",
+            correctFeedbackRu: "Отлично! 'Patiently' описывает, как она терпеливо слушает друга.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how she listens. 'Patiently' means without rushing or getting frustrated. 'Patient' is an adjective, 'patience' is a noun, and 'calm' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как она слушает. 'Patiently' означает терпеливо. 'Patient' - прилагательное, 'patience' - существительное, а 'calm' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She adapts to new situations _.",
+            sentence: "He walks to school _.",
             options: [
-                "flexible",
-                "flexibly",
-                "adaptation",
-                "change"
+                "happy",
+                "happily",
+                "happiness",
+                "sad"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Flexibly' describes how she adapts with openness to change.",
-            correctFeedbackRu: "Отлично! 'Flexibly' описывает, как она адаптируется гибко.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how she adapts. 'Flexibly' means with openness to change and adjustment. 'Flexible' is an adjective, 'adaptation' is a noun, and 'change' is a noun or verb.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она адаптируется. 'Flexibly' означает с открытостью к изменениям и приспособлению. 'Flexible' - прилагательное, 'adaptation' - существительное, а 'change' - существительное или глагол."
+            correctFeedback: "Excellent! 'Happily' describes how he walks with joy.",
+            correctFeedbackRu: "Отлично! 'Happily' описывает, как он радостно идет в школу.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how he walks. 'Happily' means with joy. 'Happy' is an adjective, 'happiness' is a noun, and 'sad' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как он идет. 'Happily' означает радостно. 'Happy' - прилагательное, 'happiness' - существительное, а 'sad' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He invests his money _.",
+            sentence: "She dances at the party _.",
             options: [
-                "prudent",
-                "prudently",
-                "caution",
-                "safe"
+                "graceful",
+                "gracefully",
+                "grace",
+                "clumsy"
             ],
             correctAnswer: 1,
-            correctFeedback: "Great! 'Prudently' describes how he invests with careful judgment.",
-            correctFeedbackRu: "Отлично! 'Prudently' описывает, как он инвестирует осмотрительно.",
-            incorrectFeedback: "Almost there! We need an adverb to describe how he invests. 'Prudently' means with careful judgment and wisdom. 'Prudent' is an adjective, 'caution' is a noun, and 'safe' is an adjective.",
-            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, чтобы описать, как он инвестирует. 'Prudently' означает с осторожным суждением и мудростью. 'Prudent' - прилагательное, 'caution' - существительное, а 'safe' - прилагательное."
+            correctFeedback: "Great! 'Gracefully' describes how she dances with elegance.",
+            correctFeedbackRu: "Отлично! 'Gracefully' описывает, как она грациозно танцует на вечеринке.",
+            incorrectFeedback: "Almost there! We need an adverb ending in -ly to describe how she dances. 'Gracefully' means with elegance. 'Graceful' is an adjective, 'grace' is a noun, and 'clumsy' is an adjective.",
+            incorrectFeedbackRu: "Почти правильно! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она танцует. 'Gracefully' означает грациозно. 'Graceful' - прилагательное, 'grace' - существительное, а 'clumsy' - прилагательное."
         },
         {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "She handles confidential information _.",
+            sentence: "He swims across the pool _.",
             options: [
-                "discrete",
-                "discretely",
-                "secret",
-                "private"
+                "fast",
+                "fastly",
+                "speed",
+                "slow"
             ],
-            correctAnswer: 1,
-            correctFeedback: "Perfect! 'Discretely' describes how she handles information with care and privacy.",
-            correctFeedbackRu: "Отлично! 'Discretely' описывает, как она обращается с информацией осторожно.",
-            incorrectFeedback: "Not quite! We need an adverb ending in -ly to describe how she handles information. 'Discretely' means with care, privacy, and good judgment. 'Discrete' is an adjective, 'secret' is a noun or adjective, and 'private' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как она обращается с информацией. 'Discretely' означает с осторожностью, конфиденциально и с хорошим суждением. 'Discrete' - прилагательное, 'secret' - существительное или прилагательное, а 'private' - прилагательное."
+            correctAnswer: 0,
+            correctFeedback: "Perfect! 'Fast' is an adverb (the same form as the adjective) that describes how he swims.",
+            correctFeedbackRu: "Отлично! 'Fast' - это наречие (та же форма, что и прилагательное), которое описывает, как он плавает.",
+            incorrectFeedback: "Try again! 'Fast' is special - it's the same for adjective and adverb, meaning at high speed. 'Fastly' doesn't exist, 'speed' is a noun, and 'slow' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! 'Fast' особенное - оно одинаково для прилагательного и наречия, означая с высокой скоростью. 'Fastly' не существует, 'speed' - существительное, а 'slow' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
-            sentence: "He analyzes market trends _.",
+            sentence: "She sings her favorite song _.",
             options: [
-                "objective",
-                "objectively",
-                "neutrality",
-                "fair"
+                "beautiful",
+                "beautifully",
+                "beauty",
+                "loud"
             ],
             correctAnswer: 1,
-            correctFeedback: "Excellent! 'Objectively' describes how he analyzes without personal bias.",
-            correctFeedbackRu: "Отлично! 'Objectively' описывает, как он анализирует объективно.",
-            incorrectFeedback: "Try again! We need an adverb to describe how he analyzes. 'Objectively' means without personal bias or emotion, based on facts. 'Objective' is an adjective, 'neutrality' is a noun, and 'fair' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как он анализирует. 'Objectively' означает без личных предубеждений или эмоций, основываясь на фактах. 'Objective' - прилагательное, 'neutrality' - существительное, а 'fair' - прилагательное."
+            correctFeedback: "Excellent! 'Beautifully' describes how she sings.",
+            correctFeedbackRu: "Отлично! 'Beautifully' описывает, как она красиво поет свою любимую песню.",
+            incorrectFeedback: "Try again! We need an adverb to describe how she sings. 'Beautifully' means in a beautiful way. 'Beautiful' is an adjective, 'beauty' is a noun, and 'loud' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как она поет. 'Beautifully' означает красиво. 'Beautiful' - прилагательное, 'beauty' - существительное, а 'loud' - прилагательное."
         }
     ]
 };
@@ -2177,358 +2177,358 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page4'] = {
 };
 
 /* ============================================
-Page 5: Adverbs of Manner - Sports and Activities
+Page 5: Adverbs of Manner - Sports and Games
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-gap-page5'] = {
-    title: "Adverbs of Manner - Sports and Activities",
+    title: "Adverbs of Manner - Sports and Games",
     fillGaps: [
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The skilled pianist plays ____.",
-            correctAnswer: "beautifully",
-            options: ["beautifully", "badly", "roughly", "clumsily"],
-            correctFeedback: "Correct! 'Beautifully' means 'in a beautiful/artistic manner' and describes how skilled pianists play - they have training and create beautiful music. 'Badly' means in a poor manner (opposite of skilled), 'roughly' means in a harsh manner (not suitable for piano), and 'clumsily' means in an awkward manner (also opposite of skilled).",
-            correctFeedbackRu: "Правильно! 'Beautifully' означает 'красиво' и описывает, как играют умелые пианисты - у них есть обучение и они создают красивую музыку. 'Badly' означает плохо (противоположно умелому), 'roughly' означает грубо (не подходит для пианино), а 'clumsily' означает неуклюже (также противоположно умелому).",
-            incorrectFeedback: "Incorrect. Think about skilled musical performance - it involves artistry and beauty. 'Beautifully' means in a beautiful manner, which fits skilled pianists. 'Badly' means poorly, 'roughly' means harshly, 'clumsily' means awkwardly - all opposite to skilled performance.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об умелом музыкальном исполнении - оно включает артистизм и красоту. 'Beautifully' означает красиво, что подходит для умелых пианистов. 'Badly' означает плохо, 'roughly' означает грубо, 'clumsily' означает неуклюже - все противоположно умелому исполнению."
+            sentence: "The boy plays football ____.",
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Correct! 'Well' is the irregular adverb form of 'good' and describes how the boy plays football. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means the opposite.",
+            correctFeedbackRu: "Правильно! 'Well' - это неправильная форма наречия от 'good' и описывает, как мальчик хорошо играет в футбол. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает противоположное.",
+            incorrectFeedback: "Incorrect. 'Well' is the special irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, and 'badly' means the opposite of what we want.",
+            incorrectFeedbackRu: "Неправильно. 'Well' - особое неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, а 'badly' означает противоположное."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The professional swimmer swims ____.",
+            sentence: "The strong swimmer swims ____.",
             correctAnswer: "powerfully",
-            options: ["powerfully", "weakly", "slowly", "tiredly"],
-            correctFeedback: "Excellent! 'Powerfully' means 'with power and strength' and describes how professional swimmers swim - they have trained muscles and technique. 'Weakly' means without strength (opposite of professional), 'slowly' means at low speed (not competitive), and 'tiredly' means in a tired manner (not professional performance).",
-            correctFeedbackRu: "Отлично! 'Powerfully' означает 'мощно' и описывает, как плавают профессиональные пловцы - у них тренированные мышцы и техника. 'Weakly' означает слабо (противоположно профессиональному), 'slowly' означает медленно (не соревновательно), а 'tiredly' означает устало (не профессиональное исполнение).",
-            incorrectFeedback: "Wrong. Think about professional athletic performance - it involves strength and power. 'Powerfully' means with power, which fits professional swimmers. 'Weakly' means without strength, 'slowly' means at low speed, 'tiredly' means in a tired way - all opposite to professional performance.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о профессиональном спортивном исполнении - оно включает силу и мощь. 'Powerfully' означает мощно, что подходит для профессиональных пловцов. 'Weakly' означает слабо, 'slowly' означает медленно, 'tiredly' означает устало - все противоположно профессиональному исполнению."
+            options: ["powerfully", "weakly", "slowly", "badly"],
+            correctFeedback: "Excellent! 'Powerfully' means 'with power and strength' and describes how strong swimmers swim. 'Weakly' means without strength (opposite of strong), 'slowly' means at low speed, and 'badly' means in a poor way.",
+            correctFeedbackRu: "Отлично! 'Powerfully' означает 'мощно' и описывает, как плавает сильный пловец. 'Weakly' означает слабо (противоположно сильному), 'slowly' означает медленно, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about a strong swimmer - strength gives power. 'Powerfully' means with power, which fits a strong swimmer. 'Weakly' means without strength, 'slowly' means at low speed, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о сильном пловце - сила дает мощь. 'Powerfully' означает мощно, что подходит для сильного пловца. 'Weakly' означает слабо, 'slowly' означает медленно, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The young athlete trains ____.",
-            correctAnswer: "intensively",
-            options: ["intensively", "lazily", "carelessly", "halfheartedly"],
-            correctFeedback: "Great! 'Intensively' means 'with intensity and focus' and describes how young athletes train - they need intensive training to improve. 'Lazily' means without effort (bad for training), 'carelessly' means without care (dangerous for training), and 'halfheartedly' means without full commitment (ineffective training).",
-            correctFeedbackRu: "Отлично! 'Intensively' означает 'интенсивно' и описывает, как тренируются молодые спортсмены - им нужна интенсивная тренировка для улучшения. 'Lazily' означает лениво (плохо для тренировки), 'carelessly' означает беспечно (опасно для тренировки), а 'halfheartedly' означает без полной отдачи (неэффективная тренировка).",
-            incorrectFeedback: "Incorrect. Think about effective athletic training - it requires intensity and dedication. 'Intensively' means with intensity, which fits young athletes. 'Lazily' means without effort, 'carelessly' means without care, 'halfheartedly' means without commitment - all ineffective for training.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об эффективной спортивной тренировке - она требует интенсивности и преданности. 'Intensively' означает интенсивно, что подходит для молодых спортсменов. 'Lazily' означает лениво, 'carelessly' означает беспечно, 'halfheartedly' означает без полной отдачи - все неэффективно для тренировки."
+            correctAnswer: "hard",
+            options: ["hard", "hardly", "easy", "lazily"],
+            correctFeedback: "Great! 'Hard' means 'with great effort' and describes how the young athlete trains. 'Hardly' means 'almost not' (opposite meaning), 'easy' is an adjective, not an adverb, and 'lazily' means without effort.",
+            correctFeedbackRu: "Отлично! 'Hard' означает 'усердно' и описывает, как тренируется молодой спортсмен. 'Hardly' означает 'едва' (противоположное значение), 'easy' - прилагательное, не наречие, а 'lazily' означает лениво.",
+            incorrectFeedback: "Incorrect. Think about effective training - it requires effort. 'Hard' means with great effort (an irregular adverb, not 'hardly'). 'Hardly' means 'almost not', 'easy' is an adjective, and 'lazily' means without effort.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об эффективной тренировке - она требует усилий. 'Hard' означает усердно (неправильное наречие, не 'hardly'). 'Hardly' означает 'едва', 'easy' - прилагательное, а 'lazily' означает лениво."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The beginner skier skis ____.",
-            correctAnswer: "cautiously",
-            options: ["cautiously", "recklessly", "confidently", "boldly"],
-            correctFeedback: "Perfect! 'Cautiously' means 'with caution and care' and describes how beginner skiers ski - they lack experience and must be careful. 'Recklessly' means without caution (dangerous for beginners), 'confidently' means with confidence (beginners lack this), and 'boldly' means with boldness (also not characteristic of beginners).",
-            correctFeedbackRu: "Отлично! 'Cautiously' означает 'осторожно' и описывает, как катаются начинающие лыжники - им не хватает опыта и они должны быть осторожными. 'Recklessly' означает безрассудно (опасно для начинающих), 'confidently' означает уверенно (начинающим этого не хватает), а 'boldly' означает смело (также не характерно для начинающих).",
-            incorrectFeedback: "Wrong. Think about beginner behavior - it involves caution due to lack of experience. 'Cautiously' means with caution, which fits beginner skiers. 'Recklessly' means without caution, 'confidently' means with confidence, 'boldly' means with boldness - all inappropriate for beginners.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о поведении начинающих - оно включает осторожность из-за недостатка опыта. 'Cautiously' означает осторожно, что подходит для начинающих лыжников. 'Recklessly' означает безрассудно, 'confidently' означает уверенно, 'boldly' означает смело - все неподходяще для начинающих."
+            correctAnswer: "carefully",
+            options: ["carefully", "carelessly", "fast", "badly"],
+            correctFeedback: "Perfect! 'Carefully' means 'with care' and describes how a beginner skier skis - beginners must be careful. 'Carelessly' means without care (dangerous for beginners), 'fast' is risky for beginners, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'осторожно' и описывает, как катается начинающий лыжник - начинающие должны быть осторожными. 'Carelessly' означает беспечно (опасно для начинающих), 'fast' рискованно для начинающих, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about beginner behavior - it needs caution. 'Carefully' means with care, which fits a beginner skier. 'Carelessly' means without care, 'fast' is risky, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о поведении начинающих - им нужна осторожность. 'Carefully' означает осторожно, что подходит для начинающего лыжника. 'Carelessly' означает беспечно, 'fast' рискованно, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The experienced coach teaches ____.",
+            sentence: "The kind coach teaches ____.",
             correctAnswer: "patiently",
-            options: ["patiently", "impatiently", "angrily", "harshly"],
-            correctFeedback: "Excellent! 'Patiently' means 'with patience and understanding' and describes how experienced coaches teach - they understand learning takes time. 'Impatiently' means without patience (bad coaching), 'angrily' means with anger (also bad coaching), and 'harshly' means in a severe manner (not effective coaching).",
-            correctFeedbackRu: "Отлично! 'Patiently' означает 'терпеливо' и описывает, как учат опытные тренеры - они понимают, что обучение требует времени. 'Impatiently' означает нетерпеливо (плохое тренерство), 'angrily' означает сердито (также плохое тренерство), а 'harshly' означает жестко (не эффективное тренерство).",
-            incorrectFeedback: "Incorrect. Think about good coaching - it requires patience and understanding. 'Patiently' means with patience, which fits experienced coaches. 'Impatiently' means without patience, 'angrily' means with anger, 'harshly' means severely - all poor coaching qualities.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о хорошем тренерстве - оно требует терпения и понимания. 'Patiently' означает терпеливо, что подходит для опытных тренеров. 'Impatiently' означает нетерпеливо, 'angrily' означает сердито, 'harshly' означает жестко - все плохие качества тренерства."
+            options: ["patiently", "impatiently", "angrily", "badly"],
+            correctFeedback: "Excellent! 'Patiently' means 'with patience' and describes how a kind coach teaches - good teaching takes time. 'Impatiently' means without patience (bad teaching), 'angrily' means with anger (also bad teaching), and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Patiently' означает 'терпеливо' и описывает, как добрый тренер учит - хорошее обучение требует времени. 'Impatiently' означает нетерпеливо (плохое обучение), 'angrily' означает сердито (также плохое обучение), а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about good teaching - it requires patience. 'Patiently' means with patience, which fits a kind coach. 'Impatiently' means without patience, 'angrily' means with anger, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о хорошем обучении - оно требует терпения. 'Patiently' означает терпеливо, что подходит для доброго тренера. 'Impatiently' означает нетерпеливо, 'angrily' означает сердито, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The competitive runner runs ____.",
-            correctAnswer: "aggressively",
-            options: ["aggressively", "gently", "peacefully", "calmly"],
-            correctFeedback: "Great! 'Aggressively' means 'with aggression and determination' and describes how competitive runners run - they are determined to win. 'Gently' means in a soft manner (not competitive), 'peacefully' means in a peaceful manner (also not competitive), and 'calmly' means without excitement (not characteristic of competition).",
-            correctFeedbackRu: "Отлично! 'Aggressively' означает 'агрессивно' и описывает, как бегают соревнующиеся бегуны - они решительно настроены на победу. 'Gently' означает мягко (не соревновательно), 'peacefully' означает мирно (также не соревновательно), а 'calmly' означает спокойно (не характерно для соревнования).",
-            incorrectFeedback: "Wrong. Think about competitive behavior - it involves determination and aggression to win. 'Aggressively' means with determination, which fits competitive runners. 'Gently' means softly, 'peacefully' means peacefully, 'calmly' means without excitement - all opposite to competitive behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о соревновательном поведении - оно включает решительность и агрессию для победы. 'Aggressively' означает решительно, что подходит для соревнующихся бегунов. 'Gently' означает мягко, 'peacefully' означает мирно, 'calmly' означает спокойно - все противоположно соревновательному поведению."
+            sentence: "The fast runner runs ____.",
+            correctAnswer: "fast",
+            options: ["fast", "fastly", "quick", "slowly"],
+            correctFeedback: "Great! 'Fast' is a special adverb - the same form as the adjective - and describes how the fast runner runs. 'Fastly' does not exist, 'quick' is an adjective, and 'slowly' means the opposite.",
+            correctFeedbackRu: "Отлично! 'Fast' - особое наречие, та же форма, что и прилагательное, и описывает, как бежит быстрый бегун. 'Fastly' не существует, 'quick' - прилагательное, а 'slowly' означает противоположное.",
+            incorrectFeedback: "Wrong. Think about a fast runner - 'fast' is the same for adjective and adverb. 'Fastly' is not a real word, 'quick' is an adjective, 'slowly' means the opposite.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о быстром бегуне - 'fast' одинаково для прилагательного и наречия. 'Fastly' не настоящее слово, 'quick' - прилагательное, 'slowly' означает противоположное."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The injured player plays ____.",
-            correctAnswer: "painfully",
-            options: ["painfully", "comfortably", "easily", "effortlessly"],
-            correctFeedback: "Excellent! 'Painfully' means 'with pain and difficulty' and describes how injured players play - injuries cause pain and affect performance. 'Comfortably' means with comfort (opposite of injured), 'easily' means without difficulty (also opposite of injured), and 'effortlessly' means without effort (not possible when injured).",
-            correctFeedbackRu: "Отлично! 'Painfully' означает 'болезненно' и описывает, как играют травмированные игроки - травмы причиняют боль и влияют на результативность. 'Comfortably' означает комфортно (противоположно травмированному), 'easily' означает легко (также противоположно травмированному), а 'effortlessly' означает без усилий (невозможно при травме).",
-            incorrectFeedback: "Incorrect. Think about how injuries affect performance - they cause pain and difficulty. 'Painfully' means with pain, which fits injured players. 'Comfortably' means with comfort, 'easily' means without difficulty, 'effortlessly' means without effort - all opposite to injured conditions.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о том, как травмы влияют на результативность - они причиняют боль и трудности. 'Painfully' означает болезненно, что подходит для травмированных игроков. 'Comfortably' означает комфортно, 'easily' означает легко, 'effortlessly' означает без усилий - все противоположно травмированному состоянию."
-        },
-        {
-            question: "Fill in the blank with the correct adverb:",
-            questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The exhausted marathon runner finishes ____.",
+            sentence: "The injured player walks ____.",
             correctAnswer: "slowly",
-            options: ["slowly", "energetically", "vigorously", "powerfully"],
-            correctFeedback: "Perfect! 'Slowly' means 'at a slow pace' and describes how exhausted marathon runners finish - exhaustion reduces speed and energy. 'Energetically' means with energy (opposite of exhausted), 'vigorously' means with vigor (also opposite of exhausted), and 'powerfully' means with power (not possible when exhausted).",
-            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как финишируют измученные марафонцы - истощение снижает скорость и энергию. 'Energetically' означает энергично (противоположно измученному), 'vigorously' означает энергично (также противоположно измученному), а 'powerfully' означает мощно (невозможно при истощении).",
-            incorrectFeedback: "Wrong. Think about exhaustion effects - it reduces speed and energy levels. 'Slowly' means at a slow pace, which fits exhausted runners. 'Energetically' means with energy, 'vigorously' means with vigor, 'powerfully' means with power - all impossible when exhausted.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о эффектах истощения - оно снижает скорость и уровень энергии. 'Slowly' означает медленно, что подходит для измученных бегунов. 'Energetically' означает энергично, 'vigorously' означает энергично, 'powerfully' означает мощно - все невозможно при истощении."
-        },
-        {
-            question: "Complete the sentence with the correct adverb:",
-            questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The focused archer shoots ____.",
-            correctAnswer: "precisely",
-            options: ["precisely", "randomly", "carelessly", "wildly"],
-            correctFeedback: "Great! 'Precisely' means 'with precision and accuracy' and describes how focused archers shoot - they need exact aim and control. 'Randomly' means without aim (bad for archery), 'carelessly' means without care (dangerous and ineffective), and 'wildly' means without control (opposite of focused archery).",
-            correctFeedbackRu: "Отлично! 'Precisely' означает 'точно' и описывает, как стреляют сосредоточенные лучники - им нужна точная цель и контроль. 'Randomly' означает случайно (плохо для стрельбы из лука), 'carelessly' означает беспечно (опасно и неэффективно), а 'wildly' означает дико (противоположно сосредоточенной стрельбе из лука).",
-            incorrectFeedback: "Incorrect. Think about archery requirements - it needs precision and accuracy. 'Precisely' means with precision, which fits focused archers. 'Randomly' means without aim, 'carelessly' means without care, 'wildly' means without control - all ineffective for archery.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о требованиях стрельбы из лука - она требует точности и аккуратности. 'Precisely' означает точно, что подходит для сосредоточенных лучников. 'Randomly' означает случайно, 'carelessly' означает беспечно, 'wildly' означает дико - все неэффективно для стрельбы из лука."
+            options: ["slowly", "quickly", "easily", "energetically"],
+            correctFeedback: "Excellent! 'Slowly' means 'at a slow pace' and describes how an injured player walks - an injury makes movement slower. 'Quickly' means fast (not possible when injured), 'easily' means without difficulty, and 'energetically' means with energy.",
+            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как ходит травмированный игрок - травма замедляет движение. 'Quickly' означает быстро (невозможно при травме), 'easily' означает легко, а 'energetically' означает энергично.",
+            incorrectFeedback: "Incorrect. Think about how an injury affects movement - it slows you down. 'Slowly' means at a slow pace, which fits an injured player. 'Quickly' means fast, 'easily' means without difficulty, 'energetically' means with energy.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о том, как травма влияет на движение - она замедляет его. 'Slowly' означает медленно, что подходит для травмированного игрока. 'Quickly' означает быстро, 'easily' означает легко, 'energetically' означает энергично."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The nervous goalkeeper saves ____.",
-            correctAnswer: "desperately",
-            options: ["desperately", "confidently", "calmly", "casually"],
-            correctFeedback: "Excellent! 'Desperately' means 'with desperation and urgency' and describes how nervous goalkeepers save - nervousness creates urgency and desperate effort. 'Confidently' means with confidence (opposite of nervous), 'calmly' means without stress (also opposite of nervous), and 'casually' means without concern (not characteristic of nervous behavior).",
-            correctFeedbackRu: "Отлично! 'Desperately' означает 'отчаянно' и описывает, как спасают нервные вратари - нервозность создает срочность и отчаянные усилия. 'Confidently' означает уверенно (противоположно нервному), 'calmly' означает спокойно (также противоположно нервному), а 'casually' означает небрежно (не характерно для нервного поведения).",
-            incorrectFeedback: "Wrong. Think about nervous behavior in high-pressure situations - it creates desperation and urgency. 'Desperately' means with desperation, which fits nervous goalkeepers. 'Confidently' means with confidence, 'calmly' means without stress, 'casually' means without concern - all opposite to nervous behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о нервном поведении в стрессовых ситуациях - оно создает отчаяние и срочность. 'Desperately' означает отчаянно, что подходит для нервных вратарей. 'Confidently' означает уверенно, 'calmly' означает спокойно, 'casually' означает небрежно - все противоположно нервному поведению."
+            sentence: "The tired runner finishes the race ____.",
+            correctAnswer: "slowly",
+            options: ["slowly", "energetically", "quickly", "easily"],
+            correctFeedback: "Perfect! 'Slowly' means 'at a slow pace' and describes how a tired runner finishes - tiredness reduces speed. 'Energetically' means with energy (opposite of tired), 'quickly' means fast, and 'easily' means without difficulty.",
+            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как финиширует уставший бегун - усталость снижает скорость. 'Energetically' означает энергично (противоположно уставшему), 'quickly' означает быстро, а 'easily' означает легко.",
+            incorrectFeedback: "Wrong. Think about tiredness - it reduces speed. 'Slowly' means at a slow pace, which fits a tired runner. 'Energetically' means with energy, 'quickly' means fast, 'easily' means without difficulty.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об усталости - она снижает скорость. 'Slowly' означает медленно, что подходит для уставшего бегуна. 'Energetically' означает энергично, 'quickly' означает быстро, 'easily' означает легко."
+        },
+        {
+            question: "Complete the sentence with the correct adverb:",
+            questionRu: "Заполните предложение правильным наречием:",
+            sentence: "The careful archer aims ____.",
+            correctAnswer: "carefully",
+            options: ["carefully", "randomly", "quickly", "badly"],
+            correctFeedback: "Great! 'Carefully' means 'with care and attention' and describes how a careful archer aims - archery needs a steady, careful aim. 'Randomly' means without aim, 'quickly' does not fit careful aiming, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'внимательно' и описывает, как целится внимательный лучник - стрельба из лука требует спокойного, внимательного прицела. 'Randomly' означает случайно, 'quickly' не подходит внимательному прицеливанию, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about archery - it needs a steady, careful aim. 'Carefully' means with care, which fits a careful archer. 'Randomly' means without aim, 'quickly' doesn't fit, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о стрельбе из лука - она требует спокойного, внимательного прицела. 'Carefully' означает внимательно, что подходит для внимательного лучника. 'Randomly' означает случайно, 'quickly' не подходит, 'badly' означает плохо."
+        },
+        {
+            question: "Fill in the blank with the correct adverb:",
+            questionRu: "Заполните пропуск правильным наречием:",
+            sentence: "The happy team celebrates ____.",
+            correctAnswer: "joyfully",
+            options: ["joyfully", "sadly", "quietly", "angrily"],
+            correctFeedback: "Excellent! 'Joyfully' means 'with joy' and describes how a happy team celebrates - winning brings happiness. 'Sadly' means with sadness (opposite of happy), 'quietly' means without noise (not typical for celebrating), and 'angrily' means with anger.",
+            correctFeedbackRu: "Отлично! 'Joyfully' означает 'радостно' и описывает, как радостно празднует счастливая команда - победа приносит счастье. 'Sadly' означает грустно (противоположно счастливому), 'quietly' означает тихо (не типично для празднования), а 'angrily' означает сердито.",
+            incorrectFeedback: "Wrong. Think about a happy team winning - winning brings joy. 'Joyfully' means with joy, which fits a happy team. 'Sadly' means with sadness, 'quietly' means without noise, 'angrily' means with anger.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о счастливой команде, которая победила - победа приносит радость. 'Joyfully' означает радостно, что подходит для счастливой команды. 'Sadly' означает грустно, 'quietly' означает тихо, 'angrily' означает сердито."
         }
     ]
 };
 
 /* ============================================
-Page 6: Adverbs of Manner - Transportation and Travel
+Page 6: Adverbs of Manner - Getting Around
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-gap-page6'] = {
-    title: "Adverbs of Manner - Transportation and Travel",
+    title: "Adverbs of Manner - Getting Around",
     fillGaps: [
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The cautious driver drives ____.",
+            sentence: "The careful driver drives ____.",
             correctAnswer: "safely",
-            options: ["safely", "recklessly", "dangerously", "carelessly"],
-            correctFeedback: "Correct! 'Safely' means 'in a safe manner' and describes how cautious drivers drive - they prioritize safety and avoid risks. 'Recklessly' means without caution (opposite of cautious), 'dangerously' means in a dangerous manner (also opposite of cautious), and 'carelessly' means without care (contradicts being cautious).",
-            correctFeedbackRu: "Правильно! 'Safely' означает 'безопасно' и описывает, как водят осторожные водители - они приоритизируют безопасность и избегают рисков. 'Recklessly' означает безрассудно (противоположно осторожному), 'dangerously' означает опасно (также противоположно осторожному), а 'carelessly' означает беспечно (противоречит тому, чтобы быть осторожным).",
-            incorrectFeedback: "Incorrect. Think about cautious behavior - it involves safety and avoiding risks. 'Safely' means in a safe manner, which fits cautious drivers. 'Recklessly' means without caution, 'dangerously' means in a dangerous way, 'carelessly' means without care - all opposite to cautious driving.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об осторожном поведении - оно включает безопасность и избегание рисков. 'Safely' означает безопасно, что подходит для осторожных водителей. 'Recklessly' означает безрассудно, 'dangerously' означает опасно, 'carelessly' означает беспечно - все противоположно осторожному вождению."
+            options: ["safely", "carelessly", "dangerously", "badly"],
+            correctFeedback: "Correct! 'Safely' means 'in a safe manner' and describes how a careful driver drives - care leads to safety. 'Carelessly' means without care (opposite of careful), 'dangerously' means in a dangerous manner, and 'badly' means poorly.",
+            correctFeedbackRu: "Правильно! 'Safely' означает 'безопасно' и описывает, как водит осторожный водитель - осторожность ведет к безопасности. 'Carelessly' означает беспечно (противоположно осторожному), 'dangerously' означает опасно, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about careful behavior - it leads to safety. 'Safely' means in a safe manner, which fits a careful driver. 'Carelessly' means without care, 'dangerously' means in a dangerous way, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об осторожном поведении - оно ведет к безопасности. 'Safely' означает безопасно, что подходит для осторожного водителя. 'Carelessly' означает беспечно, 'dangerously' означает опасно, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The impatient passenger waits ____.",
-            correctAnswer: "restlessly",
-            options: ["restlessly", "calmly", "peacefully", "quietly"],
-            correctFeedback: "Excellent! 'Restlessly' means 'without rest/with agitation' and describes how impatient passengers wait - they cannot stay still due to impatience. 'Calmly' means in a calm manner (opposite of impatient), 'peacefully' means in a peaceful manner (also opposite of impatient), and 'quietly' means without noise (doesn't reflect impatience).",
-            correctFeedbackRu: "Отлично! 'Restlessly' означает 'беспокойно' и описывает, как ждут нетерпеливые пассажиры - они не могут стоять спокойно из-за нетерпения. 'Calmly' означает спокойно (противоположно нетерпеливому), 'peacefully' означает мирно (также противоположно нетерпеливому), а 'quietly' означает тихо (не отражает нетерпение).",
-            incorrectFeedback: "Wrong. Think about impatient behavior - it involves restlessness and inability to stay still. 'Restlessly' means without rest, which fits impatient passengers. 'Calmly' means in a calm way, 'peacefully' means peacefully, 'quietly' means without noise - all opposite to impatient behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о нетерпеливом поведении - оно включает беспокойство и неспособность стоять спокойно. 'Restlessly' означает беспокойно, что подходит для нетерпеливых пассажиров. 'Calmly' означает спокойно, 'peacefully' означает мирно, 'quietly' означает тихо - все противоположно нетерпеливому поведению."
+            sentence: "The bored passenger waits ____.",
+            correctAnswer: "quietly",
+            options: ["quietly", "loudly", "happily", "angrily"],
+            correctFeedback: "Excellent! 'Quietly' means 'without noise' and describes how a bored passenger waits - waiting is calm and silent. 'Loudly' means with noise (opposite here), 'happily' means with joy, and 'angrily' means with anger.",
+            correctFeedbackRu: "Отлично! 'Quietly' означает 'тихо' и описывает, как скучающий пассажир ждет молча. 'Loudly' означает громко (противоположно здесь), 'happily' означает радостно, а 'angrily' означает сердито.",
+            incorrectFeedback: "Wrong. Think about waiting quietly at a station. 'Quietly' means without noise, which fits a passenger waiting. 'Loudly' means with noise, 'happily' means with joy, 'angrily' means with anger.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о том, как тихо ждут на станции. 'Quietly' означает без шума, что подходит для ожидающего пассажира. 'Loudly' означает громко, 'happily' означает радостно, 'angrily' означает сердито."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The experienced pilot flies ____.",
-            correctAnswer: "skillfully",
-            options: ["skillfully", "clumsily", "awkwardly", "carelessly"],
-            correctFeedback: "Great! 'Skillfully' means 'with skill and expertise' and describes how experienced pilots fly - they have training and knowledge. 'Clumsily' means in an awkward manner (opposite of experienced), 'awkwardly' means without smoothness (also opposite of experienced), and 'carelessly' means without care (dangerous for flying).",
-            correctFeedbackRu: "Отлично! 'Skillfully' означает 'умело' и описывает, как летают опытные пилоты - у них есть обучение и знания. 'Clumsily' означает неуклюже (противоположно опытному), 'awkwardly' означает неловко (также противоположно опытному), а 'carelessly' означает беспечно (опасно для полетов).",
-            incorrectFeedback: "Incorrect. Think about experience in aviation - it develops skill and expertise. 'Skillfully' means with skill, which fits experienced pilots. 'Clumsily' means awkwardly, 'awkwardly' means without smoothness, 'carelessly' means without care - all opposite to experienced flying.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об опыте в авиации - он развивает навыки и экспертизу. 'Skillfully' означает умело, что подходит для опытных пилотов. 'Clumsily' означает неуклюже, 'awkwardly' означает неловко, 'carelessly' означает беспечно - все противоположно опытному полету."
+            sentence: "The experienced pilot flies the plane ____.",
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Great! 'Well' is the irregular adverb form of 'good' and describes how an experienced pilot flies. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Well' - неправильная форма наречия от 'good' и описывает, как опытный пилот хорошо летает. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about experience - it means flying skillfully. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об опыте - он означает умелый полет. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The lost tourist walks ____.",
-            correctAnswer: "confusedly",
-            options: ["confusedly", "confidently", "purposefully", "directly"],
-            correctFeedback: "Perfect! 'Confusedly' means 'in a confused manner' and describes how lost tourists walk - they don't know where they are going. 'Confidently' means with confidence (opposite of being lost), 'purposefully' means with purpose (lost people lack direction), and 'directly' means in a straight line (impossible when lost).",
-            correctFeedbackRu: "Отлично! 'Confusedly' означает 'растерянно' и описывает, как идут потерявшиеся туристы - они не знают, куда идут. 'Confidently' означает уверенно (противоположно тому, чтобы быть потерявшимся), 'purposefully' означает целенаправленно (потерявшиеся люди лишены направления), а 'directly' означает прямо (невозможно, когда потерялся).",
-            incorrectFeedback: "Wrong. Think about being lost - it creates confusion and lack of direction. 'Confusedly' means in a confused manner, which fits lost tourists. 'Confidently' means with confidence, 'purposefully' means with purpose, 'directly' means in a straight line - all impossible when lost.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о том, чтобы быть потерявшимся - это создает растерянность и отсутствие направления. 'Confusedly' означает растерянно, что подходит для потерявшихся туристов. 'Confidently' означает уверенно, 'purposefully' означает целенаправленно, 'directly' означает прямо - все невозможно, когда потерялся."
+            correctAnswer: "slowly",
+            options: ["slowly", "quickly", "happily", "confidently"],
+            correctFeedback: "Perfect! 'Slowly' means 'at a slow pace' and describes how a lost tourist walks - a lost person moves carefully, not knowing the way. 'Quickly' means fast, 'happily' means with joy, and 'confidently' means with confidence.",
+            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как идет потерявшийся турист - потерявшийся человек двигается осторожно, не зная дороги. 'Quickly' означает быстро, 'happily' означает радостно, а 'confidently' означает уверенно.",
+            incorrectFeedback: "Wrong. Think about being lost - a lost person walks carefully, not knowing the way. 'Slowly' means at a slow pace, which fits a lost tourist. 'Quickly' means fast, 'happily' means with joy, 'confidently' means with confidence.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о том, чтобы потеряться - потерявшийся человек идет осторожно, не зная дороги. 'Slowly' означает медленно, что подходит для потерявшегося туриста. 'Quickly' означает быстро, 'happily' означает радостно, 'confidently' означает уверенно."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The rushed commuter runs ____.",
-            correctAnswer: "frantically",
-            options: ["frantically", "calmly", "leisurely", "peacefully"],
-            correctFeedback: "Excellent! 'Frantically' means 'in a frantic/desperate manner' and describes how rushed commuters run - they are desperate to catch their transport. 'Calmly' means in a calm manner (opposite of rushed), 'leisurely' means at a relaxed pace (also opposite of rushed), and 'peacefully' means in a peaceful manner (not characteristic of rushed behavior).",
-            correctFeedbackRu: "Отлично! 'Frantically' означает 'неистово' и описывает, как бегают спешащие пассажиры - они отчаянно пытаются успеть на транспорт. 'Calmly' означает спокойно (противоположно спешащему), 'leisurely' означает неторопливо (также противоположно спешащему), а 'peacefully' означает мирно (не характерно для спешащего поведения).",
-            incorrectFeedback: "Incorrect. Think about rushed behavior - it involves desperation and frantic movement. 'Frantically' means in a frantic manner, which fits rushed commuters. 'Calmly' means in a calm way, 'leisurely' means at a relaxed pace, 'peacefully' means peacefully - all opposite to rushed behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о спешащем поведении - оно включает отчаяние и неистовое движение. 'Frantically' означает неистово, что подходит для спешащих пассажиров. 'Calmly' означает спокойно, 'leisurely' означает неторопливо, 'peacefully' означает мирно - все противоположно спешащему поведению."
+            sentence: "The late passenger runs ____.",
+            correctAnswer: "quickly",
+            options: ["quickly", "slowly", "calmly", "quietly"],
+            correctFeedback: "Excellent! 'Quickly' means 'at a fast pace' and describes how a late passenger runs - being late means hurrying. 'Slowly' means at a slow pace (opposite of hurrying), 'calmly' means without rush, and 'quietly' means without noise.",
+            correctFeedbackRu: "Отлично! 'Quickly' означает 'быстро' и описывает, как бежит опаздывающий пассажир - опоздание значит спешку. 'Slowly' означает медленно (противоположно спешке), 'calmly' означает спокойно, а 'quietly' означает тихо.",
+            incorrectFeedback: "Incorrect. Think about being late - it means you must hurry. 'Quickly' means at a fast pace, which fits a late passenger. 'Slowly' means at a slow pace, 'calmly' means without rush, 'quietly' means without noise.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об опоздании - оно означает, что нужно спешить. 'Quickly' означает быстро, что подходит для опаздывающего пассажира. 'Slowly' означает медленно, 'calmly' означает спокойно, 'quietly' означает тихо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The tired traveler sleeps ____.",
-            correctAnswer: "deeply",
-            options: ["deeply", "lightly", "restlessly", "uncomfortably"],
-            correctFeedback: "Great! 'Deeply' means 'in a deep manner' and describes how tired travelers sleep - extreme tiredness leads to deep sleep. 'Lightly' means in a light manner (opposite of tired sleep), 'restlessly' means without rest (contradicts being tired), and 'uncomfortably' means without comfort (not typical when very tired).",
-            correctFeedbackRu: "Отлично! 'Deeply' означает 'глубоко' и описывает, как спят уставшие путешественники - крайняя усталость приводит к глубокому сну. 'Lightly' означает легко (противоположно уставшему сну), 'restlessly' означает беспокойно (противоречит тому, чтобы быть уставшим), а 'uncomfortably' означает неудобно (не типично, когда очень устал).",
-            incorrectFeedback: "Wrong. Think about extreme tiredness - it leads to deep, restorative sleep. 'Deeply' means in a deep manner, which fits tired travelers. 'Lightly' means in a light way, 'restlessly' means without rest, 'uncomfortably' means without comfort - all opposite to tired sleep patterns.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о крайней усталости - она приводит к глубокому, восстановительному сну. 'Deeply' означает глубоко, что подходит для уставших путешественников. 'Lightly' означает легко, 'restlessly' означает беспокойно, 'uncomfortably' означает неудобно - все противоположно образцам уставшего сна."
+            correctAnswer: "peacefully",
+            options: ["peacefully", "loudly", "badly", "restlessly"],
+            correctFeedback: "Great! 'Peacefully' means 'in a calm, quiet manner' and describes how a tired traveler sleeps - after a long trip, sleep is calm and deep. 'Loudly' means with noise, 'badly' means poorly, and 'restlessly' means without rest.",
+            correctFeedbackRu: "Отлично! 'Peacefully' означает 'спокойно' и описывает, как спит уставший путешественник - после долгой поездки сон спокойный и глубокий. 'Loudly' означает громко, 'badly' означает плохо, а 'restlessly' означает беспокойно.",
+            incorrectFeedback: "Wrong. Think about a tired traveler after a long trip - sleep is calm and deep. 'Peacefully' means in a calm manner, which fits a tired traveler. 'Loudly' means with noise, 'badly' means poorly, 'restlessly' means without rest.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об уставшем путешественнике после долгой поездки - сон спокойный и глубокий. 'Peacefully' означает спокойно, что подходит для уставшего путешественника. 'Loudly' означает громко, 'badly' означает плохо, 'restlessly' означает беспокойно."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The nervous flyer sits ____.",
-            correctAnswer: "tensely",
-            options: ["tensely", "relaxedly", "comfortably", "casually"],
-            correctFeedback: "Excellent! 'Tensely' means 'with tension and stress' and describes how nervous flyers sit - fear creates physical tension. 'Relaxedly' means in a relaxed manner (opposite of nervous), 'comfortably' means with comfort (also opposite of nervous), and 'casually' means without concern (not characteristic of nervous behavior).",
-            correctFeedbackRu: "Отлично! 'Tensely' означает 'напряженно' и описывает, как сидят нервные авиапассажиры - страх создает физическое напряжение. 'Relaxedly' означает расслабленно (противоположно нервному), 'comfortably' означает удобно (также противоположно нервному), а 'casually' означает небрежно (не характерно для нервного поведения).",
-            incorrectFeedback: "Incorrect. Think about nervous behavior - it creates physical tension and stress. 'Tensely' means with tension, which fits nervous flyers. 'Relaxedly' means in a relaxed way, 'comfortably' means with comfort, 'casually' means without concern - all opposite to nervous behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о нервном поведении - оно создает физическое напряжение и стресс. 'Tensely' означает напряженно, что подходит для нервных авиапассажиров. 'Relaxedly' означает расслабленно, 'comfortably' означает удобно, 'casually' означает небрежно - все противоположно нервному поведению."
+            correctAnswer: "quietly",
+            options: ["quietly", "loudly", "happily", "angrily"],
+            correctFeedback: "Excellent! 'Quietly' means 'without noise' and describes how a nervous flyer sits - nervous people often stay quiet. 'Loudly' means with noise (opposite here), 'happily' means with joy, and 'angrily' means with anger.",
+            correctFeedbackRu: "Отлично! 'Quietly' означает 'тихо' и описывает, как тихо сидит нервный пассажир самолета - нервные люди часто молчат. 'Loudly' означает громко (противоположно здесь), 'happily' означает радостно, а 'angrily' означает сердито.",
+            incorrectFeedback: "Incorrect. Think about nervous behavior - nervous people often stay quiet. 'Quietly' means without noise, which fits a nervous flyer. 'Loudly' means with noise, 'happily' means with joy, 'angrily' means with anger.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о нервном поведении - нервные люди часто молчат. 'Quietly' означает тихо, что подходит для нервного пассажира. 'Loudly' означает громко, 'happily' означает радостно, 'angrily' означает сердито."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The excited tourist explores ____.",
-            correctAnswer: "enthusiastically",
-            options: ["enthusiastically", "reluctantly", "boredly", "indifferently"],
-            correctFeedback: "Perfect! 'Enthusiastically' means 'with enthusiasm and excitement' and describes how excited tourists explore - they are eager to discover new places. 'Reluctantly' means unwillingly (opposite of excited), 'boredly' means with boredom (also opposite of excited), and 'indifferently' means without interest (not characteristic of excited tourists).",
-            correctFeedbackRu: "Отлично! 'Enthusiastically' означает 'с энтузиазмом' и описывает, как исследуют возбужденные туристы - они стремятся открыть новые места. 'Reluctantly' означает неохотно (противоположно возбужденному), 'boredly' означает скучно (также противоположно возбужденному), а 'indifferently' означает равнодушно (не характерно для возбужденных туристов).",
-            incorrectFeedback: "Wrong. Think about excited behavior - it involves enthusiasm and eagerness. 'Enthusiastically' means with enthusiasm, which fits excited tourists. 'Reluctantly' means unwillingly, 'boredly' means with boredom, 'indifferently' means without interest - all opposite to excited behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о возбужденном поведении - оно включает энтузиазм и стремление. 'Enthusiastically' означает с энтузиазмом, что подходит для возбужденных туристов. 'Reluctantly' означает неохотно, 'boredly' означает скучно, 'indifferently' означает равнодушно - все противоположно возбужденному поведению."
+            sentence: "The happy tourist explores the city ____.",
+            correctAnswer: "happily",
+            options: ["happily", "sadly", "angrily", "badly"],
+            correctFeedback: "Perfect! 'Happily' means 'with joy' and describes how a happy tourist explores - they enjoy seeing new places. 'Sadly' means with sadness (opposite of happy), 'angrily' means with anger, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Happily' означает 'радостно' и описывает, как радостно исследует город счастливый турист - им нравится видеть новые места. 'Sadly' означает грустно (противоположно счастливому), 'angrily' означает сердито, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about a happy tourist - they enjoy exploring new places. 'Happily' means with joy, which fits a happy tourist. 'Sadly' means with sadness, 'angrily' means with anger, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о счастливом туристе - ему нравится исследовать новые места. 'Happily' означает радостно, что подходит для счастливого туриста. 'Sadly' означает грустно, 'angrily' означает сердито, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The skilled mechanic repairs ____.",
-            correctAnswer: "expertly",
-            options: ["expertly", "clumsily", "randomly", "carelessly"],
-            correctFeedback: "Great! 'Expertly' means 'with expertise and skill' and describes how skilled mechanics repair - they have knowledge and experience. 'Clumsily' means in an awkward manner (opposite of skilled), 'randomly' means without method (not systematic), and 'carelessly' means without care (dangerous for repairs).",
-            correctFeedbackRu: "Отлично! 'Expertly' означает 'экспертно' и описывает, как ремонтируют умелые механики - у них есть знания и опыт. 'Clumsily' означает неуклюже (противоположно умелому), 'randomly' означает случайно (не систематично), а 'carelessly' означает беспечно (опасно для ремонта).",
-            incorrectFeedback: "Incorrect. Think about skilled work - it involves expertise and systematic approach. 'Expertly' means with expertise, which fits skilled mechanics. 'Clumsily' means awkwardly, 'randomly' means without method, 'carelessly' means without care - all opposite to skilled work.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о квалифицированной работе - она включает экспертизу и систематический подход. 'Expertly' означает экспертно, что подходит для умелых механиков. 'Clumsily' означает неуклюже, 'randomly' означает случайно, 'carelessly' означает беспечно - все противоположно квалифицированной работе."
+            sentence: "The skilled mechanic repairs the car ____.",
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Great! 'Well' is the irregular adverb form of 'good' and describes how a skilled mechanic repairs the car. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Well' - неправильная форма наречия от 'good' и описывает, как умелый механик хорошо чинит машину. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about a skilled mechanic - skill means doing something well. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об умелом механике - умение значит делать что-то хорошо. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The late passenger arrives ____.",
-            correctAnswer: "hurriedly",
-            options: ["hurriedly", "leisurely", "calmly", "slowly"],
-            correctFeedback: "Excellent! 'Hurriedly' means 'in a hurried/rushed manner' and describes how late passengers arrive - they are rushed because they are behind schedule. 'Leisurely' means at a relaxed pace (opposite of being late), 'calmly' means without rush (also opposite of being late), and 'slowly' means at low speed (makes lateness worse).",
-            correctFeedbackRu: "Отлично! 'Hurriedly' означает 'торопливо' и описывает, как прибывают опоздавшие пассажиры - они торопятся, потому что отстают от расписания. 'Leisurely' означает неторопливо (противоположно опозданию), 'calmly' означает спокойно (также противоположно опозданию), а 'slowly' означает медленно (усугубляет опоздание).",
-            incorrectFeedback: "Wrong. Think about being late - it creates urgency and hurried movement. 'Hurriedly' means in a hurried manner, which fits late passengers. 'Leisurely' means at a relaxed pace, 'calmly' means without rush, 'slowly' means at low speed - all inappropriate when late.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об опоздании - оно создает срочность и торопливое движение. 'Hurriedly' означает торопливо, что подходит для опоздавших пассажиров. 'Leisurely' означает неторопливо, 'calmly' означает спокойно, 'slowly' означает медленно - все неподходяще при опоздании."
+            correctAnswer: "quickly",
+            options: ["quickly", "slowly", "calmly", "easily"],
+            correctFeedback: "Excellent! 'Quickly' means 'in a hurried, fast manner' and describes how a late passenger arrives - being late means hurrying. 'Slowly' means at a slow pace (opposite of being late), 'calmly' means without rush, and 'easily' means without difficulty.",
+            correctFeedbackRu: "Отлично! 'Quickly' означает 'торопливо' и описывает, как быстро прибывает опоздавший пассажир - опоздание значит спешку. 'Slowly' означает медленно (противоположно опозданию), 'calmly' означает спокойно, а 'easily' означает легко.",
+            incorrectFeedback: "Wrong. Think about being late - it creates urgency and hurried movement. 'Quickly' means in a hurried manner, which fits a late passenger. 'Slowly' means at a slow pace, 'calmly' means without rush, 'easily' means without difficulty.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об опоздании - оно создает срочность и торопливое движение. 'Quickly' означает торопливо, что подходит для опоздавшего пассажира. 'Slowly' означает медленно, 'calmly' означает спокойно, 'easily' означает легко."
         }
     ]
 };
 
 /* ============================================
-Page 7: Adverbs of Manner - Health and Medical Situations
+Page 7: Adverbs of Manner - Feeling Sick
 ============================================ */
 window.grammarExercises['adjectives']['adverbs-of-manner-gap-page7'] = {
-    title: "Adverbs of Manner - Health and Medical Situations",
+    title: "Adverbs of Manner - Feeling Sick",
     fillGaps: [
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The sick patient coughs ____.",
-            correctAnswer: "weakly",
-            options: ["weakly", "strongly", "powerfully", "vigorously"],
-            correctFeedback: "Correct! 'Weakly' means 'without strength' and describes how sick patients cough - illness reduces their physical strength. 'Strongly' means with strength (opposite of being sick), 'powerfully' means with power (also opposite of being sick), and 'vigorously' means with vigor (not possible when sick).",
-            correctFeedbackRu: "Правильно! 'Weakly' означает 'слабо' и описывает, как кашляют больные пациенты - болезнь уменьшает их физическую силу. 'Strongly' означает сильно (противоположно тому, чтобы быть больным), 'powerfully' означает мощно (также противоположно тому, чтобы быть больным), а 'vigorously' означает энергично (невозможно, когда болен).",
-            incorrectFeedback: "Incorrect. Think about how illness affects physical strength - it weakens the body. 'Weakly' means without strength, which fits sick patients. 'Strongly' means with strength, 'powerfully' means with power, 'vigorously' means with vigor - all impossible when sick.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о том, как болезнь влияет на физическую силу - она ослабляет тело. 'Weakly' означает слабо, что подходит для больных пациентов. 'Strongly' означает сильно, 'powerfully' означает мощно, 'vigorously' означает энергично - все невозможно, когда болен."
+            sentence: "The sick boy coughs ____.",
+            correctAnswer: "badly",
+            options: ["badly", "well", "nicely", "easily"],
+            correctFeedback: "Correct! 'Badly' means 'in a poor manner' and describes how a sick boy coughs - illness makes the cough sound bad. 'Well' means the opposite, 'nicely' does not fit a cough, and 'easily' means without difficulty.",
+            correctFeedbackRu: "Правильно! 'Badly' означает 'плохо' и описывает, как плохо кашляет больной мальчик - болезнь делает кашель плохим. 'Well' означает противоположное, 'nicely' не подходит для кашля, а 'easily' означает без труда.",
+            incorrectFeedback: "Incorrect. Think about how illness sounds - a bad cough. 'Badly' means in a poor manner, which fits a sick boy. 'Well' means the opposite, 'nicely' doesn't fit, 'easily' means without difficulty.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о том, как звучит болезнь - плохой кашель. 'Badly' означает плохо, что подходит для больного мальчика. 'Well' означает противоположное, 'nicely' не подходит, 'easily' означает без труда."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The worried mother checks ____.",
-            correctAnswer: "anxiously",
-            options: ["anxiously", "carelessly", "indifferently", "casually"],
-            correctFeedback: "Excellent! 'Anxiously' means 'with anxiety and worry' and describes how worried mothers check - they are concerned about their child's health. 'Carelessly' means without care (opposite of worried), 'indifferently' means without interest (also opposite of worried), and 'casually' means without concern (not characteristic of worried behavior).",
-            correctFeedbackRu: "Отлично! 'Anxiously' означает 'тревожно' и описывает, как проверяют беспокойные матери - они обеспокоены здоровьем своего ребенка. 'Carelessly' означает беспечно (противоположно беспокойному), 'indifferently' означает равнодушно (также противоположно беспокойному), а 'casually' означает небрежно (не характерно для беспокойного поведения).",
-            incorrectFeedback: "Wrong. Think about worried behavior - it involves anxiety and concern. 'Anxiously' means with anxiety, which fits worried mothers. 'Carelessly' means without care, 'indifferently' means without interest, 'casually' means without concern - all opposite to worried behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о беспокойном поведении - оно включает тревогу и заботу. 'Anxiously' означает тревожно, что подходит для беспокойных матерей. 'Carelessly' означает беспечно, 'indifferently' означает равнодушно, 'casually' означает небрежно - все противоположно беспокойному поведению."
+            sentence: "The worried mother checks on her child ____.",
+            correctAnswer: "quietly",
+            options: ["quietly", "loudly", "angrily", "badly"],
+            correctFeedback: "Excellent! 'Quietly' means 'without noise' and describes how a worried mother checks on her sleeping child - she does not want to wake them. 'Loudly' means with noise (opposite here), 'angrily' means with anger, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Quietly' означает 'тихо' и описывает, как беспокойная мать тихо проверяет спящего ребенка - она не хочет его разбудить. 'Loudly' означает громко (противоположно здесь), 'angrily' означает сердито, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about checking on a sleeping child - you must be quiet. 'Quietly' means without noise, which fits a worried mother. 'Loudly' means with noise, 'angrily' means with anger, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о проверке спящего ребенка - нужно быть тихим. 'Quietly' означает тихо, что подходит для беспокойной матери. 'Loudly' означает громко, 'angrily' означает сердито, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The experienced doctor examines ____.",
-            correctAnswer: "thoroughly",
-            options: ["thoroughly", "quickly", "superficially", "carelessly"],
-            correctFeedback: "Great! 'Thoroughly' means 'completely and carefully' and describes how experienced doctors examine - they are systematic and complete. 'Quickly' means at high speed (not careful examination), 'superficially' means without depth (not good medical practice), and 'carelessly' means without care (dangerous for patients).",
-            correctFeedbackRu: "Отлично! 'Thoroughly' означает 'тщательно' и описывает, как осматривают опытные врачи - они систематичны и полны. 'Quickly' означает быстро (не тщательный осмотр), 'superficially' означает поверхностно (не хорошая медицинская практика), а 'carelessly' означает беспечно (опасно для пациентов).",
-            incorrectFeedback: "Incorrect. Think about good medical practice - it requires complete and careful examination. 'Thoroughly' means completely, which fits experienced doctors. 'Quickly' means at high speed, 'superficially' means without depth, 'carelessly' means without care - all poor medical practice.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о хорошей медицинской практике - она требует полного и тщательного осмотра. 'Thoroughly' означает тщательно, что подходит для опытных врачей. 'Quickly' означает быстро, 'superficially' означает поверхностно, 'carelessly' означает беспечно - все плохая медицинская практика."
+            sentence: "The good doctor examines the patient ____.",
+            correctAnswer: "carefully",
+            options: ["carefully", "carelessly", "quickly", "badly"],
+            correctFeedback: "Great! 'Carefully' means 'with attention and care' and describes how a good doctor examines a patient - good doctors check everything with care. 'Carelessly' means without care (opposite), 'quickly' means fast, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'внимательно' и описывает, как хороший врач внимательно осматривает пациента - хорошие врачи проверяют все внимательно. 'Carelessly' означает беспечно (противоположно), 'quickly' означает быстро, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about good medical care - it requires attention. 'Carefully' means with care, which fits a good doctor. 'Carelessly' means without care, 'quickly' means fast, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о хорошем медицинском уходе - он требует внимания. 'Carefully' означает внимательно, что подходит для хорошего врача. 'Carelessly' означает беспечно, 'quickly' означает быстро, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The frightened child cries ____.",
             correctAnswer: "loudly",
-            options: ["loudly", "quietly", "silently", "softly"],
-            correctFeedback: "Perfect! 'Loudly' means 'with high volume' and describes how frightened children cry - fear makes them cry loudly to get attention. 'Quietly' means with low volume (opposite of frightened behavior), 'silently' means without sound (not possible when crying), and 'softly' means gently (not characteristic of frightened crying).",
-            correctFeedbackRu: "Отлично! 'Loudly' означает 'громко' и описывает, как плачут испуганные дети - страх заставляет их плакать громко, чтобы привлечь внимание. 'Quietly' означает тихо (противоположно испуганному поведению), 'silently' означает беззвучно (невозможно при плаче), а 'softly' означает мягко (не характерно для испуганного плача).",
-            incorrectFeedback: "Wrong. Think about frightened behavior - fear makes children cry loudly to get help. 'Loudly' means with high volume, which fits frightened children. 'Quietly' means with low volume, 'silently' means without sound, 'softly' means gently - all opposite to frightened crying.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об испуганном поведении - страх заставляет детей плакать громко, чтобы получить помощь. 'Loudly' означает громко, что подходит для испуганных детей. 'Quietly' означает тихо, 'silently' означает беззвучно, 'softly' означает мягко - все противоположно испуганному плачу."
+            options: ["loudly", "quietly", "softly", "nicely"],
+            correctFeedback: "Perfect! 'Loudly' means 'with high volume' and describes how a frightened child cries - fear makes children cry loudly. 'Quietly' means with low volume (opposite of frightened behavior), 'softly' means gently, and 'nicely' means in a pleasant way.",
+            correctFeedbackRu: "Отлично! 'Loudly' означает 'громко' и описывает, как громко плачет испуганный ребенок - страх заставляет детей плакать громко. 'Quietly' означает тихо (противоположно испуганному поведению), 'softly' означает мягко, а 'nicely' означает приятно.",
+            incorrectFeedback: "Wrong. Think about frightened behavior - fear makes children cry loudly. 'Loudly' means with high volume, which fits a frightened child. 'Quietly' means with low volume, 'softly' means gently, 'nicely' means in a pleasant way.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об испуганном поведении - страх заставляет детей плакать громко. 'Loudly' означает громко, что подходит для испуганного ребенка. 'Quietly' означает тихо, 'softly' означает мягко, 'nicely' означает приятно."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The caring nurse treats ____.",
+            sentence: "The caring nurse treats the children ____.",
             correctAnswer: "gently",
-            options: ["gently", "roughly", "harshly", "aggressively"],
-            correctFeedback: "Excellent! 'Gently' means 'in a gentle/tender manner' and describes how caring nurses treat patients - they are kind and soft. 'Roughly' means in a harsh manner (opposite of caring), 'harshly' means in a severe manner (also opposite of caring), and 'aggressively' means with aggression (not appropriate for nursing).",
-            correctFeedbackRu: "Отлично! 'Gently' означает 'мягко' и описывает, как заботливые медсестры лечат пациентов - они добрые и нежные. 'Roughly' означает грубо (противоположно заботливому), 'harshly' означает жестко (также противоположно заботливому), а 'aggressively' означает агрессивно (не подходит для ухода).",
-            incorrectFeedback: "Incorrect. Think about caring behavior - it involves gentleness and kindness. 'Gently' means in a gentle manner, which fits caring nurses. 'Roughly' means harshly, 'harshly' means severely, 'aggressively' means with aggression - all opposite to caring treatment.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о заботливом поведении - оно включает мягкость и доброту. 'Gently' означает мягко, что подходит для заботливых медсестер. 'Roughly' означает грубо, 'harshly' означает жестко, 'aggressively' означает агрессивно - все противоположно заботливому лечению."
+            options: ["gently", "roughly", "badly", "angrily"],
+            correctFeedback: "Excellent! 'Gently' means 'in a soft, tender manner' and describes how a caring nurse treats children - kindness means being gentle. 'Roughly' means in a harsh manner (opposite of caring), 'badly' means poorly, and 'angrily' means with anger.",
+            correctFeedbackRu: "Отлично! 'Gently' означает 'мягко' и описывает, как заботливая медсестра нежно лечит детей - доброта значит быть мягким. 'Roughly' означает грубо (противоположно заботливому), 'badly' означает плохо, а 'angrily' означает сердито.",
+            incorrectFeedback: "Incorrect. Think about caring behavior - it means being gentle. 'Gently' means in a gentle manner, which fits a caring nurse. 'Roughly' means harshly, 'badly' means poorly, 'angrily' means with anger.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о заботливом поведении - оно значит быть мягким. 'Gently' означает мягко, что подходит для заботливой медсестры. 'Roughly' означает грубо, 'badly' означает плохо, 'angrily' означает сердито."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
-            sentence: "The injured athlete moves ____.",
+            sentence: "The injured boy walks ____.",
             correctAnswer: "carefully",
-            options: ["carefully", "carelessly", "quickly", "energetically"],
-            correctFeedback: "Great! 'Carefully' means 'with care and caution' and describes how injured athletes move - they must avoid further injury. 'Carelessly' means without care (dangerous when injured), 'quickly' means at high speed (risky when injured), and 'energetically' means with energy (not possible when injured).",
-            correctFeedbackRu: "Отлично! 'Carefully' означает 'осторожно' и описывает, как двигаются травмированные спортсмены - они должны избегать дальнейших травм. 'Carelessly' означает беспечно (опасно при травме), 'quickly' означает быстро (рискованно при травме), а 'energetically' означает энергично (невозможно при травме).",
-            incorrectFeedback: "Wrong. Think about injury - it requires careful movement to avoid further damage. 'Carefully' means with care, which fits injured athletes. 'Carelessly' means without care, 'quickly' means at high speed, 'energetically' means with energy - all dangerous when injured.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о травме - она требует осторожного движения, чтобы избежать дальнейшего повреждения. 'Carefully' означает осторожно, что подходит для травмированных спортсменов. 'Carelessly' означает беспечно, 'quickly' означает быстро, 'energetically' означает энергично - все опасно при травме."
+            options: ["carefully", "carelessly", "quickly", "badly"],
+            correctFeedback: "Great! 'Carefully' means 'with care and caution' and describes how an injured boy walks - he must avoid getting hurt again. 'Carelessly' means without care (dangerous when injured), 'quickly' means fast (risky when injured), and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'осторожно' и описывает, как осторожно идет травмированный мальчик - он должен избегать новых травм. 'Carelessly' означает беспечно (опасно при травме), 'quickly' означает быстро (рискованно при травме), а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about being injured - it requires careful movement. 'Carefully' means with care, which fits an injured boy. 'Carelessly' means without care, 'quickly' means fast, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о травме - она требует осторожного движения. 'Carefully' означает осторожно, что подходит для травмированного мальчика. 'Carelessly' означает беспечно, 'quickly' означает быстро, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The anxious patient breathes ____.",
-            correctAnswer: "rapidly",
-            options: ["rapidly", "slowly", "calmly", "peacefully"],
-            correctFeedback: "Excellent! 'Rapidly' means 'at a fast rate' and describes how anxious patients breathe - anxiety increases breathing rate. 'Slowly' means at a slow rate (opposite of anxious), 'calmly' means without stress (also opposite of anxious), and 'peacefully' means in a peaceful manner (not characteristic of anxiety).",
-            correctFeedbackRu: "Отлично! 'Rapidly' означает 'быстро' и описывает, как дышат тревожные пациенты - тревога увеличивает частоту дыхания. 'Slowly' означает медленно (противоположно тревожному), 'calmly' означает спокойно (также противоположно тревожному), а 'peacefully' означает мирно (не характерно для тревоги).",
-            incorrectFeedback: "Incorrect. Think about anxiety effects on breathing - it increases the breathing rate. 'Rapidly' means at a fast rate, which fits anxious patients. 'Slowly' means at a slow rate, 'calmly' means without stress, 'peacefully' means peacefully - all opposite to anxious breathing.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о влиянии тревоги на дыхание - она увеличивает частоту дыхания. 'Rapidly' означает быстро, что подходит для тревожных пациентов. 'Slowly' означает медленно, 'calmly' означает спокойно, 'peacefully' означает мирно - все противоположно тревожному дыханию."
+            sentence: "The tired patient breathes ____.",
+            correctAnswer: "slowly",
+            options: ["slowly", "quickly", "loudly", "badly"],
+            correctFeedback: "Excellent! 'Slowly' means 'at a slow rate' and describes how a tired, resting patient breathes. 'Quickly' means at a fast rate, 'loudly' means with noise, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как медленно дышит уставший, отдыхающий пациент. 'Quickly' означает быстро, 'loudly' означает громко, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about a resting patient - breathing becomes slow and calm. 'Slowly' means at a slow rate, which fits a tired patient. 'Quickly' means at a fast rate, 'loudly' means with noise, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об отдыхающем пациенте - дыхание становится медленным и спокойным. 'Slowly' означает медленно, что подходит для уставшего пациента. 'Quickly' означает быстро, 'loudly' означает громко, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The recovering patient walks ____.",
             correctAnswer: "slowly",
-            options: ["slowly", "quickly", "energetically", "vigorously"],
-            correctFeedback: "Perfect! 'Slowly' means 'at a slow pace' and describes how recovering patients walk - they are regaining strength gradually. 'Quickly' means at high speed (not safe during recovery), 'energetically' means with energy (patients lack energy during recovery), and 'vigorously' means with vigor (not possible during recovery).",
-            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как ходят выздоравливающие пациенты - они постепенно восстанавливают силы. 'Quickly' означает быстро (не безопасно во время выздоровления), 'energetically' означает энергично (пациентам не хватает энергии во время выздоровления), а 'vigorously' означает энергично (невозможно во время выздоровления).",
-            incorrectFeedback: "Wrong. Think about recovery process - it involves gradual return to normal activity. 'Slowly' means at a slow pace, which fits recovering patients. 'Quickly' means at high speed, 'energetically' means with energy, 'vigorously' means with vigor - all too much for recovery.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о процессе выздоровления - он включает постепенное возвращение к нормальной активности. 'Slowly' означает медленно, что подходит для выздоравливающих пациентов. 'Quickly' означает быстро, 'energetically' означает энергично, 'vigorously' означает энергично - все слишком много для выздоровления."
+            options: ["slowly", "quickly", "easily", "badly"],
+            correctFeedback: "Perfect! 'Slowly' means 'at a slow pace' and describes how a recovering patient walks - they are regaining their strength step by step. 'Quickly' means fast (not safe during recovery), 'easily' means without difficulty, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Slowly' означает 'медленно' и описывает, как медленно ходит выздоравливающий пациент - он постепенно восстанавливает силы. 'Quickly' означает быстро (не безопасно во время выздоровления), 'easily' означает легко, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about recovery - it means slowly returning to normal activity. 'Slowly' means at a slow pace, which fits a recovering patient. 'Quickly' means fast, 'easily' means without difficulty, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о выздоровлении - оно значит медленное возвращение к обычной жизни. 'Slowly' означает медленно, что подходит для выздоравливающего пациента. 'Quickly' означает быстро, 'easily' означает легко, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The professional surgeon operates ____.",
-            correctAnswer: "precisely",
-            options: ["precisely", "randomly", "carelessly", "roughly"],
-            correctFeedback: "Great! 'Precisely' means 'with precision and accuracy' and describes how professional surgeons operate - they need exact control and accuracy. 'Randomly' means without method (dangerous in surgery), 'carelessly' means without care (also dangerous in surgery), and 'roughly' means in a harsh manner (inappropriate for surgery).",
-            correctFeedbackRu: "Отлично! 'Precisely' означает 'точно' и описывает, как оперируют профессиональные хирурги - им нужен точный контроль и аккуратность. 'Randomly' означает случайно (опасно в хирургии), 'carelessly' означает беспечно (также опасно в хирургии), а 'roughly' означает грубо (неподходяще для хирургии).",
-            incorrectFeedback: "Incorrect. Think about surgical requirements - they demand precision and accuracy. 'Precisely' means with precision, which fits professional surgeons. 'Randomly' means without method, 'carelessly' means without care, 'roughly' means harshly - all dangerous in surgery.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о хирургических требованиях - они требуют точности и аккуратности. 'Precisely' означает точно, что подходит для профессиональных хирургов. 'Randomly' означает случайно, 'carelessly' означает беспечно, 'roughly' означает грубо - все опасно в хирургии."
+            sentence: "The good doctor helps the patient ____.",
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Great! 'Well' is the irregular adverb form of 'good' and describes how a good doctor helps the patient. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Well' - неправильная форма наречия от 'good' и описывает, как хороший врач хорошо помогает пациенту. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about a good doctor - 'good' becomes 'well' as an adverb. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о хорошем враче - 'good' становится 'well' как наречие. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The tired doctor works ____.",
-            correctAnswer: "wearily",
-            options: ["wearily", "energetically", "enthusiastically", "vigorously"],
-            correctFeedback: "Excellent! 'Wearily' means 'in a tired/exhausted manner' and describes how tired doctors work - long hours cause fatigue. 'Energetically' means with energy (opposite of tired), 'enthusiastically' means with enthusiasm (also opposite of tired), and 'vigorously' means with vigor (not possible when tired).",
-            correctFeedbackRu: "Отлично! 'Wearily' означает 'устало' и описывает, как работают уставшие врачи - долгие часы вызывают усталость. 'Energetically' означает энергично (противоположно уставшему), 'enthusiastically' означает с энтузиазмом (также противоположно уставшему), а 'vigorously' означает энергично (невозможно, когда устал).",
-            incorrectFeedback: "Wrong. Think about how tiredness affects work performance - it causes weariness. 'Wearily' means in a tired manner, which fits tired doctors. 'Energetically' means with energy, 'enthusiastically' means with enthusiasm, 'vigorously' means with vigor - all opposite to tired behavior.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о том, как усталость влияет на рабочую производительность - она вызывает утомление. 'Wearily' означает устало, что подходит для уставших врачей. 'Energetically' означает энергично, 'enthusiastically' означает с энтузиазмом, 'vigorously' означает энергично - все противоположно уставшему поведению."
+            correctAnswer: "hard",
+            options: ["hard", "hardly", "easily", "badly"],
+            correctFeedback: "Excellent! 'Hard' means 'with great effort' and describes how a tired doctor still works after long hours. 'Hardly' means 'almost not' (a different meaning), 'easily' means without difficulty, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Hard' означает 'усердно' и описывает, как усердно работает уставший врач после долгих часов. 'Hardly' означает 'едва' (другое значение), 'easily' означает без труда, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about long working hours - it takes effort. 'Hard' means with great effort (an irregular adverb, not 'hardly'). 'Hardly' means 'almost not', 'easily' means without difficulty, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о долгих рабочих часах - это требует усилий. 'Hard' означает усердно (неправильное наречие, не 'hardly'). 'Hardly' означает 'едва', 'easily' означает без труда, 'badly' означает плохо."
         }
     ]
 };
@@ -2564,13 +2564,13 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page8'] = {
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The wet children run ____.",
-            correctAnswer: "desperately",
-            options: ["desperately", "casually", "calmly", "leisurely"],
-            correctFeedback: "Great! 'Desperately' means 'with desperation and urgency' and describes how wet children run - they desperately want to get dry and warm. 'Casually' means without urgency (opposite of being wet), 'calmly' means without stress (also opposite of wet discomfort), and 'leisurely' means at a relaxed pace (not when wet).",
-            correctFeedbackRu: "Отлично! 'Desperately' означает 'отчаянно' и описывает, как бегут мокрые дети - они отчаянно хотят высохнуть и согреться. 'Casually' означает небрежно (противоположно тому, чтобы быть мокрым), 'calmly' означает спокойно (также противоположно мокрому дискомфорту), а 'leisurely' означает неторопливо (не когда мокрый).",
-            incorrectFeedback: "Incorrect. Think about being wet - it creates urgency to get dry and warm. 'Desperately' means with desperation, which fits wet children. 'Casually' means without urgency, 'calmly' means without stress, 'leisurely' means relaxed - all opposite to wet discomfort.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о том, чтобы быть мокрым - это создает срочность высохнуть и согреться. 'Desperately' означает отчаянно, что подходит для мокрых детей. 'Casually' означает небрежно, 'calmly' означает спокойно, 'leisurely' означает неторопливо - все противоположно мокрому дискомфорту."
+            sentence: "The wet children run home ____.",
+            correctAnswer: "quickly",
+            options: ["quickly", "slowly", "calmly", "leisurely"],
+            correctFeedback: "Great! 'Quickly' means 'at a fast pace' and describes how wet children run home - they want to get dry and warm fast. 'Slowly' means at a slow pace (opposite of hurrying), 'calmly' means without rush, and 'leisurely' means at a relaxed pace (not when wet).",
+            correctFeedbackRu: "Отлично! 'Quickly' означает 'быстро' и описывает, как быстро бегут домой мокрые дети - они хотят скорее высохнуть и согреться. 'Slowly' означает медленно (противоположно спешке), 'calmly' означает спокойно, а 'leisurely' означает неторопливо (не когда мокрый).",
+            incorrectFeedback: "Incorrect. Think about being wet - it makes you want to hurry to get dry and warm. 'Quickly' means at a fast pace, which fits wet children. 'Slowly' means at a slow pace, 'calmly' means without rush, 'leisurely' means relaxed.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о том, чтобы быть мокрым - это заставляет спешить, чтобы высохнуть и согреться. 'Quickly' означает быстро, что подходит для мокрых детей. 'Slowly' означает медленно, 'calmly' означает спокойно, 'leisurely' означает неторопливо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
@@ -2598,23 +2598,23 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page8'] = {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The snowy drivers drive ____.",
-            correctAnswer: "cautiously",
-            options: ["cautiously", "quickly", "aggressively", "confidently"],
-            correctFeedback: "Great! 'Cautiously' means 'with caution and care' and describes how drivers drive in snow - snow creates slippery conditions. 'Quickly' means at high speed (dangerous in snow), 'aggressively' means with aggression (also dangerous in snow), and 'confidently' means with confidence (overconfidence is dangerous in snow).",
-            correctFeedbackRu: "Отлично! 'Cautiously' означает 'осторожно' и описывает, как водители ездят в снег - снег создает скользкие условия. 'Quickly' означает быстро (опасно в снегу), 'aggressively' означает агрессивно (также опасно в снегу), а 'confidently' означает уверенно (самоуверенность опасна в снегу).",
-            incorrectFeedback: "Wrong. Think about snow driving conditions - they are slippery and require caution. 'Cautiously' means with caution, which fits snowy conditions. 'Quickly' means fast, 'aggressively' means with aggression, 'confidently' means with confidence - all dangerous in snow.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об условиях вождения в снегу - они скользкие и требуют осторожности. 'Cautiously' означает осторожно, что подходит для снежных условий. 'Quickly' означает быстро, 'aggressively' означает агрессивно, 'confidently' означает уверенно - все опасно в снегу."
+            correctAnswer: "carefully",
+            options: ["carefully", "quickly", "carelessly", "confidently"],
+            correctFeedback: "Great! 'Carefully' means 'with care and caution' and describes how drivers drive in snow - snow creates slippery conditions. 'Quickly' means at high speed (dangerous in snow), 'carelessly' means without care (also dangerous in snow), and 'confidently' means with confidence (overconfidence is dangerous in snow).",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'осторожно' и описывает, как водители ездят в снег - снег создает скользкие условия. 'Quickly' означает быстро (опасно в снегу), 'carelessly' означает беспечно (также опасно в снегу), а 'confidently' означает уверенно (самоуверенность опасна в снегу).",
+            incorrectFeedback: "Wrong. Think about snow driving conditions - they are slippery and require caution. 'Carefully' means with care, which fits snowy conditions. 'Quickly' means fast, 'carelessly' means without care, 'confidently' means with confidence - all dangerous in snow.",
+            incorrectFeedbackRu: "Неправильно. Подумайте об условиях вождения в снегу - они скользкие и требуют осторожности. 'Carefully' означает осторожно, что подходит для снежных условий. 'Quickly' означает быстро, 'carelessly' означает беспечно, 'confidently' означает уверенно - все опасно в снегу."
         },
         {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
-            sentence: "The stormy sailors work ____.",
-            correctAnswer: "frantically",
-            options: ["frantically", "calmly", "leisurely", "peacefully"],
-            correctFeedback: "Excellent! 'Frantically' means 'in a frantic/desperate manner' and describes how sailors work during storms - storms create emergency situations. 'Calmly' means in a calm manner (opposite of storm urgency), 'leisurely' means at a relaxed pace (dangerous during storms), and 'peacefully' means in a peaceful manner (contradicts storm conditions).",
-            correctFeedbackRu: "Отлично! 'Frantically' означает 'неистово' и описывает, как работают моряки во время штормов - штормы создают чрезвычайные ситуации. 'Calmly' означает спокойно (противоположно штормовой срочности), 'leisurely' означает неторопливо (опасно во время штормов), а 'peacefully' означает мирно (противоречит штормовым условиям).",
-            incorrectFeedback: "Incorrect. Think about storm conditions - they create emergency situations requiring frantic work. 'Frantically' means in a frantic manner, which fits stormy conditions. 'Calmly' means calmly, 'leisurely' means relaxed, 'peacefully' means peacefully - all inappropriate during storms.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о штормовых условиях - они создают чрезвычайные ситуации, требующие неистовой работы. 'Frantically' означает неистово, что подходит для штормовых условий. 'Calmly' означает спокойно, 'leisurely' означает неторопливо, 'peacefully' означает мирно - все неподходяще во время штормов."
+            sentence: "The sailors work quickly and ____.",
+            correctAnswer: "hard",
+            options: ["hard", "hardly", "easy", "softly"],
+            correctFeedback: "Excellent! 'Hard' means 'with great effort' and describes how sailors work in a storm - a storm means a lot of hard work. 'Hardly' means 'almost not' (a different meaning), 'easy' is an adjective, and 'softly' does not fit hard work.",
+            correctFeedbackRu: "Отлично! 'Hard' означает 'усердно' и описывает, как усердно работают моряки во время шторма - шторм означает много тяжелой работы. 'Hardly' означает 'едва' (другое значение), 'easy' - прилагательное, а 'softly' не подходит тяжелой работе.",
+            incorrectFeedback: "Incorrect. Think about storm conditions - they require a lot of effort. 'Hard' means with great effort (an irregular adverb, not 'hardly'). 'Hardly' means 'almost not', 'easy' is an adjective, 'softly' doesn't fit.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о штормовых условиях - они требуют много усилий. 'Hard' означает усердно (неправильное наречие, не 'hardly'). 'Hardly' означает 'едва', 'easy' - прилагательное, 'softly' не подходит."
         },
         {
             question: "Fill in the blank with the correct adverb:",
@@ -2631,12 +2631,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page8'] = {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The rainy people move ____.",
-            correctAnswer: "hurriedly",
-            options: ["hurriedly", "slowly", "calmly", "leisurely"],
-            correctFeedback: "Great! 'Hurriedly' means 'in a hurried/rushed manner' and describes how people move in rain - they hurry to avoid getting wet. 'Slowly' means at a slow pace (makes you wetter), 'calmly' means without rush (also makes you wetter), and 'leisurely' means at a relaxed pace (definitely makes you wetter).",
-            correctFeedbackRu: "Отлично! 'Hurriedly' означает 'торопливо' и описывает, как люди двигаются под дождем - они торопятся, чтобы не промокнуть. 'Slowly' означает медленно (делает еще мокрее), 'calmly' означает спокойно (также делает мокрее), а 'leisurely' означает неторопливо (определенно делает мокрее).",
-            incorrectFeedback: "Incorrect. Think about rain - people hurry to avoid getting wet. 'Hurriedly' means in a hurried manner, which fits rainy conditions. 'Slowly' means at a slow pace, 'calmly' means without rush, 'leisurely' means relaxed - all make you wetter in rain.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о дожде - люди торопятся, чтобы не промокнуть. 'Hurriedly' означает торопливо, что подходит для дождливых условий. 'Slowly' означает медленно, 'calmly' означает спокойно, 'leisurely' означает неторопливо - все делает мокрее под дождем."
+            correctAnswer: "quickly",
+            options: ["quickly", "slowly", "calmly", "leisurely"],
+            correctFeedback: "Great! 'Quickly' means 'at a fast pace' and describes how people move in rain - they hurry to avoid getting wet. 'Slowly' means at a slow pace (makes you wetter), 'calmly' means without rush (also makes you wetter), and 'leisurely' means at a relaxed pace (definitely makes you wetter).",
+            correctFeedbackRu: "Отлично! 'Quickly' означает 'быстро' и описывает, как люди двигаются под дождем - они торопятся, чтобы не промокнуть. 'Slowly' означает медленно (делает еще мокрее), 'calmly' означает спокойно (также делает мокрее), а 'leisurely' означает неторопливо (определенно делает мокрее).",
+            incorrectFeedback: "Incorrect. Think about rain - people hurry to avoid getting wet. 'Quickly' means at a fast pace, which fits rainy conditions. 'Slowly' means at a slow pace, 'calmly' means without rush, 'leisurely' means relaxed - all make you wetter in rain.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о дожде - люди торопятся, чтобы не промокнуть. 'Quickly' означает быстро, что подходит для дождливых условий. 'Slowly' означает медленно, 'calmly' означает спокойно, 'leisurely' означает неторопливо - все делает мокрее под дождем."
         },
         {
             question: "Fill in the blank with the correct adverb:",
@@ -2684,23 +2684,23 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page9'] = {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The middle-aged worker works ____.",
-            correctAnswer: "steadily",
-            options: ["steadily", "frantically", "chaotically", "randomly"],
-            correctFeedback: "Great! 'Steadily' means 'in a steady/consistent manner' and describes how middle-aged workers work - they have experience and consistency. 'Frantically' means in a frantic manner (not characteristic of experienced workers), 'chaotically' means in a chaotic manner (opposite of experienced work), and 'randomly' means without method (not typical for experienced workers).",
-            correctFeedbackRu: "Отлично! 'Steadily' означает 'постоянно' и описывает, как работают работники среднего возраста - у них есть опыт и последовательность. 'Frantically' означает неистово (не характерно для опытных работников), 'chaotically' означает хаотично (противоположно опытной работе), а 'randomly' означает случайно (не типично для опытных работников).",
-            incorrectFeedback: "Incorrect. Think about middle-aged work experience - it provides steadiness and consistency. 'Steadily' means in a steady manner, which fits experienced workers. 'Frantically' means frantically, 'chaotically' means chaotically, 'randomly' means without method - all opposite to experienced work habits.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о рабочем опыте среднего возраста - он обеспечивает стабильность и последовательность. 'Steadily' означает постоянно, что подходит для опытных работников. 'Frantically' означает неистово, 'chaotically' означает хаотично, 'randomly' означает случайно - все противоположно опытным рабочим привычкам."
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Great! 'Well' is the irregular adverb form of 'good' and describes how the middle-aged worker works - experience helps him work well. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Well' - неправильная форма наречия от 'good' и описывает, как хорошо работает работник среднего возраста - опыт помогает ему хорошо работать. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about work experience - it helps you work well. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о рабочем опыте - он помогает хорошо работать. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, 'badly' означает плохо."
         },
         {
             question: "Fill in the blank with the correct adverb:",
             questionRu: "Заполните пропуск правильным наречием:",
             sentence: "The teenage student learns ____.",
-            correctAnswer: "eagerly",
-            options: ["eagerly", "reluctantly", "boredly", "indifferently"],
-            correctFeedback: "Perfect! 'Eagerly' means 'with eagerness and enthusiasm' and describes how teenagers learn - they are curious and motivated. 'Reluctantly' means unwillingly (opposite of eager learning), 'boredly' means with boredom (not characteristic of engaged teenagers), and 'indifferently' means without interest (also not typical for motivated teenagers).",
-            correctFeedbackRu: "Отлично! 'Eagerly' означает 'с нетерпением' и описывает, как учатся подростки - они любопытны и мотивированы. 'Reluctantly' означает неохотно (противоположно нетерпеливому обучению), 'boredly' означает скучно (не характерно для увлеченных подростков), а 'indifferently' означает равнодушно (также не типично для мотивированных подростков).",
-            incorrectFeedback: "Wrong. Think about teenage learning - they are naturally curious and eager. 'Eagerly' means with eagerness, which fits teenage students. 'Reluctantly' means unwillingly, 'boredly' means with boredom, 'indifferently' means without interest - all opposite to teenage curiosity.",
-            incorrectFeedbackRu: "Неправильно. Подумайте об обучении подростков - они естественно любопытны и нетерпеливы. 'Eagerly' означает с нетерпением, что подходит для студентов-подростков. 'Reluctantly' означает неохотно, 'boredly' означает скучно, 'indifferently' означает равнодушно - все противоположно подростковому любопытству."
+            correctAnswer: "happily",
+            options: ["happily", "sadly", "angrily", "badly"],
+            correctFeedback: "Perfect! 'Happily' means 'with joy' and describes how the teenage student learns - she enjoys her lessons. 'Sadly' means with sadness (opposite of happy), 'angrily' means with anger, and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Happily' означает 'радостно' и описывает, как радостно учится студентка-подросток - ей нравятся ее уроки. 'Sadly' означает грустно (противоположно радостному), 'angrily' означает сердито, а 'badly' означает плохо.",
+            incorrectFeedback: "Wrong. Think about a student who enjoys her lessons. 'Happily' means with joy, which fits the teenage student. 'Sadly' means with sadness, 'angrily' means with anger, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о студентке, которой нравятся ее уроки. 'Happily' означает радостно, что подходит для студентки-подростка. 'Sadly' означает грустно, 'angrily' означает сердито, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
@@ -2729,11 +2729,11 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page9'] = {
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The retired person reads ____.",
             correctAnswer: "peacefully",
-            options: ["peacefully", "frantically", "stressfully", "hurriedly"],
-            correctFeedback: "Excellent! 'Peacefully' means 'in a peaceful/calm manner' and describes how retired people read - they have time and no work stress. 'Frantically' means in a frantic manner (opposite of retirement relaxation), 'stressfully' means with stress (retirement reduces stress), and 'hurriedly' means in a hurried manner (retirees have more time).",
-            correctFeedbackRu: "Отлично! 'Peacefully' означает 'мирно' и описывает, как читают пенсионеры - у них есть время и нет рабочего стресса. 'Frantically' означает неистово (противоположно пенсионному расслаблению), 'stressfully' означает стрессово (пенсия уменьшает стресс), а 'hurriedly' означает торопливо (у пенсионеров больше времени).",
-            incorrectFeedback: "Incorrect. Think about retirement life - it provides time and freedom from work stress. 'Peacefully' means in a peaceful manner, which fits retired people. 'Frantically' means frantically, 'stressfully' means with stress, 'hurriedly' means in a hurried way - all opposite to retirement lifestyle.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о пенсионной жизни - она обеспечивает время и свободу от рабочего стресса. 'Peacefully' означает мирно, что подходит для пенсионеров. 'Frantically' означает неистово, 'stressfully' означает стрессово, 'hurriedly' означает торопливо - все противоположно пенсионному образу жизни."
+            options: ["peacefully", "angrily", "sadly", "loudly"],
+            correctFeedback: "Excellent! 'Peacefully' means 'in a calm manner' and describes how a retired person reads - they have time to relax. 'Angrily' means with anger, 'sadly' means with sadness, and 'loudly' means with noise (not typical for quiet reading).",
+            correctFeedbackRu: "Отлично! 'Peacefully' означает 'спокойно' и описывает, как спокойно читает пенсионер - у него есть время расслабиться. 'Angrily' означает сердито, 'sadly' означает грустно, а 'loudly' означает громко (не типично для тихого чтения).",
+            incorrectFeedback: "Incorrect. Think about retirement life - it provides time to relax. 'Peacefully' means in a calm manner, which fits a retired person. 'Angrily' means with anger, 'sadly' means with sadness, 'loudly' means with noise.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о пенсионной жизни - она дает время расслабиться. 'Peacefully' означает спокойно, что подходит для пенсионера. 'Angrily' означает сердито, 'sadly' означает грустно, 'loudly' означает громко."
         },
         {
             question: "Fill in the blank with the correct adverb:",
@@ -2750,12 +2750,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page9'] = {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The senior citizen drives ____.",
-            correctAnswer: "cautiously",
-            options: ["cautiously", "recklessly", "aggressively", "speedily"],
-            correctFeedback: "Great! 'Cautiously' means 'with caution and care' and describes how senior citizens drive - age brings wisdom and careful driving habits. 'Recklessly' means without caution (opposite of senior wisdom), 'aggressively' means with aggression (not typical for seniors), and 'speedily' means at high speed (seniors prefer safer speeds).",
-            correctFeedbackRu: "Отлично! 'Cautiously' означает 'осторожно' и описывает, как водят пожилые граждане - возраст приносит мудрость и осторожные привычки вождения. 'Recklessly' означает безрассудно (противоположно старческой мудрости), 'aggressively' означает агрессивно (не типично для пожилых), а 'speedily' означает быстро (пожилые предпочитают более безопасные скорости).",
-            incorrectFeedback: "Incorrect. Think about senior driving - age brings wisdom and caution. 'Cautiously' means with caution, which fits senior citizens. 'Recklessly' means without caution, 'aggressively' means with aggression, 'speedily' means at high speed - all opposite to senior driving wisdom.",
-            incorrectFeedbackRu: "Неправильно. Подумайте о вождении пожилых - возраст приносит мудрость и осторожность. 'Cautiously' означает осторожно, что подходит для пожилых граждан. 'Recklessly' означает безрассудно, 'aggressively' означает агрессивно, 'speedily' означает быстро - все противоположно мудрости вождения пожилых."
+            correctAnswer: "carefully",
+            options: ["carefully", "carelessly", "quickly", "badly"],
+            correctFeedback: "Great! 'Carefully' means 'with care' and describes how a senior citizen drives - age brings careful driving habits. 'Carelessly' means without care (opposite), 'quickly' means at high speed (seniors prefer safer speeds), and 'badly' means poorly.",
+            correctFeedbackRu: "Отлично! 'Carefully' означает 'осторожно' и описывает, как осторожно водит пожилой гражданин - возраст приносит осторожные привычки вождения. 'Carelessly' означает беспечно (противоположно), 'quickly' означает быстро (пожилые предпочитают более безопасные скорости), а 'badly' означает плохо.",
+            incorrectFeedback: "Incorrect. Think about senior driving - age brings careful habits. 'Carefully' means with care, which fits a senior citizen. 'Carelessly' means without care, 'quickly' means at high speed, 'badly' means poorly.",
+            incorrectFeedbackRu: "Неправильно. Подумайте о вождении пожилых - возраст приносит осторожные привычки. 'Carefully' означает осторожно, что подходит для пожилого гражданина. 'Carelessly' означает беспечно, 'quickly' означает быстро, 'badly' означает плохо."
         },
         {
             question: "Complete the sentence with the correct adverb:",
@@ -2781,12 +2781,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page10'] = {
             question: "Complete the sentence with the correct adverb:",
             questionRu: "Заполните предложение правильным наречием:",
             sentence: "The chef cooks ____.",
-            correctAnswer: "skillfully",
-            options: ["skillfully", "skillful", "skill", "skilled"],
-            correctFeedback: "Excellent! 'Skillfully' is an adverb that describes how the chef cooks with expertise and good technique. 'Skillful' is an adjective, 'skill' is a noun, and 'skilled' is an adjective.",
-            correctFeedbackRu: "Отлично! 'Skillfully' - это наречие, которое описывает, как повар готовит умело и с хорошей техникой. 'Skillful' - прилагательное, 'skill' - существительное, а 'skilled' - прилагательное.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how the chef cooks. 'Skillfully' means with expertise and good technique. 'Skillful' is an adjective, 'skill' is a noun, and 'skilled' is an adjective.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как повар готовит. 'Skillfully' означает умело и с хорошей техникой. 'Skillful' - прилагательное, 'skill' - существительное, а 'skilled' - прилагательное."
+            correctAnswer: "well",
+            options: ["well", "good", "goodly", "badly"],
+            correctFeedback: "Excellent! 'Well' is the irregular adverb form of 'good' and describes how the chef cooks. 'Good' is an adjective, 'goodly' does not exist, and 'badly' means the opposite.",
+            correctFeedbackRu: "Отлично! 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо готовит повар. 'Good' - прилагательное, 'goodly' не существует, а 'badly' означает противоположное.",
+            incorrectFeedback: "Try again! We need an adverb to describe how the chef cooks. 'Well' is the irregular adverb of 'good' (not 'goodly'). 'Good' is an adjective, 'goodly' is not a word, and 'badly' means the opposite.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, чтобы описать, как готовит повар. 'Well' - неправильное наречие от 'good' (не 'goodly'). 'Good' - прилагательное, 'goodly' - не слово, а 'badly' означает противоположное."
         },
         {
             question: "Fill in the blank with the correct adverb:",
@@ -2814,12 +2814,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page10'] = {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "The mechanic works ____.",
-            correctAnswer: "efficiently",
-            options: ["efficiently", "efficient", "efficiency", "effect"],
-            correctFeedback: "Excellent! 'Efficiently' is an adverb that describes how the mechanic works in a productive, organized way without wasting time or energy. 'Efficient' is an adjective, 'efficiency' is a noun, and 'effect' is a noun.",
-            correctFeedbackRu: "Отлично! 'Efficiently' - это наречие, которое описывает, как механик работает продуктивно и организованно, не тратя время и энергию. 'Efficient' - прилагательное, 'efficiency' - существительное, а 'effect' - существительное.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how the mechanic works. 'Efficiently' means in a productive, organized way. 'Efficient' is an adjective, 'efficiency' is a noun, and 'effect' is a noun.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как работает механик. 'Efficiently' означает продуктивно и организованно. 'Efficient' - прилагательное, 'efficiency' - существительное, а 'effect' - существительное."
+            correctAnswer: "hard",
+            options: ["hard", "hardly", "easy", "soft"],
+            correctFeedback: "Excellent! 'Hard' is an irregular adverb that describes how the mechanic works with great effort. 'Hardly' means 'almost not' (a different meaning), 'easy' is an adjective, and 'soft' is an adjective.",
+            correctFeedbackRu: "Отлично! 'Hard' - это неправильное наречие, которое описывает, как усердно работает механик. 'Hardly' означает 'едва' (другое значение), 'easy' - прилагательное, а 'soft' - прилагательное.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how the mechanic works. 'Hard' means with great effort (it does not become 'hardly'). 'Hardly' means 'almost not', 'easy' is an adjective, and 'soft' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как работает механик. 'Hard' означает усердно (оно не становится 'hardly'). 'Hardly' означает 'едва', 'easy' - прилагательное, а 'soft' - прилагательное."
         },
         {
             question: "Complete the sentence with the correct adverb:",
@@ -2847,23 +2847,23 @@ window.grammarExercises['adjectives']['adverbs-of-manner-gap-page10'] = {
             question: "Choose the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "The artist paints ____.",
-            correctAnswer: "creatively",
-            options: ["creatively", "creative", "creativity", "create"],
-            correctFeedback: "Excellent! 'Creatively' is an adverb that describes how the artist paints with imagination and original ideas. 'Creative' is an adjective, 'creativity' is a noun, and 'create' is a verb.",
-            correctFeedbackRu: "Отлично! 'Creatively' - это наречие, которое описывает, как художник рисует творчески и с оригинальными идеями. 'Creative' - прилагательное, 'creativity' - существительное, а 'create' - глагол.",
-            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how the artist paints. 'Creatively' means with imagination and originality. 'Creative' is an adjective, 'creativity' is a noun, and 'create' is a verb.",
-            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как рисует художник. 'Creatively' означает творчески и оригинально. 'Creative' - прилагательное, 'creativity' - существительное, а 'create' - глагол."
+            correctAnswer: "beautifully",
+            options: ["beautifully", "beautiful", "beauty", "ugly"],
+            correctFeedback: "Excellent! 'Beautifully' is an adverb that describes how the artist paints in a lovely way. 'Beautiful' is an adjective, 'beauty' is a noun, and 'ugly' is an adjective.",
+            correctFeedbackRu: "Отлично! 'Beautifully' - это наречие, которое описывает, как художник красиво рисует. 'Beautiful' - прилагательное, 'beauty' - существительное, а 'ugly' - прилагательное.",
+            incorrectFeedback: "Try again! We need an adverb ending in -ly to describe how the artist paints. 'Beautifully' means in a lovely way. 'Beautiful' is an adjective, 'beauty' is a noun, and 'ugly' is an adjective.",
+            incorrectFeedbackRu: "Попробуйте снова! Нам нужно наречие, заканчивающееся на -ly, чтобы описать, как рисует художник. 'Beautifully' означает красиво. 'Beautiful' - прилагательное, 'beauty' - существительное, а 'ugly' - прилагательное."
         },
         {
             question: "Select the correct adverb:",
             questionRu: "Выберите правильное наречие:",
             sentence: "The athlete trains ____.",
-            correctAnswer: "intensively",
-            options: ["intensively", "intensive", "intensity", "intense"],
-            correctFeedback: "Perfect! 'Intensively' is an adverb that describes how the athlete trains with great effort and focus for maximum results. 'Intensive' is an adjective, 'intensity' is a noun, and 'intense' is an adjective.",
-            correctFeedbackRu: "Отлично! 'Intensively' - это наречие, которое описывает, как спортсмен тренируется интенсивно и с большими усилиями для максимальных результатов. 'Intensive' - прилагательное, 'intensity' - существительное, а 'intense' - прилагательное.",
-            incorrectFeedback: "Not quite! We need an adverb to describe how the athlete trains. 'Intensively' means with great effort and focus. 'Intensive' is an adjective, 'intensity' is a noun, and 'intense' is an adjective.",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как тренируется спортсмен. 'Intensively' означает интенсивно и с большими усилиями. 'Intensive' - прилагательное, 'intensity' - существительное, а 'intense' - прилагательное."
+            correctAnswer: "hard",
+            options: ["hard", "hardly", "easy", "soft"],
+            correctFeedback: "Perfect! 'Hard' is an irregular adverb that describes how the athlete trains with great effort. 'Hardly' means 'almost not' (a different meaning), 'easy' is an adjective, and 'soft' is an adjective.",
+            correctFeedbackRu: "Отлично! 'Hard' - это неправильное наречие, которое описывает, как спортсмен тренируется усердно. 'Hardly' означает 'едва' (другое значение), 'easy' - прилагательное, а 'soft' - прилагательное.",
+            incorrectFeedback: "Not quite! We need an adverb to describe how the athlete trains. 'Hard' means with great effort (it does not become 'hardly'). 'Hardly' means 'almost not', 'easy' is an adjective, and 'soft' is an adjective.",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие, чтобы описать, как тренируется спортсмен. 'Hard' означает усердно (оно не становится 'hardly'). 'Hardly' означает 'едва', 'easy' - прилагательное, а 'soft' - прилагательное."
         },
         {
             question: "Complete the sentence with the correct adverb:",
@@ -3371,7 +3371,7 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page5'] = {
             words: ["She", "acts", "kindly."],
             correctAnswer: "She acts kindly.",
             correctFeedback: "Perfect! 'She acts kindly.' - The adverb 'kindly' describes how she acts with compassion and gentleness toward others.",
-            correctFeedbackRu: "Отлично! 'She acts kindly.' - Наречие 'kindly' описывает, как она действует добро и мягко по отношению к другим.",
+            correctFeedbackRu: "Отлично! 'She acts kindly.' - Наречие 'kindly' описывает, как она поступает по-доброму и мягко по отношению к другим.",
             incorrectFeedback: "Not quite right. The structure is: She + acts + kindly. The adverb shows the manner of acting.",
             incorrectFeedbackRu: "Не совсем правильно. Структура: She + acts + kindly. Наречие показывает манеру поведения."
         },
@@ -3447,12 +3447,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "thinks", "deeply."],
-            correctAnswer: "She thinks deeply.",
-            correctFeedback: "Perfect! 'She thinks deeply.' - The adverb 'deeply' describes how she thinks with profound concentration and serious consideration.",
-            correctFeedbackRu: "Отлично! 'She thinks deeply.' - Наречие 'deeply' описывает, как она думает глубоко и серьезно.",
-            incorrectFeedback: "Try again. Remember: She + thinks + deeply. The adverb shows the depth of thinking.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + thinks + deeply. Наречие показывает глубину мышления."
+            words: ["She", "thinks", "carefully."],
+            correctAnswer: "She thinks carefully.",
+            correctFeedback: "Perfect! 'She thinks carefully.' - The adverb 'carefully' describes how she thinks with attention and care.",
+            correctFeedbackRu: "Отлично! 'She thinks carefully.' - Наречие 'carefully' описывает, как она внимательно думает.",
+            incorrectFeedback: "Try again. Remember: She + thinks + carefully. The adverb shows the manner of thinking.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + thinks + carefully. Наречие показывает манеру мышления."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3467,82 +3467,82 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "student", "concentrates", "intensely."],
-            correctAnswer: "The student concentrates intensely.",
-            correctFeedback: "Great! 'The student concentrates intensely.' - The adverb 'intensely' describes how the student concentrates with great focus and mental effort.",
-            correctFeedbackRu: "Отлично! 'The student concentrates intensely.' - Наречие 'intensely' описывает, как студент концентрируется интенсивно и с большим усилием.",
-            incorrectFeedback: "Try again. Remember: The student + concentrates + intensely. The adverb shows the intensity of concentration.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The student + concentrates + intensely. Наречие показывает интенсивность концентрации."
+            words: ["The", "student", "listens", "quietly."],
+            correctAnswer: "The student listens quietly.",
+            correctFeedback: "Great! 'The student listens quietly.' - The adverb 'quietly' describes how the student listens without making noise.",
+            correctFeedbackRu: "Отлично! 'The student listens quietly.' - Наречие 'quietly' описывает, как студент тихо слушает.",
+            incorrectFeedback: "Try again. Remember: The student + listens + quietly. The adverb shows the manner of listening.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The student + listens + quietly. Наречие показывает манеру слушания."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "remembers", "clearly."],
-            correctAnswer: "She remembers clearly.",
-            correctFeedback: "Perfect! 'She remembers clearly.' - The adverb 'clearly' describes how she remembers with vivid detail and accuracy.",
-            correctFeedbackRu: "Отлично! 'She remembers clearly.' - Наречие 'clearly' описывает, как она помнит ясно и точно.",
-            incorrectFeedback: "Not quite right. The structure is: She + remembers + clearly. The adverb shows the clarity of memory.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + remembers + clearly. Наречие показывает ясность памяти."
+            words: ["She", "remembers", "well."],
+            correctAnswer: "She remembers well.",
+            correctFeedback: "Perfect! 'She remembers well.' - 'Well' is the irregular adverb form of 'good' and describes how she remembers things.",
+            correctFeedbackRu: "Отлично! 'She remembers well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо она помнит.",
+            incorrectFeedback: "Not quite right. The structure is: She + remembers + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + remembers + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "solves", "cleverly."],
-            correctAnswer: "He solves cleverly.",
-            correctFeedback: "Excellent! 'He solves cleverly.' - The adverb 'cleverly' describes how he solves problems with intelligence and smart thinking.",
-            correctFeedbackRu: "Отлично! 'He solves cleverly.' - Наречие 'cleverly' описывает, как он решает проблемы умно и сообразительно.",
-            incorrectFeedback: "Try again. Remember: He + solves + cleverly. The adverb shows the manner of problem-solving.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + solves + cleverly. Наречие показывает манеру решения проблем."
+            words: ["He", "answers", "cleverly."],
+            correctAnswer: "He answers cleverly.",
+            correctFeedback: "Excellent! 'He answers cleverly.' - The adverb 'cleverly' describes how he answers with intelligence and smart thinking.",
+            correctFeedbackRu: "Отлично! 'He answers cleverly.' - Наречие 'cleverly' описывает, как он отвечает умно и сообразительно.",
+            incorrectFeedback: "Try again. Remember: He + answers + cleverly. The adverb shows the manner of answering.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + answers + cleverly. Наречие показывает манеру ответа."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "analyze", "carefully."],
-            correctAnswer: "They analyze carefully.",
-            correctFeedback: "Great! 'They analyze carefully.' - The adverb 'carefully' describes how they analyze with attention to detail and precision.",
-            correctFeedbackRu: "Отлично! 'They analyze carefully.' - Наречие 'carefully' описывает, как они анализируют внимательно и точно.",
-            incorrectFeedback: "Not quite right. The structure is: They + analyze + carefully. The adverb shows the manner of analysis.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: They + analyze + carefully. Наречие показывает манеру анализа."
+            words: ["They", "read", "carefully."],
+            correctAnswer: "They read carefully.",
+            correctFeedback: "Great! 'They read carefully.' - The adverb 'carefully' describes how they read with attention to detail.",
+            correctFeedbackRu: "Отлично! 'They read carefully.' - Наречие 'carefully' описывает, как они внимательно читают.",
+            incorrectFeedback: "Not quite right. The structure is: They + read + carefully. The adverb shows the manner of reading.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: They + read + carefully. Наречие показывает манеру чтения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "understands", "completely."],
-            correctAnswer: "She understands completely.",
-            correctFeedback: "Perfect! 'She understands completely.' - The adverb 'completely' describes how she understands with full comprehension and clarity.",
-            correctFeedbackRu: "Отлично! 'She understands completely.' - Наречие 'completely' описывает, как она понимает полностью и ясно.",
-            incorrectFeedback: "Try again. Remember: She + understands + completely. The adverb shows the completeness of understanding.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + understands + completely. Наречие показывает полноту понимания."
+            words: ["She", "understands", "easily."],
+            correctAnswer: "She understands easily.",
+            correctFeedback: "Perfect! 'She understands easily.' - The adverb 'easily' describes how she understands without difficulty.",
+            correctFeedbackRu: "Отлично! 'She understands easily.' - Наречие 'easily' описывает, как она легко понимает.",
+            incorrectFeedback: "Try again. Remember: She + understands + easily. The adverb shows how easy her understanding is.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + understands + easily. Наречие показывает, насколько легко ей понимать."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "discovers", "accidentally."],
-            correctAnswer: "He discovers accidentally.",
-            correctFeedback: "Excellent! 'He discovers accidentally.' - The adverb 'accidentally' describes how he discovers something by chance, not on purpose.",
-            correctFeedbackRu: "Отлично! 'He discovers accidentally.' - Наречие 'accidentally' описывает, как он открывает что-то случайно, не специально.",
-            incorrectFeedback: "Not quite right. The structure is: He + discovers + accidentally. The adverb shows the manner of discovery.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: He + discovers + accidentally. Наречие показывает манеру открытия."
+            words: ["He", "writes", "neatly."],
+            correctAnswer: "He writes neatly.",
+            correctFeedback: "Excellent! 'He writes neatly.' - The adverb 'neatly' describes how he writes in a tidy way.",
+            correctFeedbackRu: "Отлично! 'He writes neatly.' - Наречие 'neatly' описывает, как он аккуратно пишет.",
+            incorrectFeedback: "Not quite right. The structure is: He + writes + neatly. The adverb shows the manner of writing.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: He + writes + neatly. Наречие показывает манеру письма."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "professor", "explains", "patiently."],
-            correctAnswer: "The professor explains patiently.",
-            correctFeedback: "Great! 'The professor explains patiently.' - The adverb 'patiently' describes how the professor explains with calm endurance and understanding.",
-            correctFeedbackRu: "Отлично! 'The professor explains patiently.' - Наречие 'patiently' описывает, как профессор объясняет терпеливо и с пониманием.",
-            incorrectFeedback: "Try again. Remember: The professor + explains + patiently. The adverb shows the manner of explaining.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The professor + explains + patiently. Наречие показывает манеру объяснения."
+            words: ["The", "teacher", "explains", "patiently."],
+            correctAnswer: "The teacher explains patiently.",
+            correctFeedback: "Great! 'The teacher explains patiently.' - The adverb 'patiently' describes how the teacher explains with calm endurance and understanding.",
+            correctFeedbackRu: "Отлично! 'The teacher explains patiently.' - Наречие 'patiently' описывает, как учитель терпеливо объясняет.",
+            incorrectFeedback: "Try again. Remember: The teacher + explains + patiently. The adverb shows the manner of explaining.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The teacher + explains + patiently. Наречие показывает манеру объяснения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "researches", "thoroughly."],
-            correctAnswer: "She researches thoroughly.",
-            correctFeedback: "Perfect! 'She researches thoroughly.' - The adverb 'thoroughly' describes how she researches with complete attention to all details.",
-            correctFeedbackRu: "Отлично! 'She researches thoroughly.' - Наречие 'thoroughly' описывает, как она исследует тщательно и со вниманием ко всем деталям.",
-            incorrectFeedback: "Not quite right. The structure is: She + researches + thoroughly. The adverb shows the completeness of research.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + researches + thoroughly. Наречие показывает полноту исследования."
+            words: ["She", "studies", "hard."],
+            correctAnswer: "She studies hard.",
+            correctFeedback: "Perfect! 'She studies hard.' - 'Hard' is an irregular adverb that describes how she studies with great effort.",
+            correctFeedbackRu: "Отлично! 'She studies hard.' - 'Hard' - это неправильное наречие, которое описывает, как усердно она учится.",
+            incorrectFeedback: "Not quite right. The structure is: She + studies + hard. 'Hard' means with great effort (it does not become 'hardly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + studies + hard. 'Hard' означает с большим усилием (оно не становится 'hardly')."
         }
     ]
 };
@@ -3556,12 +3556,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "cleans", "thoroughly."],
-            correctAnswer: "She cleans thoroughly.",
-            correctFeedback: "Perfect! 'She cleans thoroughly.' - The adverb 'thoroughly' describes how she cleans with complete attention to all areas and details.",
-            correctFeedbackRu: "Отлично! 'She cleans thoroughly.' - Наречие 'thoroughly' описывает, как она убирает тщательно и со вниманием ко всем деталям.",
-            incorrectFeedback: "Try again. Remember: She + cleans + thoroughly. The adverb shows the completeness of cleaning.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + cleans + thoroughly. Наречие показывает полноту уборки."
+            words: ["She", "cleans", "quickly."],
+            correctAnswer: "She cleans quickly.",
+            correctFeedback: "Perfect! 'She cleans quickly.' - The adverb 'quickly' describes how she cleans at a fast pace.",
+            correctFeedbackRu: "Отлично! 'She cleans quickly.' - Наречие 'quickly' описывает, как она быстро убирает.",
+            incorrectFeedback: "Try again. Remember: She + cleans + quickly. The adverb shows the speed of cleaning.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + cleans + quickly. Наречие показывает скорость уборки."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3596,12 +3596,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "irons", "smoothly."],
-            correctAnswer: "She irons smoothly.",
-            correctFeedback: "Excellent! 'She irons smoothly.' - The adverb 'smoothly' describes how she irons with even, fluid movements to remove wrinkles.",
-            correctFeedbackRu: "Отлично! 'She irons smoothly.' - Наречие 'smoothly' описывает, как она гладит плавно и равномерно, убирая складки.",
-            incorrectFeedback: "Try again. Remember: She + irons + smoothly. The adverb shows the manner of ironing.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + irons + smoothly. Наречие показывает манеру глажки."
+            words: ["She", "irons", "carefully."],
+            correctAnswer: "She irons carefully.",
+            correctFeedback: "Excellent! 'She irons carefully.' - The adverb 'carefully' describes how she irons with attention, to avoid burning the clothes.",
+            correctFeedbackRu: "Отлично! 'She irons carefully.' - Наречие 'carefully' описывает, как она внимательно гладит, чтобы не сжечь одежду.",
+            incorrectFeedback: "Try again. Remember: She + irons + carefully. The adverb shows the manner of ironing.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + irons + carefully. Наречие показывает манеру глажки."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3636,22 +3636,22 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "shops", "wisely."],
-            correctAnswer: "He shops wisely.",
-            correctFeedback: "Great! 'He shops wisely.' - The adverb 'wisely' describes how he shops with good judgment and smart decisions.",
-            correctFeedbackRu: "Отлично! 'He shops wisely.' - Наречие 'wisely' описывает, как он делает покупки с хорошим суждением и умными решениями.",
-            incorrectFeedback: "Try again. Remember: He + shops + wisely. The adverb shows the manner of shopping.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + shops + wisely. Наречие показывает манеру покупок."
+            words: ["He", "shops", "happily."],
+            correctAnswer: "He shops happily.",
+            correctFeedback: "Great! 'He shops happily.' - The adverb 'happily' describes how he shops with joy.",
+            correctFeedbackRu: "Отлично! 'He shops happily.' - Наречие 'happily' описывает, как он радостно делает покупки.",
+            incorrectFeedback: "Try again. Remember: He + shops + happily. The adverb shows the manner of shopping.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + shops + happily. Наречие показывает манеру покупок."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "pack", "efficiently."],
-            correctAnswer: "They pack efficiently.",
-            correctFeedback: "Perfect! 'They pack efficiently.' - The adverb 'efficiently' describes how they pack in an organized, time-saving way.",
-            correctFeedbackRu: "Отлично! 'They pack efficiently.' - Наречие 'efficiently' описывает, как они упаковывают организованно и экономя время.",
-            incorrectFeedback: "Not quite right. The structure is: They + pack + efficiently. The adverb shows the manner of packing.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: They + pack + efficiently. Наречие показывает манеру упаковки."
+            words: ["They", "pack", "neatly."],
+            correctAnswer: "They pack neatly.",
+            correctFeedback: "Perfect! 'They pack neatly.' - The adverb 'neatly' describes how they pack in a tidy, organized way.",
+            correctFeedbackRu: "Отлично! 'They pack neatly.' - Наречие 'neatly' описывает, как они аккуратно упаковывают.",
+            incorrectFeedback: "Not quite right. The structure is: They + pack + neatly. The adverb shows the manner of packing.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: They + pack + neatly. Наречие показывает манеру упаковки."
         }
     ]
 };
@@ -3685,12 +3685,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "artist", "sculpts", "patiently."],
-            correctAnswer: "The artist sculpts patiently.",
-            correctFeedback: "Great! 'The artist sculpts patiently.' - The adverb 'patiently' describes how the artist sculpts with calm persistence and careful work.",
-            correctFeedbackRu: "Отлично! 'The artist sculpts patiently.' - Наречие 'patiently' описывает, как художник лепит терпеливо и с осторожной работой.",
-            incorrectFeedback: "Try again. Remember: The artist + sculpts + patiently. The adverb shows the manner of sculpting.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The artist + sculpts + patiently. Наречие показывает манеру лепки."
+            words: ["The", "artist", "paints", "patiently."],
+            correctAnswer: "The artist paints patiently.",
+            correctFeedback: "Great! 'The artist paints patiently.' - The adverb 'patiently' describes how the artist paints with calm persistence.",
+            correctFeedbackRu: "Отлично! 'The artist paints patiently.' - Наречие 'patiently' описывает, как художник терпеливо рисует.",
+            incorrectFeedback: "Try again. Remember: The artist + paints + patiently. The adverb shows the manner of painting.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The artist + paints + patiently. Наречие показывает манеру рисования."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3705,12 +3705,12 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "photographs", "creatively."],
-            correctAnswer: "He photographs creatively.",
-            correctFeedback: "Excellent! 'He photographs creatively.' - The adverb 'creatively' describes how he photographs with imagination and artistic vision.",
-            correctFeedbackRu: "Отлично! 'He photographs creatively.' - Наречие 'creatively' описывает, как он фотографирует творчески и с художественным видением.",
-            incorrectFeedback: "Try again. Remember: He + photographs + creatively. The adverb shows the manner of photography.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + photographs + creatively. Наречие показывает манеру фотографирования."
+            words: ["He", "takes", "photos", "happily."],
+            correctAnswer: "He takes photos happily.",
+            correctFeedback: "Excellent! 'He takes photos happily.' - The adverb 'happily' describes how he takes photos with joy.",
+            correctFeedbackRu: "Отлично! 'He takes photos happily.' - Наречие 'happily' описывает, как он радостно фотографирует.",
+            incorrectFeedback: "Try again. Remember: He + takes photos + happily. The adverb shows the manner of taking photos.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + takes photos + happily. Наречие показывает манеру фотографирования."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3774,22 +3774,22 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "travels", "frequently."],
-            correctAnswer: "He travels frequently.",
-            correctFeedback: "Perfect! 'He travels frequently.' - The adverb 'frequently' describes how he travels with regular occurrence and often.",
-            correctFeedbackRu: "Отлично! 'He travels frequently.' - Наречие 'frequently' описывает, как он путешествует часто и регулярно.",
-            incorrectFeedback: "Try again. Remember: He + travels + frequently. The adverb shows the frequency of traveling.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + travels + frequently. Наречие показывает частоту путешествий."
+            words: ["He", "travels", "happily."],
+            correctAnswer: "He travels happily.",
+            correctFeedback: "Perfect! 'He travels happily.' - The adverb 'happily' describes how he travels with joy.",
+            correctFeedbackRu: "Отлично! 'He travels happily.' - Наречие 'happily' описывает, как он радостно путешествует.",
+            incorrectFeedback: "Try again. Remember: He + travels + happily. The adverb shows the manner of traveling.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + travels + happily. Наречие показывает манеру путешествия."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "drives", "smoothly."],
-            correctAnswer: "She drives smoothly.",
-            correctFeedback: "Excellent! 'She drives smoothly.' - The adverb 'smoothly' describes how she drives with steady, even movements without jerking.",
-            correctFeedbackRu: "Отлично! 'She drives smoothly.' - Наречие 'smoothly' описывает, как она водит плавно и без рывков.",
-            incorrectFeedback: "Not quite right. The structure is: She + drives + smoothly. The adverb shows the manner of driving.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + drives + smoothly. Наречие показывает манеру вождения."
+            words: ["She", "drives", "well."],
+            correctAnswer: "She drives well.",
+            correctFeedback: "Excellent! 'She drives well.' - 'Well' is the irregular adverb form of 'good' and describes how she drives.",
+            correctFeedbackRu: "Отлично! 'She drives well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо она водит.",
+            incorrectFeedback: "Not quite right. The structure is: She + drives + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + drives + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3814,62 +3814,62 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "navigates", "expertly."],
-            correctAnswer: "He navigates expertly.",
-            correctFeedback: "Excellent! 'He navigates expertly.' - The adverb 'expertly' describes how he navigates with professional skill and knowledge.",
-            correctFeedbackRu: "Отлично! 'He navigates expertly.' - Наречие 'expertly' описывает, как он ориентируется профессионально и умело.",
-            incorrectFeedback: "Try again. Remember: He + navigates + expertly. The adverb shows the skill level of navigation.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + navigates + expertly. Наречие показывает уровень мастерства в навигации."
+            words: ["He", "reads", "the", "map", "carefully."],
+            correctAnswer: "He reads the map carefully.",
+            correctFeedback: "Excellent! 'He reads the map carefully.' - The adverb 'carefully' describes how he reads the map with attention.",
+            correctFeedbackRu: "Отлично! 'He reads the map carefully.' - Наречие 'carefully' описывает, как он внимательно читает карту.",
+            incorrectFeedback: "Try again. Remember: He + reads the map + carefully. The adverb shows the manner of reading the map.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + reads the map + carefully. Наречие показывает манеру чтения карты."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "parks", "perfectly."],
-            correctAnswer: "She parks perfectly.",
-            correctFeedback: "Great! 'She parks perfectly.' - The adverb 'perfectly' describes how she parks with exact precision and accuracy.",
-            correctFeedbackRu: "Отлично! 'She parks perfectly.' - Наречие 'perfectly' описывает, как она паркуется идеально и точно.",
-            incorrectFeedback: "Not quite right. The structure is: She + parks + perfectly. The adverb shows the accuracy of parking.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + parks + perfectly. Наречие показывает точность парковки."
+            words: ["She", "parks", "well."],
+            correctAnswer: "She parks well.",
+            correctFeedback: "Great! 'She parks well.' - 'Well' is the irregular adverb form of 'good' and describes how she parks the car.",
+            correctFeedbackRu: "Отлично! 'She parks well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо она паркуется.",
+            incorrectFeedback: "Not quite right. The structure is: She + parks + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + parks + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "train", "arrives", "punctually."],
-            correctAnswer: "The train arrives punctually.",
-            correctFeedback: "Perfect! 'The train arrives punctually.' - The adverb 'punctually' describes how the train arrives exactly on time.",
-            correctFeedbackRu: "Отлично! 'The train arrives punctually.' - Наречие 'punctually' описывает, как поезд прибывает точно по времени.",
-            incorrectFeedback: "Try again. Remember: The train + arrives + punctually. The adverb shows the timeliness of arrival.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The train + arrives + punctually. Наречие показывает своевременность прибытия."
+            words: ["The", "train", "arrives", "early."],
+            correctAnswer: "The train arrives early.",
+            correctFeedback: "Perfect! 'The train arrives early.' - 'Early' is an adverb (the same form as the adjective) that describes when the train arrives.",
+            correctFeedbackRu: "Отлично! 'The train arrives early.' - 'Early' - это наречие (та же форма, что и прилагательное), которое описывает, когда прибывает поезд.",
+            incorrectFeedback: "Try again. Remember: The train + arrives + early. 'Early' is special - it's the same for adjective and adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The train + arrives + early. 'Early' особенное - оно одинаково для прилагательного и наречия."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "walks", "briskly."],
-            correctAnswer: "He walks briskly.",
-            correctFeedback: "Excellent! 'He walks briskly.' - The adverb 'briskly' describes how he walks with quick, energetic steps.",
-            correctFeedbackRu: "Отлично! 'He walks briskly.' - Наречие 'briskly' описывает, как он идет быстро и энергично.",
-            incorrectFeedback: "Not quite right. The structure is: He + walks + briskly. The adverb shows the pace of walking.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: He + walks + briskly. Наречие показывает темп ходьбы."
+            words: ["He", "walks", "fast."],
+            correctAnswer: "He walks fast.",
+            correctFeedback: "Excellent! 'He walks fast.' - 'Fast' is an adverb (the same form as the adjective) that describes how he walks at high speed.",
+            correctFeedbackRu: "Отлично! 'He walks fast.' - 'Fast' - это наречие (та же форма, что и прилагательное), которое описывает, как быстро он идет.",
+            incorrectFeedback: "Not quite right. The structure is: He + walks + fast. 'Fast' is special - it's the same for adjective and adverb.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: He + walks + fast. 'Fast' особенное - оно одинаково для прилагательного и наречия."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "explore", "adventurously."],
-            correctAnswer: "They explore adventurously.",
-            correctFeedback: "Great! 'They explore adventurously.' - The adverb 'adventurously' describes how they explore with boldness and willingness to try new things.",
-            correctFeedbackRu: "Отлично! 'They explore adventurously.' - Наречие 'adventurously' описывает, как они исследуют смело и с готовностью попробовать новое.",
-            incorrectFeedback: "Try again. Remember: They + explore + adventurously. The adverb shows the manner of exploration.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + explore + adventurously. Наречие показывает манеру исследования."
+            words: ["They", "explore", "happily."],
+            correctAnswer: "They explore happily.",
+            correctFeedback: "Great! 'They explore happily.' - The adverb 'happily' describes how they explore new places with joy.",
+            correctFeedbackRu: "Отлично! 'They explore happily.' - Наречие 'happily' описывает, как они радостно исследуют новые места.",
+            incorrectFeedback: "Try again. Remember: They + explore + happily. The adverb shows the manner of exploring.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: They + explore + happily. Наречие показывает манеру исследования."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "packs", "systematically."],
-            correctAnswer: "She packs systematically.",
-            correctFeedback: "Perfect! 'She packs systematically.' - The adverb 'systematically' describes how she packs in an organized, methodical way.",
-            correctFeedbackRu: "Отлично! 'She packs systematically.' - Наречие 'systematically' описывает, как она упаковывает систематично и методично.",
-            incorrectFeedback: "Not quite right. The structure is: She + packs + systematically. The adverb shows the method of packing.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + packs + systematically. Наречие показывает метод упаковки."
+            words: ["She", "packs", "neatly."],
+            correctAnswer: "She packs neatly.",
+            correctFeedback: "Perfect! 'She packs neatly.' - The adverb 'neatly' describes how she packs her bag in an organized way.",
+            correctFeedbackRu: "Отлично! 'She packs neatly.' - Наречие 'neatly' описывает, как она аккуратно упаковывает сумку.",
+            incorrectFeedback: "Not quite right. The structure is: She + packs + neatly. The adverb shows the manner of packing.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + packs + neatly. Наречие показывает манеру упаковки."
         }
     ]
 };
@@ -3883,102 +3883,102 @@ window.grammarExercises['adjectives']['adverbs-of-manner-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "performs", "brilliantly."],
-            correctAnswer: "He performs brilliantly.",
-            correctFeedback: "Perfect! 'He performs brilliantly.' - The adverb 'brilliantly' describes how he performs with exceptional skill and excellence.",
-            correctFeedbackRu: "Отлично! 'He performs brilliantly.' - Наречие 'brilliantly' описывает, как он выступает блестяще и с исключительным мастерством.",
-            incorrectFeedback: "Try again. Remember: He + performs + brilliantly. The adverb shows the quality of performance.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + performs + brilliantly. Наречие показывает качество выступления."
+            words: ["He", "sings", "beautifully."],
+            correctAnswer: "He sings beautifully.",
+            correctFeedback: "Perfect! 'He sings beautifully.' - The adverb 'beautifully' describes how he sings in a lovely way.",
+            correctFeedbackRu: "Отлично! 'He sings beautifully.' - Наречие 'beautifully' описывает, как он красиво поет.",
+            incorrectFeedback: "Try again. Remember: He + sings + beautifully. The adverb shows the quality of singing.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + sings + beautifully. Наречие показывает качество пения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sleeps", "soundly."],
-            correctAnswer: "She sleeps soundly.",
-            correctFeedback: "Excellent! 'She sleeps soundly.' - The adverb 'soundly' describes how she sleeps deeply and peacefully without disturbance.",
-            correctFeedbackRu: "Отлично! 'She sleeps soundly.' - Наречие 'soundly' описывает, как она спит глубоко и спокойно без беспокойства.",
-            incorrectFeedback: "Not quite right. The structure is: She + sleeps + soundly. The adverb shows the depth of sleep.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + sleeps + soundly. Наречие показывает глубину сна."
+            words: ["She", "sleeps", "well."],
+            correctAnswer: "She sleeps well.",
+            correctFeedback: "Excellent! 'She sleeps well.' - 'Well' is the irregular adverb form of 'good' and describes how she sleeps peacefully.",
+            correctFeedbackRu: "Отлично! 'She sleeps well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо она спит.",
+            incorrectFeedback: "Not quite right. The structure is: She + sleeps + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + sleeps + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "machine", "operates", "efficiently."],
-            correctAnswer: "The machine operates efficiently.",
-            correctFeedback: "Great! 'The machine operates efficiently.' - The adverb 'efficiently' describes how the machine operates with good performance and minimal waste.",
-            correctFeedbackRu: "Отлично! 'The machine operates efficiently.' - Наречие 'efficiently' описывает, как машина работает эффективно и с минимальными потерями.",
-            incorrectFeedback: "Try again. Remember: The machine + operates + efficiently. The adverb shows the manner of operation.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The machine + operates + efficiently. Наречие показывает манеру работы."
+            words: ["The", "machine", "works", "well."],
+            correctAnswer: "The machine works well.",
+            correctFeedback: "Great! 'The machine works well.' - 'Well' is the irregular adverb form of 'good' and describes how the machine works.",
+            correctFeedbackRu: "Отлично! 'The machine works well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо работает машина.",
+            incorrectFeedback: "Try again. Remember: The machine + works + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The machine + works + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "celebrate", "enthusiastically."],
-            correctAnswer: "They celebrate enthusiastically.",
-            correctFeedback: "Perfect! 'They celebrate enthusiastically.' - The adverb 'enthusiastically' describes how they celebrate with great excitement and energy.",
-            correctFeedbackRu: "Отлично! 'They celebrate enthusiastically.' - Наречие 'enthusiastically' описывает, как они празднуют с большим воодушевлением и энергией.",
-            incorrectFeedback: "Not quite right. The structure is: They + celebrate + enthusiastically. The adverb shows the manner of celebrating.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: They + celebrate + enthusiastically. Наречие показывает манеру празднования."
+            words: ["They", "celebrate", "happily."],
+            correctAnswer: "They celebrate happily.",
+            correctFeedback: "Perfect! 'They celebrate happily.' - The adverb 'happily' describes how they celebrate with joy.",
+            correctFeedbackRu: "Отлично! 'They celebrate happily.' - Наречие 'happily' описывает, как они радостно празднуют.",
+            incorrectFeedback: "Not quite right. The structure is: They + celebrate + happily. The adverb shows the manner of celebrating.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: They + celebrate + happily. Наречие показывает манеру празднования."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "handles", "delicately."],
-            correctAnswer: "She handles delicately.",
-            correctFeedback: "Excellent! 'She handles delicately.' - The adverb 'delicately' describes how she handles something with gentle care and sensitivity.",
-            correctFeedbackRu: "Отлично! 'She handles delicately.' - Наречие 'delicately' описывает, как она обращается с чем-то деликатно и осторожно.",
-            incorrectFeedback: "Try again. Remember: She + handles + delicately. The adverb shows the manner of handling.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: She + handles + delicately. Наречие показывает манеру обращения."
+            words: ["She", "handles", "gently."],
+            correctAnswer: "She handles gently.",
+            correctFeedback: "Excellent! 'She handles gently.' - The adverb 'gently' describes how she handles something with soft, careful movements.",
+            correctFeedbackRu: "Отлично! 'She handles gently.' - Наречие 'gently' описывает, как она нежно обращается с чем-то.",
+            incorrectFeedback: "Try again. Remember: She + handles + gently. The adverb shows the manner of handling.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: She + handles + gently. Наречие показывает манеру обращения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "completes", "successfully."],
-            correctAnswer: "He completes successfully.",
-            correctFeedback: "Great! 'He completes successfully.' - The adverb 'successfully' describes how he completes tasks with positive results and achievement.",
-            correctFeedbackRu: "Отлично! 'He completes successfully.' - Наречие 'successfully' описывает, как он завершает задачи успешно и с достижением результата.",
-            incorrectFeedback: "Not quite right. The structure is: He + completes + successfully. The adverb shows the outcome of completion.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: He + completes + successfully. Наречие показывает результат завершения."
+            words: ["He", "finishes", "well."],
+            correctAnswer: "He finishes well.",
+            correctFeedback: "Great! 'He finishes well.' - 'Well' is the irregular adverb form of 'good' and describes how he finishes his task.",
+            correctFeedbackRu: "Отлично! 'He finishes well.' - 'Well' - это неправильная форма наречия от 'good', которая описывает, как хорошо он заканчивает задачу.",
+            incorrectFeedback: "Not quite right. The structure is: He + finishes + well. 'Well' is the irregular adverb of 'good' (not 'goodly').",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: He + finishes + well. 'Well' - неправильное наречие от 'good' (не 'goodly')."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "children", "play", "energetically."],
-            correctAnswer: "The children play energetically.",
-            correctFeedback: "Perfect! 'The children play energetically.' - The adverb 'energetically' describes how the children play with high energy and activity.",
-            correctFeedbackRu: "Отлично! 'The children play energetically.' - Наречие 'energetically' описывает, как дети играют энергично и активно.",
-            incorrectFeedback: "Try again. Remember: The children + play + energetically. The adverb shows the energy level of playing.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The children + play + energetically. Наречие показывает уровень энергии в игре."
+            words: ["The", "children", "play", "happily."],
+            correctAnswer: "The children play happily.",
+            correctFeedback: "Perfect! 'The children play happily.' - The adverb 'happily' describes how the children play with joy.",
+            correctFeedbackRu: "Отлично! 'The children play happily.' - Наречие 'happily' описывает, как дети радостно играют.",
+            incorrectFeedback: "Try again. Remember: The children + play + happily. The adverb shows the mood of playing.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: The children + play + happily. Наречие показывает настроение игры."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "responds", "immediately."],
-            correctAnswer: "She responds immediately.",
-            correctFeedback: "Excellent! 'She responds immediately.' - The adverb 'immediately' describes how she responds without delay or hesitation.",
-            correctFeedbackRu: "Отлично! 'She responds immediately.' - Наречие 'immediately' описывает, как она отвечает немедленно и без промедления.",
-            incorrectFeedback: "Not quite right. The structure is: She + responds + immediately. The adverb shows the timing of response.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: She + responds + immediately. Наречие показывает время отклика."
+            words: ["She", "answers", "quickly."],
+            correctAnswer: "She answers quickly.",
+            correctFeedback: "Excellent! 'She answers quickly.' - The adverb 'quickly' describes how she answers without delay.",
+            correctFeedbackRu: "Отлично! 'She answers quickly.' - Наречие 'quickly' описывает, как она быстро отвечает.",
+            incorrectFeedback: "Not quite right. The structure is: She + answers + quickly. The adverb shows the timing of the answer.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: She + answers + quickly. Наречие показывает время ответа."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "observes", "closely."],
-            correctAnswer: "He observes closely.",
-            correctFeedback: "Great! 'He observes closely.' - The adverb 'closely' describes how he observes with careful attention and detailed examination.",
-            correctFeedbackRu: "Отлично! 'He observes closely.' - Наречие 'closely' описывает, как он наблюдает внимательно и с детальным изучением.",
-            incorrectFeedback: "Try again. Remember: He + observes + closely. The adverb shows the manner of observation.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: He + observes + closely. Наречие показывает манеру наблюдения."
+            words: ["He", "watches", "carefully."],
+            correctAnswer: "He watches carefully.",
+            correctFeedback: "Great! 'He watches carefully.' - The adverb 'carefully' describes how he watches with attention.",
+            correctFeedbackRu: "Отлично! 'He watches carefully.' - Наречие 'carefully' описывает, как он внимательно наблюдает.",
+            incorrectFeedback: "Try again. Remember: He + watches + carefully. The adverb shows the manner of watching.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: He + watches + carefully. Наречие показывает манеру наблюдения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "finish", "triumphantly."],
-            correctAnswer: "They finish triumphantly.",
-            correctFeedback: "Perfect! 'They finish triumphantly.' - The adverb 'triumphantly' describes how they finish with victory and great success. You've completed all 10 pages of Adverbs of Manner Sentence Building exercises!",
-            correctFeedbackRu: "Отлично! 'They finish triumphantly.' - Наречие 'triumphantly' описывает, как они заканчивают победно и с большим успехом. Вы завершили все 10 страниц упражнений Sentence Building на наречия образа действия!",
-            incorrectFeedback: "Not quite right. The structure is: They + finish + triumphantly. The adverb shows the manner of finishing.",
-            incorrectFeedbackRu: "Не совсем правильно. Структура: They + finish + triumphantly. Наречие показывает манеру завершения."
+            words: ["They", "finish", "happily."],
+            correctAnswer: "They finish happily.",
+            correctFeedback: "Perfect! 'They finish happily.' - The adverb 'happily' describes how they finish with joy. You've completed all 10 pages of Adverbs of Manner Sentence Building exercises!",
+            correctFeedbackRu: "Отлично! 'They finish happily.' - Наречие 'happily' описывает, как они радостно заканчивают. Вы завершили все 10 страниц упражнений Sentence Building на наречия образа действия!",
+            incorrectFeedback: "Not quite right. The structure is: They + finish + happily. The adverb shows the manner of finishing.",
+            incorrectFeedbackRu: "Не совсем правильно. Структура: They + finish + happily. Наречие показывает манеру завершения."
         }
     ]
 };

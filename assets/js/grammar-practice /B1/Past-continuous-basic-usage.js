@@ -3845,12 +3845,12 @@ window.grammarExercises['past-tenses']['past-continuous-basic-usage-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["While", "the", "PhD", "candidate", "was", "defending", "her", "thesis,", "the", "examination", "committee", "was", "evaluating", "her", "research", "methodology."],
-            correctAnswer: "While the PhD candidate was defending her thesis, the examination committee was evaluating her research methodology.",
-            correctFeedback: "Perfect! 'While the PhD candidate was defending her thesis, the examination committee was evaluating her research methodology.' is correct. High-level academic assessment process!",
-            correctFeedbackRu: "Идеально! 'While the PhD candidate was defending her thesis, the examination committee was evaluating her research methodology.' верно. Высокоуровневый процесс академической оценки!",
-            incorrectFeedback: "Think once more. Remember: While + doctoral student + was + verb-ing + possessive + dissertation, + review panel + was + verb-ing + possessive + study + approach",
-            incorrectFeedbackRu: "Подумайте еще раз. Помните: While + докторант + was + глагол-ing + притяжательное + диссертация, + комиссия по проверке + was + глагол-ing + притяжательное + исследование + подход"
+            words: ["While", "the", "student", "was", "giving", "her", "presentation,", "the", "teachers", "were", "listening", "carefully."],
+            correctAnswer: "While the student was giving her presentation, the teachers were listening carefully.",
+            correctFeedback: "Perfect! 'While the student was giving her presentation, the teachers were listening carefully.' is correct. Two actions were happening at the same time: her talk and their listening.",
+            correctFeedbackRu: "Идеально! 'While the student was giving her presentation, the teachers were listening carefully.' верно. Два действия происходили одновременно: ее выступление и их внимательное слушание.",
+            incorrectFeedback: "Think once more. Remember: While + subject + was + verb-ing + possessive + object, + plural subject + were + verb-ing + adverb",
+            incorrectFeedbackRu: "Подумайте еще раз. Помните: While + подлежащее + was + глагол-ing + притяжательное + дополнение, + подлежащее во множественном числе + were + глагол-ing + наречие"
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3904,12 +3904,12 @@ window.grammarExercises['past-tenses']['past-continuous-basic-usage-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["While", "the", "space", "station", "astronauts", "were", "conducting", "zero-gravity", "experiments,", "mission", "control", "was", "monitoring", "their", "vital", "signs."],
-            correctAnswer: "While the space station astronauts were conducting zero-gravity experiments, mission control was monitoring their vital signs.",
-            correctFeedback: "Excellent! 'While the space station astronauts were conducting zero-gravity experiments, mission control was monitoring their vital signs.' is correct. Amazing space exploration teamwork!",
-            correctFeedbackRu: "Отлично! 'While the space station astronauts were conducting zero-gravity experiments, mission control was monitoring their vital signs.' верно. Удивительная командная работа в космических исследованиях!",
-            incorrectFeedback: "Not quite right. Remember: While + orbital facility + space travelers + were + verb-ing + weightless + tests, + ground command + was + verb-ing + possessive + health + indicators",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: While + орбитальное сооружение + космические путешественники + were + глагол-ing + невесомые + тесты, + наземное управление + was + глагол-ing + притяжательное + здоровье + показатели"
+            words: ["While", "the", "astronauts", "were", "working", "outside", "the", "station,", "the", "team", "on", "the", "ground", "was", "watching", "them", "closely."],
+            correctAnswer: "While the astronauts were working outside the station, the team on the ground was watching them closely.",
+            correctFeedback: "Excellent! 'While the astronauts were working outside the station, the team on the ground was watching them closely.' is correct. Two actions were happening at the same time: the work in space and the watching on Earth.",
+            correctFeedbackRu: "Отлично! 'While the astronauts were working outside the station, the team on the ground was watching them closely.' верно. Два действия происходили одновременно: работа в космосе и наблюдение на Земле.",
+            incorrectFeedback: "Not quite right. Remember: While + subject + were + verb-ing + location, + the + team + was + verb-ing + object + adverb",
+            incorrectFeedbackRu: "Не совсем правильно. Помните: While + подлежащее + were + глагол-ing + место, + команда + was + глагол-ing + дополнение + наречие"
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3944,32 +3944,32 @@ window.grammarExercises['past-tenses']['past-continuous-basic-usage-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["While", "the", "coral", "reef", "restoration", "experts", "were", "transplanting", "healthy", "coral,", "marine", "biologists", "were", "documenting", "the", "ecosystem's", "recovery."],
-            correctAnswer: "While the coral reef restoration experts were transplanting healthy coral, marine biologists were documenting the ecosystem's recovery.",
-            correctFeedback: "Great! 'While the coral reef restoration experts were transplanting healthy coral, marine biologists were documenting the ecosystem's recovery.' is correct. Vital ocean conservation effort!",
-            correctFeedbackRu: "Отлично! 'While the coral reef restoration experts were transplanting healthy coral, marine biologists were documenting the ecosystem's recovery.' верно. Жизненно важные усилия по сохранению океана!",
-            incorrectFeedback: "Try again. Remember: While + sea structure + repair + specialists + were + verb-ing + strong + organism, + ocean + scientists + were + verb-ing + environment + healing",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: While + морская структура + восстановление + специалисты + were + глагол-ing + здоровый + организм, + океан + ученые + were + глагол-ing + окружающая среда + восстановление"
+            words: ["While", "the", "divers", "were", "cleaning", "the", "coral", "reef,", "a", "scientist", "was", "taking", "photos", "of", "the", "fish."],
+            correctAnswer: "While the divers were cleaning the coral reef, a scientist was taking photos of the fish.",
+            correctFeedback: "Great! 'While the divers were cleaning the coral reef, a scientist was taking photos of the fish.' is correct. Two actions were happening underwater at the same time.",
+            correctFeedbackRu: "Отлично! 'While the divers were cleaning the coral reef, a scientist was taking photos of the fish.' верно. Два действия происходили под водой одновременно.",
+            incorrectFeedback: "Try again. Remember: While + plural subject + were + verb-ing + object, + a + person + was + verb-ing + object",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: While + подлежащее во множественном числе + were + глагол-ing + дополнение, + человек + was + глагол-ing + дополнение"
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "quantum", "physics", "researchers", "were", "calibrating", "experimental", "equipment", "when", "they", "achieved", "a", "theoretical", "breakthrough."],
-            correctAnswer: "The quantum physics researchers were calibrating experimental equipment when they achieved a theoretical breakthrough.",
-            correctFeedback: "Perfect! 'The quantum physics researchers were calibrating experimental equipment when they achieved a theoretical breakthrough.' is correct. Revolutionary scientific advancement!",
-            correctFeedbackRu: "Идеально! 'The quantum physics researchers were calibrating experimental equipment when they achieved a theoretical breakthrough.' верно. Революционный научный прогресс!",
-            incorrectFeedback: "Think once more. Remember: The + advanced science + investigators + were + verb-ing + testing + instruments + when + they + accomplished + conceptual + discovery",
-            incorrectFeedbackRu: "Подумайте еще раз. Помните: The + продвинутая наука + исследователи + were + глагол-ing + тестовое + оборудование + when + they + достигли + концептуальное + открытие"
+            words: ["The", "scientists", "were", "testing", "their", "new", "machine", "when", "they", "found", "something", "surprising."],
+            correctAnswer: "The scientists were testing their new machine when they found something surprising.",
+            correctFeedback: "Perfect! 'The scientists were testing their new machine when they found something surprising.' is correct. 'Were testing' shows the ongoing action that was interrupted by the surprising discovery.",
+            correctFeedbackRu: "Идеально! 'The scientists were testing their new machine when they found something surprising.' верно. 'Were testing' показывает продолжающееся действие, прерванное неожиданным открытием.",
+            incorrectFeedback: "Think once more. Remember: The + scientists + were + verb-ing + possessive + object + when + they + past simple + object",
+            incorrectFeedbackRu: "Подумайте еще раз. Помните: The + ученые + were + глагол-ing + притяжательное + дополнение + when + they + past simple + дополнение"
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["While", "the", "artificial", "intelligence", "developers", "were", "programming", "ethical", "algorithms,", "philosophers", "were", "debating", "the", "implications", "of", "machine", "consciousness."],
-            correctAnswer: "While the artificial intelligence developers were programming ethical algorithms, philosophers were debating the implications of machine consciousness.",
-            correctFeedback: "Excellent! 'While the artificial intelligence developers were programming ethical algorithms, philosophers were debating the implications of machine consciousness.' is correct. Cutting-edge technology and ethics discussion!",
-            correctFeedbackRu: "Отлично! 'While the artificial intelligence developers were programming ethical algorithms, philosophers were debating the implications of machine consciousness.' верно. Передовая технология и обсуждение этики!",
-            incorrectFeedback: "Not quite right. Remember: While + computer intelligence + creators + were + verb-ing + moral + code, + thinkers + were + verb-ing + consequences + preposition + robot + awareness",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: While + компьютерный интеллект + создатели + were + глагол-ing + моральный + код, + мыслители + were + глагол-ing + последствия + предлог + робот + осознание"
+            words: ["While", "the", "programmers", "were", "writing", "the", "new", "app,", "the", "designer", "was", "choosing", "the", "colors."],
+            correctAnswer: "While the programmers were writing the new app, the designer was choosing the colors.",
+            correctFeedback: "Excellent! 'While the programmers were writing the new app, the designer was choosing the colors.' is correct. Both teams were working on different parts of the project at the same time.",
+            correctFeedbackRu: "Отлично! 'While the programmers were writing the new app, the designer was choosing the colors.' верно. Обе команды работали над разными частями проекта одновременно.",
+            incorrectFeedback: "Not quite right. Remember: While + plural subject + were + verb-ing + object, + the + designer + was + verb-ing + object",
+            incorrectFeedbackRu: "Не совсем правильно. Помните: While + подлежащее во множественном числе + were + глагол-ing + дополнение, + дизайнер + was + глагол-ing + дополнение"
         },
         {
             question: "Form a correct sentence using these words:",

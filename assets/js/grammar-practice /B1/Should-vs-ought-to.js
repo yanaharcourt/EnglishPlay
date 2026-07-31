@@ -57,8 +57,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' is perfect here because environmental protection is a moral responsibility we have toward future generations.",
             correctFeedbackRu: "Отлично! 'Ought to' идеально здесь, потому что защита окружающей среды — это моральная ответственность перед будущими поколениями.",
-            incorrectFeedback: "Think deeper! **'Ought to' expresses moral duty.** Environmental protection isn't just practical advice - it's about doing what's morally right for humanity's future. 'Should' would be too casual for such an important ethical responsibility.",
-            incorrectFeedbackRu: "Подумайте глубже! **'Ought to' выражает моральный долг.** Защита окружающей среды — это не просто практический совет, это о том, чтобы поступать морально правильно для будущего человечества. 'Should' было бы слишком легкомысленно для такой важной этической ответственности."
+            incorrectFeedback: "Think deeper! **'Ought to' expresses moral duty.** Environmental protection isn't just practical advice - it's about doing what's morally right for humanity's future. 'Should' would also be correct here, though 'ought to' underscores the ethical weight a little more strongly.",
+            incorrectFeedbackRu: "Подумайте глубже! **'Ought to' выражает моральный долг.** Защита окружающей среды — это не просто практический совет, это о том, чтобы поступать морально правильно для будущего человечества. 'Should' тоже будет правильным вариантом, хотя 'ought to' немного сильнее подчёркивает этическую значимость."
         },
         {
             question: "Select the correct modal:",
@@ -73,8 +73,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for casual recommendations about enjoyable activities.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для непринужденных рекомендаций о приятных занятиях.",
-            incorrectFeedback: "Almost there! **'Should' is more natural for fun recommendations.** When suggesting something enjoyable like a restaurant, 'should' sounds friendly and enthusiastic. 'Ought to' would be too formal and serious for food recommendations - it's better saved for important moral or ethical matters.",
-            incorrectFeedbackRu: "Почти! **'Should' более естественно для приятных рекомендаций.** Когда предлагаете что-то приятное, как ресторан, 'should' звучит дружелюбно и с энтузиазмом. 'Ought to' было бы слишком формально и серьезно для рекомендаций еды — лучше сохранить его для важных моральных вопросов."
+            incorrectFeedback: "Almost there! **'Should' is more natural for fun recommendations.** When suggesting something enjoyable like a restaurant, 'should' sounds friendly and enthusiastic. 'Ought to' would also be correct here, though it can sound a bit more formal for food recommendations - it's better saved for important moral or ethical matters.",
+            incorrectFeedbackRu: "Почти! **'Should' более естественно для приятных рекомендаций.** Когда предлагаете что-то приятное, как ресторан, 'should' звучит дружелюбно и с энтузиазмом. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для рекомендаций еды — лучше сохранить его для важных моральных вопросов."
         },
         {
             question: "Choose the correct form:",
@@ -89,8 +89,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' expresses the moral responsibility parents have in raising well-mannered children.",
             correctFeedbackRu: "Отлично! 'Ought to' выражает моральную ответственность родителей в воспитании воспитанных детей.",
-            incorrectFeedback: "Think about responsibility! **'Ought to' shows moral duty.** Teaching good manners isn't just helpful advice - it's a parent's ethical responsibility to society. 'Should' would make it sound optional, but raising respectful children is really a moral obligation.",
-            incorrectFeedbackRu: "Подумайте об ответственности! **'Ought to' показывает моральный долг.** Обучение хорошим манерам — это не просто полезный совет, это этическая ответственность родителей перед обществом. 'Should' звучало бы как вариант, но воспитание уважительных детей — это действительно моральное обязательство."
+            incorrectFeedback: "Think about responsibility! **'Ought to' shows moral duty.** Teaching good manners isn't just helpful advice - it's a parent's ethical responsibility to society. 'Should' would also be correct here, and raising respectful children is really a moral obligation.",
+            incorrectFeedbackRu: "Подумайте об ответственности! **'Ought to' показывает моральный долг.** Обучение хорошим манерам — это не просто полезный совет, это этическая ответственность родителей перед обществом. 'Should' тоже будет правильным вариантом, и воспитание уважительных детей — это действительно моральное обязательство."
         },
         {
             question: "Select the best modal:",
@@ -105,8 +105,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is perfect for personal health advice and practical lifestyle changes.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для личных советов по здоровью и практических изменений образа жизни.",
-            incorrectFeedback: "Good thinking! **'Should' is more personal and practical.** When making personal health decisions, 'should' feels more like self-advice or friendly guidance. 'Ought to' would sound too formal and heavy for everyday health choices - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более личное и практичное.** Когда принимаете решения о личном здоровье, 'should' больше похоже на совет себе или дружеское руководство. 'Ought to' звучало бы слишком формально и тяжело для повседневных решений о здоровье — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more personal and practical.** When making personal health decisions, 'should' feels more like self-advice or friendly guidance. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday health choices - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более личное и практичное.** Когда принимаете решения о личном здоровье, 'should' больше похоже на совет себе или дружеское руководство. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально и тяжело для повседневных решений о здоровье — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -121,8 +121,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the civic duty and moral responsibility of participating in democracy.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает гражданский долг и моральную ответственность участия в демократии.",
-            incorrectFeedback: "Think about civic duty! **'Ought to' expresses democratic responsibility.** Voting isn't just a good suggestion - it's a fundamental civic duty that keeps democracy alive. 'Should' would make it sound optional, but participating in elections is really a moral obligation to society.",
-            incorrectFeedbackRu: "Подумайте о гражданском долге! **'Ought to' выражает демократическую ответственность.** Голосование — это не просто хорошее предложение, это основная гражданская обязанность, которая поддерживает демократию. 'Should' звучало бы как вариант, но участие в выборах — это действительно моральное обязательство перед обществом."
+            incorrectFeedback: "Think about civic duty! **'Ought to' expresses democratic responsibility.** Voting isn't just a good suggestion - it's a fundamental civic duty that keeps democracy alive. 'Should' would also be correct here, and participating in elections is really a moral obligation to society.",
+            incorrectFeedbackRu: "Подумайте о гражданском долге! **'Ought to' выражает демократическую ответственность.** Голосование — это не просто хорошее предложение, это основная гражданская обязанность, которая поддерживает демократию. 'Should' тоже будет правильным вариантом, и участие в выборах — это действительно моральное обязательство перед обществом."
         },
         {
             question: "Select the correct modal:",
@@ -137,8 +137,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for warm, personal advice about family relationships.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для теплых, личных советов о семейных отношениях.",
-            incorrectFeedback: "Good instinct! **'Should' is warmer and more personal.** When giving advice about family connections, 'should' feels caring and gentle. 'Ought to' would sound too formal and duty-focused - family relationships are about love, not obligation.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' теплее и более личное.** Когда даете совет о семейных связях, 'should' звучит заботливо и нежно. 'Ought to' звучало бы слишком формально и сосредоточенно на долге — семейные отношения о любви, а не об обязанностях."
+            incorrectFeedback: "Good instinct! **'Should' is warmer and more personal.** When giving advice about family connections, 'should' feels caring and gentle. 'Ought to' would also be correct here, though it can sound a bit more formal and duty-focused - family relationships are about love, not obligation.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' теплее и более личное.** Когда даете совет о семейных связях, 'should' звучит заботливо и нежно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально и сосредоточенно на долге — семейные отношения о любви, а не об обязанностях."
         },
         {
             question: "Choose the best option:",
@@ -153,8 +153,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the ethical responsibility companies have toward their workforce.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность компаний перед своими сотрудниками.",
-            incorrectFeedback: "Think about workplace ethics! **'Ought to' shows moral obligation.** Fair treatment of employees isn't just good business advice - it's an ethical responsibility that companies have to society. 'Should' would make it sound like a helpful suggestion rather than a moral imperative.",
-            incorrectFeedbackRu: "Подумайте о рабочей этике! **'Ought to' показывает моральное обязательство.** Справедливое обращение с сотрудниками — это не просто хороший деловой совет, это этическая ответственность компаний перед обществом. 'Should' звучало бы как полезное предложение, а не как моральный императив."
+            incorrectFeedback: "Think about workplace ethics! **'Ought to' shows moral obligation.** Fair treatment of employees isn't just good business advice - it's an ethical responsibility that companies have to society. 'Should' would also be correct here, though 'ought to' places extra emphasis on the moral imperative.",
+            incorrectFeedbackRu: "Подумайте о рабочей этике! **'Ought to' показывает моральное обязательство.** Справедливое обращение с сотрудниками — это не просто хороший деловой совет, это этическая ответственность компаний перед обществом. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает моральный императив."
         },
         {
             question: "Select the correct form:",
@@ -169,8 +169,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical advice about timing and getting the best deals.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о времени и получении лучших предложений.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical and immediate.** When giving advice about booking hotels or getting deals, 'should' sounds urgent and helpful. 'Ought to' would be too formal and heavy for travel planning - save it for more serious moral responsibilities.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично и срочно.** Когда даете совет о бронировании отелей или получении скидок, 'should' звучит срочно и полезно. 'Ought to' было бы слишком формально и тяжело для планирования путешествий — сохраните его для более серьезных моральных обязанностей."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical and immediate.** When giving advice about booking hotels or getting deals, 'should' sounds urgent and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for travel planning - save it for more serious moral responsibilities.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично и срочно.** Когда даете совет о бронировании отелей или получении скидок, 'should' звучит срочно и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для планирования путешествий — сохраните его для более серьезных моральных обязанностей."
         }
     ]
 };
@@ -194,8 +194,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' expresses the moral obligation we have to help others in need.",
             correctFeedbackRu: "Отлично! 'Ought to' выражает моральное обязательство помогать нуждающимся.",
-            incorrectFeedback: "Think about moral duty! **'Ought to' emphasizes ethical responsibility.** Helping those in need isn't just a nice suggestion - it's a fundamental moral obligation that makes us better human beings. 'Should' would make it sound optional, but compassion is really a moral imperative.",
-            incorrectFeedbackRu: "Подумайте о моральном долге! **'Ought to' подчеркивает этическую ответственность.** Помощь нуждающимся — это не просто хорошее предложение, это основное моральное обязательство, которое делает нас лучшими людьми. 'Should' звучало бы как вариант, но сострадание — это действительно моральный императив."
+            incorrectFeedback: "Think about moral duty! **'Ought to' emphasizes ethical responsibility.** Helping those in need isn't just a nice suggestion - it's a fundamental moral obligation that makes us better human beings. 'Should' would also be correct here, and compassion is really a moral imperative.",
+            incorrectFeedbackRu: "Подумайте о моральном долге! **'Ought to' подчеркивает этическую ответственность.** Помощь нуждающимся — это не просто хорошее предложение, это основное моральное обязательство, которое делает нас лучшими людьми. 'Should' тоже будет правильным вариантом, и сострадание — это действительно моральный императив."
         },
         {
             question: "Select the best modal:",
@@ -210,8 +210,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is perfect for practical advice about weather preparation.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о подготовке к погоде.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical and immediate.** When giving weather advice, 'should' sounds helpful and caring. 'Ought to' would be too formal and serious for everyday practical matters like carrying an umbrella - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично и срочно.** Когда даете совет о погоде, 'should' звучит полезно и заботливо. 'Ought to' было бы слишком формально и серьезно для повседневных практических вопросов, как взять зонт — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical and immediate.** When giving weather advice, 'should' sounds helpful and caring. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday practical matters like carrying an umbrella - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично и срочно.** Когда даете совет о погоде, 'should' звучит полезно и заботливо. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных практических вопросов, как взять зонт — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -226,8 +226,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the ethical code and moral responsibility of medical professionals.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этический кодекс и моральную ответственность медицинских работников.",
-            incorrectFeedback: "Think about professional ethics! **'Ought to' shows moral obligation.** Medical care isn't just good practice - it's a sacred trust and ethical duty that doctors have sworn to uphold. 'Should' would make it sound like helpful advice rather than a fundamental moral commitment.",
-            incorrectFeedbackRu: "Подумайте о профессиональной этике! **'Ought to' показывает моральное обязательство.** Медицинская помощь — это не просто хорошая практика, это священное доверие и этический долг, который врачи поклялись соблюдать. 'Should' звучало бы как полезный совет, а не как основное моральное обязательство."
+            incorrectFeedback: "Think about professional ethics! **'Ought to' shows moral obligation.** Medical care isn't just good practice - it's a sacred trust and ethical duty that doctors have sworn to uphold. 'Should' would also be correct here, though 'ought to' places extra emphasis on the fundamental moral commitment.",
+            incorrectFeedbackRu: "Подумайте о профессиональной этике! **'Ought to' показывает моральное обязательство.** Медицинская помощь — это не просто хорошая практика, это священное доверие и этический долг, который врачи поклялись соблюдать. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает основное моральное обязательство."
         },
         {
             question: "Select the correct modal:",
@@ -242,8 +242,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for everyday practical reminders and personal tasks.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для повседневных практических напоминаний и личных задач.",
-            incorrectFeedback: "Good thinking! **'Should' is more natural for daily tasks.** When planning everyday activities like grocery shopping, 'should' sounds normal and practical. 'Ought to' would be too formal and weighty for simple household tasks - it's better reserved for more serious moral matters.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более естественно для ежедневных задач.** Когда планируете повседневные дела, как покупка продуктов, 'should' звучит нормально и практично. 'Ought to' было бы слишком формально и весомо для простых домашних задач — лучше сохранить его для более серьезных моральных вопросов."
+            incorrectFeedback: "Good thinking! **'Should' is more natural for daily tasks.** When planning everyday activities like grocery shopping, 'should' sounds normal and practical. 'Ought to' would also be correct here, though it can sound a bit more formal for simple household tasks - it's better reserved for more serious moral matters.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более естественно для ежедневных задач.** Когда планируете повседневные дела, как покупка продуктов, 'should' звучит нормально и практично. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для простых домашних задач — лучше сохранить его для более серьезных моральных вопросов."
         },
         {
             question: "Choose the best option:",
@@ -258,8 +258,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility teachers have to nurture young minds.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность учителей воспитывать молодые умы.",
-            incorrectFeedback: "Think about educational responsibility! **'Ought to' shows moral duty.** Teaching isn't just about sharing knowledge - it's about shaping future generations and having a moral obligation to inspire growth. 'Should' would make it sound like a helpful suggestion rather than a fundamental professional responsibility.",
-            incorrectFeedbackRu: "Подумайте об образовательной ответственности! **'Ought to' показывает моральный долг.** Преподавание — это не просто о передаче знаний, это о формировании будущих поколений и моральном обязательстве вдохновлять рост. 'Should' звучало бы как полезное предложение, а не как основная профессиональная ответственность."
+            incorrectFeedback: "Think about educational responsibility! **'Ought to' shows moral duty.** Teaching isn't just about sharing knowledge - it's about shaping future generations and having a moral obligation to inspire growth. 'Should' would also be correct here, though 'ought to' places extra emphasis on the fundamental professional responsibility.",
+            incorrectFeedbackRu: "Подумайте об образовательной ответственности! **'Ought to' показывает моральный долг.** Преподавание — это не просто о передаче знаний, это о формировании будущих поколений и моральном обязательстве вдохновлять рост. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает основная профессиональная ответственность."
         },
         {
             question: "Select the correct form:",
@@ -274,8 +274,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical safety advice about outdoor activities.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по безопасности для активного отдыха.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for safety planning.** When giving advice about outdoor preparation, 'should' sounds helpful and safety-conscious. 'Ought to' would be too formal and heavy for activity planning - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования безопасности.** Когда даете совет о подготовке к активному отдыху, 'should' звучит полезно и заботливо о безопасности. 'Ought to' было бы слишком формально и тяжело для планирования активностей — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for safety planning.** When giving advice about outdoor preparation, 'should' sounds helpful and safety-conscious. 'Ought to' would also be correct here, though it can sound a bit more formal for activity planning - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования безопасности.** Когда даете совет о подготовке к активному отдыху, 'should' звучит полезно и заботливо о безопасности. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для планирования активностей — сохраните его для более глубоких моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -290,8 +290,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the moral imperative of tolerance and respect in our diverse world.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральный императив терпимости и уважения в нашем разнообразном мире.",
-            incorrectFeedback: "Think about human dignity! **'Ought to' expresses moral obligation.** Respecting different cultures isn't just good advice - it's a fundamental human responsibility that creates a peaceful society. 'Should' would make it sound optional, but tolerance is really a moral duty we all share.",
-            incorrectFeedbackRu: "Подумайте о человеческом достоинстве! **'Ought to' выражает моральное обязательство.** Уважение к разным культурам — это не просто хороший совет, это основная человеческая ответственность, которая создает мирное общество. 'Should' звучало бы как вариант, но терпимость — это действительно моральный долг, который мы все разделяем."
+            incorrectFeedback: "Think about human dignity! **'Ought to' expresses moral obligation.** Respecting different cultures isn't just good advice - it's a fundamental human responsibility that creates a peaceful society. 'Should' would also be correct here, and tolerance is really a moral duty we all share.",
+            incorrectFeedbackRu: "Подумайте о человеческом достоинстве! **'Ought to' выражает моральное обязательство.** Уважение к разным культурам — это не просто хороший совет, это основная человеческая ответственность, которая создает мирное общество. 'Should' тоже будет правильным вариантом, и терпимость — это действительно моральный долг, который мы все разделяем."
         },
         {
             question: "Select the best modal:",
@@ -306,8 +306,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is perfect for enthusiastic recommendations about enjoyable experiences.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных рекомендаций о приятных впечатлениях.",
-            incorrectFeedback: "Good instinct! **'Should' is more enthusiastic and friendly.** When recommending something fun like dessert, 'should' sounds excited and warm. 'Ought to' would be too formal and serious for food recommendations - it's better saved for important moral matters.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более восторженно и дружелюбно.** Когда рекомендуете что-то приятное, как десерт, 'should' звучит взволнованно и тепло. 'Ought to' было бы слишком формально и серьезно для рекомендаций еды — лучше сохранить его для важных моральных вопросов."
+            incorrectFeedback: "Good instinct! **'Should' is more enthusiastic and friendly.** When recommending something fun like dessert, 'should' sounds excited and warm. 'Ought to' would also be correct here, though it can sound a bit more formal for food recommendations - it's better saved for important moral matters.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более восторженно и дружелюбно.** Когда рекомендуете что-то приятное, как десерт, 'should' звучит взволнованно и тепло. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для рекомендаций еды — лучше сохранить его для важных моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -322,8 +322,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the ethical responsibility of public servants to society.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность государственных служащих перед обществом.",
-            incorrectFeedback: "Think about public service! **'Ought to' shows moral obligation.** Political service isn't just a job - it's a sacred trust and moral duty to serve citizens honestly. 'Should' would make it sound like helpful advice rather than a fundamental ethical responsibility of democratic leadership.",
-            incorrectFeedbackRu: "Подумайте о государственной службе! **'Ought to' показывает моральное обязательство.** Политическая служба — это не просто работа, это священное доверие и моральный долг честно служить гражданам. 'Should' звучало бы как полезный совет, а не как основная этическая ответственность демократического лидерства."
+            incorrectFeedback: "Think about public service! **'Ought to' shows moral obligation.** Political service isn't just a job - it's a sacred trust and moral duty to serve citizens honestly. 'Should' would also be correct here, though 'ought to' places extra emphasis on the fundamental ethical responsibility of democratic leadership.",
+            incorrectFeedbackRu: "Подумайте о государственной службе! **'Ought to' показывает моральное обязательство.** Политическая служба — это не просто работа, это священное доверие и моральный долг честно служить гражданам. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает основная этическая ответственность демократического лидерства."
         },
         {
             question: "Select the correct form:",
@@ -338,8 +338,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for personal goals and practical deadlines.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для личных целей и практических дедлайнов.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for personal tasks.** When talking about work deadlines or personal goals, 'should' sounds determined and practical. 'Ought to' would be too formal and heavy for everyday work responsibilities - save it for bigger moral commitments.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для личных задач.** Когда говорите о рабочих дедлайнах или личных целях, 'should' звучит решительно и практично. 'Ought to' было бы слишком формально и тяжело для повседневных рабочих обязанностей — сохраните его для больших моральных обязательств."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for personal tasks.** When talking about work deadlines or personal goals, 'should' sounds determined and practical. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday work responsibilities - save it for bigger moral commitments.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для личных задач.** Когда говорите о рабочих дедлайнах или личных целях, 'should' звучит решительно и практично. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных рабочих обязанностей — сохраните его для больших моральных обязательств."
         }
     ]
 };
@@ -363,8 +363,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is perfect for practical advice about skill development and personal improvement.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о развитии навыков и личном совершенствовании.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for learning goals.** When giving advice about practice and skill-building, 'should' sounds encouraging and supportive. 'Ought to' would be too formal and heavy for personal hobbies - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для целей обучения.** Когда даете совет о практике и развитии навыков, 'should' звучит ободряюще и поддерживающе. 'Ought to' было бы слишком формально и тяжело для личных хобби — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for learning goals.** When giving advice about practice and skill-building, 'should' sounds encouraging and supportive. 'Ought to' would also be correct here, though it can sound a bit more formal for personal hobbies - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для целей обучения.** Когда даете совет о практике и развитии навыков, 'should' звучит ободряюще и поддерживающе. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для личных хобби — сохраните его для более глубоких моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -379,8 +379,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the ethical foundation that business relationships must be built on.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую основу, на которой должны строиться деловые отношения.",
-            incorrectFeedback: "Think about business ethics! **'Ought to' shows moral obligation.** Honesty in business isn't just good practice - it's a fundamental ethical responsibility that builds trust in society. 'Should' would make it sound optional, but integrity is really a moral imperative in commerce.",
-            incorrectFeedbackRu: "Подумайте о деловой этике! **'Ought to' показывает моральное обязательство.** Честность в бизнесе — это не просто хорошая практика, это основная этическая ответственность, которая создает доверие в обществе. 'Should' звучало бы как вариант, но честность — это действительно моральный императив в коммерции."
+            incorrectFeedback: "Think about business ethics! **'Ought to' shows moral obligation.** Honesty in business isn't just good practice - it's a fundamental ethical responsibility that builds trust in society. 'Should' would also be correct here, and integrity is really a moral imperative in commerce.",
+            incorrectFeedbackRu: "Подумайте о деловой этике! **'Ought to' показывает моральное обязательство.** Честность в бизнесе — это не просто хорошая практика, это основная этическая ответственность, которая создает доверие в обществе. 'Should' тоже будет правильным вариантом, и честность — это действительно моральный императив в коммерции."
         },
         {
             question: "Select the correct modal:",
@@ -395,8 +395,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is ideal for practical career advice and job preparation steps.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического карьерного совета и шагов подготовки к работе.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for career planning.** When talking about job applications and career moves, 'should' sounds helpful and strategic. 'Ought to' would be too formal and serious for everyday career advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования карьеры.** Когда говорите о заявлениях на работу и карьерных движениях, 'should' звучит полезно и стратегично. 'Ought to' было бы слишком формально и серьезно для повседневных карьерных советов — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for career planning.** When talking about job applications and career moves, 'should' sounds helpful and strategic. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday career advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования карьеры.** Когда говорите о заявлениях на работу и карьерных движениях, 'should' звучит полезно и стратегично. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных карьерных советов — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -411,8 +411,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral value of teaching respect as a fundamental social principle.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ценность обучения уважению как основному социальному принципу.",
-            incorrectFeedback: "Think about values education! **'Ought to' shows moral responsibility.** Teaching respect for elders isn't just helpful parenting - it's a moral obligation to pass on important values that hold society together. 'Should' would make it sound optional, but respect is really a fundamental moral lesson.",
-            incorrectFeedbackRu: "Подумайте о воспитании ценностей! **'Ought to' показывает моральную ответственность.** Обучение уважению к старшим — это не просто полезное воспитание, это моральное обязательство передать важные ценности, которые скрепляют общество. 'Should' звучало бы как вариант, но уважение — это действительно основной моральный урок."
+            incorrectFeedback: "Think about values education! **'Ought to' shows moral responsibility.** Teaching respect for elders isn't just helpful parenting - it's a moral obligation to pass on important values that hold society together. 'Should' would also be correct here, and respect is really a fundamental moral lesson.",
+            incorrectFeedbackRu: "Подумайте о воспитании ценностей! **'Ought to' показывает моральную ответственность.** Обучение уважению к старшим — это не просто полезное воспитание, это моральное обязательство передать важные ценности, которые скрепляют общество. 'Should' тоже будет правильным вариантом, и уважение — это действительно основной моральный урок."
         },
         {
             question: "Select the correct form:",
@@ -427,8 +427,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is excellent for practical financial advice and personal planning.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического финансового совета и личного планирования.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for financial planning.** When giving advice about money management, 'should' sounds helpful and wise. 'Ought to' would be too formal and heavy for everyday financial advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для финансового планирования.** Когда даете совет об управлении деньгами, 'should' звучит полезно и мудро. 'Ought to' было бы слишком формально и тяжело для повседневных финансовых советов — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for financial planning.** When giving advice about money management, 'should' sounds helpful and wise. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday financial advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для финансового планирования.** Когда даете совет об управлении деньгами, 'should' звучит полезно и мудро. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных финансовых советов — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -443,8 +443,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral responsibility that comes with leadership positions.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность, которая приходит с руководящими должностями.",
-            incorrectFeedback: "Think about leadership responsibility! **'Ought to' shows moral obligation.** Leadership isn't just about making decisions - it's about having a moral duty to inspire and guide others ethically. 'Should' would make it sound like helpful advice rather than a fundamental responsibility of leadership.",
-            incorrectFeedbackRu: "Подумайте об ответственности лидерства! **'Ought to' показывает моральное обязательство.** Лидерство — это не просто о принятии решений, это о моральном долге вдохновлять и направлять других этично. 'Should' звучало бы как полезный совет, а не как основная ответственность лидерства."
+            incorrectFeedback: "Think about leadership responsibility! **'Ought to' shows moral obligation.** Leadership isn't just about making decisions - it's about having a moral duty to inspire and guide others ethically. 'Should' would also be correct here, though 'ought to' places extra emphasis on the fundamental responsibility of leadership.",
+            incorrectFeedbackRu: "Подумайте об ответственности лидерства! **'Ought to' показывает моральное обязательство.** Лидерство — это не просто о принятии решений, это о моральном долге вдохновлять и направлять других этично. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает основная ответственность лидерства."
         },
         {
             question: "Select the best modal:",
@@ -459,8 +459,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is perfect for practical travel advice and timing recommendations.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о путешествиях и рекомендаций по времени.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical for travel planning.** When giving advice about avoiding traffic or timing trips, 'should' sounds helpful and experienced. 'Ought to' would be too formal and serious for everyday travel advice - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для планирования поездок.** Когда даете совет об избежании пробок или планировании времени поездок, 'should' звучит полезно и опытно. 'Ought to' было бы слишком формально и серьезно для повседневных советов о путешествиях — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical for travel planning.** When giving advice about avoiding traffic or timing trips, 'should' sounds helpful and experienced. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday travel advice - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для планирования поездок.** Когда даете совет об избежании пробок или планировании времени поездок, 'should' звучит полезно и опытно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов о путешествиях — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -475,8 +475,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the civic duty and moral responsibility we all share for our communities.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает гражданский долг и моральную ответственность, которую мы все разделяем за наши сообщества.",
-            incorrectFeedback: "Think about civic responsibility! **'Ought to' shows moral obligation.** Community involvement isn't just a nice suggestion - it's a fundamental moral duty that keeps democracy strong and society healthy. 'Should' would make it sound optional, but civic participation is really a moral imperative.",
-            incorrectFeedbackRu: "Подумайте о гражданской ответственности! **'Ought to' показывает моральное обязательство.** Участие в жизни сообщества — это не просто хорошее предложение, это основной моральный долг, который поддерживает демократию сильной и общество здоровым. 'Should' звучало бы как вариант, но гражданское участие — это действительно моральный императив."
+            incorrectFeedback: "Think about civic responsibility! **'Ought to' shows moral obligation.** Community involvement isn't just a nice suggestion - it's a fundamental moral duty that keeps democracy strong and society healthy. 'Should' would also be correct here, and civic participation is really a moral imperative.",
+            incorrectFeedbackRu: "Подумайте о гражданской ответственности! **'Ought to' показывает моральное обязательство.** Участие в жизни сообщества — это не просто хорошее предложение, это основной моральный долг, который поддерживает демократию сильной и общество здоровым. 'Should' тоже будет правильным вариантом, и гражданское участие — это действительно моральный императив."
         },
         {
             question: "Select the correct form:",
@@ -491,8 +491,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is ideal for practical health advice and everyday wellness tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о здоровье и повседневных советов о благополучии.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for health advice.** When giving everyday wellness tips, 'should' sounds caring and helpful. 'Ought to' would be too formal and heavy for simple health advice - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для советов о здоровье.** Когда даете повседневные советы о благополучии, 'should' звучит заботливо и полезно. 'Ought to' было бы слишком формально и тяжело для простых советов о здоровье — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for health advice.** When giving everyday wellness tips, 'should' sounds caring and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for simple health advice - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для советов о здоровье.** Когда даете повседневные советы о благополучии, 'should' звучит заботливо и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для простых советов о здоровье — сохраните его для более глубоких моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -507,8 +507,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page3'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the ethical responsibility scientists have to make knowledge accessible to society.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность ученых сделать знания доступными для общества.",
-            incorrectFeedback: "Think about scientific responsibility! **'Ought to' shows moral obligation.** Scientific research isn't just about discovery - it's about having a moral duty to share knowledge that can benefit humanity. 'Should' would make it sound like helpful advice rather than a fundamental ethical responsibility of scientific work.",
-            incorrectFeedbackRu: "Подумайте о научной ответственности! **'Ought to' показывает моральное обязательство.** Научные исследования — это не просто о открытиях, это о моральном долге делиться знаниями, которые могут принести пользу человечеству. 'Should' звучало бы как полезный совет, а не как основная этическая ответственность научной работы."
+            incorrectFeedback: "Think about scientific responsibility! **'Ought to' shows moral obligation.** Scientific research isn't just about discovery - it's about having a moral duty to share knowledge that can benefit humanity. 'Should' would also be correct here, though 'ought to' places extra emphasis on the fundamental ethical responsibility of scientific work.",
+            incorrectFeedbackRu: "Подумайте о научной ответственности! **'Ought to' показывает моральное обязательство.** Научные исследования — это не просто о открытиях, это о моральном долге делиться знаниями, которые могут принести пользу человечеству. 'Should' тоже будет правильным вариантом, хотя 'ought to' больше подчёркивает основная этическая ответственность научной работы."
         }
     ]
 };
@@ -532,8 +532,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral duty governments have to preserve biodiversity for future generations.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральный долг правительств сохранять биоразнообразие для будущих поколений.",
-            incorrectFeedback: "Think about environmental responsibility! **'Ought to' shows moral obligation.** Protecting endangered species isn't just good policy - it's a fundamental ethical duty to preserve life on Earth. 'Should' would make it sound like a suggestion, but conservation is really a moral imperative for humanity's survival.",
-            incorrectFeedbackRu: "Подумайте об экологической ответственности! **'Ought to' показывает моральное обязательство.** Защита исчезающих видов — это не просто хорошая политика, это основной этический долг сохранить жизнь на Земле. 'Should' звучало бы как предложение, но сохранение природы — это действительно моральный императив для выживания человечества."
+            incorrectFeedback: "Think about environmental responsibility! **'Ought to' shows moral obligation.** Protecting endangered species isn't just good policy - it's a fundamental ethical duty to preserve life on Earth. 'Should' would also be correct here, and conservation is really a moral imperative for humanity's survival.",
+            incorrectFeedbackRu: "Подумайте об экологической ответственности! **'Ought to' показывает моральное обязательство.** Защита исчезающих видов — это не просто хорошая политика, это основной этический долг сохранить жизнь на Земле. 'Should' тоже будет правильным вариантом, и сохранение природы — это действительно моральный императив для выживания человечества."
         },
         {
             question: "Select the best modal:",
@@ -548,8 +548,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical travel advice about comfort and preparation.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о путешествии, комфорте и подготовке.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for travel tips.** When giving advice about tour preparation, 'should' sounds helpful and experienced. 'Ought to' would be too formal and serious for everyday travel comfort - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для советов о путешествиях.** Когда даете совет о подготовке к туру, 'should' звучит полезно и опытно. 'Ought to' было бы слишком формально и серьезно для повседневного комфорта в путешествии — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for travel tips.** When giving advice about tour preparation, 'should' sounds helpful and experienced. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday travel comfort - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для советов о путешествиях.** Когда даете совет о подготовке к туру, 'should' звучит полезно и опытно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневного комфорта в путешествии — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -564,8 +564,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility wealthy nations have to support global equality.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность богатых стран поддерживать глобальное равенство.",
-            incorrectFeedback: "Think about global justice! **'Ought to' shows moral obligation.** International aid isn't just charity - it's a moral duty that wealthy nations have to create a fairer world. 'Should' would make it sound optional, but helping fight poverty is really an ethical responsibility of prosperous societies.",
-            incorrectFeedbackRu: "Подумайте о глобальной справедливости! **'Ought to' показывает моральное обязательство.** Международная помощь — это не просто благотворительность, это моральный долг богатых стран создать более справедливый мир. 'Should' звучало бы как вариант, но помощь в борьбе с бедностью — это действительно этическая ответственность процветающих обществ."
+            incorrectFeedback: "Think about global justice! **'Ought to' shows moral obligation.** International aid isn't just charity - it's a moral duty that wealthy nations have to create a fairer world. 'Should' would also be correct here, and helping fight poverty is really an ethical responsibility of prosperous societies.",
+            incorrectFeedbackRu: "Подумайте о глобальной справедливости! **'Ought to' показывает моральное обязательство.** Международная помощь — это не просто благотворительность, это моральный долг богатых стран создать более справедливый мир. 'Should' тоже будет правильным вариантом, и помощь в борьбе с бедностью — это действительно этическая ответственность процветающих обществ."
         },
         {
             question: "Select the correct modal:",
@@ -580,8 +580,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical travel planning and preparation advice.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического планирования путешествия и совета по подготовке.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for trip planning.** When organizing travel logistics, 'should' sounds helpful and organized. 'Ought to' would be too formal and heavy for everyday travel preparation - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования поездки.** Когда организуете логистику путешествия, 'should' звучит полезно и организованно. 'Ought to' было бы слишком формально и тяжело для повседневной подготовки к путешествию — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for trip planning.** When organizing travel logistics, 'should' sounds helpful and organized. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday travel preparation - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования поездки.** Когда организуете логистику путешествия, 'should' звучит полезно и организованно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневной подготовки к путешествию — сохраните его для более глубоких моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -596,8 +596,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the ethical obligation employers have to protect their workers' wellbeing.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическое обязательство работодателей защищать благополучие своих работников.",
-            incorrectFeedback: "Think about workplace ethics! **'Ought to' shows moral responsibility.** Worker safety isn't just good business practice - it's a fundamental moral obligation that employers have to protect human lives. 'Should' would make it sound like advice, but workplace safety is really an ethical imperative.",
-            incorrectFeedbackRu: "Подумайте о рабочей этике! **'Ought to' показывает моральную ответственность.** Безопасность работников — это не просто хорошая деловая практика, это основное моральное обязательство работодателей защищать человеческие жизни. 'Should' звучало бы как совет, но безопасность на рабочем месте — это действительно этический императив."
+            incorrectFeedback: "Think about workplace ethics! **'Ought to' shows moral responsibility.** Worker safety isn't just good business practice - it's a fundamental moral obligation that employers have to protect human lives. 'Should' would also be correct here, and workplace safety is really an ethical imperative.",
+            incorrectFeedbackRu: "Подумайте о рабочей этике! **'Ought to' показывает моральную ответственность.** Безопасность работников — это не просто хорошая деловая практика, это основное моральное обязательство работодателей защищать человеческие жизни. 'Should' тоже будет правильным вариантом, и безопасность на рабочем месте — это действительно этический императив."
         },
         {
             question: "Select the correct form:",
@@ -612,8 +612,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical advice about useful life skills and safety preparation.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического совета о полезных жизненных навыках и подготовке к безопасности.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for skill development.** When recommending useful abilities like first aid, 'should' sounds encouraging and wise. 'Ought to' would be too formal and serious for personal skill advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для развития навыков.** Когда рекомендуете полезные способности, как первая помощь, 'should' звучит ободряюще и мудро. 'Ought to' было бы слишком формально и серьезно для советов о личных навыках — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for skill development.** When recommending useful abilities like first aid, 'should' sounds encouraging and wise. 'Ought to' would also be correct here, though it can sound a bit more formal for personal skill advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для развития навыков.** Когда рекомендуете полезные способности, как первая помощь, 'should' звучит ободряюще и мудро. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для советов о личных навыках — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -628,8 +628,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the ethical responsibility tech companies have to safeguard user privacy.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность технологических компаний защищать конфиденциальность пользователей.",
-            incorrectFeedback: "Think about digital rights! **'Ought to' shows moral obligation.** Data protection isn't just good customer service - it's a fundamental ethical duty that tech companies have to respect human privacy. 'Should' would make it sound optional, but protecting personal information is really a moral imperative in the digital age.",
-            incorrectFeedbackRu: "Подумайте о цифровых правах! **'Ought to' показывает моральное обязательство.** Защита данных — это не просто хорошее обслуживание клиентов, это основной этический долг технологических компаний уважать человеческую конфиденциальность. 'Should' звучало бы как вариант, но защита личной информации — это действительно моральный императив в цифровую эпоху."
+            incorrectFeedback: "Think about digital rights! **'Ought to' shows moral obligation.** Data protection isn't just good customer service - it's a fundamental ethical duty that tech companies have to respect human privacy. 'Should' would also be correct here, and protecting personal information is really a moral imperative in the digital age.",
+            incorrectFeedbackRu: "Подумайте о цифровых правах! **'Ought to' показывает моральное обязательство.** Защита данных — это не просто хорошее обслуживание клиентов, это основной этический долг технологических компаний уважать человеческую конфиденциальность. 'Should' тоже будет правильным вариантом, и защита личной информации — это действительно моральный императив в цифровую эпоху."
         },
         {
             question: "Select the best modal:",
@@ -644,8 +644,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical preparation advice and personal planning.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по подготовке и личного планирования.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical for personal preparation.** When planning outdoor activities, 'should' sounds organized and sensible. 'Ought to' would be too formal and heavy for everyday preparation tasks - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для личной подготовки.** Когда планируете активности на природе, 'should' звучит организованно и разумно. 'Ought to' было бы слишком формально и тяжело для повседневных задач подготовки — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical for personal preparation.** When planning outdoor activities, 'should' sounds organized and sensible. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday preparation tasks - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для личной подготовки.** Когда планируете активности на природе, 'should' звучит организованно и разумно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных задач подготовки — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -660,8 +660,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the ethical responsibility financial institutions have to serve society honestly.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность финансовых учреждений честно служить обществу.",
-            incorrectFeedback: "Think about financial ethics! **'Ought to' shows moral obligation.** Banking isn't just about making profit - it's about having a moral duty to handle people's money with integrity and trust. 'Should' would make it sound like advice, but financial transparency is really an ethical imperative for society's stability.",
-            incorrectFeedbackRu: "Подумайте о финансовой этике! **'Ought to' показывает моральное обязательство.** Банковское дело — это не просто о получении прибыли, это о моральном долге обращаться с деньгами людей с честностью и доверием. 'Should' звучало бы как совет, но финансовая прозрачность — это действительно этический императив для стабильности общества."
+            incorrectFeedback: "Think about financial ethics! **'Ought to' shows moral obligation.** Banking isn't just about making profit - it's about having a moral duty to handle people's money with integrity and trust. 'Should' would also be correct here, and financial transparency is really an ethical imperative for society's stability.",
+            incorrectFeedbackRu: "Подумайте о финансовой этике! **'Ought to' показывает моральное обязательство.** Банковское дело — это не просто о получении прибыли, это о моральном долге обращаться с деньгами людей с честностью и доверием. 'Should' тоже будет правильным вариантом, и финансовая прозрачность — это действительно этический императив для стабильности общества."
         },
         {
             question: "Select the correct form:",
@@ -676,8 +676,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical outdoor advice and hiking preparation tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета на природе и советов по подготовке к походу.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for outdoor preparation.** When giving hiking advice, 'should' sounds experienced and helpful. 'Ought to' would be too formal and serious for adventure planning - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для подготовки на природе.** Когда даете советы о походах, 'should' звучит опытно и полезно. 'Ought to' было бы слишком формально и серьезно для планирования приключений — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for outdoor preparation.** When giving hiking advice, 'should' sounds experienced and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for adventure planning - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для подготовки на природе.** Когда даете советы о походах, 'should' звучит опытно и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для планирования приключений — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -701,8 +701,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral foundation that promise-keeping provides for all relationships.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную основу, которую соблюдение обещаний обеспечивает для всех отношений.",
-            incorrectFeedback: "Think about trust and integrity! **'Ought to' shows moral obligation.** Keeping promises isn't just nice behavior - it's a fundamental moral duty that makes society function. 'Should' would make it sound optional, but trustworthiness is really an ethical foundation of human relationships.",
-            incorrectFeedbackRu: "Подумайте о доверии и честности! **'Ought to' показывает моральное обязательство.** Соблюдение обещаний — это не просто хорошее поведение, это основной моральный долг, который заставляет общество функционировать. 'Should' звучало бы как вариант, но надежность — это действительно этическая основа человеческих отношений."
+            incorrectFeedback: "Think about trust and integrity! **'Ought to' shows moral obligation.** Keeping promises isn't just nice behavior - it's a fundamental moral duty that makes society function. 'Should' would also be correct here, and trustworthiness is really an ethical foundation of human relationships.",
+            incorrectFeedbackRu: "Подумайте о доверии и честности! **'Ought to' показывает моральное обязательство.** Соблюдение обещаний — это не просто хорошее поведение, это основной моральный долг, который заставляет общество функционировать. 'Should' тоже будет правильным вариантом, и надежность — это действительно этическая основа человеческих отношений."
         },
         {
             question: "Select the best modal:",
@@ -717,8 +717,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for enthusiastic suggestions about enjoyable experiences.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных предложений о приятных впечатлениях.",
-            incorrectFeedback: "Good instinct! **'Should' is more enthusiastic for fun activities.** When suggesting enjoyable moments like photography, 'should' sounds excited and encouraging. 'Ought to' would be too formal and serious for creative hobbies - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более восторженно для веселых занятий.** Когда предлагаете приятные моменты, как фотография, 'should' звучит взволнованно и ободряюще. 'Ought to' было бы слишком формально и серьезно для творческих хобби — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more enthusiastic for fun activities.** When suggesting enjoyable moments like photography, 'should' sounds excited and encouraging. 'Ought to' would also be correct here, though it can sound a bit more formal for creative hobbies - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более восторженно для веселых занятий.** Когда предлагаете приятные моменты, как фотография, 'should' звучит взволнованно и ободряюще. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для творческих хобби — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -733,8 +733,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the fundamental moral principle of personal accountability.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает основной моральный принцип личной ответственности.",
-            incorrectFeedback: "Think about personal responsibility! **'Ought to' shows moral obligation.** Taking responsibility isn't just mature behavior - it's a fundamental moral duty that defines what it means to be an adult. 'Should' would make it sound like advice, but accountability is really an ethical cornerstone of human dignity.",
-            incorrectFeedbackRu: "Подумайте о личной ответственности! **'Ought to' показывает моральное обязательство.** Принятие ответственности — это не просто зрелое поведение, это основной моральный долг, который определяет, что значит быть взрослым. 'Should' звучало бы как совет, но подотчетность — это действительно этический краеугольный камень человеческого достоинства."
+            incorrectFeedback: "Think about personal responsibility! **'Ought to' shows moral obligation.** Taking responsibility isn't just mature behavior - it's a fundamental moral duty that defines what it means to be an adult. 'Should' would also be correct here, and accountability is really an ethical cornerstone of human dignity.",
+            incorrectFeedbackRu: "Подумайте о личной ответственности! **'Ought to' показывает моральное обязательство.** Принятие ответственности — это не просто зрелое поведение, это основной моральный долг, который определяет, что значит быть взрослым. 'Should' тоже будет правильным вариантом, и подотчетность — это действительно этический краеугольный камень человеческого достоинства."
         },
         {
             question: "Select the correct modal:",
@@ -749,8 +749,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical advice about organization and productivity.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета об организации и продуктивности.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for personal organization.** When planning work tasks and productivity, 'should' sounds efficient and helpful. 'Ought to' would be too formal and heavy for everyday organizational advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для личной организации.** Когда планируете рабочие задачи и продуктивность, 'should' звучит эффективно и полезно. 'Ought to' было бы слишком формально и тяжело для повседневных советов по организации — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for personal organization.** When planning work tasks and productivity, 'should' sounds efficient and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday organizational advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для личной организации.** Когда планируете рабочие задачи и продуктивность, 'should' звучит эффективно и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов по организации — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -765,8 +765,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the sacred moral bond and responsibility parents have toward their children.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священную моральную связь и ответственность, которую родители имеют по отношению к своим детям.",
-            incorrectFeedback: "Think about parental responsibility! **'Ought to' shows moral obligation.** Parental love isn't just natural feeling - it's a fundamental moral duty that shapes children's lives and futures. 'Should' would make it sound optional, but unconditional love is really a sacred responsibility of parenthood.",
-            incorrectFeedbackRu: "Подумайте о родительской ответственности! **'Ought to' показывает моральное обязательство.** Родительская любовь — это не просто естественное чувство, это основной моральный долг, который формирует жизнь и будущее детей. 'Should' звучало бы как вариант, но безусловная любовь — это действительно священная ответственность родительства."
+            incorrectFeedback: "Think about parental responsibility! **'Ought to' shows moral obligation.** Parental love isn't just natural feeling - it's a fundamental moral duty that shapes children's lives and futures. 'Should' would also be correct here, and unconditional love is really a sacred responsibility of parenthood.",
+            incorrectFeedbackRu: "Подумайте о родительской ответственности! **'Ought to' показывает моральное обязательство.** Родительская любовь — это не просто естественное чувство, это основной моральный долг, который формирует жизнь и будущее детей. 'Should' тоже будет правильным вариантом, и безусловная любовь — это действительно священная ответственность родительства."
         },
         {
             question: "Select the correct form:",
@@ -781,8 +781,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for enthusiastic travel recommendations and cultural experiences.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для восторженных рекомендаций о путешествиях и культурных впечатлениях.",
-            incorrectFeedback: "Good thinking! **'Should' is more enthusiastic for travel experiences.** When recommending cultural activities like trying food, 'should' sounds excited and adventurous. 'Ought to' would be too formal and serious for enjoyable travel advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более восторженно для впечатлений от путешествий.** Когда рекомендуете культурные активности, как попробовать еду, 'should' звучит взволнованно и авантюрно. 'Ought to' было бы слишком формально и серьезно для приятных советов о путешествиях — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more enthusiastic for travel experiences.** When recommending cultural activities like trying food, 'should' sounds excited and adventurous. 'Ought to' would also be correct here, though it can sound a bit more formal for enjoyable travel advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более восторженно для впечатлений от путешествий.** Когда рекомендуете культурные активности, как попробовать еду, 'should' звучит взволнованно и авантюрно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для приятных советов о путешествиях — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -797,8 +797,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the ethical foundation of justice and the moral duty of judicial fairness.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую основу правосудия и моральный долг судебной справедливости.",
-            incorrectFeedback: "Think about justice and fairness! **'Ought to' shows moral obligation.** Judicial impartiality isn't just professional conduct - it's a sacred moral duty that protects society's faith in justice. 'Should' would make it sound like advice, but judicial fairness is really an ethical cornerstone of civilized society.",
-            incorrectFeedbackRu: "Подумайте о справедливости и честности! **'Ought to' показывает моральное обязательство.** Судебная беспристрастность — это не просто профессиональное поведение, это священный моральный долг, который защищает веру общества в справедливость. 'Should' звучало бы как совет, но судебная справедливость — это действительно этический краеугольный камень цивилизованного общества."
+            incorrectFeedback: "Think about justice and fairness! **'Ought to' shows moral obligation.** Judicial impartiality isn't just professional conduct - it's a sacred moral duty that protects society's faith in justice. 'Should' would also be correct here, and judicial fairness is really an ethical cornerstone of civilized society.",
+            incorrectFeedbackRu: "Подумайте о справедливости и честности! **'Ought to' показывает моральное обязательство.** Судебная беспристрастность — это не просто профессиональное поведение, это священный моральный долг, который защищает веру общества в справедливость. 'Should' тоже будет правильным вариантом, и судебная справедливость — это действительно этический краеугольный камень цивилизованного общества."
         },
         {
             question: "Select the best modal:",
@@ -813,8 +813,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical travel advice and timing recommendations.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о путешествиях и рекомендаций по времени.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical for travel logistics.** When giving airport timing advice, 'should' sounds experienced and helpful. 'Ought to' would be too formal and serious for everyday travel planning - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для логистики путешествий.** Когда даете совет о времени в аэропорту, 'should' звучит опытно и полезно. 'Ought to' было бы слишком формально и серьезно для повседневного планирования путешествий — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical for travel logistics.** When giving airport timing advice, 'should' sounds experienced and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday travel planning - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для логистики путешествий.** Когда даете совет о времени в аэропорту, 'should' звучит опытно и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневного планирования путешествий — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -829,8 +829,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the universal moral principle of human dignity that applies to everyone.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает универсальный моральный принцип человеческого достоинства, который применим ко всем.",
-            incorrectFeedback: "Think about human dignity! **'Ought to' shows moral obligation.** Treating others with respect isn't just polite behavior - it's a fundamental moral duty that defines our humanity. 'Should' would make it sound optional, but human dignity is really a universal ethical imperative.",
-            incorrectFeedbackRu: "Подумайте о человеческом достоинстве! **'Ought to' показывает моральное обязательство.** Обращение с другими с уважением — это не просто вежливое поведение, это основной моральный долг, который определяет нашу человечность. 'Should' звучало бы как вариант, но человеческое достоинство — это действительно универсальный этический императив."
+            incorrectFeedback: "Think about human dignity! **'Ought to' shows moral obligation.** Treating others with respect isn't just polite behavior - it's a fundamental moral duty that defines our humanity. 'Should' would also be correct here, and human dignity is really a universal ethical imperative.",
+            incorrectFeedbackRu: "Подумайте о человеческом достоинстве! **'Ought to' показывает моральное обязательство.** Обращение с другими с уважением — это не просто вежливое поведение, это основной моральный долг, который определяет нашу человечность. 'Should' тоже будет правильным вариантом, и человеческое достоинство — это действительно универсальный этический императив."
         },
         {
             question: "Select the correct form:",
@@ -845,8 +845,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical advice about personal preparation and hospitality.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о личной подготовке и гостеприимстве.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for personal tasks.** When planning to welcome friends, 'should' sounds considerate and organized. 'Ought to' would be too formal and heavy for everyday household preparation - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для личных задач.** Когда планируете принимать друзей, 'should' звучит внимательно и организованно. 'Ought to' было бы слишком формально и тяжело для повседневной подготовки дома — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for personal tasks.** When planning to welcome friends, 'should' sounds considerate and organized. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday household preparation - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для личных задач.** Когда планируете принимать друзей, 'should' звучит внимательно и организованно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневной подготовки дома — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -870,8 +870,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral responsibility educational institutions have to ensure fairness and equality.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность образовательных учреждений обеспечивать справедливость и равенство.",
-            incorrectFeedback: "Think about educational equality! **'Ought to' shows moral obligation.** Equal access to education isn't just good policy - it's a fundamental ethical duty that universities have to create a just society. 'Should' would make it sound optional, but educational fairness is really a moral imperative for social progress.",
-            incorrectFeedbackRu: "Подумайте о равенстве в образовании! **'Ought to' показывает моральное обязательство.** Равный доступ к образованию — это не просто хорошая политика, это основной этический долг университетов создавать справедливое общество. 'Should' звучало бы как вариант, но справедливость в образовании — это действительно моральный императив для социального прогресса."
+            incorrectFeedback: "Think about educational equality! **'Ought to' shows moral obligation.** Equal access to education isn't just good policy - it's a fundamental ethical duty that universities have to create a just society. 'Should' would also be correct here, and educational fairness is really a moral imperative for social progress.",
+            incorrectFeedbackRu: "Подумайте о равенстве в образовании! **'Ought to' показывает моральное обязательство.** Равный доступ к образованию — это не просто хорошая политика, это основной этический долг университетов создавать справедливое общество. 'Should' тоже будет правильным вариантом, и справедливость в образовании — это действительно моральный императив для социального прогресса."
         },
         {
             question: "Select the best modal:",
@@ -886,8 +886,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical technology advice and data protection tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о технологиях и советов по защите данных.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for tech maintenance.** When giving computer advice, 'should' sounds helpful and experienced. 'Ought to' would be too formal and serious for everyday technology tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для технического обслуживания.** Когда даете совет о компьютерах, 'should' звучит полезно и опытно. 'Ought to' было бы слишком формально и серьезно для повседневных технических советов — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for tech maintenance.** When giving computer advice, 'should' sounds helpful and experienced. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday technology tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для технического обслуживания.** Когда даете совет о компьютерах, 'should' звучит полезно и опытно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных технических советов — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -902,8 +902,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the ethical responsibility educators have to provide unbiased treatment.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность педагогов обеспечивать беспристрастное отношение.",
-            incorrectFeedback: "Think about educational ethics! **'Ought to' shows moral obligation.** Fair treatment of students isn't just good teaching - it's a fundamental moral duty that shapes young minds and futures. 'Should' would make it sound like advice, but educational equality is really an ethical cornerstone of learning.",
-            incorrectFeedbackRu: "Подумайте об образовательной этике! **'Ought to' показывает моральное обязательство.** Справедливое отношение к студентам — это не просто хорошее преподавание, это основной моральный долг, который формирует молодые умы и будущее. 'Should' звучало бы как совет, но равенство в образовании — это действительно этический краеугольный камень обучения."
+            incorrectFeedback: "Think about educational ethics! **'Ought to' shows moral obligation.** Fair treatment of students isn't just good teaching - it's a fundamental moral duty that shapes young minds and futures. 'Should' would also be correct here, and educational equality is really an ethical cornerstone of learning.",
+            incorrectFeedbackRu: "Подумайте об образовательной этике! **'Ought to' показывает моральное обязательство.** Справедливое отношение к студентам — это не просто хорошее преподавание, это основной моральный долг, который формирует молодые умы и будущее. 'Should' тоже будет правильным вариантом, и равенство в образовании — это действительно этический краеугольный камень обучения."
         },
         {
             question: "Select the correct modal:",
@@ -918,8 +918,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical travel preparation and language learning advice.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практической подготовки к путешествию и совета по изучению языка.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for trip planning.** When preparing for travel with technology, 'should' sounds organized and helpful. 'Ought to' would be too formal and heavy for everyday app recommendations - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования поездки.** Когда готовитесь к путешествию с технологиями, 'should' звучит организованно и полезно. 'Ought to' было бы слишком формально и тяжело для повседневных рекомендаций приложений — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for trip planning.** When preparing for travel with technology, 'should' sounds organized and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday app recommendations - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования поездки.** Когда готовитесь к путешествию с технологиями, 'should' звучит организованно и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных рекомендаций приложений — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -934,8 +934,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the ethical obligation tech platforms have to protect users from harmful material.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическое обязательство технологических платформ защищать пользователей от вредного контента.",
-            incorrectFeedback: "Think about online safety! **'Ought to' shows moral responsibility.** Content moderation isn't just platform management - it's a fundamental moral duty to protect society from harm. 'Should' would make it sound optional, but removing dangerous content is really an ethical imperative for digital safety.",
-            incorrectFeedbackRu: "Подумайте о безопасности онлайн! **'Ought to' показывает моральную ответственность.** Модерация контента — это не просто управление платформой, это основной моральный долг защитить общество от вреда. 'Should' звучало бы как вариант, но удаление опасного контента — это действительно этический императив для цифровой безопасности."
+            incorrectFeedback: "Think about online safety! **'Ought to' shows moral responsibility.** Content moderation isn't just platform management - it's a fundamental moral duty to protect society from harm. 'Should' would also be correct here, and removing dangerous content is really an ethical imperative for digital safety.",
+            incorrectFeedbackRu: "Подумайте о безопасности онлайн! **'Ought to' показывает моральную ответственность.** Модерация контента — это не просто управление платформой, это основной моральный долг защитить общество от вреда. 'Should' тоже будет правильным вариантом, и удаление опасного контента — это действительно этический императив для цифровой безопасности."
         },
         {
             question: "Select the correct form:",
@@ -950,8 +950,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical educational advice and study recommendations.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического образовательного совета и рекомендаций по учебе.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for study advice.** When recommending learning tools, 'should' sounds encouraging and supportive. 'Ought to' would be too formal and serious for everyday academic tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для советов по учебе.** Когда рекомендуете инструменты обучения, 'should' звучит ободряюще и поддерживающе. 'Ought to' было бы слишком формально и серьезно для повседневных академических советов — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for study advice.** When recommending learning tools, 'should' sounds encouraging and supportive. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday academic tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для советов по учебе.** Когда рекомендуете инструменты обучения, 'should' звучит ободряюще и поддерживающе. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных академических советов — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -966,8 +966,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral responsibility of creating inclusive technology for everyone.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность создания инклюзивных технологий для всех.",
-            incorrectFeedback: "Think about digital inclusion! **'Ought to' shows moral obligation.** Accessibility in software isn't just good design - it's a fundamental ethical duty to ensure technology serves everyone equally. 'Should' would make it sound optional, but inclusive design is really a moral imperative for human dignity.",
-            incorrectFeedbackRu: "Подумайте о цифровой инклюзивности! **'Ought to' показывает моральное обязательство.** Доступность в программном обеспечении — это не просто хороший дизайн, это основной этический долг обеспечить, чтобы технологии служили всем равно. 'Should' звучало бы как вариант, но инклюзивный дизайн — это действительно моральный императив для человеческого достоинства."
+            incorrectFeedback: "Think about digital inclusion! **'Ought to' shows moral obligation.** Accessibility in software isn't just good design - it's a fundamental ethical duty to ensure technology serves everyone equally. 'Should' would also be correct here, and inclusive design is really a moral imperative for human dignity.",
+            incorrectFeedbackRu: "Подумайте о цифровой инклюзивности! **'Ought to' показывает моральное обязательство.** Доступность в программном обеспечении — это не просто хороший дизайн, это основной этический долг обеспечить, чтобы технологии служили всем равно. 'Should' тоже будет правильным вариантом, и инклюзивный дизайн — это действительно моральный императив для человеческого достоинства."
         },
         {
             question: "Select the best modal:",
@@ -982,8 +982,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical cybersecurity advice and device protection tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по кибербезопасности и защите устройств.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical for security advice.** When giving technology protection tips, 'should' sounds knowledgeable and helpful. 'Ought to' would be too formal and serious for everyday tech security - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для советов по безопасности.** Когда даете советы по защите технологий, 'should' звучит знающе и полезно. 'Ought to' было бы слишком формально и серьезно для повседневной технической безопасности — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical for security advice.** When giving technology protection tips, 'should' sounds knowledgeable and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday tech security - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для советов по безопасности.** Когда даете советы по защите технологий, 'should' звучит знающе и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневной технической безопасности — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -998,8 +998,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility schools have to equip students for tomorrow's world.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность школ подготовить студентов к завтрашнему миру.",
-            incorrectFeedback: "Think about educational responsibility! **'Ought to' shows moral obligation.** Digital preparation isn't just curriculum planning - it's a fundamental moral duty schools have to prepare young people for their futures. 'Should' would make it sound optional, but future readiness is really an ethical imperative of education.",
-            incorrectFeedbackRu: "Подумайте об образовательной ответственности! **'Ought to' показывает моральное обязательство.** Цифровая подготовка — это не просто планирование учебной программы, это основной моральный долг школ подготовить молодых людей к их будущему. 'Should' звучало бы как вариант, но готовность к будущему — это действительно этический императив образования."
+            incorrectFeedback: "Think about educational responsibility! **'Ought to' shows moral obligation.** Digital preparation isn't just curriculum planning - it's a fundamental moral duty schools have to prepare young people for their futures. 'Should' would also be correct here, and future readiness is really an ethical imperative of education.",
+            incorrectFeedbackRu: "Подумайте об образовательной ответственности! **'Ought to' показывает моральное обязательство.** Цифровая подготовка — это не просто планирование учебной программы, это основной моральный долг школ подготовить молодых людей к их будущему. 'Should' тоже будет правильным вариантом, и готовность к будущему — это действительно этический императив образования."
         },
         {
             question: "Select the correct form:",
@@ -1014,8 +1014,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical study advice and concentration tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по учебе и советов по концентрации.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for study habits.** When giving productivity advice, 'should' sounds helpful and wise. 'Ought to' would be too formal and heavy for everyday study tips - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для учебных привычек.** Когда даете совет по продуктивности, 'should' звучит полезно и мудро. 'Ought to' было бы слишком формально и тяжело для повседневных советов по учебе — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for study habits.** When giving productivity advice, 'should' sounds helpful and wise. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday study tips - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для учебных привычек.** Когда даете совет по продуктивности, 'should' звучит полезно и мудро. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов по учебе — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -1039,8 +1039,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the sacred ethical duty medical professionals have to protect patient privacy.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священный этический долг медицинских работников защищать конфиденциальность пациентов.",
-            incorrectFeedback: "Think about medical ethics! **'Ought to' shows moral obligation.** Patient confidentiality isn't just professional practice - it's a fundamental ethical duty that protects human dignity and trust. 'Should' would make it sound optional, but medical privacy is really a sacred moral imperative of healthcare.",
-            incorrectFeedbackRu: "Подумайте о медицинской этике! **'Ought to' показывает моральное обязательство.** Конфиденциальность пациентов — это не просто профессиональная практика, это основной этический долг, который защищает человеческое достоинство и доверие. 'Should' звучало бы как вариант, но медицинская конфиденциальность — это действительно священный моральный императив здравоохранения."
+            incorrectFeedback: "Think about medical ethics! **'Ought to' shows moral obligation.** Patient confidentiality isn't just professional practice - it's a fundamental ethical duty that protects human dignity and trust. 'Should' would also be correct here, and medical privacy is really a sacred moral imperative of healthcare.",
+            incorrectFeedbackRu: "Подумайте о медицинской этике! **'Ought to' показывает моральное обязательство.** Конфиденциальность пациентов — это не просто профессиональная практика, это основной этический долг, который защищает человеческое достоинство и доверие. 'Should' тоже будет правильным вариантом, и медицинская конфиденциальность — это действительно священный моральный императив здравоохранения."
         },
         {
             question: "Select the best modal:",
@@ -1055,8 +1055,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical fitness advice and injury prevention tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по фитнесу и советов по предотвращению травм.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for fitness advice.** When giving exercise tips, 'should' sounds knowledgeable and caring. 'Ought to' would be too formal and serious for everyday workout advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для советов по фитнесу.** Когда даете советы по упражнениям, 'should' звучит знающе и заботливо. 'Ought to' было бы слишком формально и серьезно для повседневных советов по тренировкам — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for fitness advice.** When giving exercise tips, 'should' sounds knowledgeable and caring. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday workout advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для советов по фитнесу.** Когда даете советы по упражнениям, 'should' звучит знающе и заботливо. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов по тренировкам — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -1071,8 +1071,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral obligation of community solidarity and mutual support.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральное обязательство общественной солидарности и взаимной поддержки.",
-            incorrectFeedback: "Think about community spirit! **'Ought to' shows moral responsibility.** Helping neighbors isn't just nice behavior - it's a fundamental moral duty that creates strong, caring communities. 'Should' would make it sound optional, but community support is really an ethical foundation of society.",
-            incorrectFeedbackRu: "Подумайте о духе сообщества! **'Ought to' показывает моральную ответственность.** Помощь соседям — это не просто хорошее поведение, это основной моральный долг, который создает сильные, заботливые сообщества. 'Should' звучало бы как вариант, но поддержка сообщества — это действительно этическая основа общества."
+            incorrectFeedback: "Think about community spirit! **'Ought to' shows moral responsibility.** Helping neighbors isn't just nice behavior - it's a fundamental moral duty that creates strong, caring communities. 'Should' would also be correct here, and community support is really an ethical foundation of society.",
+            incorrectFeedbackRu: "Подумайте о духе сообщества! **'Ought to' показывает моральную ответственность.** Помощь соседям — это не просто хорошее поведение, это основной моральный долг, который создает сильные, заботливые сообщества. 'Should' тоже будет правильным вариантом, и поддержка сообщества — это действительно этическая основа общества."
         },
         {
             question: "Select the correct modal:",
@@ -1087,8 +1087,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical event planning and hospitality preparation.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического планирования мероприятий и подготовки к гостеприимству.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for party planning.** When organizing social events, 'should' sounds thoughtful and prepared. 'Ought to' would be too formal and serious for dinner party preparation - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования вечеринки.** Когда организуете социальные мероприятия, 'should' звучит внимательно и подготовленно. 'Ought to' было бы слишком формально и серьезно для подготовки к ужину — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for party planning.** When organizing social events, 'should' sounds thoughtful and prepared. 'Ought to' would also be correct here, though it can sound a bit more formal for dinner party preparation - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для планирования вечеринки.** Когда организуете социальные мероприятия, 'should' звучит внимательно и подготовленно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для подготовки к ужину — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -1103,8 +1103,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the ethical responsibility doctors have to maintain current knowledge for patient care.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность врачей поддерживать актуальные знания для ухода за пациентами.",
-            incorrectFeedback: "Think about professional responsibility! **'Ought to' shows moral obligation.** Continuing medical education isn't just career development - it's a fundamental ethical duty to provide the best possible patient care. 'Should' would make it sound optional, but lifelong learning is really a moral imperative in healthcare.",
-            incorrectFeedbackRu: "Подумайте о профессиональной ответственности! **'Ought to' показывает моральное обязательство.** Непрерывное медицинское образование — это не просто развитие карьеры, это основной этический долг обеспечивать лучший возможный уход за пациентами. 'Should' звучало бы как вариант, но обучение на протяжении всей жизни — это действительно моральный императив в здравоохранении."
+            incorrectFeedback: "Think about professional responsibility! **'Ought to' shows moral obligation.** Continuing medical education isn't just career development - it's a fundamental ethical duty to provide the best possible patient care. 'Should' would also be correct here, and lifelong learning is really a moral imperative in healthcare.",
+            incorrectFeedbackRu: "Подумайте о профессиональной ответственности! **'Ought to' показывает моральное обязательство.** Непрерывное медицинское образование — это не просто развитие карьеры, это основной этический долг обеспечивать лучший возможный уход за пациентами. 'Should' тоже будет правильным вариантом, и обучение на протяжении всей жизни — это действительно моральный императив в здравоохранении."
         },
         {
             question: "Select the correct form:",
@@ -1119,8 +1119,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical hygiene advice and health maintenance tips.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического совета по гигиене и советов по поддержанию здоровья.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for hygiene habits.** When giving basic health advice, 'should' sounds caring and sensible. 'Ought to' would be too formal and heavy for everyday hygiene tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для гигиенических привычек.** Когда даете основные советы по здоровью, 'should' звучит заботливо и разумно. 'Ought to' было бы слишком формально и тяжело для повседневных советов по гигиене — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for hygiene habits.** When giving basic health advice, 'should' sounds caring and sensible. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday hygiene tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для гигиенических привычек.** Когда даете основные советы по здоровью, 'should' звучит заботливо и разумно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов по гигиене — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -1135,8 +1135,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral virtue and ethical commitment that defines true volunteerism.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную добродетель и этическую приверженность, которая определяет истинное волонтерство.",
-            incorrectFeedback: "Think about service and compassion! **'Ought to' shows moral obligation.** Volunteering isn't just helping out - it's a fundamental moral calling to serve humanity with genuine care. 'Should' would make it sound like advice, but selfless service is really an ethical ideal of human goodness.",
-            incorrectFeedbackRu: "Подумайте о служении и сострадании! **'Ought to' показывает моральное обязательство.** Волонтерство — это не просто помощь, это основное моральное призвание служить человечеству с искренней заботой. 'Should' звучало бы как совет, но бескорыстное служение — это действительно этический идеал человеческой доброты."
+            incorrectFeedback: "Think about service and compassion! **'Ought to' shows moral obligation.** Volunteering isn't just helping out - it's a fundamental moral calling to serve humanity with genuine care. 'Should' would also be correct here, and selfless service is really an ethical ideal of human goodness.",
+            incorrectFeedbackRu: "Подумайте о служении и сострадании! **'Ought to' показывает моральное обязательство.** Волонтерство — это не просто помощь, это основное моральное призвание служить человечеству с искренней заботой. 'Should' тоже будет правильным вариантом, и бескорыстное служение — это действительно этический идеал человеческой доброты."
         },
         {
             question: "Select the best modal:",
@@ -1151,8 +1151,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for enthusiastic suggestions about activities and new experiences.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных предложений об активностях и новых впечатлениях.",
-            incorrectFeedback: "Smart thinking! **'Should' is more enthusiastic for activity suggestions.** When recommending fun places to visit, 'should' sounds excited and encouraging. 'Ought to' would be too formal and serious for leisure recommendations - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более восторженно для предложений активностей.** Когда рекомендуете веселые места для посещения, 'should' звучит взволнованно и ободряюще. 'Ought to' было бы слишком формально и серьезно для рекомендаций досуга — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more enthusiastic for activity suggestions.** When recommending fun places to visit, 'should' sounds excited and encouraging. 'Ought to' would also be correct here, though it can sound a bit more formal for leisure recommendations - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более восторженно для предложений активностей.** Когда рекомендуете веселые места для посещения, 'should' звучит взволнованно и ободряюще. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для рекомендаций досуга — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -1167,8 +1167,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility communities have to care for those in need.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность сообществ заботиться о нуждающихся.",
-            incorrectFeedback: "Think about social responsibility! **'Ought to' shows moral obligation.** Supporting vulnerable people isn't just community kindness - it's a fundamental moral duty that defines what it means to be human. 'Should' would make it sound optional, but caring for others is really an ethical cornerstone of civilization.",
-            incorrectFeedbackRu: "Подумайте о социальной ответственности! **'Ought to' показывает моральное обязательство.** Поддержка уязвимых людей — это не просто доброта сообщества, это основной моральный долг, который определяет, что значит быть человеком. 'Should' звучало бы как вариант, но забота о других — это действительно этический краеугольный камень цивилизации."
+            incorrectFeedback: "Think about social responsibility! **'Ought to' shows moral obligation.** Supporting vulnerable people isn't just community kindness - it's a fundamental moral duty that defines what it means to be human. 'Should' would also be correct here, and caring for others is really an ethical cornerstone of civilization.",
+            incorrectFeedbackRu: "Подумайте о социальной ответственности! **'Ought to' показывает моральное обязательство.** Поддержка уязвимых людей — это не просто доброта сообщества, это основной моральный долг, который определяет, что значит быть человеком. 'Should' тоже будет правильным вариантом, и забота о других — это действительно этический краеугольный камень цивилизации."
         },
         {
             question: "Select the correct form:",
@@ -1183,8 +1183,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical health advice and seasonal wellness tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по здоровью и сезонных советов по благополучию.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for health advice.** When giving wellness tips, 'should' sounds caring and knowledgeable. 'Ought to' would be too formal and heavy for everyday health guidance - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для советов по здоровью.** Когда даете советы по благополучию, 'should' звучит заботливо и знающе. 'Ought to' было бы слишком формально и тяжело для повседневного руководства по здоровью — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for health advice.** When giving wellness tips, 'should' sounds caring and knowledgeable. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday health guidance - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для советов по здоровью.** Когда даете советы по благополучию, 'should' звучит заботливо и знающе. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневного руководства по здоровью — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -1208,8 +1208,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the sacred professional duty lawyers have to uphold justice impartially.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священный профессиональный долг юристов беспристрастно поддерживать справедливость.",
-            incorrectFeedback: "Think about legal ethics! **'Ought to' shows moral obligation.** Legal representation isn't just professional service - it's a fundamental ethical duty that protects the justice system. 'Should' would make it sound optional, but defending clients fairly is really a moral cornerstone of legal practice.",
-            incorrectFeedbackRu: "Подумайте о юридической этике! **'Ought to' показывает моральное обязательство.** Правовое представительство — это не просто профессиональная услуга, это основной этический долг, который защищает систему правосудия. 'Should' звучало бы как вариант, но справедливая защита клиентов — это действительно моральный краеугольный камень юридической практики."
+            incorrectFeedback: "Think about legal ethics! **'Ought to' shows moral obligation.** Legal representation isn't just professional service - it's a fundamental ethical duty that protects the justice system. 'Should' would also be correct here, and defending clients fairly is really a moral cornerstone of legal practice.",
+            incorrectFeedbackRu: "Подумайте о юридической этике! **'Ought to' показывает моральное обязательство.** Правовое представительство — это не просто профессиональная услуга, это основной этический долг, который защищает систему правосудия. 'Should' тоже будет правильным вариантом, и справедливая защита клиентов — это действительно моральный краеугольный камень юридической практики."
         },
         {
             question: "Select the best modal:",
@@ -1224,8 +1224,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical business advice and professional communication tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического делового совета и советов по профессиональному общению.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for business communication.** When giving professional writing advice, 'should' sounds helpful and experienced. 'Ought to' would be too formal and serious for everyday work tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для делового общения.** Когда даете совет по профессиональному письму, 'should' звучит полезно и опытно. 'Ought to' было бы слишком формально и серьезно для повседневных рабочих советов — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for business communication.** When giving professional writing advice, 'should' sounds helpful and experienced. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday work tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для делового общения.** Когда даете совет по профессиональному письму, 'should' звучит полезно и опытно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных рабочих советов — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -1240,8 +1240,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the ethical responsibility accountants have to handle finances with complete integrity.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность бухгалтеров обращаться с финансами с полной честностью.",
-            incorrectFeedback: "Think about financial responsibility! **'Ought to' shows moral obligation.** Accurate bookkeeping isn't just good practice - it's a fundamental ethical duty that protects people's financial security. 'Should' would make it sound optional, but financial integrity is really a moral imperative in accounting.",
-            incorrectFeedbackRu: "Подумайте о финансовой ответственности! **'Ought to' показывает моральное обязательство.** Точная бухгалтерия — это не просто хорошая практика, это основной этический долг, который защищает финансовую безопасность людей. 'Should' звучало бы как вариант, но финансовая честность — это действительно моральный императив в бухгалтерском деле."
+            incorrectFeedback: "Think about financial responsibility! **'Ought to' shows moral obligation.** Accurate bookkeeping isn't just good practice - it's a fundamental ethical duty that protects people's financial security. 'Should' would also be correct here, and financial integrity is really a moral imperative in accounting.",
+            incorrectFeedbackRu: "Подумайте о финансовой ответственности! **'Ought to' показывает моральное обязательство.** Точная бухгалтерия — это не просто хорошая практика, это основной этический долг, который защищает финансовую безопасность людей. 'Should' тоже будет правильным вариантом, и финансовая честность — это действительно моральный императив в бухгалтерском деле."
         },
         {
             question: "Select the correct modal:",
@@ -1256,8 +1256,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical work preparation and meeting planning advice.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практической подготовки к работе и планирования встреч.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for work preparation.** When planning professional tasks, 'should' sounds organized and responsible. 'Ought to' would be too formal and serious for everyday work planning - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для подготовки к работе.** Когда планируете профессиональные задачи, 'should' звучит организованно и ответственно. 'Ought to' было бы слишком формально и серьезно для повседневного планирования работы — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for work preparation.** When planning professional tasks, 'should' sounds organized and responsible. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday work planning - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для подготовки к работе.** Когда планируете профессиональные задачи, 'should' звучит организованно и ответственно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневного планирования работы — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -1272,8 +1272,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the ethical leadership responsibility managers have toward their teams.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает этическую ответственность руководства, которую менеджеры имеют по отношению к своим командам.",
-            incorrectFeedback: "Think about leadership ethics! **'Ought to' shows moral obligation.** Fair management isn't just good leadership - it's a fundamental ethical duty that creates positive work environments. 'Should' would make it sound optional, but workplace equality is really a moral imperative of responsible leadership.",
-            incorrectFeedbackRu: "Подумайте об этике лидерства! **'Ought to' показывает моральное обязательство.** Справедливое управление — это не просто хорошее лидерство, это основной этический долг, который создает позитивную рабочую среду. 'Should' звучало бы как вариант, но равенство на рабочем месте — это действительно моральный императив ответственного лидерства."
+            incorrectFeedback: "Think about leadership ethics! **'Ought to' shows moral obligation.** Fair management isn't just good leadership - it's a fundamental ethical duty that creates positive work environments. 'Should' would also be correct here, and workplace equality is really a moral imperative of responsible leadership.",
+            incorrectFeedbackRu: "Подумайте об этике лидерства! **'Ought to' показывает моральное обязательство.** Справедливое управление — это не просто хорошее лидерство, это основной этический долг, который создает позитивную рабочую среду. 'Should' тоже будет правильным вариантом, и равенство на рабочем месте — это действительно моральный императив ответственного лидерства."
         },
         {
             question: "Select the correct form:",
@@ -1288,8 +1288,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical workplace advice and communication guidance.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического совета на рабочем месте и руководства по общению.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for workplace communication.** When giving advice about asking for help, 'should' sounds encouraging and supportive. 'Ought to' would be too formal and heavy for everyday work interactions - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для общения на рабочем месте.** Когда даете совет о просьбе помощи, 'should' звучит ободряюще и поддерживающе. 'Ought to' было бы слишком формально и тяжело для повседневных рабочих взаимодействий — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for workplace communication.** When giving advice about asking for help, 'should' sounds encouraging and supportive. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday work interactions - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для общения на рабочем месте.** Когда даете совет о просьбе помощи, 'should' звучит ободряюще и поддерживающе. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных рабочих взаимодействий — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -1304,8 +1304,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the fiduciary duty and ethical obligation advisors have to their clients.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает фидуциарный долг и этическое обязательство, которое консультанты имеют перед своими клиентами.",
-            incorrectFeedback: "Think about fiduciary responsibility! **'Ought to' shows moral obligation.** Financial advice isn't just business service - it's a fundamental ethical duty to protect people's financial futures. 'Should' would make it sound optional, but client loyalty is really a moral cornerstone of financial advisory work.",
-            incorrectFeedbackRu: "Подумайте о фидуциарной ответственности! **'Ought to' показывает моральное обязательство.** Финансовый совет — это не просто деловая услуга, это основной этический долг защищать финансовое будущее людей. 'Should' звучало бы как вариант, но лояльность клиентам — это действительно моральный краеугольный камень работы финансового консультанта."
+            incorrectFeedback: "Think about fiduciary responsibility! **'Ought to' shows moral obligation.** Financial advice isn't just business service - it's a fundamental ethical duty to protect people's financial futures. 'Should' would also be correct here, and client loyalty is really a moral cornerstone of financial advisory work.",
+            incorrectFeedbackRu: "Подумайте о фидуциарной ответственности! **'Ought to' показывает моральное обязательство.** Финансовый совет — это не просто деловая услуга, это основной этический долг защищать финансовое будущее людей. 'Should' тоже будет правильным вариантом, и лояльность клиентам — это действительно моральный краеугольный камень работы финансового консультанта."
         },
         {
             question: "Select the best modal:",
@@ -1320,8 +1320,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical team management advice and organizational suggestions.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета по управлению командой и организационных предложений.",
-            incorrectFeedback: "Smart thinking! **'Should' is more practical for team management.** When suggesting organizational improvements, 'should' sounds helpful and strategic. 'Ought to' would be too formal and serious for everyday management advice - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для управления командой.** Когда предлагаете организационные улучшения, 'should' звучит полезно и стратегично. 'Ought to' было бы слишком формально и серьезно для повседневных советов по управлению — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more practical for team management.** When suggesting organizational improvements, 'should' sounds helpful and strategic. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday management advice - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более практично для управления командой.** Когда предлагаете организационные улучшения, 'should' звучит полезно и стратегично. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов по управлению — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -1336,8 +1336,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility architects have to protect human life through design.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность архитекторов защищать человеческую жизнь через дизайн.",
-            incorrectFeedback: "Think about public safety! **'Ought to' shows moral obligation.** Building design isn't just creative work - it's a fundamental ethical duty to protect people's lives and wellbeing. 'Should' would make it sound optional, but public safety is really a moral imperative in architecture.",
-            incorrectFeedbackRu: "Подумайте об общественной безопасности! **'Ought to' показывает моральное обязательство.** Дизайн зданий — это не просто творческая работа, это основной этический долг защищать жизни и благополучие людей. 'Should' звучало бы как вариант, но общественная безопасность — это действительно моральный императив в архитектуре."
+            incorrectFeedback: "Think about public safety! **'Ought to' shows moral obligation.** Building design isn't just creative work - it's a fundamental ethical duty to protect people's lives and wellbeing. 'Should' would also be correct here, and public safety is really a moral imperative in architecture.",
+            incorrectFeedbackRu: "Подумайте об общественной безопасности! **'Ought to' показывает моральное обязательство.** Дизайн зданий — это не просто творческая работа, это основной этический долг защищать жизни и благополучие людей. 'Should' тоже будет правильным вариантом, и общественная безопасность — это действительно моральный императив в архитектуре."
         },
         {
             question: "Select the correct form:",
@@ -1352,8 +1352,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical career advice and professional development tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического карьерного совета и советов по профессиональному развитию.",
-            incorrectFeedback: "Good choice! **'Should' is more practical for career development.** When giving professional growth advice, 'should' sounds strategic and helpful. 'Ought to' would be too formal and heavy for everyday career tips - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для развития карьеры.** Когда даете совет по профессиональному росту, 'should' звучит стратегично и полезно. 'Ought to' было бы слишком формально и тяжело для повседневных карьерных советов — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more practical for career development.** When giving professional growth advice, 'should' sounds strategic and helpful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday career tips - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более практично для развития карьеры.** Когда даете совет по профессиональному росту, 'should' звучит стратегично и полезно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных карьерных советов — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -1377,8 +1377,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral duty and filial responsibility children have toward their parents.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральный долг и сыновнюю ответственность, которую дети имеют по отношению к своим родителям.",
-            incorrectFeedback: "Think about family values! **'Ought to' shows moral obligation.** Caring for elderly parents isn't just family kindness - it's a fundamental moral duty that honors the love they gave us. 'Should' would make it sound optional, but filial respect is really an ethical cornerstone of human relationships.",
-            incorrectFeedbackRu: "Подумайте о семейных ценностях! **'Ought to' показывает моральное обязательство.** Забота о пожилых родителях — это не просто семейная доброта, это основной моральный долг, который чтит любовь, которую они нам дали. 'Should' звучало бы как вариант, но сыновнее уважение — это действительно этический краеугольный камень человеческих отношений."
+            incorrectFeedback: "Think about family values! **'Ought to' shows moral obligation.** Caring for elderly parents isn't just family kindness - it's a fundamental moral duty that honors the love they gave us. 'Should' would also be correct here, and filial respect is really an ethical cornerstone of human relationships.",
+            incorrectFeedbackRu: "Подумайте о семейных ценностях! **'Ought to' показывает моральное обязательство.** Забота о пожилых родителях — это не просто семейная доброта, это основной моральный долг, который чтит любовь, которую они нам дали. 'Should' тоже будет правильным вариантом, и сыновнее уважение — это действительно этический краеугольный камень человеческих отношений."
         },
         {
             question: "Select the best modal:",
@@ -1393,8 +1393,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for romantic suggestions and thoughtful relationship gestures.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для романтических предложений и внимательных жестов в отношениях.",
-            incorrectFeedback: "Good instinct! **'Should' is more warm for romantic advice.** When suggesting sweet gestures, 'should' sounds caring and enthusiastic. 'Ought to' would be too formal and serious for romantic suggestions - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более тепло для романтических советов.** Когда предлагаете милые жесты, 'should' звучит заботливо и с энтузиазмом. 'Ought to' было бы слишком формально и серьезно для романтических предложений — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more warm for romantic advice.** When suggesting sweet gestures, 'should' sounds caring and enthusiastic. 'Ought to' would also be correct here, though it can sound a bit more formal for romantic suggestions - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более тепло для романтических советов.** Когда предлагаете милые жесты, 'should' звучит заботливо и с энтузиазмом. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для романтических предложений — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -1409,8 +1409,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the sacred moral commitment that defines marriage vows.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священное моральное обязательство, которое определяет брачные клятвы.",
-            incorrectFeedback: "Think about marriage commitment! **'Ought to' shows moral obligation.** Marital faithfulness isn't just relationship advice - it's a fundamental moral duty that makes marriage sacred. 'Should' would make it sound optional, but loyalty is really an ethical foundation of matrimonial bonds.",
-            incorrectFeedbackRu: "Подумайте о брачном обязательстве! **'Ought to' показывает моральное обязательство.** Супружеская верность — это не просто совет по отношениям, это основной моральный долг, который делает брак священным. 'Should' звучало бы как вариант, но лояльность — это действительно этическая основа брачных уз."
+            incorrectFeedback: "Think about marriage commitment! **'Ought to' shows moral obligation.** Marital faithfulness isn't just relationship advice - it's a fundamental moral duty that makes marriage sacred. 'Should' would also be correct here, and loyalty is really an ethical foundation of matrimonial bonds.",
+            incorrectFeedbackRu: "Подумайте о брачном обязательстве! **'Ought to' показывает моральное обязательство.** Супружеская верность — это не просто совет по отношениям, это основной моральный долг, который делает брак священным. 'Should' тоже будет правильным вариантом, и лояльность — это действительно этическая основа брачных уз."
         },
         {
             question: "Select the correct modal:",
@@ -1425,8 +1425,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for practical family planning and household responsibility reminders.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического семейного планирования и напоминаний о домашних обязанностях.",
-            incorrectFeedback: "Smart choice! **'Should' is more practical for family planning.** When organizing household tasks, 'should' sounds responsible and caring. 'Ought to' would be too formal and serious for everyday family preparation - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для семейного планирования.** Когда организуете домашние задачи, 'should' звучит ответственно и заботливо. 'Ought to' было бы слишком формально и серьезно для повседневной семейной подготовки — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more practical for family planning.** When organizing household tasks, 'should' sounds responsible and caring. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday family preparation - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более практично для семейного планирования.** Когда организуете домашние задачи, 'should' звучит ответственно и заботливо. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневной семейной подготовки — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -1441,8 +1441,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the moral bond and loyalty that defines true friendship.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную связь и лояльность, которые определяют истинную дружбу.",
-            incorrectFeedback: "Think about friendship loyalty! **'Ought to' shows moral obligation.** Supporting friends isn't just nice behavior - it's a fundamental moral duty that makes friendships meaningful. 'Should' would make it sound optional, but loyalty is really an ethical foundation of genuine relationships.",
-            incorrectFeedbackRu: "Подумайте о лояльности дружбы! **'Ought to' показывает моральное обязательство.** Поддержка друзей — это не просто хорошее поведение, это основной моральный долг, который делает дружбу значимой. 'Should' звучало бы как вариант, но лояльность — это действительно этическая основа подлинных отношений."
+            incorrectFeedback: "Think about friendship loyalty! **'Ought to' shows moral obligation.** Supporting friends isn't just nice behavior - it's a fundamental moral duty that makes friendships meaningful. 'Should' would also be correct here, and loyalty is really an ethical foundation of genuine relationships.",
+            incorrectFeedbackRu: "Подумайте о лояльности дружбы! **'Ought to' показывает моральное обязательство.** Поддержка друзей — это не просто хорошее поведение, это основной моральный долг, который делает дружбу значимой. 'Should' тоже будет правильным вариантом, и лояльность — это действительно этическая основа подлинных отношений."
         },
         {
             question: "Select the correct form:",
@@ -1457,8 +1457,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical relationship advice and romantic suggestions.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического совета по отношениям и романтических предложений.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for relationship advice.** When suggesting ways to improve romance, 'should' sounds helpful and caring. 'Ought to' would be too formal and heavy for dating tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для советов по отношениям.** Когда предлагаете способы улучшить романтику, 'should' звучит полезно и заботливо. 'Ought to' было бы слишком формально и тяжело для советов о свиданиях — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for relationship advice.** When suggesting ways to improve romance, 'should' sounds helpful and caring. 'Ought to' would also be correct here, though it can sound a bit more formal for dating tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для советов по отношениям.** Когда предлагаете способы улучшить романтику, 'should' звучит полезно и заботливо. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для советов о свиданиях — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -1473,8 +1473,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the sacred parental duty to safeguard children's welfare above all else.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священный родительский долг охранять благополучие детей превыше всего.",
-            incorrectFeedback: "Think about parental protection! **'Ought to' shows moral obligation.** Child protection isn't just parental instinct - it's a fundamental moral duty that defines the sacred responsibility of parenthood. 'Should' would make it sound optional, but safeguarding children is really an ethical imperative of family life.",
-            incorrectFeedbackRu: "Подумайте о родительской защите! **'Ought to' показывает моральное обязательство.** Защита детей — это не просто родительский инстинкт, это основной моральный долг, который определяет священную ответственность родительства. 'Should' звучало бы как вариант, но охрана детей — это действительно этический императив семейной жизни."
+            incorrectFeedback: "Think about parental protection! **'Ought to' shows moral obligation.** Child protection isn't just parental instinct - it's a fundamental moral duty that defines the sacred responsibility of parenthood. 'Should' would also be correct here, and safeguarding children is really an ethical imperative of family life.",
+            incorrectFeedbackRu: "Подумайте о родительской защите! **'Ought to' показывает моральное обязательство.** Защита детей — это не просто родительский инстинкт, это основной моральный долг, который определяет священную ответственность родительства. 'Should' тоже будет правильным вариантом, и охрана детей — это действительно этический императив семейной жизни."
         },
         {
             question: "Select the best modal:",
@@ -1489,8 +1489,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for warm family suggestions and supportive gestures.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для теплых семейных предложений и поддерживающих жестов.",
-            incorrectFeedback: "Smart thinking! **'Should' is more warm for family support.** When suggesting caring actions toward family, 'should' sounds loving and thoughtful. 'Ought to' would be too formal and serious for everyday family kindness - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более тепло для семейной поддержки.** Когда предлагаете заботливые действия по отношению к семье, 'should' звучит любяще и внимательно. 'Ought to' было бы слишком формально и серьезно для повседневной семейной доброты — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more warm for family support.** When suggesting caring actions toward family, 'should' sounds loving and thoughtful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday family kindness - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более тепло для семейной поддержки.** Когда предлагаете заботливые действия по отношению к семье, 'should' звучит любяще и внимательно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневной семейной доброты — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -1505,8 +1505,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the lifelong moral bond and responsibility siblings share.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает пожизненную моральную связь и ответственность, которую разделяют братья и сестры.",
-            incorrectFeedback: "Think about sibling bonds! **'Ought to' shows moral obligation.** Sibling loyalty isn't just family closeness - it's a fundamental moral duty that creates lifelong support systems. 'Should' would make it sound optional, but brotherhood and sisterhood are really ethical foundations of family unity.",
-            incorrectFeedbackRu: "Подумайте о связях между братьями и сестрами! **'Ought to' показывает моральное обязательство.** Лояльность между братьями и сестрами — это не просто семейная близость, это основной моральный долг, который создает системы поддержки на всю жизнь. 'Should' звучало бы как вариант, но братство и сестринство — это действительно этические основы семейного единства."
+            incorrectFeedback: "Think about sibling bonds! **'Ought to' shows moral obligation.** Sibling loyalty isn't just family closeness - it's a fundamental moral duty that creates lifelong support systems. 'Should' would also be correct here, and brotherhood and sisterhood are really ethical foundations of family unity.",
+            incorrectFeedbackRu: "Подумайте о связях между братьями и сестрами! **'Ought to' показывает моральное обязательство.** Лояльность между братьями и сестрами — это не просто семейная близость, это основной моральный долг, который создает системы поддержки на всю жизнь. 'Should' тоже будет правильным вариантом, и братство и сестринство — это действительно этические основы семейного единства."
         },
         {
             question: "Select the correct form:",
@@ -1521,8 +1521,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for enthusiastic family celebration suggestions and party planning.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных предложений семейных празднований и планирования вечеринок.",
-            incorrectFeedback: "Good choice! **'Should' is more enthusiastic for celebration planning.** When organizing family events, 'should' sounds excited and loving. 'Ought to' would be too formal and serious for party planning - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более восторженно для планирования празднований.** Когда организуете семейные мероприятия, 'should' звучит взволнованно и любяще. 'Ought to' было бы слишком формально и серьезно для планирования вечеринок — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more enthusiastic for celebration planning.** When organizing family events, 'should' sounds excited and loving. 'Ought to' would also be correct here, though it can sound a bit more formal for party planning - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более восторженно для планирования празднований.** Когда организуете семейные мероприятия, 'should' звучит взволнованно и любяще. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для планирования вечеринок — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };
@@ -1546,8 +1546,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the moral imperative nations have to collaborate for humanity's survival.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральный императив, который нации имеют для сотрудничества ради выживания человечества.",
-            incorrectFeedback: "Think about global responsibility! **'Ought to' shows moral obligation.** Climate action isn't just international cooperation - it's a fundamental moral duty that nations have to protect future generations. 'Should' would make it sound optional, but environmental protection is really an ethical imperative for planetary survival.",
-            incorrectFeedbackRu: "Подумайте о глобальной ответственности! **'Ought to' показывает моральное обязательство.** Климатические действия — это не просто международное сотрудничество, это основной моральный долг наций защищать будущие поколения. 'Should' звучало бы как вариант, но защита окружающей среды — это действительно этический императив для выживания планеты."
+            incorrectFeedback: "Think about global responsibility! **'Ought to' shows moral obligation.** Climate action isn't just international cooperation - it's a fundamental moral duty that nations have to protect future generations. 'Should' would also be correct here, and environmental protection is really an ethical imperative for planetary survival.",
+            incorrectFeedbackRu: "Подумайте о глобальной ответственности! **'Ought to' показывает моральное обязательство.** Климатические действия — это не просто международное сотрудничество, это основной моральный долг наций защищать будущие поколения. 'Should' тоже будет правильным вариантом, и защита окружающей среды — это действительно этический императив для выживания планеты."
         },
         {
             question: "Select the best modal:",
@@ -1562,8 +1562,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for practical travel advice and cultural preparation tips.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для практического совета о путешествиях и советов по культурной подготовке.",
-            incorrectFeedback: "Good thinking! **'Should' is more practical for travel preparation.** When giving cultural advice for tourists, 'should' sounds helpful and respectful. 'Ought to' would be too formal and serious for everyday travel tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для подготовки к путешествию.** Когда даете культурный совет туристам, 'should' звучит полезно и уважительно. 'Ought to' было бы слишком формально и серьезно для повседневных советов о путешествиях — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good thinking! **'Should' is more practical for travel preparation.** When giving cultural advice for tourists, 'should' sounds helpful and respectful. 'Ought to' would also be correct here, though it can sound a bit more formal for everyday travel tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошо думаете! **'Should' более практично для подготовки к путешествию.** Когда даете культурный совет туристам, 'should' звучит полезно и уважительно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для повседневных советов о путешествиях — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct option:",
@@ -1578,8 +1578,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility that comes with financial privilege.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность, которая приходит с финансовыми привилегиями.",
-            incorrectFeedback: "Think about social responsibility! **'Ought to' shows moral obligation.** Charitable giving isn't just generosity - it's a fundamental moral duty that wealthy people have to help society. 'Should' would make it sound optional, but sharing prosperity is really an ethical imperative of financial privilege.",
-            incorrectFeedbackRu: "Подумайте о социальной ответственности! **'Ought to' показывает моральное обязательство.** Благотворительные пожертвования — это не просто щедрость, это основной моральный долг богатых людей помогать обществу. 'Should' звучало бы как вариант, но разделение процветания — это действительно этический императив финансовых привилегий."
+            incorrectFeedback: "Think about social responsibility! **'Ought to' shows moral obligation.** Charitable giving isn't just generosity - it's a fundamental moral duty that wealthy people have to help society. 'Should' would also be correct here, and sharing prosperity is really an ethical imperative of financial privilege.",
+            incorrectFeedbackRu: "Подумайте о социальной ответственности! **'Ought to' показывает моральное обязательство.** Благотворительные пожертвования — это не просто щедрость, это основной моральный долг богатых людей помогать обществу. 'Should' тоже будет правильным вариантом, и разделение процветания — это действительно этический императив финансовых привилегий."
         },
         {
             question: "Select the correct modal:",
@@ -1594,8 +1594,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for enthusiastic recommendations about educational entertainment.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных рекомендаций об образовательных развлечениях.",
-            incorrectFeedback: "Smart choice! **'Should' is more enthusiastic for entertainment suggestions.** When recommending interesting programs, 'should' sounds excited and engaging. 'Ought to' would be too formal and serious for entertainment advice - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Умный выбор! **'Should' более восторженно для предложений развлечений.** Когда рекомендуете интересные программы, 'should' звучит взволнованно и увлекательно. 'Ought to' было бы слишком формально и серьезно для советов о развлечениях — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Smart choice! **'Should' is more enthusiastic for entertainment suggestions.** When recommending interesting programs, 'should' sounds excited and engaging. 'Ought to' would also be correct here, though it can sound a bit more formal for entertainment advice - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Умный выбор! **'Should' более восторженно для предложений развлечений.** Когда рекомендуете интересные программы, 'should' звучит взволнованно и увлекательно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для советов о развлечениях — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the best option:",
@@ -1610,8 +1610,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 1,
             correctFeedback: "Perfect! 'Ought to' emphasizes the sacred duty cultural institutions have to protect human heritage.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает священный долг культурных учреждений защищать человеческое наследие.",
-            incorrectFeedback: "Think about cultural preservation! **'Ought to' shows moral obligation.** Museum work isn't just collection management - it's a fundamental moral duty to safeguard human history and knowledge. 'Should' would make it sound optional, but cultural preservation is really an ethical imperative for civilization.",
-            incorrectFeedbackRu: "Подумайте о сохранении культуры! **'Ought to' показывает моральное обязательство.** Музейная работа — это не просто управление коллекциями, это основной моральный долг защищать человеческую историю и знания. 'Should' звучало бы как вариант, но сохранение культуры — это действительно этический императив для цивилизации."
+            incorrectFeedback: "Think about cultural preservation! **'Ought to' shows moral obligation.** Museum work isn't just collection management - it's a fundamental moral duty to safeguard human history and knowledge. 'Should' would also be correct here, and cultural preservation is really an ethical imperative for civilization.",
+            incorrectFeedbackRu: "Подумайте о сохранении культуры! **'Ought to' показывает моральное обязательство.** Музейная работа — это не просто управление коллекциями, это основной моральный долг защищать человеческую историю и знания. 'Should' тоже будет правильным вариантом, и сохранение культуры — это действительно этический императив для цивилизации."
         },
         {
             question: "Select the correct form:",
@@ -1626,8 +1626,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Should' is excellent for practical cultural advice and respectful travel behavior.",
             correctFeedbackRu: "Отлично! 'Should' превосходно подходит для практического культурного совета и уважительного поведения в путешествиях.",
-            incorrectFeedback: "Good instinct! **'Should' is more practical for travel etiquette.** When giving cultural respect advice, 'should' sounds considerate and wise. 'Ought to' would be too formal and heavy for travel courtesy tips - save it for bigger moral responsibilities.",
-            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для этикета путешествий.** Когда даете совет о культурном уважении, 'should' звучит внимательно и мудро. 'Ought to' было бы слишком формально и тяжело для советов о вежливости в путешествиях — сохраните его для больших моральных обязанностей."
+            incorrectFeedback: "Good instinct! **'Should' is more practical for travel etiquette.** When giving cultural respect advice, 'should' sounds considerate and wise. 'Ought to' would also be correct here, though it can sound a bit more formal for travel courtesy tips - save it for bigger moral responsibilities.",
+            incorrectFeedbackRu: "Хорошая интуиция! **'Should' более практично для этикета путешествий.** Когда даете совет о культурном уважении, 'should' звучит внимательно и мудро. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для советов о вежливости в путешествиях — сохраните его для больших моральных обязанностей."
         },
         {
             question: "Choose the correct modal:",
@@ -1642,8 +1642,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 1,
             correctFeedback: "Excellent! 'Ought to' emphasizes the scholarly duty historians have to maintain academic integrity.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает научный долг историков поддерживать академическую честность.",
-            incorrectFeedback: "Think about academic integrity! **'Ought to' shows moral obligation.** Historical scholarship isn't just research work - it's a fundamental moral duty to preserve truth for society. 'Should' would make it sound optional, but objective scholarship is really an ethical cornerstone of academic knowledge.",
-            incorrectFeedbackRu: "Подумайте об академической честности! **'Ought to' показывает моральное обязательство.** Историческая наука — это не просто исследовательская работа, это основной моральный долг сохранять истину для общества. 'Should' звучало бы как вариант, но объективная наука — это действительно этический краеугольный камень академических знаний."
+            incorrectFeedback: "Think about academic integrity! **'Ought to' shows moral obligation.** Historical scholarship isn't just research work - it's a fundamental moral duty to preserve truth for society. 'Should' would also be correct here, and objective scholarship is really an ethical cornerstone of academic knowledge.",
+            incorrectFeedbackRu: "Подумайте об академической честности! **'Ought to' показывает моральное обязательство.** Историческая наука — это не просто исследовательская работа, это основной моральный долг сохранять истину для общества. 'Should' тоже будет правильным вариантом, и объективная наука — это действительно этический краеугольный камень академических знаний."
         },
         {
             question: "Select the best modal:",
@@ -1658,8 +1658,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Should' is ideal for enthusiastic suggestions about cultural events and experiences.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженных предложений о культурных мероприятиях и впечатлениях.",
-            incorrectFeedback: "Smart thinking! **'Should' is more enthusiastic for cultural events.** When suggesting fun cultural activities, 'should' sounds excited and inviting. 'Ought to' would be too formal and serious for festival recommendations - save it for bigger moral matters.",
-            incorrectFeedbackRu: "Умно думаете! **'Should' более восторженно для культурных мероприятий.** Когда предлагаете веселые культурные активности, 'should' звучит взволнованно и привлекательно. 'Ought to' было бы слишком формально и серьезно для рекомендаций фестивалей — сохраните его для больших моральных вопросов."
+            incorrectFeedback: "Smart thinking! **'Should' is more enthusiastic for cultural events.** When suggesting fun cultural activities, 'should' sounds excited and inviting. 'Ought to' would also be correct here, though it can sound a bit more formal for festival recommendations - save it for bigger moral matters.",
+            incorrectFeedbackRu: "Умно думаете! **'Should' более восторженно для культурных мероприятий.** Когда предлагаете веселые культурные активности, 'should' звучит взволнованно и привлекательно. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для рекомендаций фестивалей — сохраните его для больших моральных вопросов."
         },
         {
             question: "Choose the correct option:",
@@ -1674,8 +1674,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 1,
             correctFeedback: "Great! 'Ought to' emphasizes the moral responsibility artists have to contribute meaningfully to society.",
             correctFeedbackRu: "Отлично! 'Ought to' подчеркивает моральную ответственность художников вносить значимый вклад в общество.",
-            incorrectFeedback: "Think about artistic responsibility! **'Ought to' shows moral obligation.** Art isn't just creative expression - it's a fundamental moral opportunity to influence society positively. 'Should' would make it sound optional, but using talent for good is really an ethical calling of creative gifts.",
-            incorrectFeedbackRu: "Подумайте о художественной ответственности! **'Ought to' показывает моральное обязательство.** Искусство — это не просто творческое выражение, это основная моральная возможность положительно влиять на общество. 'Should' звучало бы как вариант, но использование таланта во благо — это действительно этическое призвание творческих даров."
+            incorrectFeedback: "Think about artistic responsibility! **'Ought to' shows moral obligation.** Art isn't just creative expression - it's a fundamental moral opportunity to influence society positively. 'Should' would also be correct here, and using talent for good is really an ethical calling of creative gifts.",
+            incorrectFeedbackRu: "Подумайте о художественной ответственности! **'Ought to' показывает моральное обязательство.** Искусство — это не просто творческое выражение, это основная моральная возможность положительно влиять на общество. 'Should' тоже будет правильным вариантом, и использование таланта во благо — это действительно этическое призвание творческих даров."
         },
         {
             question: "Select the correct form:",
@@ -1690,8 +1690,8 @@ window.grammarExercises['modals']['should-vs-ought-to-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Should' is perfect for enthusiastic advice about cultural exploration and personal growth.",
             correctFeedbackRu: "Отлично! 'Should' идеально подходит для восторженного совета о культурном исследовании и личном росте.",
-            incorrectFeedback: "Good choice! **'Should' is more enthusiastic for cultural exploration.** When encouraging cultural experiences, 'should' sounds adventurous and open-minded. 'Ought to' would be too formal and serious for food adventure advice - save it for deeper moral responsibilities.",
-            incorrectFeedbackRu: "Хороший выбор! **'Should' более восторженно для культурного исследования.** Когда поощряете культурные впечатления, 'should' звучит авантюрно и с открытым умом. 'Ought to' было бы слишком формально и серьезно для советов о пищевых приключениях — сохраните его для более глубоких моральных обязанностей."
+            incorrectFeedback: "Good choice! **'Should' is more enthusiastic for cultural exploration.** When encouraging cultural experiences, 'should' sounds adventurous and open-minded. 'Ought to' would also be correct here, though it can sound a bit more formal for food adventure advice - save it for deeper moral responsibilities.",
+            incorrectFeedbackRu: "Хороший выбор! **'Should' более восторженно для культурного исследования.** Когда поощряете культурные впечатления, 'should' звучит авантюрно и с открытым умом. 'Ought to' тоже будет правильным, хотя может звучать чуть более формально для советов о пищевых приключениях — сохраните его для более глубоких моральных обязанностей."
         }
     ]
 };

@@ -494,18 +494,18 @@ window.grammarExercises['past-tenses']['past-simple-questions-page3'] = {
         {
             question: "Select the correct question form:",
             questionRu: "Выберите правильную форму вопроса:",
-            sentence: "How many people ___ come to your wedding?",
+            sentence: "How many people ___ to your wedding?",
             options: [
-                "did",
-                "do",
-                "does",
-                "were"
+                "came",
+                "did come",
+                "come",
+                "were come"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'How many people did come' is the correct past simple question.",
-            correctFeedbackRu: "Отлично! 'How many people did come' - правильный вопрос в прошедшем времени.",
-            incorrectFeedback: "Incorrect. Past counting questions use 'did': How many people did come...?",
-            incorrectFeedbackRu: "Неправильно. Вопросы подсчета в прошлом используют 'did': How many people did come...?"
+            correctFeedback: "Perfect! 'How many people' is the subject here, so we use the past tense verb directly: 'came' (no 'did').",
+            correctFeedbackRu: "Отлично! 'How many people' здесь подлежащее, поэтому используем глагол в прошедшем времени напрямую: 'came' (без 'did').",
+            incorrectFeedback: "Incorrect. When 'how many people' is the subject of the question, use the past tense verb directly: How many people came...?",
+            incorrectFeedbackRu: "Неправильно. Когда 'how many people' подлежащее вопроса, используйте глагол в прошедшем времени напрямую: How many people came...?"
         }
     ]
 };
@@ -1187,170 +1187,170 @@ window.grammarExercises['past-tenses']['past-simple-questions-page7'] = {
 };
 
 /* ============================================
-Page 8: Past Simple Questions - Indirect Questions
+Page 8: Past Simple Questions - Daily Life Situations
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-page8'] = {
-    title: "Past Simple Questions - Indirect Questions",
+    title: "Past Simple Questions - Daily Life Situations",
     multipleChoice: [
         {
-            question: "Choose the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Can you tell me where ___?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ you watch a film last night?",
             options: [
-                "you went yesterday",
-                "did you go yesterday",
-                "you did go yesterday",
-                "went you yesterday"
+                "Did",
+                "Do",
+                "Does",
+                "Were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! In indirect questions, use normal word order: where you went.",
-            correctFeedbackRu: "Отлично! В косвенных вопросах используем обычный порядок слов: where you went.",
-            incorrectFeedback: "Incorrect. Indirect questions use statement word order (no 'did'): where you went.",
-            incorrectFeedbackRu: "Неправильно. Косвенные вопросы используют порядок слов утверждения (без 'did'): where you went."
+            correctFeedback: "Perfect! 'Did you watch' asks a yes/no question in past simple.",
+            correctFeedbackRu: "Отлично! 'Did you watch' задает общий вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Yes/no questions in past simple use 'Did': Did you watch...?",
+            incorrectFeedbackRu: "Неправильно. Общие вопросы в Past Simple используют 'Did': Did you watch...?"
         },
         {
-            question: "Select the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "I wonder what ___.",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "Where ___ they go for their holiday last summer?",
             options: [
-                "she bought at the store",
-                "did she buy at the store",
-                "she did buy at the store",
-                "bought she at the store"
+                "did",
+                "do",
+                "does",
+                "was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I wonder what she bought' uses statement order in indirect question.",
-            correctFeedbackRu: "Отлично! 'I wonder what she bought' использует порядок утверждения в косвенном вопросе.",
-            incorrectFeedback: "Incorrect. After 'I wonder', use statement word order: what she bought.",
-            incorrectFeedbackRu: "Неправильно. После 'I wonder' используем порядок слов утверждения: what she bought."
+            correctFeedback: "Excellent! 'Where did they go' asks about a past place with the base verb 'go'.",
+            correctFeedbackRu: "Отлично! 'Where did they go' спрашивает о месте в прошлом с основным глаголом 'go'.",
+            incorrectFeedback: "Incorrect. Wh-questions in past use 'did': Where did they go...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом в прошлом используют 'did': Where did they go...?"
         },
         {
-            question: "Choose the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Do you know when ___?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ she cook dinner for her family yesterday?",
             options: [
-                "the meeting started",
-                "did the meeting start",
-                "the meeting did start",
-                "started the meeting"
+                "Did",
+                "Do",
+                "Does",
+                "Was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Do you know when the meeting started' follows indirect question rules.",
-            correctFeedbackRu: "Правильно! 'Do you know when the meeting started' следует правилам косвенного вопроса.",
-            incorrectFeedback: "Incorrect. In indirect questions, use: when the meeting started (no 'did').",
-            incorrectFeedbackRu: "Неправильно. В косвенных вопросах используем: when the meeting started (без 'did')."
+            correctFeedback: "Correct! 'Did she cook' uses 'did' + base verb 'cook', not 'cooked'.",
+            correctFeedbackRu: "Правильно! 'Did she cook' использует 'did' + основной глагол 'cook', а не 'cooked'.",
+            incorrectFeedback: "Incorrect. After 'did', use the base verb: Did she cook...?",
+            incorrectFeedbackRu: "Неправильно. После 'did' используем базовую форму глагола: Did she cook...?"
         },
         {
-            question: "Select the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Could you explain why ___?",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "What ___ you buy at the shop on Saturday?",
             options: [
-                "they left early",
-                "did they leave early",
-                "they did leave early",
-                "left they early"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Could you explain why they left early' is the correct indirect form.",
-            correctFeedbackRu: "Отлично! 'Could you explain why they left early' - правильная косвенная форма.",
-            incorrectFeedback: "Incorrect. Indirect questions after 'explain' use: why they left early.",
-            incorrectFeedbackRu: "Неправильно. Косвенные вопросы после 'explain' используют: why they left early."
+            correctFeedback: "Perfect! 'What did you buy' asks about a past purchase.",
+            correctFeedbackRu: "Отлично! 'What did you buy' спрашивает о прошлой покупке.",
+            incorrectFeedback: "Incorrect. Past questions with 'what' use 'did': What did you buy...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с 'what' в прошлом используют 'did': What did you buy...?"
         },
         {
-            question: "Choose the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Could you tell me where ___.",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ your brother clean his room last weekend?",
             options: [
-                "she bought that dress",
-                "did she buy that dress",
-                "she did buy that dress",
-                "bought she that dress"
+                "Did",
+                "Do",
+                "Does",
+                "Was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Where she bought' uses correct indirect question structure.",
-            correctFeedbackRu: "Отлично! 'Where she bought' использует правильную структуру косвенного вопроса.",
-            incorrectFeedback: "Incorrect. After 'tell me', use statement order: where she bought.",
-            incorrectFeedbackRu: "Неправильно. После 'tell me' используем порядок утверждения: where she bought."
+            correctFeedback: "Excellent! 'Did your brother clean' is the correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did your brother clean' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Incorrect. Use 'did' for past yes/no questions: Did your brother clean...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' для общих вопросов в прошлом: Did your brother clean...?"
         },
         {
-            question: "Select the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Can you remember who ___?",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "When ___ you finish your homework?",
             options: [
-                "called you last night",
-                "did call you last night",
-                "called did you last night",
-                "you called last night"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Who called you' - when 'who' is subject, keep statement order.",
-            correctFeedbackRu: "Правильно! 'Who called you' - когда 'who' подлежащее, сохраняем порядок утверждения.",
-            incorrectFeedback: "Incorrect. When 'who' is the subject, use: who called you (no 'did').",
-            incorrectFeedbackRu: "Неправильно. Когда 'who' подлежащее, используем: who called you (без 'did')."
+            correctFeedback: "Correct! 'When did you finish' asks about the past time of an action.",
+            correctFeedbackRu: "Правильно! 'When did you finish' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Time questions in past use 'did': When did you finish...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': When did you finish...?"
         },
         {
-            question: "Choose the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Do you have any idea what time ___?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ they play football after school yesterday?",
             options: [
-                "she arrived",
-                "did she arrive",
-                "she did arrive",
-                "arrived she"
+                "Did",
+                "Do",
+                "Does",
+                "Were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'What time she arrived' follows indirect question word order.",
-            correctFeedbackRu: "Отлично! 'What time she arrived' следует порядку слов косвенного вопроса.",
-            incorrectFeedback: "Incorrect. In indirect questions about time, use: what time she arrived.",
-            incorrectFeedbackRu: "Неправильно. В косвенных вопросах о времени используем: what time she arrived."
+            correctFeedback: "Perfect! 'Did they play' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did they play' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'did' + base verb: Did they play...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' + базовую форму глагола: Did they play...?"
         },
         {
-            question: "Select the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "I'd like to know if ___.",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "Who ___ you meet at the park last week?",
             options: [
-                "you enjoyed the party",
-                "did you enjoy the party",
-                "you did enjoy the party",
-                "enjoyed you the party"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If you enjoyed' is the correct yes/no indirect question form.",
-            correctFeedbackRu: "Отлично! 'If you enjoyed' - правильная форма косвенного общего вопроса.",
-            incorrectFeedback: "Incorrect. Yes/no indirect questions use 'if' + statement order: if you enjoyed.",
-            incorrectFeedbackRu: "Неправильно. Косвенные общие вопросы используют 'if' + порядок утверждения: if you enjoyed."
+            correctFeedback: "Excellent! 'Who did you meet' asks about a past meeting.",
+            correctFeedbackRu: "Отлично! 'Who did you meet' спрашивает о прошлой встрече.",
+            incorrectFeedback: "Incorrect. Object questions with 'who' use 'did': Who did you meet...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с 'who' как дополнением используют 'did': Who did you meet...?"
         },
         {
-            question: "Choose the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "Could you tell me whether ___?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ we walk to school this morning?",
             options: [
-                "they finished the project",
-                "did they finish the project",
-                "they did finish the project",
-                "finished they the project"
+                "Did",
+                "Do",
+                "Does",
+                "Were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Whether they finished' is proper yes/no indirect question form.",
-            correctFeedbackRu: "Правильно! 'Whether they finished' - правильная форма косвенного общего вопроса.",
-            incorrectFeedback: "Incorrect. With 'whether', use statement order: whether they finished.",
-            incorrectFeedbackRu: "Неправильно. С 'whether' используем порядок утверждения: whether they finished."
+            correctFeedback: "Correct! 'Did we walk' is the right past simple question form.",
+            correctFeedbackRu: "Правильно! 'Did we walk' - правильная форма вопроса в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'did' for past questions: Did we walk...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' для вопросов в прошлом: Did we walk...?"
         },
         {
-            question: "Select the correct indirect question:",
-            questionRu: "Выберите правильный косвенный вопрос:",
-            sentence: "I wonder how much ___.",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "What time ___ you get up yesterday?",
             options: [
-                "it cost",
-                "did it cost",
-                "it did cost",
-                "cost it"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'How much it cost' uses correct indirect question structure.",
-            correctFeedbackRu: "Отлично! 'How much it cost' использует правильную структуру косвенного вопроса.",
-            incorrectFeedback: "Incorrect. Indirect price questions use: how much it cost (no 'did').",
-            incorrectFeedbackRu: "Неправильно. Косвенные вопросы о цене используют: how much it cost (без 'did')."
+            correctFeedback: "Perfect! 'What time did you get up' asks about a past routine.",
+            correctFeedbackRu: "Отлично! 'What time did you get up' спрашивает о прошлой рутине.",
+            incorrectFeedback: "Incorrect. Time questions in past use 'did': What time did you get up...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': What time did you get up...?"
         }
     ]
 };
@@ -1525,170 +1525,170 @@ window.grammarExercises['past-tenses']['past-simple-questions-page9'] = {
 };
 
 /* ============================================
-Page 10: Past Simple Questions - Complex Question Structures
+Page 10: Past Simple Questions - Free Time and Family
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-page10'] = {
-    title: "Past Simple Questions - Complex Question Structures",
+    title: "Past Simple Questions - Free Time and Family",
     multipleChoice: [
         {
-            question: "Choose the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Do you remember what time ___ yesterday?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ you visit your grandparents last weekend?",
             options: [
-                "you woke up",
-                "did you wake up",
-                "you did wake up",
-                "woke you up"
+                "Did",
+                "Do",
+                "Does",
+                "Were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! Embedded questions use statement order: what time you woke up.",
-            correctFeedbackRu: "Отлично! Встроенные вопросы используют порядок утверждения: what time you woke up.",
-            incorrectFeedback: "Incorrect. In embedded questions, use statement word order after question words.",
-            incorrectFeedbackRu: "Неправильно. Во встроенных вопросах используем порядок слов утверждения после вопросительных слов."
+            correctFeedback: "Perfect! 'Did you visit' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did you visit' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'did' for past yes/no questions: Did you visit...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' для общих вопросов в прошлом: Did you visit...?"
         },
         {
-            question: "Select the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Can you explain why ___ the meeting?",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "Where ___ you go on holiday last year?",
             options: [
-                "they cancelled",
-                "did they cancel",
-                "they did cancel",
-                "cancelled they"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! After 'explain why', use statement order: why they cancelled.",
-            correctFeedbackRu: "Отлично! После 'explain why' используем порядок утверждения: why they cancelled.",
-            incorrectFeedback: "Incorrect. Complex questions with 'explain' use statement order: why they cancelled.",
-            incorrectFeedbackRu: "Неправильно. Сложные вопросы с 'explain' используют порядок утверждения: why they cancelled."
+            correctFeedback: "Excellent! 'Where did you go' asks about a past place with base verb 'go'.",
+            correctFeedbackRu: "Отлично! 'Where did you go' спрашивает о месте в прошлом с основным глаголом 'go'.",
+            incorrectFeedback: "Incorrect. Wh-questions in past use 'did': Where did you go...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом в прошлом используют 'did': Where did you go...?"
         },
         {
-            question: "Choose the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "I'm curious about where ___ for vacation.",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ she read a book last night?",
             options: [
-                "you went",
-                "did you go",
-                "you did go",
-                "went you"
+                "Did",
+                "Do",
+                "Does",
+                "Was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! After 'curious about', use statement order: where you went.",
-            correctFeedbackRu: "Правильно! После 'curious about' используем порядок утверждения: where you went.",
-            incorrectFeedback: "Incorrect. After 'curious about', use statement word order: where you went.",
-            incorrectFeedbackRu: "Неправильно. После 'curious about' используем порядок слов утверждения: where you went."
+            correctFeedback: "Correct! 'Did she read' uses 'did' + base verb 'read'.",
+            correctFeedbackRu: "Правильно! 'Did she read' использует 'did' + базовую форму глагола 'read'.",
+            incorrectFeedback: "Incorrect. After 'did', use the base verb: Did she read...?",
+            incorrectFeedbackRu: "Неправильно. После 'did' используем базовую форму глагола: Did she read...?"
         },
         {
-            question: "Select the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Could you tell me who ___ you at the airport?",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "What ___ they eat for breakfast yesterday?",
             options: [
-                "picked up",
-                "did pick up",
-                "picked did up",
-                "up picked"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! When 'who' is the subject, use statement order: who picked you up.",
-            correctFeedbackRu: "Отлично! Когда 'who' подлежащее, используем порядок утверждения: who picked you up.",
-            incorrectFeedback: "Incorrect. When 'who' is the subject in embedded questions: who picked you up.",
-            incorrectFeedbackRu: "Неправильно. Когда 'who' подлежащее во встроенных вопросах: who picked you up."
+            correctFeedback: "Perfect! 'What did they eat' asks about a past meal.",
+            correctFeedbackRu: "Отлично! 'What did they eat' спрашивает о прошлой еде.",
+            incorrectFeedback: "Incorrect. Past questions with 'what' use 'did': What did they eat...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с 'what' в прошлом используют 'did': What did they eat...?"
         },
         {
-            question: "Choose the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "I'd like to know how many people ___ to your party.",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ he help his mother in the kitchen?",
             options: [
-                "came",
-                "did come",
-                "came did",
-                "did came"
+                "Did",
+                "Do",
+                "Does",
+                "Was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! In embedded questions about quantity: how many people came.",
-            correctFeedbackRu: "Отлично! Во встроенных вопросах о количестве: how many people came.",
-            incorrectFeedback: "Incorrect. Quantity embedded questions use statement order: how many people came.",
-            incorrectFeedbackRu: "Неправильно. Встроенные вопросы о количестве используют порядок утверждения: how many people came."
+            correctFeedback: "Excellent! 'Did he help' is the correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did he help' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Incorrect. Use 'did' for past yes/no questions: Did he help...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' для общих вопросов в прошлом: Did he help...?"
         },
         {
-            question: "Select the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Do you have any idea what ___ for dinner last night?",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "When ___ you learn to swim?",
             options: [
-                "she cooked",
-                "did she cook",
-                "she did cook",
-                "cooked she"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! After 'any idea what', use statement order: what she cooked.",
-            correctFeedbackRu: "Правильно! После 'any idea what' используем порядок утверждения: what she cooked.",
-            incorrectFeedback: "Incorrect. With 'any idea', use statement word order: what she cooked.",
-            incorrectFeedbackRu: "Неправильно. С 'any idea' используем порядок слов утверждения: what she cooked."
+            correctFeedback: "Correct! 'When did you learn' asks about the past time of an action.",
+            correctFeedbackRu: "Правильно! 'When did you learn' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Time questions in past use 'did': When did you learn...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': When did you learn...?"
         },
         {
-            question: "Choose the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Can you guess which movie ___?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ your friends come to your party last month?",
             options: [
-                "won the award",
-                "did win the award",
-                "won did the award",
-                "the award won"
+                "Did",
+                "Do",
+                "Does",
+                "Were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! After 'guess which', use statement order: which movie won.",
-            correctFeedbackRu: "Отлично! После 'guess which' используем порядок утверждения: which movie won.",
-            incorrectFeedback: "Incorrect. With 'can you guess', use statement order: which movie won.",
-            incorrectFeedbackRu: "Неправильно. С 'can you guess' используем порядок утверждения: which movie won."
+            correctFeedback: "Perfect! 'Did your friends come' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did your friends come' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'did' + base verb: Did your friends come...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' + базовую форму глагола: Did your friends come...?"
         },
         {
-            question: "Select the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "I wonder whether ___ the truth.",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "Who ___ you see at school yesterday?",
             options: [
-                "he told",
-                "did he tell",
-                "he did tell",
-                "told he"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! After 'wonder whether', use statement order: whether he told.",
-            correctFeedbackRu: "Отлично! После 'wonder whether' используем порядок утверждения: whether he told.",
-            incorrectFeedback: "Incorrect. With 'whether' in embedded questions: whether he told.",
-            incorrectFeedbackRu: "Неправильно. С 'whether' во встроенных вопросах: whether he told."
+            correctFeedback: "Excellent! 'Who did you see' asks about a past meeting.",
+            correctFeedbackRu: "Отлично! 'Who did you see' спрашивает о прошлой встрече.",
+            incorrectFeedback: "Incorrect. Object questions with 'who' use 'did': Who did you see...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с 'who' как дополнением используют 'did': Who did you see...?"
         },
         {
-            question: "Choose the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "Could you remind me when ___ your homework?",
+            question: "Choose the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "_____ it rain last night?",
             options: [
-                "you finished",
-                "did you finish",
-                "you did finish",
-                "finished you"
+                "Did",
+                "Do",
+                "Does",
+                "Was"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! After 'remind me when', use statement order: when you finished.",
-            correctFeedbackRu: "Правильно! После 'remind me when' используем порядок утверждения: when you finished.",
-            incorrectFeedback: "Incorrect. With 'remind me', use statement word order: when you finished.",
-            incorrectFeedbackRu: "Неправильно. С 'remind me' используем порядок слов утверждения: when you finished."
+            correctFeedback: "Correct! 'Did it rain' is the right past simple question form.",
+            correctFeedbackRu: "Правильно! 'Did it rain' - правильная форма вопроса в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'did' for past questions: Did it rain...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'did' для вопросов в прошлом: Did it rain...?"
         },
         {
-            question: "Select the correct complex question:",
-            questionRu: "Выберите правильный сложный вопрос:",
-            sentence: "I'm not sure how much money ___ on clothes.",
+            question: "Select the correct question form:",
+            questionRu: "Выберите правильную форму вопроса:",
+            sentence: "What time ___ the film start yesterday?",
             options: [
-                "she spent",
-                "did she spend",
-                "she did spend",
-                "spent she"
+                "did",
+                "do",
+                "does",
+                "were"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! After 'not sure how much', use statement order: how much money she spent.",
-            correctFeedbackRu: "Отлично! После 'not sure how much' используем порядок утверждения: how much money she spent.",
-            incorrectFeedback: "Incorrect. With 'not sure', use statement word order: how much money she spent.",
-            incorrectFeedbackRu: "Неправильно. С 'not sure' используем порядок слов утверждения: how much money she spent."
+            correctFeedback: "Perfect! 'What time did the film start' asks about past timing.",
+            correctFeedbackRu: "Отлично! 'What time did the film start' спрашивает о прошлом времени.",
+            incorrectFeedback: "Incorrect. Time questions in past use 'did': What time did the film start...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': What time did the film start...?"
         }
     ]
 };
@@ -1974,26 +1974,26 @@ window.grammarExercises['past-tenses']['past-simple-questions-gap-page3'] = {
             incorrectFeedbackRu: "Неправильно. Когда 'who' подлежащее, используйте: Who + глагол в прошедшем времени."
         },
         {
-            question: "Fill in the indirect question:",
-            questionRu: "Заполните косвенный вопрос:",
-            sentence: "Can you tell me where ____ for lunch?",
-            correctAnswer: "you went",
-            options: ["did you go", "you went", "you go", "went you"],
-            correctFeedback: "Great! Indirect questions use statement word order: where you went.",
-            correctFeedbackRu: "Отлично! Косвенные вопросы используют порядок слов утверждения: where you went.",
-            incorrectFeedback: "Try again. Indirect questions use statement order (no 'did').",
-            incorrectFeedbackRu: "Попробуйте снова. Косвенные вопросы используют порядок утверждения (без 'did')."
+            question: "Fill in the missing verb form:",
+            questionRu: "Заполните пропущенную форму глагола:",
+            sentence: "Where did you ____ for lunch yesterday?",
+            correctAnswer: "go",
+            options: ["go", "went", "goes", "going"],
+            correctFeedback: "Great! After 'did', use the base verb: Where did you go?",
+            correctFeedbackRu: "Отлично! После 'did' используйте основную форму глагола: Where did you go?",
+            incorrectFeedback: "Try again. After 'did', use the base form of the verb.",
+            incorrectFeedbackRu: "Попробуйте снова. После 'did' используйте основную форму глагола."
         },
         {
-            question: "Complete the complex question:",
-            questionRu: "Заполните сложный вопрос:",
-            sentence: "Do you remember what ____ at the party?",
+            question: "Complete the question with what as subject:",
+            questionRu: "Заполните вопрос с what в роли подлежащего:",
+            sentence: "What ____ at the party last night?",
             correctAnswer: "happened",
             options: ["did happen", "happened", "happen", "happening"],
-            correctFeedback: "Perfect! Embedded questions use statement order: what happened.",
-            correctFeedbackRu: "Идеально! Встроенные вопросы используют порядок утверждения: what happened.",
-            incorrectFeedback: "Incorrect. In embedded questions, use statement word order.",
-            incorrectFeedbackRu: "Неправильно. Во встроенных вопросах используйте порядок слов утверждения."
+            correctFeedback: "Perfect! When 'what' is the subject, no auxiliary verb is needed: what happened.",
+            correctFeedbackRu: "Идеально! Когда 'what' подлежащее, вспомогательный глагол не нужен: what happened.",
+            incorrectFeedback: "Incorrect. When 'what' is the subject, use the past tense verb directly.",
+            incorrectFeedbackRu: "Неправильно. Когда 'what' подлежащее, используйте глагол в прошедшем времени напрямую."
         },
         {
             question: "Fill in the alternative question:",
@@ -2040,15 +2040,15 @@ window.grammarExercises['past-tenses']['past-simple-questions-gap-page3'] = {
             incorrectFeedbackRu: "Неправильно. Составные подлежащие требуют 'Did' в вопросах прошедшего времени."
         },
         {
-            question: "Fill in to complete the polite question:",
-            questionRu: "Заполните, чтобы завершить вежливый вопрос:",
-            sentence: "I wonder if ____ enjoyed the concert last night.",
-            correctAnswer: "you",
-            options: ["did you", "you", "you did", "do you"],
-            correctFeedback: "Excellent! 'I wonder if you enjoyed' is a polite indirect question form!",
-            correctFeedbackRu: "Отлично! 'I wonder if you enjoyed' - вежливая форма косвенного вопроса!",
-            incorrectFeedback: "Try again. After 'I wonder if', use the pronoun and past tense.",
-            incorrectFeedbackRu: "Попробуйте снова. После 'I wonder if' используйте местоимение и прошедшее время."
+            question: "Fill in to complete the yes/no question:",
+            questionRu: "Заполните, чтобы завершить общий вопрос:",
+            sentence: "____ you enjoy the concert last night?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Were", "Was"],
+            correctFeedback: "Excellent! 'Did you enjoy' is the correct past simple yes/no question!",
+            correctFeedbackRu: "Отлично! 'Did you enjoy' - правильный общий вопрос в Past Simple!",
+            incorrectFeedback: "Try again. Yes/no questions about the past begin with 'Did'.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы о прошлом начинаются с 'Did'."
         }
     ]
 };
@@ -2292,120 +2292,120 @@ window.grammarExercises['past-tenses']['past-simple-questions-gap-page5'] = {
 };
 
 /* ============================================
-Page 6: Past Simple Questions - Fill in the Gaps - Complex Question Structures
+Page 6: Past Simple Questions - Fill in the Gaps - Question Words and Forms
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-gap-page6'] = {
-    title: "Past Simple Questions - Complex Question Structures",
+    title: "Past Simple Questions - Question Words and Forms",
     fillGaps: [
         {
-            question: "Complete the embedded question:",
-            questionRu: "Заполните встроенный вопрос:",
-            sentence: "Do you know what time ____ home yesterday?",
-            correctAnswer: "she got",
+            question: "Complete the question about time:",
+            questionRu: "Заполните вопрос о времени:",
+            sentence: "What time ____ home yesterday?",
+            correctAnswer: "did she get",
             options: ["did she get", "she got", "she get", "got she"],
-            correctFeedback: "Perfect! Embedded questions use statement order: what time she got.",
-            correctFeedbackRu: "Отлично! Встроенные вопросы используют порядок утверждения: what time she got.",
-            incorrectFeedback: "Incorrect. In embedded questions, use statement word order.",
-            incorrectFeedbackRu: "Неправильно. Во встроенных вопросах используйте порядок слов утверждения."
+            correctFeedback: "Perfect! 'What time did she get home?' uses did + subject + base verb.",
+            correctFeedbackRu: "Отлично! 'What time did she get home?' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Incorrect. Wh-questions use: question word + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом: слово + did + подлежащее + основной глагол."
         },
         {
-            question: "Fill in the indirect yes/no question:",
-            questionRu: "Заполните косвенный общий вопрос:",
-            sentence: "Could you tell me ____ the store was open?",
-            correctAnswer: "if",
-            options: ["if", "what", "where", "when"],
-            correctFeedback: "Excellent! Use 'if' or 'whether' for indirect yes/no questions.",
-            correctFeedbackRu: "Отлично! Используйте 'if' или 'whether' для косвенных общих вопросов.",
-            incorrectFeedback: "Try again. Indirect yes/no questions use 'if' or 'whether'.",
-            incorrectFeedbackRu: "Попробуйте снова. Косвенные общие вопросы используют 'if' или 'whether'."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ the shop close early yesterday?",
+            correctAnswer: "Did",
+            options: ["Did", "Was", "Do", "Is"],
+            correctFeedback: "Great! Yes/no questions about the past begin with 'Did'.",
+            correctFeedbackRu: "Отлично! Общие вопросы о прошлом начинаются с 'Did'.",
+            incorrectFeedback: "Try again. Use 'Did' for yes/no questions about the past.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'Did' для общих вопросов о прошлом."
         },
         {
-            question: "Complete the polite inquiry:",
-            questionRu: "Заполните вежливый запрос:",
-            sentence: "I was wondering ____ you enjoyed the performance.",
-            correctAnswer: "if",
-            options: ["if", "what", "where", "how"],
-            correctFeedback: "Correct! 'I was wondering if' is a polite way to ask.",
-            correctFeedbackRu: "Правильно! 'I was wondering if' - вежливый способ спросить.",
-            incorrectFeedback: "Incorrect. Use 'if' after 'wondering' for polite questions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'if' после 'wondering' для вежливых вопросов."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ you enjoy the movie last weekend?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Were", "Was"],
+            correctFeedback: "Correct! 'Did you enjoy' is the right past simple question.",
+            correctFeedbackRu: "Правильно! 'Did you enjoy' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'Did' for past simple yes/no questions.",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' для общих вопросов в Past Simple."
         },
         {
-            question: "Fill in the reported question:",
-            questionRu: "Заполните косвенную речь вопроса:",
-            sentence: "She asked me where ____ my vacation.",
-            correctAnswer: "I spent",
-            options: ["did I spend", "I spent", "I spend", "spent I"],
-            correctFeedback: "Great! Reported questions use statement order: where I spent.",
-            correctFeedbackRu: "Отлично! Косвенная речь использует порядок утверждения: where I spent.",
-            incorrectFeedback: "Try again. In reported speech, use statement word order.",
-            incorrectFeedbackRu: "Попробуйте снова. В косвенной речи используйте порядок слов утверждения."
+            question: "Fill in the missing words:",
+            questionRu: "Заполните пропущенные слова:",
+            sentence: "Where ____ your vacation last summer?",
+            correctAnswer: "did you spend",
+            options: ["did you spend", "you spent", "you spend", "spent you"],
+            correctFeedback: "Great! 'Where did you spend' uses did + subject + base verb.",
+            correctFeedbackRu: "Отлично! 'Where did you spend' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Try again. After the question word, use did + subject + base verb.",
+            incorrectFeedbackRu: "Попробуйте снова. После вопросительного слова используйте did + подлежащее + основной глагол."
         },
         {
-            question: "Complete the alternative embedded question:",
-            questionRu: "Заполните альтернативный встроенный вопрос:",
-            sentence: "Can you remember ____ you took the train or the bus?",
-            correctAnswer: "whether",
-            options: ["whether", "if", "what", "where"],
-            correctFeedback: "Perfect! 'Whether' is preferred for alternative embedded questions.",
-            correctFeedbackRu: "Идеально! 'Whether' предпочтительнее для альтернативных встроенных вопросов.",
-            incorrectFeedback: "Incorrect. Use 'whether' for embedded alternative questions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'whether' для встроенных альтернативных вопросов."
+            question: "Complete the alternative question:",
+            questionRu: "Заполните альтернативный вопрос:",
+            sentence: "____ you take the train or the bus to school yesterday?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Were", "Was"],
+            correctFeedback: "Perfect! Alternative questions in the past also use 'Did'.",
+            correctFeedbackRu: "Идеально! Альтернативные вопросы в прошлом также используют 'Did'.",
+            incorrectFeedback: "Incorrect. Use 'Did' for alternative questions about the past.",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' для альтернативных вопросов о прошлом."
         },
         {
-            question: "Fill in the negative embedded question:",
-            questionRu: "Заполните отрицательный встроенный вопрос:",
-            sentence: "I can't understand why ____ call me back.",
-            correctAnswer: "he didn't",
-            options: ["didn't he", "he didn't", "he don't", "don't he"],
-            correctFeedback: "Excellent! Negative embedded questions keep 'didn't': why he didn't.",
-            correctFeedbackRu: "Отлично! Отрицательные встроенные вопросы сохраняют 'didn't': why he didn't.",
-            incorrectFeedback: "Try again. In negative embedded questions, keep 'didn't'.",
-            incorrectFeedbackRu: "Попробуйте снова. В отрицательных встроенных вопросах сохраняйте 'didn't'."
+            question: "Fill in the negative question form:",
+            questionRu: "Заполните отрицательную форму вопроса:",
+            sentence: "Why ____ call me back yesterday?",
+            correctAnswer: "didn't he",
+            options: ["didn't he", "he didn't", "doesn't he", "he doesn't"],
+            correctFeedback: "Excellent! Negative questions use: question word + didn't + subject.",
+            correctFeedbackRu: "Отлично! Отрицательные вопросы: слово + didn't + подлежащее.",
+            incorrectFeedback: "Try again. Negative past questions use: didn't + subject + base verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Отрицательные вопросы прошедшего времени: didn't + подлежащее + основной глагол."
         },
         {
-            question: "Complete the exclamatory question:",
-            questionRu: "Заполните восклицательный вопрос:",
-            sentence: "____ a beautiful dress you wore to the party!",
+            question: "Complete the question with what:",
+            questionRu: "Заполните вопрос с what:",
+            sentence: "____ did you wear to the party last night?",
             correctAnswer: "What",
-            options: ["What", "How", "Which", "Where"],
-            correctFeedback: "Correct! 'What a beautiful dress' is an exclamatory structure.",
-            correctFeedbackRu: "Правильно! 'What a beautiful dress' - восклицательная структура.",
-            incorrectFeedback: "Incorrect. Use 'What + a/an + adjective + noun' for exclamations.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What + a/an + прилагательное + существительное' для восклицаний."
+            options: ["What", "Where", "When", "Who"],
+            correctFeedback: "Correct! 'What did you wear' asks about clothes in the past.",
+            correctFeedbackRu: "Правильно! 'What did you wear' спрашивает об одежде в прошлом.",
+            incorrectFeedback: "Incorrect. Use 'What' to ask about things or clothes.",
+            incorrectFeedbackRu: "Неправильно. Используйте 'What', чтобы спросить о предметах или одежде."
         },
         {
-            question: "Fill in the rhetorical question:",
-            questionRu: "Заполните риторический вопрос:",
-            sentence: "____ could have predicted such weather?",
+            question: "Complete the question with who as subject:",
+            questionRu: "Заполните вопрос с who в роли подлежащего:",
+            sentence: "____ called you yesterday?",
             correctAnswer: "Who",
             options: ["Who", "What", "Where", "When"],
-            correctFeedback: "Great! 'Who could have predicted' is a rhetorical question.",
-            correctFeedbackRu: "Отлично! 'Who could have predicted' - риторический вопрос.",
-            incorrectFeedback: "Try again. Rhetorical questions often start with 'Who'.",
-            incorrectFeedbackRu: "Попробуйте снова. Риторические вопросы часто начинаются с 'Who'."
+            correctFeedback: "Great! When 'who' is the subject, no auxiliary verb is needed.",
+            correctFeedbackRu: "Отлично! Когда 'who' подлежащее, вспомогательный глагол не нужен.",
+            incorrectFeedback: "Try again. When 'who' is the subject, use: Who + past tense verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Когда 'who' подлежащее, используйте: Who + глагол в прошедшем времени."
         },
         {
-            question: "Complete the double question:",
-            questionRu: "Заполните двойной вопрос:",
-            sentence: "Do you remember who ____ you that book?",
+            question: "Complete the question with who as subject:",
+            questionRu: "Заполните вопрос с who в роли подлежащего:",
+            sentence: "Who ____ you that book last year?",
             correctAnswer: "gave",
             options: ["did give", "gave", "give", "giving"],
-            correctFeedback: "Perfect! When 'who' is subject in embedded questions: who gave.",
-            correctFeedbackRu: "Идеально! Когда 'who' подлежащее во встроенных вопросах: who gave.",
-            incorrectFeedback: "Incorrect. When 'who' is subject, use past tense directly.",
+            correctFeedback: "Perfect! When 'who' is the subject, use the past tense verb directly: who gave.",
+            correctFeedbackRu: "Идеально! Когда 'who' подлежащее, используйте глагол в прошедшем времени напрямую: who gave.",
+            incorrectFeedback: "Incorrect. When 'who' is the subject, use past tense directly.",
             incorrectFeedbackRu: "Неправильно. Когда 'who' подлежащее, используйте прошедшее время напрямую."
         },
         {
-            question: "Fill in the final complex structure:",
-            questionRu: "Заполните финальную сложную структуру:",
-            sentence: "I'd like to know ____ many people attended the conference.",
-            correctAnswer: "how",
-            options: ["how", "what", "where", "when"],
-            correctFeedback: "Excellent! 'How many people attended' completes this complex embedded question perfectly!",
-            correctFeedbackRu: "Отлично! 'How many people attended' идеально завершает этот сложный встроенный вопрос!",
-            incorrectFeedback: "Try again. Use 'how many' for quantity in embedded questions.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'how many' для количества во встроенных вопросах."
+            question: "Fill in the question about quantity:",
+            questionRu: "Заполните вопрос о количестве:",
+            sentence: "____ many people came to the party last night?",
+            correctAnswer: "How",
+            options: ["How", "What", "Where", "When"],
+            correctFeedback: "Excellent! 'How many people came' asks about a number of people.",
+            correctFeedbackRu: "Отлично! 'How many people came' спрашивает о количестве людей.",
+            incorrectFeedback: "Try again. Use 'How many' to ask about quantity.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'How many', чтобы спросить о количестве."
         }
     ]
 };
@@ -2649,239 +2649,239 @@ window.grammarExercises['past-tenses']['past-simple-questions-gap-page8'] = {
 };
 
 /* ============================================
-Page 9: Past Simple Questions - Fill in the Gaps - Advanced Question Combinations
+Page 9: Past Simple Questions - Fill in the Gaps - Practice with Everyday Verbs
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-gap-page9'] = {
-    title: "Past Simple Questions - Advanced Question Combinations",
+    title: "Past Simple Questions - Practice with Everyday Verbs",
     fillGaps: [
         {
-            question: "Complete the double question structure:",
-            questionRu: "Заполните структуру двойного вопроса:",
-            sentence: "Can you tell me who ____ you that advice?",
-            correctAnswer: "gave",
-            options: ["gave", "did give", "give", "giving"],
-            correctFeedback: "Perfect! When 'who' is subject in embedded questions, use past tense directly.",
-            correctFeedbackRu: "Отлично! Когда 'who' подлежащее во встроенных вопросах, используйте прошедшее время напрямую.",
-            incorrectFeedback: "Incorrect. Subject 'who' in embedded questions needs no auxiliary.",
-            incorrectFeedbackRu: "Неправильно. Подлежащее 'who' во встроенных вопросах не требует вспомогательного глагола."
-        },
-        {
-            question: "Fill in the conditional question:",
-            questionRu: "Заполните условный вопрос:",
-            sentence: "If you ____ to choose again, what would you do differently?",
-            correctAnswer: "had",
-            options: ["had", "have", "did", "were"],
-            correctFeedback: "Excellent! 'If you had to choose' creates a hypothetical past scenario.",
-            correctFeedbackRu: "Отлично! 'If you had to choose' создает гипотетический сценарий прошлого.",
-            incorrectFeedback: "Try again. Hypothetical past situations use 'had to'.",
-            incorrectFeedbackRu: "Попробуйте снова. Гипотетические прошлые ситуации используют 'had to'."
-        },
-        {
-            question: "Complete the comparative question:",
-            questionRu: "Заполните сравнительный вопрос:",
-            sentence: "____ did you prefer - the book or the movie adaptation?",
-            correctAnswer: "Which",
-            options: ["Which", "What", "Where", "How"],
-            correctFeedback: "Correct! 'Which did you prefer' compares between two specific options.",
-            correctFeedbackRu: "Правильно! 'Which did you prefer' сравнивает между двумя конкретными вариантами.",
-            incorrectFeedback: "Incorrect. Use 'Which' for comparison between specific alternatives.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'Which' для сравнения между конкретными альтернативами."
-        },
-        {
-            question: "Fill in the sequence question:",
-            questionRu: "Заполните вопрос о последовательности:",
-            sentence: "____ happened after you submitted your application?",
-            correctAnswer: "What",
-            options: ["What", "Who", "Where", "When"],
-            correctFeedback: "Great! 'What happened after' asks about subsequent events.",
-            correctFeedbackRu: "Отлично! 'What happened after' спрашивает о последующих событиях.",
-            incorrectFeedback: "Try again. Use 'What happened' for sequential events.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What happened' для последовательных событий."
-        },
-        {
-            question: "Complete the reported question with 'whether':",
-            questionRu: "Заполните косвенный вопрос с 'whether':",
-            sentence: "He asked me ____ I had finished the report.",
-            correctAnswer: "whether",
-            options: ["whether", "if", "what", "where"],
-            correctFeedback: "Perfect! 'Whether' introduces reported yes/no questions formally.",
-            correctFeedbackRu: "Идеально! 'Whether' вводит косвенные общие вопросы формально.",
-            incorrectFeedback: "Incorrect. Use 'whether' for formal reported yes/no questions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'whether' для формальных косвенных общих вопросов."
-        },
-        {
-            question: "Fill in the causative question:",
-            questionRu: "Заполните каузативный вопрос:",
-            sentence: "____ made you decide to change careers so suddenly?",
-            correctAnswer: "What",
-            options: ["What", "Who", "Where", "When"],
-            correctFeedback: "Excellent! 'What made you decide' asks about the cause of action.",
-            correctFeedbackRu: "Отлично! 'What made you decide' спрашивает о причине действия.",
-            incorrectFeedback: "Try again. Use 'What made' to ask about causes.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'What made' чтобы спросить о причинах."
-        },
-        {
-            question: "Complete the contrastive question:",
-            questionRu: "Заполните контрастивный вопрос:",
-            sentence: "You said you ____ go, but then you went anyway. Why?",
-            correctAnswer: "wouldn't",
-            options: ["wouldn't", "didn't", "won't", "don't"],
-            correctFeedback: "Correct! 'You said you wouldn't go' contrasts with actual action.",
-            correctFeedbackRu: "Правильно! 'You said you wouldn't go' контрастирует с фактическим действием.",
-            incorrectFeedback: "Incorrect. Use 'wouldn't' for past future intentions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'wouldn't' для прошлых намерений на будущее."
-        },
-        {
-            question: "Fill in the emphatic past question:",
-            questionRu: "Заполните эмфатический вопрос в прошлом:",
-            sentence: "____ you actually believe what he told you?",
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ you go to school yesterday?",
             correctAnswer: "Did",
-            options: ["Did", "Do", "Were", "Are"],
-            correctFeedback: "Great! 'Did you actually believe' adds emphasis to the question.",
-            correctFeedbackRu: "Отлично! 'Did you actually believe' добавляет акцент к вопросу.",
-            incorrectFeedback: "Try again. Emphatic questions use 'Did' with adverbs like 'actually'.",
-            incorrectFeedbackRu: "Попробуйте снова. Эмфатические вопросы используют 'Did' с наречиями как 'actually'."
+            options: ["Did", "Do", "Does", "Were"],
+            correctFeedback: "Perfect! 'Did you go' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did you go' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Yes/no questions in the past use 'Did': Did you go...?",
+            incorrectFeedbackRu: "Неправильно. Общие вопросы в прошлом используют 'Did': Did you go...?"
         },
         {
-            question: "Complete the alternative past question:",
-            questionRu: "Заполните альтернативный вопрос в прошлом:",
-            sentence: "____ you walk to work or did you drive?",
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "Where ____ you buy that bag?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "was"],
+            correctFeedback: "Excellent! 'Where did you buy' asks about a past place.",
+            correctFeedbackRu: "Отлично! 'Where did you buy' спрашивает о прошлом месте.",
+            incorrectFeedback: "Incorrect. Wh-questions in the past use 'did': Where did you buy...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом в прошлом используют 'did': Where did you buy...?"
+        },
+        {
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ she watch TV last night?",
             correctAnswer: "Did",
-            options: ["Did", "Do", "Were", "Are"],
-            correctFeedback: "Perfect! Alternative questions use 'Did' before each option.",
-            correctFeedbackRu: "Идеально! Альтернативные вопросы используют 'Did' перед каждым вариантом.",
-            incorrectFeedback: "Incorrect. Both parts of alternative questions need 'Did'.",
-            incorrectFeedbackRu: "Неправильно. Обе части альтернативных вопросов требуют 'Did'."
+            options: ["Did", "Do", "Does", "Was"],
+            correctFeedback: "Correct! 'Did she watch' uses 'did' with the base verb 'watch'.",
+            correctFeedbackRu: "Правильно! 'Did she watch' использует 'did' с базовой формой глагола 'watch'.",
+            incorrectFeedback: "Incorrect. Use 'Did' + base verb: Did she watch...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' + базовую форму глагола: Did she watch...?"
         },
         {
-            question: "Fill in the final complex embedded question:",
-            questionRu: "Заполните финальный сложный встроенный вопрос:",
-            sentence: "I'm curious to know how ____ managed to finish so quickly.",
-            correctAnswer: "you",
-            options: ["you", "did you", "you did", "do you"],
-            correctFeedback: "Excellent! 'How you managed' completes this sophisticated embedded question structure perfectly!",
-            correctFeedbackRu: "Отлично! 'How you managed' идеально завершает эту сложную структуру встроенного вопроса!",
-            incorrectFeedback: "Try again. Embedded questions use statement order: how you managed.",
-            incorrectFeedbackRu: "Попробуйте снова. Встроенные вопросы используют порядок утверждения: how you managed."
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "What ____ you eat for lunch?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Great! 'What did you eat' asks about a past meal.",
+            correctFeedbackRu: "Отлично! 'What did you eat' спрашивает о прошлой еде.",
+            incorrectFeedback: "Try again. Past questions with 'what' use 'did': What did you eat...?",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с 'what' в прошлом используют 'did': What did you eat...?"
+        },
+        {
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ they visit their grandparents last week?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Were"],
+            correctFeedback: "Perfect! 'Did they visit' is the correct past simple question form.",
+            correctFeedbackRu: "Отлично! 'Did they visit' - правильная форма вопроса в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'Did' for past yes/no questions: Did they visit...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' для общих вопросов в прошлом: Did they visit...?"
+        },
+        {
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "When ____ you learn English?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Excellent! 'When did you learn' asks about the past time of an action.",
+            correctFeedbackRu: "Отлично! 'When did you learn' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Time questions in the past use 'did': When did you learn...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': When did you learn...?"
+        },
+        {
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ he lose his keys yesterday?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Was"],
+            correctFeedback: "Correct! 'Did he lose' uses 'did' with the base verb 'lose'.",
+            correctFeedbackRu: "Правильно! 'Did he lose' использует 'did' с базовой формой глагола 'lose'.",
+            incorrectFeedback: "Incorrect. Use 'Did' + base verb: Did he lose...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' + базовую форму глагола: Did he lose...?"
+        },
+        {
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "Who ____ you meet at the party?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Great! 'Who did you meet' asks about a past meeting.",
+            correctFeedbackRu: "Отлично! 'Who did you meet' спрашивает о прошлой встрече.",
+            incorrectFeedback: "Try again. Object questions with 'who' use 'did': Who did you meet...?",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с 'who' как дополнением используют 'did': Who did you meet...?"
+        },
+        {
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ we forget the tickets?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Were"],
+            correctFeedback: "Perfect! 'Did we forget' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did we forget' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'Did' + base verb: Did we forget...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' + базовую форму глагола: Did we forget...?"
+        },
+        {
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "What time ____ you arrive home?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Excellent! 'What time did you arrive' asks about past timing.",
+            correctFeedbackRu: "Отлично! 'What time did you arrive' спрашивает о прошлом времени.",
+            incorrectFeedback: "Incorrect. Time questions in the past use 'did': What time did you arrive...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': What time did you arrive...?"
         }
     ]
 };
 
 /* ============================================
-Page 10: Past Simple Questions - Fill in the Gaps - Master Level Mixed Practice
+Page 10: Past Simple Questions - Fill in the Gaps - Final Review
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-gap-page10'] = {
-    title: "Past Simple Questions - Master Level Mixed Practice",
+    title: "Past Simple Questions - Final Review",
     fillGaps: [
         {
-            question: "Complete the sophisticated embedded question:",
-            questionRu: "Заполните сложный встроенный вопрос:",
-            sentence: "Could you possibly tell me ____ the CEO decided to resign?",
-            correctAnswer: "why",
-            options: ["why", "did why", "why did", "what"],
-            correctFeedback: "Perfect! 'Why the CEO decided' uses statement order in polite embedded questions.",
-            correctFeedbackRu: "Отлично! 'Why the CEO decided' использует порядок утверждения в вежливых встроенных вопросах.",
-            incorrectFeedback: "Incorrect. Embedded questions after polite phrases use statement order.",
-            incorrectFeedbackRu: "Неправильно. Встроенные вопросы после вежливых фраз используют порядок утверждения."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ you clean your room last weekend?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Were"],
+            correctFeedback: "Perfect! 'Did you clean' is the correct past simple question.",
+            correctFeedbackRu: "Отлично! 'Did you clean' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Incorrect. Yes/no questions in the past use 'Did': Did you clean...?",
+            incorrectFeedbackRu: "Неправильно. Общие вопросы в прошлом используют 'Did': Did you clean...?"
         },
         {
-            question: "Fill in the complex temporal question:",
-            questionRu: "Заполните сложный временной вопрос:",
-            sentence: "How ____ after graduation did you find your first job?",
-            correctAnswer: "long",
-            options: ["long", "much", "many", "far"],
-            correctFeedback: "Excellent! 'How long after' asks about time intervals between events.",
-            correctFeedbackRu: "Отлично! 'How long after' спрашивает о временных интервалах между событиями.",
-            incorrectFeedback: "Try again. Use 'How long after' for time periods between events.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'How long after' для временных периодов между событиями."
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "Where ____ you go for your last holiday?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Excellent! 'Where did you go' asks about a past place.",
+            correctFeedbackRu: "Отлично! 'Where did you go' спрашивает о прошлом месте.",
+            incorrectFeedback: "Incorrect. Wh-questions in the past use 'did': Where did you go...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом в прошлом используют 'did': Where did you go...?"
         },
         {
-            question: "Complete the hypothetical retrospective question:",
-            questionRu: "Заполните гипотетический ретроспективный вопрос:",
-            sentence: "If you ____ known the consequences, would you have acted differently?",
-            correctAnswer: "had",
-            options: ["had", "have", "did", "were"],
-            correctFeedback: "Correct! 'If you had known' creates a third conditional about past regrets.",
-            correctFeedbackRu: "Правильно! 'If you had known' создает третий тип условного предложения о сожалениях о прошлом.",
-            incorrectFeedback: "Incorrect. Third conditional uses 'had + past participle' in the if-clause.",
-            incorrectFeedbackRu: "Неправильно. Третий тип условного предложения использует 'had + причастие прошедшего времени' в if-части."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ she cook dinner yesterday?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Was"],
+            correctFeedback: "Correct! 'Did she cook' uses 'did' with the base verb 'cook'.",
+            correctFeedbackRu: "Правильно! 'Did she cook' использует 'did' с базовой формой глагола 'cook'.",
+            incorrectFeedback: "Incorrect. Use 'Did' + base verb: Did she cook...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' + базовую форму глагола: Did she cook...?"
         },
         {
-            question: "Fill in the investigative question sequence:",
-            questionRu: "Заполните следственный вопрос последовательности:",
-            sentence: "____ exactly did the problem first become apparent?",
-            correctAnswer: "When",
-            options: ["When", "Where", "What", "Who"],
-            correctFeedback: "Great! 'When exactly' asks for precise timing in formal investigations.",
-            correctFeedbackRu: "Отлично! 'When exactly' спрашивает о точном времени в формальных расследованиях.",
-            incorrectFeedback: "Try again. Use 'When exactly' for precise timing questions.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'When exactly' для вопросов о точном времени."
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "What ____ they play after school?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Great! 'What did they play' asks about a past activity.",
+            correctFeedbackRu: "Отлично! 'What did they play' спрашивает о прошлом занятии.",
+            incorrectFeedback: "Try again. Past questions with 'what' use 'did': What did they play...?",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с 'what' в прошлом используют 'did': What did they play...?"
         },
         {
-            question: "Complete the multi-layered embedded question:",
-            questionRu: "Заполните многослойный встроенный вопрос:",
-            sentence: "I wonder if you remember ____ told you about the cancellation.",
-            correctAnswer: "who",
-            options: ["who", "did who", "who did", "what"],
-            correctFeedback: "Perfect! Nested embedded questions maintain statement order: who told you.",
-            correctFeedbackRu: "Идеально! Вложенные встроенные вопросы сохраняют порядок утверждения: who told you.",
-            incorrectFeedback: "Incorrect. In nested embedded questions, use statement word order.",
-            incorrectFeedbackRu: "Неправильно. Во вложенных встроенных вопросах используйте порядок слов утверждения."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ he write a letter to his friend?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Was"],
+            correctFeedback: "Perfect! 'Did he write' uses 'did' with the base verb 'write'.",
+            correctFeedbackRu: "Отлично! 'Did he write' использует 'did' с базовой формой глагола 'write'.",
+            incorrectFeedback: "Incorrect. Use 'Did' + base verb: Did he write...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' + базовую форму глагола: Did he write...?"
         },
         {
-            question: "Fill in the contrastive emphasis question:",
-            questionRu: "Заполните контрастивный эмфатический вопрос:",
-            sentence: "You said you ____ help, so why didn't you show up?",
-            correctAnswer: "would",
-            options: ["would", "will", "did", "were"],
-            correctFeedback: "Excellent! 'You said you would help' contrasts promise with reality.",
-            correctFeedbackRu: "Отлично! 'You said you would help' контрастирует обещание с реальностью.",
-            incorrectFeedback: "Try again. Past promises use 'would' in reported speech.",
-            incorrectFeedbackRu: "Попробуйте снова. Прошлые обещания используют 'would' в косвенной речи."
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "When ____ you start your new class?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Excellent! 'When did you start' asks about the past time of an action.",
+            correctFeedbackRu: "Отлично! 'When did you start' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Time questions in the past use 'did': When did you start...?",
+            incorrectFeedbackRu: "Неправильно. Вопросы о времени в прошлом используют 'did': When did you start...?"
         },
         {
-            question: "Complete the analytical cause-effect question:",
-            questionRu: "Заполните аналитический вопрос причины-следствия:",
-            sentence: "____ factors contributed to the company's unexpected success?",
-            correctAnswer: "What",
-            options: ["What", "Which", "Where", "When"],
-            correctFeedback: "Correct! 'What factors contributed' analyzes multiple causative elements.",
-            correctFeedbackRu: "Правильно! 'What factors contributed' анализирует множественные причинные элементы.",
-            incorrectFeedback: "Incorrect. Use 'What factors' to ask about multiple contributing causes.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'What factors' чтобы спросить о множественных способствующих причинах."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ your parents come to the school concert?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Were"],
+            correctFeedback: "Correct! 'Did your parents come' is the correct past simple question form.",
+            correctFeedbackRu: "Правильно! 'Did your parents come' - правильная форма вопроса в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'Did' for past yes/no questions: Did your parents come...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' для общих вопросов в прошлом: Did your parents come...?"
         },
         {
-            question: "Fill in the retrospective evaluation question:",
-            questionRu: "Заполните ретроспективный оценочный вопрос:",
-            sentence: "Looking back now, ____ aspects of the project worked best?",
-            correctAnswer: "which",
-            options: ["which", "what", "where", "when"],
-            correctFeedback: "Great! 'Which aspects worked best' evaluates specific successful elements.",
-            correctFeedbackRu: "Отлично! 'Which aspects worked best' оценивает конкретные успешные элементы.",
-            incorrectFeedback: "Try again. Use 'which aspects' for evaluating specific elements.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which aspects' для оценки конкретных элементов."
+            question: "Fill in the Wh-question:",
+            questionRu: "Заполните вопрос с вопросительным словом:",
+            sentence: "Who ____ you help with the homework?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Great! 'Who did you help' asks about a past action with an object.",
+            correctFeedbackRu: "Отлично! 'Who did you help' спрашивает о прошлом действии с дополнением.",
+            incorrectFeedback: "Try again. Object questions with 'who' use 'did': Who did you help...?",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с 'who' как дополнением используют 'did': Who did you help...?"
         },
         {
-            question: "Complete the professional inquiry question:",
-            questionRu: "Заполните профессиональный запрос:",
-            sentence: "Would you mind telling me ____ influenced your career decision?",
-            correctAnswer: "what",
-            options: ["what", "who", "where", "when"],
-            correctFeedback: "Perfect! 'What influenced your decision' in polite professional contexts.",
-            correctFeedbackRu: "Идеально! 'What influenced your decision' в вежливых профессиональных контекстах.",
-            incorrectFeedback: "Incorrect. Use 'what influenced' in polite embedded questions about decisions.",
-            incorrectFeedbackRu: "Неправильно. Используйте 'what influenced' в вежливых встроенных вопросах о решениях."
+            question: "Complete the yes/no question:",
+            questionRu: "Заполните общий вопрос:",
+            sentence: "____ it snow last winter?",
+            correctAnswer: "Did",
+            options: ["Did", "Do", "Does", "Was"],
+            correctFeedback: "Perfect! 'Did it snow' is the right past simple question form.",
+            correctFeedbackRu: "Отлично! 'Did it snow' - правильная форма вопроса в Past Simple.",
+            incorrectFeedback: "Incorrect. Use 'Did' for past questions: Did it snow...?",
+            incorrectFeedbackRu: "Неправильно. Используйте 'Did' для вопросов в прошлом: Did it snow...?"
         },
         {
-            question: "Fill in the culminating mastery question:",
-            questionRu: "Заполните кульминационный мастерский вопрос:",
-            sentence: "Having completed all these exercises, ____ confident do you feel about using past simple questions?",
-            correctAnswer: "how",
-            options: ["how", "what", "where", "when"],
-            correctFeedback: "Excellent! 'How confident do you feel' - you've mastered Past Simple Questions! Congratulations on completing all 10 pages!",
-            correctFeedbackRu: "Отлично! 'How confident do you feel' - вы освоили Past Simple Questions! Поздравляем с завершением всех 10 страниц!",
-            incorrectFeedback: "Try again. Use 'how confident' to ask about degree of certainty or feeling.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'how confident' чтобы спросить о степени уверенности или чувстве."
+            question: "Fill in the final question:",
+            questionRu: "Заполните финальный вопрос:",
+            sentence: "How ____ you feel after finishing all these exercises?",
+            correctAnswer: "did",
+            options: ["did", "do", "does", "were"],
+            correctFeedback: "Excellent! 'How did you feel' - well done on completing all 10 pages of Past Simple Questions!",
+            correctFeedbackRu: "Отлично! 'How did you feel' - поздравляем с завершением всех 10 страниц Past Simple Questions!",
+            incorrectFeedback: "Try again. Feeling questions in the past use 'did': How did you feel...?",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы о чувствах в прошлом используют 'did': How did you feel...?"
         }
     ]
 };
@@ -3144,14 +3144,14 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
             incorrectFeedbackRu: "Попробуйте снова. Альтернативные вопросы требуют 'did' в обеих частях."
         },
         {
-            question: "Create an embedded question with these words:",
-            questionRu: "Создайте встроенный вопрос с этими словами:",
-            words: ["Can", "you", "tell", "me", "where", "she", "bought", "that", "beautiful", "dress"],
-            correctAnswer: "Can you tell me where she bought that beautiful dress?",
-            correctFeedback: "Correct! 'Can you tell me where she bought that beautiful dress?' uses statement order correctly.",
-            correctFeedbackRu: "Правильно! 'Can you tell me where she bought that beautiful dress?' правильно использует порядок утверждения.",
-            incorrectFeedback: "Incorrect. Embedded questions use statement word order after question words.",
-            incorrectFeedbackRu: "Неправильно. Встроенные вопросы используют порядок слов утверждения после вопросительных слов."
+            question: "Build a direct question with 'where':",
+            questionRu: "Постройте прямой вопрос с 'where':",
+            words: ["Where", "did", "she", "buy", "that", "beautiful", "dress"],
+            correctAnswer: "Where did she buy that beautiful dress?",
+            correctFeedback: "Correct! 'Where did she buy that beautiful dress?' uses did + subject + base verb.",
+            correctFeedbackRu: "Правильно! 'Where did she buy that beautiful dress?' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Incorrect. Wh-questions use: question word + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Вопросы с вопросительным словом: слово + did + подлежащее + основной глагол."
         },
         {
             question: "Form a question tag sentence:",
@@ -3326,110 +3326,110 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
 };
 
 /* ============================================
-Page 5: Past Simple Questions - Sentence Building - Complex Embedded and Indirect Questions
+Page 5: Past Simple Questions - Sentence Building - Everyday Question Practice
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] = {
-    title: "Past Simple Questions - Complex Embedded and Indirect Questions",
+    title: "Past Simple Questions - Everyday Question Practice",
     sentenceBuilding: [
         {
-            question: "Form a polite embedded question using these words:",
-            questionRu: "Сформируйте вежливый встроенный вопрос, используя эти слова:",
-            words: ["Could", "you", "tell", "me", "what", "time", "the", "store", "closed", "yesterday"],
-            correctAnswer: "Could you tell me what time the store closed yesterday?",
-            correctFeedback: "Perfect! 'Could you tell me what time the store closed yesterday?' uses polite embedded structure correctly.",
-            correctFeedbackRu: "Отлично! 'Could you tell me what time the store closed yesterday?' правильно использует вежливую встроенную структуру.",
-            incorrectFeedback: "Try again. Embedded questions use statement order: what time the store closed.",
-            incorrectFeedbackRu: "Попробуйте снова. Встроенные вопросы используют порядок утверждения: what time the store closed."
+            question: "Form a question about time using these words:",
+            questionRu: "Сформируйте вопрос о времени, используя эти слова:",
+            words: ["What", "time", "did", "the", "store", "close", "yesterday"],
+            correctAnswer: "What time did the store close yesterday?",
+            correctFeedback: "Perfect! 'What time did the store close yesterday?' uses did + subject + base verb.",
+            correctFeedbackRu: "Отлично! 'What time did the store close yesterday?' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Try again. Wh-questions use: question word + did + subject + base verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с вопросительным словом: слово + did + подлежащее + основной глагол."
         },
         {
-            question: "Build an indirect yes/no question from these words:",
-            questionRu: "Постройте косвенный общий вопрос из этих слов:",
-            words: ["Do", "you", "know", "if", "she", "enjoyed", "the", "theater", "performance"],
-            correctAnswer: "Do you know if she enjoyed the theater performance?",
-            correctFeedback: "Excellent! 'Do you know if she enjoyed the theater performance?' uses 'if' correctly for yes/no questions.",
-            correctFeedbackRu: "Отлично! 'Do you know if she enjoyed the theater performance?' правильно использует 'if' для общих вопросов.",
-            incorrectFeedback: "Incorrect. Indirect yes/no questions use 'if': Do you know if + statement order.",
-            incorrectFeedbackRu: "Неправильно. Косвенные общие вопросы используют 'if': Do you know if + порядок утверждения."
+            question: "Build a yes/no question from these words:",
+            questionRu: "Постройте общий вопрос из этих слов:",
+            words: ["Did", "she", "enjoy", "the", "concert", "last", "night"],
+            correctAnswer: "Did she enjoy the concert last night?",
+            correctFeedback: "Excellent! 'Did she enjoy the concert last night?' is a correct yes/no question.",
+            correctFeedbackRu: "Отлично! 'Did she enjoy the concert last night?' - правильный общий вопрос.",
+            incorrectFeedback: "Incorrect. Yes/no questions about the past begin with 'Did'.",
+            incorrectFeedbackRu: "Неправильно. Общие вопросы о прошлом начинаются с 'Did'."
         },
         {
-            question: "Arrange these words into a wondering question:",
-            questionRu: "Расположите эти слова в вопрос размышления:",
-            words: ["I", "wonder", "where", "they", "went", "for", "their", "honeymoon", "trip"],
-            correctAnswer: "I wonder where they went for their honeymoon trip.",
-            correctFeedback: "Great! 'I wonder where they went for their honeymoon trip.' uses wondering structure perfectly.",
-            correctFeedbackRu: "Отлично! 'I wonder where they went for their honeymoon trip.' идеально использует структуру размышления.",
-            incorrectFeedback: "Try again. 'I wonder' questions use statement order: where they went.",
-            incorrectFeedbackRu: "Попробуйте снова. Вопросы 'I wonder' используют порядок утверждения: where they went."
+            question: "Arrange these words into a question with 'where':",
+            questionRu: "Расположите эти слова в вопрос с 'where':",
+            words: ["Where", "did", "they", "go", "for", "their", "holiday"],
+            correctAnswer: "Where did they go for their holiday?",
+            correctFeedback: "Great! 'Where did they go for their holiday?' uses did + subject + base verb.",
+            correctFeedbackRu: "Отлично! 'Where did they go for their holiday?' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Try again. Wh-questions use: question word + did + subject + base verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы с вопросительным словом: слово + did + подлежащее + основной глагол."
         },
         {
-            question: "Create a reported question with these words:",
-            questionRu: "Создайте косвенный вопрос с этими словами:",
-            words: ["She", "asked", "me", "why", "I", "had", "left", "the", "party", "so", "early"],
-            correctAnswer: "She asked me why I had left the party so early.",
-            correctFeedback: "Correct! 'She asked me why I had left the party so early.' reports the question correctly.",
-            correctFeedbackRu: "Правильно! 'She asked me why I had left the party so early.' правильно передает вопрос.",
-            incorrectFeedback: "Incorrect. Reported questions use statement order: why I had left.",
-            incorrectFeedbackRu: "Неправильно. Косвенные вопросы используют порядок утверждения: why I had left."
+            question: "Create a question with 'why' using these words:",
+            questionRu: "Создайте вопрос с 'why', используя эти слова:",
+            words: ["Why", "did", "you", "leave", "the", "party", "so", "early"],
+            correctAnswer: "Why did you leave the party so early?",
+            correctFeedback: "Correct! 'Why did you leave the party so early?' correctly asks for a reason.",
+            correctFeedbackRu: "Правильно! 'Why did you leave the party so early?' правильно спрашивает о причине.",
+            incorrectFeedback: "Incorrect. Why-questions use: Why + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Вопросы с why: Why + did + подлежащее + основной глагол."
         },
         {
-            question: "Form a complex embedded question with 'whether':",
-            questionRu: "Сформируйте сложный встроенный вопрос с 'whether':",
-            words: ["Can", "you", "remember", "whether", "he", "mentioned", "the", "deadline", "yesterday"],
-            correctAnswer: "Can you remember whether he mentioned the deadline yesterday?",
-            correctFeedback: "Perfect! 'Can you remember whether he mentioned the deadline yesterday?' uses 'whether' formally.",
-            correctFeedbackRu: "Идеально! 'Can you remember whether he mentioned the deadline yesterday?' формально использует 'whether'.",
-            incorrectFeedback: "Try again. 'Whether' questions use statement order: whether he mentioned.",
-            incorrectFeedbackRu: "Попробуйте снова. Вопросы с 'whether' используют порядок утверждения: whether he mentioned."
+            question: "Form a yes/no question with these words:",
+            questionRu: "Сформируйте общий вопрос с этими словами:",
+            words: ["Did", "he", "mention", "the", "trip", "yesterday"],
+            correctAnswer: "Did he mention the trip yesterday?",
+            correctFeedback: "Perfect! 'Did he mention the trip yesterday?' is a correct yes/no question.",
+            correctFeedbackRu: "Идеально! 'Did he mention the trip yesterday?' - правильный общий вопрос.",
+            incorrectFeedback: "Try again. Yes/no questions about the past use 'Did'.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы о прошлом используют 'Did'."
         },
         {
-            question: "Build a curiosity question:",
-            questionRu: "Постройте вопрос любопытства:",
-            words: ["I'm", "curious", "about", "how", "you", "solved", "that", "difficult", "problem"],
-            correctAnswer: "I'm curious about how you solved that difficult problem.",
-            correctFeedback: "Excellent! 'I'm curious about how you solved that difficult problem.' expresses interest correctly.",
-            correctFeedbackRu: "Отлично! 'I'm curious about how you solved that difficult problem.' правильно выражает интерес.",
-            incorrectFeedback: "Incorrect. Curiosity expressions use statement order: how you solved.",
-            incorrectFeedbackRu: "Неправильно. Выражения любопытства используют порядок утверждения: how you solved."
+            question: "Build a question with 'how':",
+            questionRu: "Постройте вопрос с 'how':",
+            words: ["How", "did", "you", "solve", "that", "problem"],
+            correctAnswer: "How did you solve that problem?",
+            correctFeedback: "Excellent! 'How did you solve that problem?' correctly asks about method.",
+            correctFeedbackRu: "Отлично! 'How did you solve that problem?' правильно спрашивает о способе.",
+            incorrectFeedback: "Incorrect. How-questions use: How + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Вопросы с how: How + did + подлежащее + основной глагол."
         },
         {
-            question: "Arrange into a double embedded question:",
-            questionRu: "Расположите в двойной встроенный вопрос:",
-            words: ["Do", "you", "remember", "who", "told", "you", "about", "the", "surprise", "party"],
-            correctAnswer: "Do you remember who told you about the surprise party?",
-            correctFeedback: "Great! 'Do you remember who told you about the surprise party?' embeds subject 'who' correctly.",
-            correctFeedbackRu: "Отлично! 'Do you remember who told you about the surprise party?' правильно встраивает подлежащее 'who'.",
-            incorrectFeedback: "Try again. When 'who' is subject in embedded questions, use past tense directly.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда 'who' подлежащее во встроенных вопросах, используйте прошедшее время напрямую."
+            question: "Arrange into a question with who as subject:",
+            questionRu: "Расположите в вопрос с who в роли подлежащего:",
+            words: ["Who", "told", "you", "about", "the", "party"],
+            correctAnswer: "Who told you about the party?",
+            correctFeedback: "Great! 'Who told you about the party?' correctly has no auxiliary verb.",
+            correctFeedbackRu: "Отлично! 'Who told you about the party?' правильно не имеет вспомогательного глагола.",
+            incorrectFeedback: "Try again. When 'who' is the subject, use the past tense verb directly.",
+            incorrectFeedbackRu: "Попробуйте снова. Когда 'who' подлежащее, используйте прошедшее время напрямую."
         },
         {
-            question: "Create a formal inquiry from these words:",
-            questionRu: "Создайте формальный запрос из этих слов:",
-            words: ["Would", "you", "mind", "telling", "me", "when", "the", "meeting", "was", "scheduled"],
-            correctAnswer: "Would you mind telling me when the meeting was scheduled?",
-            correctFeedback: "Correct! 'Would you mind telling me when the meeting was scheduled?' is very polite and formal.",
-            correctFeedbackRu: "Правильно! 'Would you mind telling me when the meeting was scheduled?' очень вежливо и формально.",
-            incorrectFeedback: "Incorrect. Formal inquiries use statement order after 'telling me'.",
-            incorrectFeedbackRu: "Неправильно. Формальные запросы используют порядок утверждения после 'telling me'."
+            question: "Create a question with 'when' from these words:",
+            questionRu: "Создайте вопрос с 'when' из этих слов:",
+            words: ["When", "did", "the", "meeting", "start"],
+            correctAnswer: "When did the meeting start?",
+            correctFeedback: "Correct! 'When did the meeting start?' uses did + subject + base verb.",
+            correctFeedbackRu: "Правильно! 'When did the meeting start?' использует did + подлежащее + основной глагол.",
+            incorrectFeedback: "Incorrect. When-questions use: When + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Вопросы с when: When + did + подлежащее + основной глагол."
         },
         {
-            question: "Form a speculation question with all words:",
-            questionRu: "Сформируйте вопрос предположения со всеми словами:",
-            words: ["I", "was", "wondering", "if", "you", "had", "heard", "the", "news", "about", "the", "promotion"],
-            correctAnswer: "I was wondering if you had heard the news about the promotion.",
-            correctFeedback: "Perfect! 'I was wondering if you had heard the news about the promotion.' speculates politely.",
-            correctFeedbackRu: "Идеально! 'I was wondering if you had heard the news about the promotion.' вежливо предполагает.",
-            incorrectFeedback: "Try again. Speculation uses 'if' with statement order: if you had heard.",
-            incorrectFeedbackRu: "Попробуйте снова. Предположения используют 'if' с порядком утверждения: if you had heard."
+            question: "Form a yes/no question with all words:",
+            questionRu: "Сформируйте общий вопрос со всеми словами:",
+            words: ["Did", "you", "hear", "the", "news", "about", "the", "party"],
+            correctAnswer: "Did you hear the news about the party?",
+            correctFeedback: "Perfect! 'Did you hear the news about the party?' is a correct yes/no question.",
+            correctFeedbackRu: "Идеально! 'Did you hear the news about the party?' - правильный общий вопрос.",
+            incorrectFeedback: "Try again. Yes/no questions about the past use did + subject + base verb (hear).",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы о прошлом используют did + подлежащее + основной глагол (hear)."
         },
         {
-            question: "Build the final complex embedded question:",
-            questionRu: "Постройте финальный сложный встроенный вопрос:",
-            words: ["Could", "you", "possibly", "explain", "what", "happened", "during", "the", "incident"],
-            correctAnswer: "Could you possibly explain what happened during the incident?",
-            correctFeedback: "Excellent! 'Could you possibly explain what happened during the incident?' Perfect mastery of embedded questions!",
-            correctFeedbackRu: "Отлично! 'Could you possibly explain what happened during the incident?' Идеальное освоение встроенных вопросов!",
-            incorrectFeedback: "Try again. Use statement order: what happened (not what did happen).",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте порядок утверждения: what happened (не what did happen)."
+            question: "Build the final question with 'what':",
+            questionRu: "Постройте финальный вопрос с 'what':",
+            words: ["What", "happened", "at", "the", "party"],
+            correctAnswer: "What happened at the party?",
+            correctFeedback: "Excellent! 'What happened at the party?' Great mastery of past simple questions!",
+            correctFeedbackRu: "Отлично! 'What happened at the party?' Отличное освоение вопросов Past Simple!",
+            incorrectFeedback: "Try again. When 'what' is the subject, use the past tense verb directly (happened).",
+            incorrectFeedbackRu: "Попробуйте снова. Когда 'what' подлежащее, используйте прошедшее время напрямую (happened)."
         }
     ]
 };
@@ -3612,12 +3612,12 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Arrange into a negative question about completion:",
             questionRu: "Расположите в отрицательный вопрос о завершении:",
-            words: ["Didn't", "he", "submit", "his", "application", "for", "the", "scholarship", "program"],
-            correctAnswer: "Didn't he submit his application for the scholarship program?",
-            correctFeedback: "Great! 'Didn't he submit his application for the scholarship program?' questions expected action.",
-            correctFeedbackRu: "Отлично! 'Didn't he submit his application for the scholarship program?' подвергает сомнению ожидаемое действие.",
-            incorrectFeedback: "Try again. Completion questions: Didn't + he + submit + his + application.",
-            incorrectFeedbackRu: "Попробуйте снова. Вопросы о завершении: Didn't + he + submit + his + application."
+            words: ["Didn't", "he", "give", "his", "homework", "to", "the", "teacher", "this", "morning"],
+            correctAnswer: "Didn't he give his homework to the teacher this morning?",
+            correctFeedback: "Great! 'Didn't he give his homework to the teacher this morning?' questions expected action.",
+            correctFeedbackRu: "Отлично! 'Didn't he give his homework to the teacher this morning?' подвергает сомнению ожидаемое действие.",
+            incorrectFeedback: "Try again. Completion questions: Didn't + he + give + his + homework.",
+            incorrectFeedbackRu: "Попробуйте снова. Вопросы о завершении: Didn't + he + give + his + homework."
         },
         {
             question: "Create a negative question with emphasis from these words:",
@@ -3632,12 +3632,12 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Form a negative question about group action with all words:",
             questionRu: "Сформируйте отрицательный вопрос о групповом действии со всеми словами:",
-            words: ["Didn't", "all", "the", "participants", "sign", "the", "confidentiality", "agreement", "yesterday"],
-            correctAnswer: "Didn't all the participants sign the confidentiality agreement yesterday?",
-            correctFeedback: "Perfect! 'Didn't all the participants sign the confidentiality agreement yesterday?' questions group compliance.",
-            correctFeedbackRu: "Идеально! 'Didn't all the participants sign the confidentiality agreement yesterday?' подвергает сомнению групповое соблюдение.",
-            incorrectFeedback: "Try again. Group questions: Didn't + all + the + participants + verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Групповые вопросы: Didn't + all + the + participants + глагол."
+            words: ["Didn't", "all", "the", "students", "clean", "their", "desks", "after", "the", "lesson"],
+            correctAnswer: "Didn't all the students clean their desks after the lesson?",
+            correctFeedback: "Perfect! 'Didn't all the students clean their desks after the lesson?' questions group compliance.",
+            correctFeedbackRu: "Идеально! 'Didn't all the students clean their desks after the lesson?' подвергает сомнению групповое соблюдение.",
+            incorrectFeedback: "Try again. Group questions: Didn't + all + the + students + verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Групповые вопросы: Didn't + all + the + students + глагол."
         },
         {
             question: "Build the final emphatic negative question:",
@@ -3661,20 +3661,20 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Form a statement with question tag using these words:",
             questionRu: "Сформируйте утверждение с разделительным вопросом, используя эти слова:",
-            words: ["She", "completed", "her", "master's", "degree", "last", "year", "didn't", "she"],
-            correctAnswer: "She completed her master's degree last year, didn't she?",
-            correctFeedback: "Perfect! 'She completed her master's degree last year, didn't she?' has correct tag structure.",
-            correctFeedbackRu: "Отлично! 'She completed her master's degree last year, didn't she?' имеет правильную структуру хвостика.",
+            words: ["She", "finished", "her", "English", "course", "last", "year", "didn't", "she"],
+            correctAnswer: "She finished her English course last year, didn't she?",
+            correctFeedback: "Perfect! 'She finished her English course last year, didn't she?' has correct tag structure.",
+            correctFeedbackRu: "Отлично! 'She finished her English course last year, didn't she?' имеет правильную структуру хвостика.",
             incorrectFeedback: "Try again. Add comma before tag: statement, didn't she?",
             incorrectFeedbackRu: "Попробуйте снова. Добавьте запятую перед хвостиком: утверждение, didn't she?"
         },
         {
             question: "Build a negative statement with positive tag from these words:",
             questionRu: "Постройте отрицательное утверждение с положительным хвостиком из этих слов:",
-            words: ["They", "didn't", "cancel", "the", "outdoor", "concert", "despite", "the", "rain", "did", "they"],
-            correctAnswer: "They didn't cancel the outdoor concert despite the rain, did they?",
-            correctFeedback: "Excellent! 'They didn't cancel the outdoor concert despite the rain, did they?' follows negative-positive rule.",
-            correctFeedbackRu: "Отлично! 'They didn't cancel the outdoor concert despite the rain, did they?' следует правилу отрицательное-положительное.",
+            words: ["They", "didn't", "cancel", "the", "school", "trip", "did", "they"],
+            correctAnswer: "They didn't cancel the school trip, did they?",
+            correctFeedback: "Excellent! 'They didn't cancel the school trip, did they?' follows the negative-positive rule.",
+            correctFeedbackRu: "Отлично! 'They didn't cancel the school trip, did they?' следует правилу отрицательное-положительное.",
             incorrectFeedback: "Incorrect. Negative statements take positive tags: didn't cancel, did they?",
             incorrectFeedbackRu: "Неправильно. Отрицательные утверждения требуют положительных хвостиков: didn't cancel, did they?"
         },
@@ -3711,10 +3711,10 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Build a neither agreement pattern:",
             questionRu: "Постройте паттерн согласия с neither:",
-            words: ["We", "didn't", "understand", "the", "lecture", "and", "neither", "did", "our", "classmates"],
-            correctAnswer: "We didn't understand the lecture, and neither did our classmates.",
-            correctFeedback: "Excellent! 'We didn't understand the lecture, and neither did our classmates.' agrees with negative.",
-            correctFeedbackRu: "Отлично! 'We didn't understand the lecture, and neither did our classmates.' соглашается с отрицательным.",
+            words: ["We", "didn't", "understand", "the", "lesson", "and", "neither", "did", "our", "classmates"],
+            correctAnswer: "We didn't understand the lesson, and neither did our classmates.",
+            correctFeedback: "Excellent! 'We didn't understand the lesson, and neither did our classmates.' agrees with negative.",
+            correctFeedbackRu: "Отлично! 'We didn't understand the lesson, and neither did our classmates.' соглашается с отрицательным.",
             incorrectFeedback: "Incorrect. Neither pattern: negative statement, and neither did + subject.",
             incorrectFeedbackRu: "Неправильно. Паттерн neither: отрицательное утверждение, and neither did + подлежащее."
         },
@@ -3762,219 +3762,219 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
 };
 
 /* ============================================
-Page 9: Past Simple Questions - Sentence Building - Master Level Complex Structures
+Page 9: Past Simple Questions - Sentence Building - Practice with Common Verbs
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] = {
-    title: "Past Simple Questions - Master Level Complex Structures",
+    title: "Past Simple Questions - Practice with Common Verbs",
     sentenceBuilding: [
         {
-            question: "Form a complex conditional retrospective question using these words:",
-            questionRu: "Сформируйте сложный условный ретроспективный вопрос, используя эти слова:",
-            words: ["If", "you", "had", "known", "the", "outcome", "would", "you", "still", "have", "invested"],
-            correctAnswer: "If you had known the outcome, would you still have invested?",
-            correctFeedback: "Perfect! 'If you had known the outcome, would you still have invested?' uses third conditional correctly.",
-            correctFeedbackRu: "Отлично! 'If you had known the outcome, would you still have invested?' правильно использует третий тип условного предложения.",
-            incorrectFeedback: "Try again. Third conditional: If + had + past participle, would + have + past participle.",
-            incorrectFeedbackRu: "Попробуйте снова. Третий тип условного: If + had + причастие прошедшего времени, would + have + причастие прошедшего времени."
+            question: "Form a question using these words:",
+            questionRu: "Сформируйте вопрос, используя эти слова:",
+            words: ["Did", "you", "play", "football", "after", "school", "yesterday"],
+            correctAnswer: "Did you play football after school yesterday?",
+            correctFeedback: "Perfect! 'Did you play football after school yesterday?' is a correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did you play football after school yesterday?' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build a multi-layered embedded question from these words:",
-            questionRu: "Постройте многослойный встроенный вопрос из этих слов:",
-            words: ["Could", "you", "explain", "why", "you", "thought", "that", "approach", "would", "work"],
-            correctAnswer: "Could you explain why you thought that approach would work?",
-            correctFeedback: "Excellent! 'Could you explain why you thought that approach would work?' embeds complex reasoning.",
-            correctFeedbackRu: "Отлично! 'Could you explain why you thought that approach would work?' встраивает сложное рассуждение.",
-            incorrectFeedback: "Incorrect. Embedded reasoning: explain + why + past thought + future condition.",
-            incorrectFeedbackRu: "Неправильно. Встроенное рассуждение: explain + why + прошлая мысль + будущее условие."
+            question: "Build a question from these words:",
+            questionRu: "Постройте вопрос из этих слов:",
+            words: ["Where", "did", "you", "go", "for", "your", "summer", "holiday"],
+            correctAnswer: "Where did you go for your summer holiday?",
+            correctFeedback: "Excellent! 'Where did you go for your summer holiday?' asks about a past place.",
+            correctFeedbackRu: "Отлично! 'Where did you go for your summer holiday?' спрашивает о прошлом месте.",
+            incorrectFeedback: "Incorrect. Word order: Where + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: Where + did + подлежащее + базовый глагол."
         },
         {
-            question: "Arrange these words into a causative analysis question:",
-            questionRu: "Расположите эти слова в каузативный аналитический вопрос:",
-            words: ["What", "combination", "of", "factors", "led", "to", "such", "remarkable", "success"],
-            correctAnswer: "What combination of factors led to such remarkable success?",
-            correctFeedback: "Great! 'What combination of factors led to such remarkable success?' analyzes multiple causes.",
-            correctFeedbackRu: "Отлично! 'What combination of factors led to such remarkable success?' анализирует множественные причины.",
-            incorrectFeedback: "Try again. Multiple causation: What combination of + factors + led to + result.",
-            incorrectFeedbackRu: "Попробуйте снова. Множественная причинность: What combination of + факторы + led to + результат."
+            question: "Arrange these words into a question:",
+            questionRu: "Расположите эти слова в вопрос:",
+            words: ["Did", "she", "cook", "dinner", "for", "her", "family", "last", "night"],
+            correctAnswer: "Did she cook dinner for her family last night?",
+            correctFeedback: "Great! 'Did she cook dinner for her family last night?' uses 'did' + base verb 'cook'.",
+            correctFeedbackRu: "Отлично! 'Did she cook dinner for her family last night?' использует 'did' + базовый глагол 'cook'.",
+            incorrectFeedback: "Try again. Remember: after 'did', use the base verb, not 'cooked'.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: после 'did' используем базовую форму глагола, а не 'cooked'."
         },
         {
-            question: "Create a professional retrospective evaluation with these words:",
-            questionRu: "Создайте профессиональную ретроспективную оценку с этими словами:",
-            words: ["Which", "strategies", "proved", "most", "effective", "in", "achieving", "your", "quarterly", "targets"],
-            correctAnswer: "Which strategies proved most effective in achieving your quarterly targets?",
-            correctFeedback: "Correct! 'Which strategies proved most effective in achieving your quarterly targets?' evaluates business performance.",
-            correctFeedbackRu: "Правильно! 'Which strategies proved most effective in achieving your quarterly targets?' оценивает бизнес-производительность.",
-            incorrectFeedback: "Incorrect. Evaluation structure: Which + strategies + proved + adjective + in + gerund.",
-            incorrectFeedbackRu: "Неправильно. Структура оценки: Which + стратегии + proved + прилагательное + in + герундий."
+            question: "Create a question with these words:",
+            questionRu: "Создайте вопрос с этими словами:",
+            words: ["What", "did", "they", "buy", "at", "the", "market"],
+            correctAnswer: "What did they buy at the market?",
+            correctFeedback: "Correct! 'What did they buy at the market?' asks about a past purchase.",
+            correctFeedbackRu: "Правильно! 'What did they buy at the market?' спрашивает о прошлой покупке.",
+            incorrectFeedback: "Incorrect. Word order: What + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: What + did + подлежащее + базовый глагол."
         },
         {
-            question: "Form a sophisticated comparison question using all these words:",
-            questionRu: "Сформируйте сложный сравнительный вопрос, используя все эти слова:",
-            words: ["How", "did", "your", "actual", "results", "compare", "to", "your", "initial", "projections"],
-            correctAnswer: "How did your actual results compare to your initial projections?",
-            correctFeedback: "Perfect! 'How did your actual results compare to your initial projections?' contrasts expectation vs reality.",
-            correctFeedbackRu: "Идеально! 'How did your actual results compare to your initial projections?' контрастирует ожидание против реальности.",
-            incorrectFeedback: "Try again. Comparison structure: How + did + actual + compare to + initial.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура сравнения: How + did + фактический + compare to + начальный."
+            question: "Form a question using all these words:",
+            questionRu: "Сформируйте вопрос, используя все эти слова:",
+            words: ["Did", "he", "help", "his", "brother", "with", "his", "homework"],
+            correctAnswer: "Did he help his brother with his homework?",
+            correctFeedback: "Perfect! 'Did he help his brother with his homework?' is the correct past simple question.",
+            correctFeedbackRu: "Идеально! 'Did he help his brother with his homework?' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build a complex temporal sequence question:",
-            questionRu: "Постройте сложный вопрос временной последовательности:",
-            words: ["At", "what", "point", "did", "you", "realize", "the", "plan", "needed", "modification"],
-            correctAnswer: "At what point did you realize the plan needed modification?",
-            correctFeedback: "Excellent! 'At what point did you realize the plan needed modification?' identifies critical timing.",
-            correctFeedbackRu: "Отлично! 'At what point did you realize the plan needed modification?' определяет критическое время.",
-            incorrectFeedback: "Incorrect. Temporal realization: At what point + did + you + realize + past condition.",
-            incorrectFeedbackRu: "Неправильно. Временная реализация: At what point + did + you + realize + прошлое условие."
+            question: "Build a question from these words:",
+            questionRu: "Постройте вопрос из этих слов:",
+            words: ["When", "did", "you", "learn", "to", "ride", "a", "bike"],
+            correctAnswer: "When did you learn to ride a bike?",
+            correctFeedback: "Excellent! 'When did you learn to ride a bike?' asks about the past time of an action.",
+            correctFeedbackRu: "Отлично! 'When did you learn to ride a bike?' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Word order: When + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: When + did + подлежащее + базовый глагол."
         },
         {
-            question: "Arrange into a decision-making process analysis:",
-            questionRu: "Расположите в анализ процесса принятия решений:",
-            words: ["What", "criteria", "did", "you", "use", "to", "evaluate", "the", "different", "options"],
-            correctAnswer: "What criteria did you use to evaluate the different options?",
-            correctFeedback: "Great! 'What criteria did you use to evaluate the different options?' analyzes decision methodology.",
-            correctFeedbackRu: "Отлично! 'What criteria did you use to evaluate the different options?' анализирует методологию принятия решений.",
-            incorrectFeedback: "Try again. Decision analysis: What criteria + did + you + use + to + infinitive.",
-            incorrectFeedbackRu: "Попробуйте снова. Анализ решений: What criteria + did + you + use + to + инфинитив."
+            question: "Arrange these words into a question:",
+            questionRu: "Расположите эти слова в вопрос:",
+            words: ["Did", "your", "friends", "visit", "you", "last", "weekend"],
+            correctAnswer: "Did your friends visit you last weekend?",
+            correctFeedback: "Great! 'Did your friends visit you last weekend?' is a correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did your friends visit you last weekend?' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Create a stakeholder impact question from these words:",
-            questionRu: "Создайте вопрос о влиянии на заинтересованные стороны из этих слов:",
-            words: ["How", "did", "the", "policy", "changes", "affect", "different", "departments", "within", "the", "organization"],
-            correctAnswer: "How did the policy changes affect different departments within the organization?",
-            correctFeedback: "Correct! 'How did the policy changes affect different departments within the organization?' assesses broad impact.",
-            correctFeedbackRu: "Правильно! 'How did the policy changes affect different departments within the organization?' оценивает широкое воздействие.",
-            incorrectFeedback: "Incorrect. Impact assessment: How + did + changes + affect + different + groups.",
-            incorrectFeedbackRu: "Неправильно. Оценка воздействия: How + did + изменения + affect + разные + группы."
+            question: "Create a question with these words:",
+            questionRu: "Создайте вопрос с этими словами:",
+            words: ["Who", "did", "you", "meet", "at", "the", "park"],
+            correctAnswer: "Who did you meet at the park?",
+            correctFeedback: "Correct! 'Who did you meet at the park?' asks about a past meeting.",
+            correctFeedbackRu: "Правильно! 'Who did you meet at the park?' спрашивает о прошлой встрече.",
+            incorrectFeedback: "Incorrect. Word order: Who + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: Who + did + подлежащее + базовый глагол."
         },
         {
-            question: "Form a learning outcome assessment with all words:",
-            questionRu: "Сформируйте оценку результатов обучения со всеми словами:",
-            words: ["What", "key", "insights", "did", "you", "gain", "from", "this", "challenging", "experience"],
-            correctAnswer: "What key insights did you gain from this challenging experience?",
-            correctFeedback: "Perfect! 'What key insights did you gain from this challenging experience?' reflects on learning value.",
-            correctFeedbackRu: "Идеально! 'What key insights did you gain from this challenging experience?' размышляет о ценности обучения.",
-            incorrectFeedback: "Try again. Learning reflection: What + key + insights + did + you + gain + from.",
-            incorrectFeedbackRu: "Попробуйте снова. Рефлексия обучения: What + ключевые + insights + did + you + gain + from."
+            question: "Form a question using all these words:",
+            questionRu: "Сформируйте вопрос, используя все эти слова:",
+            words: ["Did", "we", "forget", "the", "tickets", "for", "the", "concert"],
+            correctAnswer: "Did we forget the tickets for the concert?",
+            correctFeedback: "Perfect! 'Did we forget the tickets for the concert?' is the correct past simple question.",
+            correctFeedbackRu: "Идеально! 'Did we forget the tickets for the concert?' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build the ultimate mastery question:",
-            questionRu: "Постройте окончательный мастерский вопрос:",
-            words: ["If", "you", "could", "go", "back", "and", "advise", "your", "past", "self", "what", "would", "you", "say"],
-            correctAnswer: "If you could go back and advise your past self, what would you say?",
-            correctFeedback: "Excellent! 'If you could go back and advise your past self, what would you say?' Perfect mastery of complex questions!",
-            correctFeedbackRu: "Отлично! 'If you could go back and advise your past self, what would you say?' Идеальное освоение сложных вопросов!",
-            incorrectFeedback: "Try again. Hypothetical advice: If + could + go back, what + would + you + say.",
-            incorrectFeedbackRu: "Попробуйте снова. Гипотетический совет: If + could + go back, what + would + you + say."
+            question: "Build the final question with these words:",
+            questionRu: "Постройте финальный вопрос с этими словами:",
+            words: ["What", "time", "did", "you", "arrive", "at", "the", "station"],
+            correctAnswer: "What time did you arrive at the station?",
+            correctFeedback: "Excellent! 'What time did you arrive at the station?' asks about past timing. Well done!",
+            correctFeedbackRu: "Отлично! 'What time did you arrive at the station?' спрашивает о прошлом времени. Молодец!",
+            incorrectFeedback: "Try again. Word order: What time + did + subject + base verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок слов: What time + did + подлежащее + базовый глагол."
         }
     ]
 };
 
 /* ============================================
-Page 10: Past Simple Questions - Sentence Building - Ultimate Mastery Challenge
+Page 10: Past Simple Questions - Sentence Building - Final Challenge
 ============================================ */
 window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] = {
-    title: "Past Simple Questions - Ultimate Mastery Challenge",
+    title: "Past Simple Questions - Final Challenge",
     sentenceBuilding: [
         {
-            question: "Form an executive-level strategic analysis question using these words:",
-            questionRu: "Сформируйте стратегический аналитический вопрос исполнительного уровня, используя эти слова:",
-            words: ["What", "unforeseen", "market", "conditions", "influenced", "your", "decision", "to", "pivot", "the", "business", "model"],
-            correctAnswer: "What unforeseen market conditions influenced your decision to pivot the business model?",
-            correctFeedback: "Perfect! 'What unforeseen market conditions influenced your decision to pivot the business model?' demonstrates executive-level analysis.",
-            correctFeedbackRu: "Отлично! 'What unforeseen market conditions influenced your decision to pivot the business model?' демонстрирует анализ исполнительного уровня.",
-            incorrectFeedback: "Try again. Strategic analysis: What + conditions + influenced + decision + to + infinitive.",
-            incorrectFeedbackRu: "Попробуйте снова. Стратегический анализ: What + условия + influenced + решение + to + инфинитив."
+            question: "Form a question using these words:",
+            questionRu: "Сформируйте вопрос, используя эти слова:",
+            words: ["Did", "you", "watch", "a", "good", "film", "last", "week"],
+            correctAnswer: "Did you watch a good film last week?",
+            correctFeedback: "Perfect! 'Did you watch a good film last week?' is a correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did you watch a good film last week?' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build a sophisticated psychological insight question from these words:",
-            questionRu: "Постройте сложный психологический вопрос из этих слов:",
-            words: ["How", "did", "overcoming", "that", "major", "setback", "transform", "your", "approach", "to", "risk", "management"],
-            correctAnswer: "How did overcoming that major setback transform your approach to risk management?",
-            correctFeedback: "Excellent! 'How did overcoming that major setback transform your approach to risk management?' explores psychological transformation.",
-            correctFeedbackRu: "Отлично! 'How did overcoming that major setback transform your approach to risk management?' исследует психологическую трансформацию.",
-            incorrectFeedback: "Incorrect. Transformation analysis: How + did + gerund + transform + approach + to + noun.",
-            incorrectFeedbackRu: "Неправильно. Анализ трансформации: How + did + герундий + transform + подход + to + существительное."
+            question: "Build a question from these words:",
+            questionRu: "Постройте вопрос из этих слов:",
+            words: ["Where", "did", "you", "spend", "your", "last", "birthday"],
+            correctAnswer: "Where did you spend your last birthday?",
+            correctFeedback: "Excellent! 'Where did you spend your last birthday?' asks about a past place.",
+            correctFeedbackRu: "Отлично! 'Where did you spend your last birthday?' спрашивает о прошлом месте.",
+            incorrectFeedback: "Incorrect. Word order: Where + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: Where + did + подлежащее + базовый глагол."
         },
         {
-            question: "Arrange these words into a philosophical retrospective question:",
-            questionRu: "Расположите эти слова в философский ретроспективный вопрос:",
-            words: ["In", "what", "ways", "did", "that", "life", "changing", "experience", "reshape", "your", "fundamental", "values"],
-            correctAnswer: "In what ways did that life-changing experience reshape your fundamental values?",
-            correctFeedback: "Great! 'In what ways did that life-changing experience reshape your fundamental values?' examines deep personal change.",
-            correctFeedbackRu: "Отлично! 'In what ways did that life-changing experience reshape your fundamental values?' исследует глубокие личностные изменения.",
-            incorrectFeedback: "Try again. Philosophical inquiry: In what ways + did + experience + reshape + values.",
-            incorrectFeedbackRu: "Попробуйте снова. Философский запрос: In what ways + did + опыт + reshape + ценности."
+            question: "Arrange these words into a question:",
+            questionRu: "Расположите эти слова в вопрос:",
+            words: ["Did", "she", "finish", "her", "homework", "before", "dinner"],
+            correctAnswer: "Did she finish her homework before dinner?",
+            correctFeedback: "Great! 'Did she finish her homework before dinner?' uses 'did' + base verb 'finish'.",
+            correctFeedbackRu: "Отлично! 'Did she finish her homework before dinner?' использует 'did' + базовый глагол 'finish'.",
+            incorrectFeedback: "Try again. Remember: after 'did', use the base verb, not 'finished'.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: после 'did' используем базовую форму глагола, а не 'finished'."
         },
         {
-            question: "Create a multi-dimensional impact assessment with these words:",
-            questionRu: "Создайте многомерную оценку воздействия с этими словами:",
-            words: ["Which", "stakeholder", "groups", "were", "most", "significantly", "affected", "by", "the", "organizational", "restructuring"],
-            correctAnswer: "Which stakeholder groups were most significantly affected by the organizational restructuring?",
-            correctFeedback: "Correct! 'Which stakeholder groups were most significantly affected by the organizational restructuring?' assesses complex impact.",
-            correctFeedbackRu: "Правильно! 'Which stakeholder groups were most significantly affected by the organizational restructuring?' оценивает сложное воздействие.",
-            incorrectFeedback: "Incorrect. Impact assessment: Which + groups + were + adverb + affected + by + process.",
-            incorrectFeedbackRu: "Неправильно. Оценка воздействия: Which + группы + were + наречие + affected + by + процесс."
+            question: "Create a question with these words:",
+            questionRu: "Создайте вопрос с этими словами:",
+            words: ["What", "did", "you", "learn", "at", "school", "yesterday"],
+            correctAnswer: "What did you learn at school yesterday?",
+            correctFeedback: "Correct! 'What did you learn at school yesterday?' asks about a past activity.",
+            correctFeedbackRu: "Правильно! 'What did you learn at school yesterday?' спрашивает о прошлом занятии.",
+            incorrectFeedback: "Incorrect. Word order: What + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: What + did + подлежащее + базовый глагол."
         },
         {
-            question: "Form a complex temporal causation question using all these words:",
-            questionRu: "Сформируйте сложный вопрос временной причинности, используя все эти слова:",
-            words: ["At", "what", "specific", "moment", "did", "you", "recognize", "the", "paradigm", "shift", "was", "inevitable"],
-            correctAnswer: "At what specific moment did you recognize the paradigm shift was inevitable?",
-            correctFeedback: "Perfect! 'At what specific moment did you recognize the paradigm shift was inevitable?' identifies critical realization timing.",
-            correctFeedbackRu: "Идеально! 'At what specific moment did you recognize the paradigm shift was inevitable?' определяет критическое время осознания.",
-            incorrectFeedback: "Try again. Critical timing: At what moment + did + you + recognize + condition + was + adjective.",
-            incorrectFeedbackRu: "Попробуйте снова. Критическое время: At what moment + did + you + recognize + условие + was + прилагательное."
+            question: "Form a question using all these words:",
+            questionRu: "Сформируйте вопрос, используя все эти слова:",
+            words: ["Did", "he", "clean", "his", "room", "this", "morning"],
+            correctAnswer: "Did he clean his room this morning?",
+            correctFeedback: "Perfect! 'Did he clean his room this morning?' is the correct past simple question.",
+            correctFeedbackRu: "Идеально! 'Did he clean his room this morning?' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build an interdisciplinary synthesis question:",
-            questionRu: "Постройте междисциплинарный синтезирующий вопрос:",
-            words: ["How", "did", "integrating", "diverse", "perspectives", "from", "different", "fields", "enhance", "your", "problem", "solving", "capabilities"],
-            correctAnswer: "How did integrating diverse perspectives from different fields enhance your problem-solving capabilities?",
-            correctFeedback: "Excellent! 'How did integrating diverse perspectives from different fields enhance your problem-solving capabilities?' explores interdisciplinary learning.",
-            correctFeedbackRu: "Отлично! 'How did integrating diverse perspectives from different fields enhance your problem-solving capabilities?' исследует междисциплинарное обучение.",
-            incorrectFeedback: "Incorrect. Synthesis question: How + did + gerund + perspectives + enhance + capabilities.",
-            incorrectFeedbackRu: "Неправильно. Синтезирующий вопрос: How + did + герундий + перспективы + enhance + способности."
+            question: "Build a question from these words:",
+            questionRu: "Постройте вопрос из этих слов:",
+            words: ["When", "did", "you", "start", "learning", "English"],
+            correctAnswer: "When did you start learning English?",
+            correctFeedback: "Excellent! 'When did you start learning English?' asks about the past time of an action.",
+            correctFeedbackRu: "Отлично! 'When did you start learning English?' спрашивает о прошлом времени действия.",
+            incorrectFeedback: "Incorrect. Word order: When + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: When + did + подлежащее + базовый глагол."
         },
         {
-            question: "Arrange into a legacy evaluation question:",
-            questionRu: "Расположите в вопрос оценки наследия:",
-            words: ["What", "lasting", "impact", "did", "your", "innovative", "research", "have", "on", "the", "academic", "community"],
-            correctAnswer: "What lasting impact did your innovative research have on the academic community?",
-            correctFeedback: "Great! 'What lasting impact did your innovative research have on the academic community?' evaluates long-term influence.",
-            correctFeedbackRu: "Отлично! 'What lasting impact did your innovative research have on the academic community?' оценивает долгосрочное влияние.",
-            incorrectFeedback: "Try again. Legacy assessment: What + lasting + impact + did + work + have + on + community.",
-            incorrectFeedbackRu: "Попробуйте снова. Оценка наследия: What + lasting + impact + did + работа + have + on + сообщество."
+            question: "Arrange these words into a question:",
+            questionRu: "Расположите эти слова в вопрос:",
+            words: ["Did", "your", "family", "go", "on", "holiday", "last", "summer"],
+            correctAnswer: "Did your family go on holiday last summer?",
+            correctFeedback: "Great! 'Did your family go on holiday last summer?' is a correct yes/no past question.",
+            correctFeedbackRu: "Отлично! 'Did your family go on holiday last summer?' - правильный общий вопрос в прошлом.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Create a metacognitive reflection question from these words:",
-            questionRu: "Создайте метакогнитивный рефлексивный вопрос из этих слов:",
-            words: ["How", "did", "questioning", "your", "own", "assumptions", "lead", "to", "breakthrough", "insights"],
-            correctAnswer: "How did questioning your own assumptions lead to breakthrough insights?",
-            correctFeedback: "Correct! 'How did questioning your own assumptions lead to breakthrough insights?' examines metacognitive processes.",
-            correctFeedbackRu: "Правильно! 'How did questioning your own assumptions lead to breakthrough insights?' исследует метакогнитивные процессы.",
-            incorrectFeedback: "Incorrect. Metacognitive reflection: How + did + gerund + assumptions + lead to + insights.",
-            incorrectFeedbackRu: "Неправильно. Метакогнитивная рефлексия: How + did + герундий + предположения + lead to + инсайты."
+            question: "Create a question with these words:",
+            questionRu: "Создайте вопрос с этими словами:",
+            words: ["Who", "did", "you", "play", "with", "after", "school"],
+            correctAnswer: "Who did you play with after school?",
+            correctFeedback: "Correct! 'Who did you play with after school?' asks about a past activity with a friend.",
+            correctFeedbackRu: "Правильно! 'Who did you play with after school?' спрашивает о прошлом занятии с другом.",
+            incorrectFeedback: "Incorrect. Word order: Who + did + subject + base verb.",
+            incorrectFeedbackRu: "Неправильно. Порядок слов: Who + did + подлежащее + базовый глагол."
         },
         {
-            question: "Form a transformational leadership question with all words:",
-            questionRu: "Сформируйте вопрос трансформационного лидерства со всеми словами:",
-            words: ["Which", "leadership", "principles", "guided", "you", "through", "the", "most", "challenging", "period", "of", "change"],
-            correctAnswer: "Which leadership principles guided you through the most challenging period of change?",
-            correctFeedback: "Perfect! 'Which leadership principles guided you through the most challenging period of change?' explores transformational guidance.",
-            correctFeedbackRu: "Идеально! 'Which leadership principles guided you through the most challenging period of change?' исследует трансформационное руководство.",
-            incorrectFeedback: "Try again. Leadership inquiry: Which + principles + guided + you + through + period + of + change.",
-            incorrectFeedbackRu: "Попробуйте снова. Лидерский запрос: Which + принципы + guided + you + through + период + of + изменения."
+            question: "Form a question using all these words:",
+            questionRu: "Сформируйте вопрос, используя все эти слова:",
+            words: ["Did", "it", "rain", "during", "your", "trip"],
+            correctAnswer: "Did it rain during your trip?",
+            correctFeedback: "Perfect! 'Did it rain during your trip?' is the correct past simple question.",
+            correctFeedbackRu: "Идеально! 'Did it rain during your trip?' - правильный вопрос в Past Simple.",
+            incorrectFeedback: "Try again. Yes/no questions: Did + subject + base verb + details.",
+            incorrectFeedbackRu: "Попробуйте снова. Общие вопросы: Did + подлежащее + базовый глагол + детали."
         },
         {
-            question: "Build the ultimate mastery culmination question:",
-            questionRu: "Постройте окончательный кульминационный вопрос мастерства:",
-            words: ["Reflecting", "on", "your", "entire", "journey", "what", "would", "you", "tell", "someone", "just", "beginning", "this", "path"],
-            correctAnswer: "Reflecting on your entire journey, what would you tell someone just beginning this path?",
-            correctFeedback: "Excellent! 'Reflecting on your entire journey, what would you tell someone just beginning this path?' Perfect mastery achieved! Congratulations on completing all 10 pages of Past Simple Questions Sentence Building!",
-            correctFeedbackRu: "Отлично! 'Reflecting on your entire journey, what would you tell someone just beginning this path?' Идеальное мастерство достигнуто! Поздравляем с завершением всех 10 страниц Sentence Building для Past Simple Questions!",
-            incorrectFeedback: "Try again. Ultimate reflection: Reflecting on + journey, what + would + you + tell + someone.",
-            incorrectFeedbackRu: "Попробуйте снова. Окончательная рефлексия: Reflecting on + путешествие, what + would + you + tell + кто-то."
+            question: "Build the final question with these words:",
+            questionRu: "Постройте финальный вопрос с этими словами:",
+            words: ["How", "did", "you", "feel", "after", "finishing", "all", "ten", "pages"],
+            correctAnswer: "How did you feel after finishing all ten pages?",
+            correctFeedback: "Excellent! 'How did you feel after finishing all ten pages?' Congratulations on completing all 10 pages of Past Simple Questions Sentence Building!",
+            correctFeedbackRu: "Отлично! 'How did you feel after finishing all ten pages?' Поздравляем с завершением всех 10 страниц Sentence Building для Past Simple Questions!",
+            incorrectFeedback: "Try again. Word order: How + did + subject + feel + after + gerund.",
+            incorrectFeedbackRu: "Попробуйте снова. Порядок слов: How + did + подлежащее + feel + after + герундий."
         }
     ]
 };

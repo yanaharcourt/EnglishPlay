@@ -1885,7 +1885,7 @@ window.grammarExercises['past-tenses']['past-continuous-advanced-gap-page2'] = {
             questionRu: "Дополните предложение правильной формой past continuous:",
             sentence: "The chef ____ the perfect sauce when the food critic arrived unannounced at the restaurant.",
             options: ["was tasting", "tasted", "had tasted", "tastes"],
-            correctAnswer: 0,
+            correctAnswer: "was tasting",
             correctFeedback: "Culinary excellence! 'Was tasting' captures that moment of culinary perfection being tested just as professional judgment arrives!",
             correctFeedbackRu: "Кулинарное мастерство! 'Was tasting' передает тот момент кулинарного совершенства, который тестируется именно тогда, когда прибывает профессиональное суждение!",
             incorrectFeedback: "Think about the process! **Past continuous shows the chef in the middle of tasting.** The action was ongoing when the critic arrived. Simple past would mean he finished tasting before the arrival.",

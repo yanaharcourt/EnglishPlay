@@ -163,7 +163,7 @@ window.grammarExercises['questions']['wh-questions-basic-page1'] = {
             sentence: "_____ is the meeting?",
             options: [
                 "What",
-                "Where",
+                "Why",
                 "Who",
                 "When"
             ],
@@ -236,7 +236,7 @@ window.grammarExercises['questions']['wh-questions-basic-page2'] = {
             sentence: "_____ do you go to school?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "How"
             ],
@@ -268,7 +268,7 @@ window.grammarExercises['questions']['wh-questions-basic-page2'] = {
             sentence: "_____ do you meet after work?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -455,7 +455,7 @@ window.grammarExercises['questions']['wh-questions-basic-page3'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Why"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you have lunch?' asks about location.",
@@ -526,7 +526,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
             sentence: "_____ do you have breakfast?",
             options: [
                 "What time",
-                "Where",
+                "Which",
                 "Who",
                 "How much"
             ],
@@ -544,7 +544,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Why"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you wash your face?' asks about location.",
@@ -574,7 +574,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
             sentence: "_____ do you go to bed?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -590,7 +590,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
             sentence: "_____ do you cook dinner?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "How"
             ],
@@ -622,7 +622,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
             sentence: "_____ do you take a shower?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -653,7 +653,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
             questionRu: "Выберите правильное вопросительное слово:",
             sentence: "_____ helps you with homework?",
             options: [
-                "What",
+                "Why",
                 "Where",
                 "Who",
                 "When"
@@ -672,7 +672,7 @@ window.grammarExercises['questions']['wh-questions-basic-page4'] = {
                 "What",
                 "Where",
                 "Who",
-                "How"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you do your homework?' asks about location.",
@@ -745,7 +745,7 @@ window.grammarExercises['questions']['wh-questions-basic-page5'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where does your father work?' asks about work location.",
@@ -793,7 +793,7 @@ window.grammarExercises['questions']['wh-questions-basic-page5'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you meet your friends?' asks about location.",
@@ -807,7 +807,7 @@ window.grammarExercises['questions']['wh-questions-basic-page5'] = {
             sentence: "_____ does your uncle visit you?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -928,7 +928,7 @@ window.grammarExercises['questions']['wh-questions-basic-page6'] = {
             sentence: "_____ do you go dancing?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -962,7 +962,7 @@ window.grammarExercises['questions']['wh-questions-basic-page6'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you usually read books?' asks about location.",
@@ -975,7 +975,7 @@ window.grammarExercises['questions']['wh-questions-basic-page6'] = {
             questionRu: "Выберите правильное вопросительное слово:",
             sentence: "_____ teaches you guitar?",
             options: [
-                "What",
+                "Why",
                 "Where",
                 "Who",
                 "How"
@@ -1009,7 +1009,7 @@ window.grammarExercises['questions']['wh-questions-basic-page6'] = {
             options: [
                 "What",
                 "Where",
-                "Who",
+                "When",
                 "How"
             ],
             correctAnswer: 0,
@@ -1081,7 +1081,7 @@ window.grammarExercises['questions']['wh-questions-basic-page7'] = {
             sentence: "_____ do you eat ice cream?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -1131,7 +1131,7 @@ window.grammarExercises['questions']['wh-questions-basic-page7'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you eat pizza?' asks about location.",
@@ -1161,7 +1161,7 @@ window.grammarExercises['questions']['wh-questions-basic-page7'] = {
             sentence: "_____ do you prepare your breakfast?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "How"
             ],
@@ -1233,7 +1233,7 @@ window.grammarExercises['questions']['wh-questions-basic-page8'] = {
             questionRu: "Выберите правильное вопросительное слово:",
             sentence: "_____ teaches you English?",
             options: [
-                "What",
+                "Why",
                 "Where",
                 "Who",
                 "When"
@@ -1266,7 +1266,7 @@ window.grammarExercises['questions']['wh-questions-basic-page8'] = {
             sentence: "_____ do you go to school?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "How"
             ],
@@ -1300,7 +1300,7 @@ window.grammarExercises['questions']['wh-questions-basic-page8'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you study?' asks about study location.",
@@ -1405,7 +1405,7 @@ window.grammarExercises['questions']['wh-questions-basic-page9'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you go on vacation?' asks about travel destinations.",
@@ -1419,7 +1419,7 @@ window.grammarExercises['questions']['wh-questions-basic-page9'] = {
             sentence: "_____ do you travel?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "How"
             ],
@@ -1437,7 +1437,7 @@ window.grammarExercises['questions']['wh-questions-basic-page9'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you go shopping?' asks about shopping location.",
@@ -1466,7 +1466,7 @@ window.grammarExercises['questions']['wh-questions-basic-page9'] = {
             questionRu: "Выберите правильное вопросительное слово:",
             sentence: "_____ takes you to the airport?",
             options: [
-                "What",
+                "Why",
                 "Where",
                 "Who",
                 "When"
@@ -1499,7 +1499,7 @@ window.grammarExercises['questions']['wh-questions-basic-page9'] = {
             sentence: "_____ do you visit your grandparents?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -1622,7 +1622,7 @@ window.grammarExercises['questions']['wh-questions-basic-page10'] = {
                 "What",
                 "Where",
                 "Who",
-                "When"
+                "Which"
             ],
             correctAnswer: 1,
             correctFeedback: "Correct! 'Where do you celebrate Christmas?' asks about location.",
@@ -1652,7 +1652,7 @@ window.grammarExercises['questions']['wh-questions-basic-page10'] = {
             sentence: "_____ do you use your computer?",
             options: [
                 "What",
-                "Where",
+                "Which",
                 "Who",
                 "When"
             ],
@@ -1744,7 +1744,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page1'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ is the party tonight?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about time.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -1810,7 +1810,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page1'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ is your appointment with the doctor?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about appointments and time.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о встречах и времени.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -1830,7 +1830,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page2'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you wake up every morning?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about time of daily activities.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени ежедневных дел.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -1863,7 +1863,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page2'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ does she eat for lunch?",
             correctAnswer: "What",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Where", "Who", "Which"],
             correctFeedback: "Excellent! 'What' is used to ask about food or things.",
             correctFeedbackRu: "Отлично! 'What' используется, чтобы спросить о еде или вещах.",
             incorrectFeedback: "Try again. Use 'What' to ask about things or food.",
@@ -1874,7 +1874,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page2'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you visit on weekends?",
             correctAnswer: "Who",
-            options: ["What", "Where", "Who", "How"],
+            options: ["What", "Which", "Who", "How"],
             correctFeedback: "Excellent! 'Who' is used to ask about people you visit.",
             correctFeedbackRu: "Отлично! 'Who' используется, чтобы спросить о людях, которых посещают.",
             incorrectFeedback: "Try again. Use 'Who' to ask about people.",
@@ -1896,7 +1896,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page2'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ does the train arrive?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about arrival time.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени прибытия.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -2015,7 +2015,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page3'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you usually eat dinner?",
             correctAnswer: "Where",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Where", "Who", "Which"],
             correctFeedback: "Excellent! 'Where' is used to ask about location of activities.",
             correctFeedbackRu: "Отлично! 'Where' используется, чтобы спросить о месте деятельности.",
             incorrectFeedback: "Try again. Use 'Where' to ask about location.",
@@ -2079,7 +2079,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page4'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you eat breakfast?",
             correctAnswer: "Where",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Where", "Who", "Which"],
             correctFeedback: "Excellent! 'Where do you eat breakfast?' asks about location.",
             correctFeedbackRu: "Отлично! 'Where do you eat breakfast?' спрашивает о местоположении.",
             incorrectFeedback: "Try again. Use 'Where' to ask about location.",
@@ -2101,7 +2101,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page4'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you usually wake up?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about time of daily routines.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени ежедневных дел.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -2112,7 +2112,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page4'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you make your coffee?",
             correctAnswer: "How",
-            options: ["What", "Where", "Who", "How"],
+            options: ["What", "Which", "Who", "How"],
             correctFeedback: "Excellent! 'How' is used to ask about method or way of doing something.",
             correctFeedbackRu: "Отлично! 'How' используется, чтобы спросить о способе или методе делания чего-то.",
             incorrectFeedback: "Try again. Use 'How' to ask about method.",
@@ -2134,7 +2134,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page4'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you do laundry?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about time of household activities.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени домашних дел.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -2156,7 +2156,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page4'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ wakes you up in the morning?",
             correctAnswer: "Who",
-            options: ["What", "Where", "Who", "When"],
+            options: ["Why", "Where", "Who", "When"],
             correctFeedback: "Excellent! 'Who' is used to ask about people who do actions.",
             correctFeedbackRu: "Отлично! 'Who' используется, чтобы спросить о людях, которые выполняют действия.",
             incorrectFeedback: "Try again. Use 'Who' to ask about people.",
@@ -2253,7 +2253,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page5'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you spend time with your family?",
             correctAnswer: "Where",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Where", "Who", "Which"],
             correctFeedback: "Excellent! 'Where' is used to ask about location of family activities.",
             correctFeedbackRu: "Отлично! 'Where' используется, чтобы спросить о месте семейных дел.",
             incorrectFeedback: "Try again. Use 'Where' to ask about location.",
@@ -2264,7 +2264,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page5'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ does your aunt come to visit?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about time of visits.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени визитов.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -2383,7 +2383,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page6'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ introduced you to this hobby?",
             correctAnswer: "Who",
-            options: ["What", "Where", "Who", "How"],
+            options: ["Why", "Where", "Who", "How"],
             correctFeedback: "Excellent! 'Who' is used to ask about people who introduce things.",
             correctFeedbackRu: "Отлично! 'Who' используется, чтобы спросить о людях, которые знакомят с чем-то.",
             incorrectFeedback: "Try again. Use 'Who' to ask about people.",
@@ -2458,7 +2458,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page7'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you have your main meal?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about meal times.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени приёма пищи.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",
@@ -2859,7 +2859,7 @@ window.grammarExercises['questions']['wh-questions-basic-gap-page10'] = {
             questionRu: "Заполните предложение правильным вопросительным словом:",
             sentence: "____ do you charge your phone?",
             correctAnswer: "When",
-            options: ["What", "Where", "Who", "When"],
+            options: ["What", "Which", "Who", "When"],
             correctFeedback: "Excellent! 'When' is used to ask about timing of activities.",
             correctFeedbackRu: "Отлично! 'When' используется, чтобы спросить о времени деятельности.",
             incorrectFeedback: "Try again. Use 'When' to ask about time.",

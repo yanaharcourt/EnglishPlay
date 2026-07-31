@@ -45,6 +45,8 @@ window.grammarExercises['conditionals']['zero-conditional-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'When ice sits in the sun, it melts' - natural law about ice melting.",
             correctFeedbackRu: "Идеально! 'When ice sits in the sun, it melts' - природный закон о таянии льда.",
+            incorrectFeedback: "Remember: Zero conditional uses present simple in both parts for facts that are always true.",
+            incorrectFeedbackRu: "Помните: условное предложение нулевого типа использует Present Simple в обеих частях для фактов, которые всегда верны."
         },
         {
             question: "Select the correct scientific fact:",

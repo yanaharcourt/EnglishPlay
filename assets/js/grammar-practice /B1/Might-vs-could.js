@@ -42,8 +42,8 @@ window.grammarExercises['modals']['might-vs-could-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Could' is used for logical deduction based on evidence we can see or know.",
             correctFeedbackRu: "Отлично! 'Could' используется для логического вывода на основе доказательств, которые мы видим или знаем.",
-            incorrectFeedback: "Not quite! Here we need 'could' because we're making a logical conclusion based on clear evidence - speaking three languages fluently is impressive! It's like being a detective: we see the clues (languages) and make a reasonable deduction (intelligence). 'Might' would be too uncertain when the evidence is so strong, and 'can' is about general ability, not deduction.",
-            incorrectFeedbackRu: "Не совсем! Здесь нужно 'could', потому что мы делаем логический вывод на основе ясных доказательств - свободно говорить на трёх языках впечатляет! Это как быть детективом: мы видим улики (языки) и делаем разумный вывод (интеллект). 'Might' было бы слишком неуверенно при таких сильных доказательствах, а 'can' - о способности вообще, не о выводах."
+            incorrectFeedback: "Not quite! Here we need 'could' because we're making a logical conclusion based on clear evidence - speaking three languages fluently is impressive! It's like being a detective: we see the clues (languages) and make a reasonable deduction (intelligence). 'Might' would also work, though 'could' fits better when the evidence is so strong, and 'can' is about general ability, not deduction.",
+            incorrectFeedbackRu: "Не совсем! Здесь нужно 'could', потому что мы делаем логический вывод на основе ясных доказательств - свободно говорить на трёх языках впечатляет! Это как быть детективом: мы видим улики (языки) и делаем разумный вывод (интеллект). 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких сильных доказательствах, а 'can' - о способности вообще, не о выводах."
         },
         {
             question: "Choose the best modal verb:",
@@ -90,8 +90,8 @@ window.grammarExercises['modals']['might-vs-could-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Could' shows logical deduction - studying all day logically leads to being tired.",
             correctFeedbackRu: "Правильно! 'Could' показывает логический вывод - учёба весь день логично приводит к усталости.",
-            incorrectFeedback: "Try once more! 'Could' is the winner here because we're being logical detectives again. Someone studying ALL DAY → probably tired. It's a reasonable conclusion based on what we know about how studying affects people. 'Might' would be too weak for such a logical connection, 'can' is about ability, and 'will' suggests future certainty rather than present possibility.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! 'Could' здесь побеждает, потому что мы снова логические детективы. Кто-то учится ВЕСЬ ДЕНЬ → вероятно устал. Это разумный вывод на основе того, что мы знаем о влиянии учёбы на людей. 'Might' было бы слишком слабо для такой логической связи, 'can' - о способности, а 'will' предполагает будущую уверенность, а не настоящую возможность."
+            incorrectFeedback: "Try once more! 'Could' is the winner here because we're being logical detectives again. Someone studying ALL DAY → probably tired. It's a reasonable conclusion based on what we know about how studying affects people. 'Might' would also work, though 'could' fits a little better for such a logical connection, 'can' is about ability, and 'will' suggests future certainty rather than present possibility.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Could' здесь побеждает, потому что мы снова логические детективы. Кто-то учится ВЕСЬ ДЕНЬ → вероятно устал. Это разумный вывод на основе того, что мы знаем о влиянии учёбы на людей. 'Might' тоже было бы уместно, хотя 'could' лучше подходит для такой логической связи, 'can' - о способности, а 'will' предполагает будущую уверенность, а не настоящую возможность."
         },
         {
             question: "Select the best modal verb:",
@@ -122,8 +122,8 @@ window.grammarExercises['modals']['might-vs-could-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates a strong possibility based on evidence (qualifications).",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильную возможность на основе доказательств (квалификация).",
-            incorrectFeedback: "Think again! 'Could' is perfect because having all the qualifications is strong evidence for getting the job - it's logical reasoning! Like a puzzle piece fitting perfectly. 'Might' would be too uncertain when the evidence is so strong. 'Would' is for hypothetical situations ('if she applied, she would get it'), and 'can' is about general ability, not this specific situation.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеально, потому что наличие всей квалификации - сильное доказательство для получения работы - это логичное рассуждение! Как кусочек пазла, который идеально подходит. 'Might' было бы слишком неуверенно при таких сильных доказательствах. 'Would' для гипотетических ситуаций ('если бы подала заявку, получила бы'), а 'can' - о способности вообще, не об этой конкретной ситуации."
+            incorrectFeedback: "Think again! 'Could' is perfect because having all the qualifications is strong evidence for getting the job - it's logical reasoning! Like a puzzle piece fitting perfectly. 'Might' would also work, though 'could' fits better when the evidence is so strong. 'Would' is for hypothetical situations ('if she applied, she would get it'), and 'can' is about general ability, not this specific situation.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеально, потому что наличие всей квалификации - сильное доказательство для получения работы - это логичное рассуждение! Как кусочек пазла, который идеально подходит. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких сильных доказательствах. 'Would' для гипотетических ситуаций ('если бы подала заявку, получила бы'), а 'can' - о способности вообще, не об этой конкретной ситуации."
         },
         {
             question: "Pick the right modal verb:",
@@ -195,8 +195,8 @@ window.grammarExercises['modals']['might-vs-could-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' is perfect for logical deduction based on observed behavior patterns.",
             correctFeedbackRu: "Отлично! 'Could' идеально подходит для логического вывода на основе наблюдаемых моделей поведения.",
-            incorrectFeedback: "Think again! 'Could' works best here because strange behavior is evidence that suggests something might be hidden - we're being logical detectives! Acting strange is a clue that leads to a reasonable conclusion. 'Might' would be too uncertain when we have clear behavioral evidence, 'should' is for expectations, and 'must' would be too certain (maybe she's just stressed about work!).",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' работает лучше всего, потому что странное поведение - это доказательство, которое предполагает, что что-то может скрываться - мы логические детективы! Странное поведение - это улика, ведущая к разумному выводу. 'Might' было бы слишком неуверенно при ясных поведенческих доказательствах, 'should' - для ожиданий, а 'must' слишком уверенно (может, она просто переживает из-за работы!)."
+            incorrectFeedback: "Think again! 'Could' works best here because strange behavior is evidence that suggests something might be hidden - we're being logical detectives! Acting strange is a clue that leads to a reasonable conclusion. 'Might' would also work, though 'could' fits better when we have clear behavioral evidence, 'should' is for expectations, and 'must' would be too certain (maybe she's just stressed about work!).",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' работает лучше всего, потому что странное поведение - это доказательство, которое предполагает, что что-то может скрываться - мы логические детективы! Странное поведение - это улика, ведущая к разумному выводу. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при ясных поведенческих доказательствах, 'should' - для ожиданий, а 'must' слишком уверенно (может, она просто переживает из-за работы!)."
         },
         {
             question: "Select the best modal verb:",
@@ -227,8 +227,8 @@ window.grammarExercises['modals']['might-vs-could-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates strong possibility based on demonstrated performance.",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильную возможность на основе продемонстрированной успеваемости.",
-            incorrectFeedback: "Almost! 'Could' is the champion here because perfect practice scores are excellent evidence for future success - it's logical prediction based on solid performance data! Like looking at an athlete's training results to predict race performance. 'Might' would be too uncertain given such strong evidence, 'would' needs a hypothetical condition, and 'can' is about general ability, not this specific exam prediction.",
-            incorrectFeedbackRu: "Почти! 'Could' здесь чемпион, потому что идеальные результаты практики - отличное доказательство будущего успеха - это логичное предсказание на основе солидных данных об успеваемости! Как смотреть на результаты тренировок атлета для предсказания результатов гонки. 'Might' было бы слишком неуверенно при таких сильных доказательствах, 'would' нуждается в гипотетическом условии, а 'can' - о способности вообще, не об этом конкретном предсказании экзамена."
+            incorrectFeedback: "Almost! 'Could' is the champion here because perfect practice scores are excellent evidence for future success - it's logical prediction based on solid performance data! Like looking at an athlete's training results to predict race performance. 'Might' would also work, though 'could' fits better given such strong evidence, 'would' needs a hypothetical condition, and 'can' is about general ability, not this specific exam prediction.",
+            incorrectFeedbackRu: "Почти! 'Could' здесь чемпион, потому что идеальные результаты практики - отличное доказательство будущего успеха - это логичное предсказание на основе солидных данных об успеваемости! Как смотреть на результаты тренировок атлета для предсказания результатов гонки. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких сильных доказательствах, 'would' нуждается в гипотетическом условии, а 'can' - о способности вообще, не об этом конкретном предсказании экзамена."
         },
         {
             question: "Choose the correct modal verb:",
@@ -275,8 +275,8 @@ window.grammarExercises['modals']['might-vs-could-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Could' suggests a logical explanation for an observed problem.",
             correctFeedbackRu: "Отлично! 'Could' предполагает логичное объяснение наблюдаемой проблемы.",
-            incorrectFeedback: "Think again! 'Could' works perfectly because bad weather is a logical, common reason for delivery delays - you're making an educated guess based on how shipping usually works. It's reasonable detective work! 'Might' would be too uncertain when weather is such a common cause of delays. 'Would' needs a condition, and 'should' doesn't make sense for explaining delays.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' работает идеально, потому что плохая погода - логичная, частая причина задержек доставки - вы делаете обоснованную догадку на основе того, как обычно работает доставка. Это разумная детективная работа! 'Might' было бы слишком неуверенно, когда погода - такая частая причина задержек. 'Would' нуждается в условии, а 'should' не подходит для объяснения задержек."
+            incorrectFeedback: "Think again! 'Could' works perfectly because bad weather is a logical, common reason for delivery delays - you're making an educated guess based on how shipping usually works. It's reasonable detective work! 'Might' would also work, though 'could' fits better when weather is such a common cause of delays. 'Would' needs a condition, and 'should' doesn't make sense for explaining delays.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' работает идеально, потому что плохая погода - логичная, частая причина задержек доставки - вы делаете обоснованную догадку на основе того, как обычно работает доставка. Это разумная детективная работа! 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда погода - такая частая причина задержек. 'Would' нуждается в условии, а 'should' не подходит для объяснения задержек."
         },
         {
             question: "Pick the best modal verb:",
@@ -291,8 +291,8 @@ window.grammarExercises['modals']['might-vs-could-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses potential based on existing talent and conditions.",
             correctFeedbackRu: "Отлично! 'Could' выражает потенциал на основе существующего таланта и условий.",
-            incorrectFeedback: "Almost there! 'Could' is the best choice because talent + practice = potential for success. It's based on logical reasoning about how the music industry works. The talent is evidence, the practice is the condition for potential success. 'Might' would be too uncertain given the talent mentioned. 'Would' needs a more specific condition, and 'must' would be too certain (talent doesn't guarantee fame).",
-            incorrectFeedbackRu: "Почти! 'Could' - лучший выбор, потому что талант + практика = потенциал успеха. Это основано на логичном рассуждении о том, как работает музыкальная индустрия. Талант - это доказательство, практика - условие для потенциального успеха. 'Might' было бы слишком неуверенно, учитывая упомянутый талант. 'Would' нуждается в более конкретном условии, а 'must' было бы слишком уверенно (талант не гарантирует славу)."
+            incorrectFeedback: "Almost there! 'Could' is the best choice because talent + practice = potential for success. It's based on logical reasoning about how the music industry works. The talent is evidence, the practice is the condition for potential success. 'Might' would also work, though 'could' fits better given the talent mentioned. 'Would' needs a more specific condition, and 'must' would be too certain (talent doesn't guarantee fame).",
+            incorrectFeedbackRu: "Почти! 'Could' - лучший выбор, потому что талант + практика = потенциал успеха. Это основано на логичном рассуждении о том, как работает музыкальная индустрия. Талант - это доказательство, практика - условие для потенциального успеха. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, учитывая упомянутый талант. 'Would' нуждается в более конкретном условии, а 'must' было бы слишком уверенно (талант не гарантирует славу)."
         },
         {
             question: "Select the correct modal verb:",
@@ -323,8 +323,8 @@ window.grammarExercises['modals']['might-vs-could-page2'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates a logical conclusion based on clear evidence of overwork.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логический вывод на основе ясных доказательств переработки.",
-            incorrectFeedback: "Not quite! 'Could' is the best answer because 12-hour days for months is strong evidence that points to burnout - it's a logical, medical conclusion based on clear symptoms. Like a doctor seeing symptoms and diagnosing a likely condition. 'Might' would be too uncertain given such clear overwork evidence, 'would' needs a condition, and 'should' doesn't work for medical/psychological conclusions.",
-            incorrectFeedbackRu: "Не совсем! 'Could' - лучший ответ, потому что 12-часовые дни месяцами - сильное доказательство, указывающее на выгорание - это логичный, медицинский вывод на основе ясных симптомов. Как врач, видящий симптомы и диагностирующий вероятное состояние. 'Might' было бы слишком неуверенно при таких ясных доказательствах переработки, 'would' нуждается в условии, а 'should' не работает для медицинских/психологических выводов."
+            incorrectFeedback: "Not quite! 'Could' is the best answer because 12-hour days for months is strong evidence that points to burnout - it's a logical, medical conclusion based on clear symptoms. Like a doctor seeing symptoms and diagnosing a likely condition. 'Might' would also work, though 'could' fits better given such clear overwork evidence, 'would' needs a condition, and 'should' doesn't work for medical/psychological conclusions.",
+            incorrectFeedbackRu: "Не совсем! 'Could' - лучший ответ, потому что 12-часовые дни месяцами - сильное доказательство, указывающее на выгорание - это логичный, медицинский вывод на основе ясных симптомов. Как врач, видящий симптомы и диагностирующий вероятное состояние. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных доказательствах переработки, 'would' нуждается в условии, а 'should' не работает для медицинских/психологических выводов."
         },
         {
             question: "Pick the appropriate modal verb:",
@@ -364,8 +364,8 @@ window.grammarExercises['modals']['might-vs-could-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong possibility based on solid evidence and qualifications.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильную возможность на основе солидных доказательств и квалификации.",
-            incorrectFeedback: "Think again! 'Could' is perfect here because excellent references + years of experience = strong evidence that this person might solve your problems. It's logical business reasoning based on qualifications. 'Might' would be too uncertain given such strong credentials, 'would' needs a hypothetical condition, and 'must' would be too certain (even great employees don't guarantee solutions to all problems).",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеально здесь, потому что отличные рекомендации + годы опыта = сильное доказательство того, что этот человек может решить ваши проблемы. Это логичное деловое рассуждение на основе квалификации. 'Might' было бы слишком неуверенно при таких сильных данных, 'would' нуждается в гипотетическом условии, а 'must' было бы слишком уверенно (даже отличные сотрудники не гарантируют решения всех проблем)."
+            incorrectFeedback: "Think again! 'Could' is perfect here because excellent references + years of experience = strong evidence that this person might solve your problems. It's logical business reasoning based on qualifications. 'Might' would also work, though 'could' fits better given such strong credentials, 'would' needs a hypothetical condition, and 'must' would be too certain (even great employees don't guarantee solutions to all problems).",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеально здесь, потому что отличные рекомендации + годы опыта = сильное доказательство того, что этот человек может решить ваши проблемы. Это логичное деловое рассуждение на основе квалификации. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких сильных данных, 'would' нуждается в гипотетическом условии, а 'must' было бы слишком уверенно (даже отличные сотрудники не гарантируют решения всех проблем)."
         },
         {
             question: "Select the best modal verb:",
@@ -396,8 +396,8 @@ window.grammarExercises['modals']['might-vs-could-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' reflects strong possibility based on preparation and expert opinion.",
             correctFeedbackRu: "Отлично! 'Could' отражает сильную возможность на основе подготовки и экспертного мнения.",
-            incorrectFeedback: "Almost! 'Could' is the champion because intensive practice + optimistic coach = strong indicators of potential success. It's evidence-based optimism! Like having all the right ingredients for a winning recipe. 'Might' would be too uncertain given the positive signs, 'would' needs a condition, and 'should' implies expectation or obligation rather than possibility based on evidence.",
-            incorrectFeedbackRu: "Почти! 'Could' - чемпион, потому что интенсивная практика + оптимистичный тренер = сильные показатели потенциального успеха. Это оптимизм, основанный на доказательствах! Как иметь все правильные ингредиенты для выигрышного рецепта. 'Might' было бы слишком неуверенно при положительных знаках, 'would' нуждается в условии, а 'should' подразумевает ожидание или обязательство, а не возможность, основанную на доказательствах."
+            incorrectFeedback: "Almost! 'Could' is the champion because intensive practice + optimistic coach = strong indicators of potential success. It's evidence-based optimism! Like having all the right ingredients for a winning recipe. 'Might' would also work, though 'could' fits better given the positive signs, 'would' needs a condition, and 'should' implies expectation or obligation rather than possibility based on evidence.",
+            incorrectFeedbackRu: "Почти! 'Could' - чемпион, потому что интенсивная практика + оптимистичный тренер = сильные показатели потенциального успеха. Это оптимизм, основанный на доказательствах! Как иметь все правильные ингредиенты для выигрышного рецепта. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при положительных знаках, 'would' нуждается в условии, а 'should' подразумевает ожидание или обязательство, а не возможность, основанную на доказательствах."
         },
         {
             question: "Choose the appropriate modal verb:",
@@ -428,8 +428,8 @@ window.grammarExercises['modals']['might-vs-could-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates high probability based on strong academic achievement.",
             correctFeedbackRu: "Отлично! 'Could' указывает на высокую вероятность на основе сильных академических достижений.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because six years of study + graduating top of class = strong evidence of potential medical excellence. It's like predicting a race winner based on training performance - logical and evidence-based! 'Might' would be too uncertain given such impressive credentials, 'would' needs a hypothetical situation, and 'can' is about general ability, not this specific prediction.",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеально, потому что шесть лет учёбы + выпуск лучшим в классе = сильное доказательство потенциального медицинского превосходства. Это как предсказать победителя гонки на основе результатов тренировок - логично и основано на доказательствах! 'Might' было бы слишком неуверенно при таких впечатляющих данных, 'would' нуждается в гипотетической ситуации, а 'can' - о способности вообще, не об этом конкретном предсказании."
+            incorrectFeedback: "Not quite! 'Could' is perfect because six years of study + graduating top of class = strong evidence of potential medical excellence. It's like predicting a race winner based on training performance - logical and evidence-based! 'Might' would also work, though 'could' fits better given such impressive credentials, 'would' needs a hypothetical situation, and 'can' is about general ability, not this specific prediction.",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеально, потому что шесть лет учёбы + выпуск лучшим в классе = сильное доказательство потенциального медицинского превосходства. Это как предсказать победителя гонки на основе результатов тренировок - логично и основано на доказательствах! 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких впечатляющих данных, 'would' нуждается в гипотетической ситуации, а 'can' - о способности вообще, не об этом конкретном предсказании."
         },
         {
             question: "Pick the best modal verb:",
@@ -460,8 +460,8 @@ window.grammarExercises['modals']['might-vs-could-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses strong expectation based on consistent past performance.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе последовательной прошлой работы.",
-            incorrectFeedback: "Think again! 'Could' is excellent here because a perfect five-year track record is strong evidence of reliability - it's logical prediction based on consistent performance patterns. Like betting on a horse that's won every race! 'Might' would be too uncertain given such a stellar record, 'would' needs a condition, and 'must' would be overconfident (even reliable people can face unexpected challenges).",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично здесь, потому что идеальный пятилетний послужной список - сильное доказательство надёжности - это логичное предсказание на основе последовательных моделей работы. Как делать ставку на лошадь, которая выиграла каждую гонку! 'Might' было бы слишком неуверенно при таком звёздном послужном списке, 'would' нуждается в условии, а 'must' было бы самоуверенно (даже надёжные люди могут столкнуться с неожиданными вызовами)."
+            incorrectFeedback: "Think again! 'Could' is excellent here because a perfect five-year track record is strong evidence of reliability - it's logical prediction based on consistent performance patterns. Like betting on a horse that's won every race! 'Might' would also work, though 'could' fits better given such a stellar record, 'would' needs a condition, and 'must' would be overconfident (even reliable people can face unexpected challenges).",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично здесь, потому что идеальный пятилетний послужной список - сильное доказательство надёжности - это логичное предсказание на основе последовательных моделей работы. Как делать ставку на лошадь, которая выиграла каждую гонку! 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком звёздном послужном списке, 'would' нуждается в условии, а 'must' было бы самоуверенно (даже надёжные люди могут столкнуться с неожиданными вызовами)."
         },
         {
             question: "Select the appropriate modal verb:",
@@ -492,8 +492,8 @@ window.grammarExercises['modals']['might-vs-could-page3'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates strong potential based on research evidence and timing.",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильный потенциал на основе исследовательских данных и тайминга.",
-            incorrectFeedback: "Almost there! 'Could' is the winner because market research provides solid evidence for potential success - it's business logic based on data! Professional research + good timing = strong possibility of success. 'Might' would be too uncertain when you have actual research data, 'would' needs a clearer condition, and 'should' implies expectation rather than evidence-based possibility.",
-            incorrectFeedbackRu: "Почти! 'Could' побеждает, потому что маркетинговое исследование предоставляет солидные доказательства потенциального успеха - это бизнес-логика, основанная на данных! Профессиональное исследование + хороший тайминг = сильная возможность успеха. 'Might' было бы слишком неуверенно, когда у вас есть реальные данные исследования, 'would' нуждается в более ясном условии, а 'should' подразумевает ожидание, а не основанную на доказательствах возможность."
+            incorrectFeedback: "Almost there! 'Could' is the winner because market research provides solid evidence for potential success - it's business logic based on data! Professional research + good timing = strong possibility of success. 'Might' would also work, though 'could' fits better when you have actual research data, 'would' needs a clearer condition, and 'should' implies expectation rather than evidence-based possibility.",
+            incorrectFeedbackRu: "Почти! 'Could' побеждает, потому что маркетинговое исследование предоставляет солидные доказательства потенциального успеха - это бизнес-логика, основанная на данных! Профессиональное исследование + хороший тайминг = сильная возможность успеха. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда у вас есть реальные данные исследования, 'would' нуждается в более ясном условии, а 'should' подразумевает ожидание, а не основанную на доказательствах возможность."
         },
         {
             question: "Choose the best modal verb:",
@@ -533,8 +533,8 @@ window.grammarExercises['modals']['might-vs-could-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' is perfect for expressing strong potential based on scientific evidence.",
             correctFeedbackRu: "Отлично! 'Could' идеально подходит для выражения сильного потенциала на основе научных доказательств.",
-            incorrectFeedback: "Think carefully! 'Could' is best here because promising research results are solid evidence pointing toward a potential breakthrough. It's scientific reasoning based on data! When researchers see positive results, they can logically predict potential outcomes. 'Might' would be too uncertain when you have actual promising data, 'would' needs a condition, and 'should' implies expectation rather than scientific possibility.",
-            incorrectFeedbackRu: "Подумайте внимательно! 'Could' лучше всего здесь, потому что многообещающие результаты исследований - это солидные доказательства, указывающие на потенциальный прорыв. Это научное рассуждение на основе данных! Когда исследователи видят положительные результаты, они могут логично предсказать потенциальные исходы. 'Might' было бы слишком неуверенно при наличии реальных многообещающих данных, 'would' нуждается в условии, а 'should' подразумевает ожидание, а не научную возможность."
+            incorrectFeedback: "Think carefully! 'Could' is best here because promising research results are solid evidence pointing toward a potential breakthrough. It's scientific reasoning based on data! When researchers see positive results, they can logically predict potential outcomes. 'Might' would also work, though 'could' fits better when you have actual promising data, 'would' needs a condition, and 'should' implies expectation rather than scientific possibility.",
+            incorrectFeedbackRu: "Подумайте внимательно! 'Could' лучше всего здесь, потому что многообещающие результаты исследований - это солидные доказательства, указывающие на потенциальный прорыв. Это научное рассуждение на основе данных! Когда исследователи видят положительные результаты, они могут логично предсказать потенциальные исходы. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при наличии реальных многообещающих данных, 'would' нуждается в условии, а 'should' подразумевает ожидание, а не научную возможность."
         },
         {
             question: "Select the best modal verb:",
@@ -565,8 +565,8 @@ window.grammarExercises['modals']['might-vs-could-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates logical expectation based on strong market performance.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логичное ожидание на основе сильной рыночной производительности.",
-            incorrectFeedback: "Not quite! 'Could' works perfectly because a doubled stock price is strong evidence that creates logical investor expectations - it's financial reasoning based on performance data! When stocks perform exceptionally well, investors naturally form expectations. 'Might' would be too uncertain given such impressive market performance, 'would' needs a hypothetical condition, and 'should' implies what ought to happen rather than what investors are likely thinking.",
-            incorrectFeedbackRu: "Не совсем! 'Could' работает идеально, потому что удвоенная цена акций - сильное доказательство, которое создаёт логичные ожидания инвесторов - это финансовое рассуждение на основе данных о производительности! Когда акции показывают исключительно хорошие результаты, инвесторы естественно формируют ожидания. 'Might' было бы слишком неуверенно при такой впечатляющей рыночной производительности, 'would' нуждается в гипотетическом условии, а 'should' подразумевает то, что должно произойти, а не то, что инвесторы вероятно думают."
+            incorrectFeedback: "Not quite! 'Could' works perfectly because a doubled stock price is strong evidence that creates logical investor expectations - it's financial reasoning based on performance data! When stocks perform exceptionally well, investors naturally form expectations. 'Might' would also work, though 'could' fits better given such impressive market performance, 'would' needs a hypothetical condition, and 'should' implies what ought to happen rather than what investors are likely thinking.",
+            incorrectFeedbackRu: "Не совсем! 'Could' работает идеально, потому что удвоенная цена акций - сильное доказательство, которое создаёт логичные ожидания инвесторов - это финансовое рассуждение на основе данных о производительности! Когда акции показывают исключительно хорошие результаты, инвесторы естественно формируют ожидания. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при такой впечатляющей рыночной производительности, 'would' нуждается в гипотетическом условии, а 'should' подразумевает то, что должно произойти, а не то, что инвесторы вероятно думают."
         },
         {
             question: "Choose the correct modal verb:",
@@ -597,8 +597,8 @@ window.grammarExercises['modals']['might-vs-could-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong possibility based on impressive qualifications.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильную возможность на основе впечатляющей квалификации.",
-            incorrectFeedback: "Think again! 'Could' is perfect because honors degree + relevant experience = strong evidence of suitability for the technical position. It's professional judgment based on concrete qualifications! Like finding the perfect puzzle piece that fits all requirements. 'Might' would be too uncertain given such strong credentials, 'would' needs a condition, and 'must' would be overconfident (even great candidates need interviews and team fit assessment).",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что диплом с отличием + соответствующий опыт = сильное доказательство пригодности для технической позиции. Это профессиональное суждение на основе конкретной квалификации! Как найти идеальный кусочек пазла, который подходит ко всем требованиям. 'Might' было бы слишком неуверенно при таких сильных данных, 'would' нуждается в условии, а 'must' было бы самоуверенно (даже отличные кандидаты нуждаются в интервью и оценке командной совместимости)."
+            incorrectFeedback: "Think again! 'Could' is perfect because honors degree + relevant experience = strong evidence of suitability for the technical position. It's professional judgment based on concrete qualifications! Like finding the perfect puzzle piece that fits all requirements. 'Might' would also work, though 'could' fits better given such strong credentials, 'would' needs a condition, and 'must' would be overconfident (even great candidates need interviews and team fit assessment).",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что диплом с отличием + соответствующий опыт = сильное доказательство пригодности для технической позиции. Это профессиональное суждение на основе конкретной квалификации! Как найти идеальный кусочек пазла, который подходит ко всем требованиям. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких сильных данных, 'would' нуждается в условии, а 'must' было бы самоуверенно (даже отличные кандидаты нуждаются в интервью и оценке командной совместимости)."
         },
         {
             question: "Pick the best modal verb:",
@@ -629,8 +629,8 @@ window.grammarExercises['modals']['might-vs-could-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' is perfect for scientific deduction based on observed data patterns.",
             correctFeedbackRu: "Отлично! 'Could' идеально подходит для научного вывода на основе наблюдаемых закономерностей данных.",
-            incorrectFeedback: "Almost! 'Could' is excellent here because unusual patterns in lab results are concrete evidence that points toward a possible scientific explanation. It's logical scientific reasoning based on observable data! When scientists see new patterns, they can reasonably hypothesize about causes. 'Might' would be too uncertain when you have actual unusual data patterns, 'would' needs a condition, and 'should' doesn't fit scientific speculation.",
-            incorrectFeedbackRu: "Почти! 'Could' отлично здесь, потому что необычные закономерности в лабораторных результатах - это конкретные доказательства, указывающие на возможное научное объяснение. Это логичное научное рассуждение на основе наблюдаемых данных! Когда учёные видят новые закономерности, они могут разумно выдвигать гипотезы о причинах. 'Might' было бы слишком неуверенно при наличии реальных необычных закономерностей данных, 'would' нуждается в условии, а 'should' не подходит для научных предположений."
+            incorrectFeedback: "Almost! 'Could' is excellent here because unusual patterns in lab results are concrete evidence that points toward a possible scientific explanation. It's logical scientific reasoning based on observable data! When scientists see new patterns, they can reasonably hypothesize about causes. 'Might' would also work, though 'could' fits better when you have actual unusual data patterns, 'would' needs a condition, and 'should' doesn't fit scientific speculation.",
+            incorrectFeedbackRu: "Почти! 'Could' отлично здесь, потому что необычные закономерности в лабораторных результатах - это конкретные доказательства, указывающие на возможное научное объяснение. Это логичное научное рассуждение на основе наблюдаемых данных! Когда учёные видят новые закономерности, они могут разумно выдвигать гипотезы о причинах. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при наличии реальных необычных закономерностей данных, 'would' нуждается в условии, а 'should' не подходит для научных предположений."
         },
         {
             question: "Select the correct modal verb:",
@@ -661,8 +661,8 @@ window.grammarExercises['modals']['might-vs-could-page4'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates strong business possibility based on client satisfaction and increased budget.",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильную деловую возможность на основе удовлетворённости клиента и увеличенного бюджета.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because client satisfaction + expanded budget = strong business indicators for potential long-term partnership. It's logical business reasoning based on positive client relationship patterns! Happy clients with more money often seek stable partnerships. 'Might' would be too uncertain given such positive business signals, 'would' needs a clearer condition, and 'must' would be overconfident in business speculation.",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что удовлетворённость клиента + расширенный бюджет = сильные деловые показатели для потенциального долгосрочного партнёрства. Это логичное деловое рассуждение на основе позитивных моделей отношений с клиентами! Довольные клиенты с большими деньгами часто ищут стабильные партнёрства. 'Might' было бы слишком неуверенно при таких позитивных деловых сигналах, 'would' нуждается в более ясном условии, а 'must' было бы самоуверенно в деловых предположениях."
+            incorrectFeedback: "Not quite! 'Could' is perfect because client satisfaction + expanded budget = strong business indicators for potential long-term partnership. It's logical business reasoning based on positive client relationship patterns! Happy clients with more money often seek stable partnerships. 'Might' would also work, though 'could' fits better given such positive business signals, 'would' needs a clearer condition, and 'must' would be overconfident in business speculation.",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что удовлетворённость клиента + расширенный бюджет = сильные деловые показатели для потенциального долгосрочного партнёрства. Это логичное деловое рассуждение на основе позитивных моделей отношений с клиентами! Довольные клиенты с большими деньгами часто ищут стабильные партнёрства. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких позитивных деловых сигналах, 'would' нуждается в более ясном условии, а 'must' было бы самоуверенно в деловых предположениях."
         },
         {
             question: "Choose the best modal verb:",
@@ -734,8 +734,8 @@ window.grammarExercises['modals']['might-vs-could-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates logical personality assessment based on consistent considerate actions.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логическую оценку личности на основе последовательных внимательных действий.",
-            incorrectFeedback: "Think again! 'Could' is excellent because remembering birthdays + thoughtful gifts = clear evidence of caring behavior patterns that indicate personality traits. It's logical character assessment based on repeated considerate actions! When someone consistently shows thoughtfulness, we can reasonably deduce their personality. 'Might' would be too uncertain given such consistent caring behavior, 'would' needs a condition, and 'should' doesn't fit personality observations.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что помнить дни рождения + внимательные подарки = ясные доказательства заботливых моделей поведения, которые указывают на черты личности. Это логичная оценка характера на основе повторяющихся внимательных действий! Когда кто-то постоянно проявляет внимательность, мы можем разумно сделать вывод об их личности. 'Might' было бы слишком неуверенно при таком последовательном заботливом поведении, 'would' нуждается в условии, а 'should' не подходит для наблюдений за личностью."
+            incorrectFeedback: "Think again! 'Could' is excellent because remembering birthdays + thoughtful gifts = clear evidence of caring behavior patterns that indicate personality traits. It's logical character assessment based on repeated considerate actions! When someone consistently shows thoughtfulness, we can reasonably deduce their personality. 'Might' would also work, though 'could' fits better given such consistent caring behavior, 'would' needs a condition, and 'should' doesn't fit personality observations.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что помнить дни рождения + внимательные подарки = ясные доказательства заботливых моделей поведения, которые указывают на черты личности. Это логичная оценка характера на основе повторяющихся внимательных действий! Когда кто-то постоянно проявляет внимательность, мы можем разумно сделать вывод об их личности. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком последовательном заботливом поведении, 'would' нуждается в условии, а 'should' не подходит для наблюдений за личностью."
         },
         {
             question: "Select the correct modal verb:",
@@ -766,8 +766,8 @@ window.grammarExercises['modals']['might-vs-could-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses logical assessment based on clear evidence of dedicated behavior.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическую оценку на основе ясных доказательств преданного поведения.",
-            incorrectFeedback: "Almost! 'Could' is perfect because extra hours + evening study for certifications = strong evidence of career ambition. It's logical personality assessment based on dedicated professional behavior! When someone consistently invests time in career development, we can reasonably conclude about their ambitions. 'Might' would be too uncertain given such clear ambitious behavior, 'would' needs a condition, and 'must' would be too definitive about someone's internal motivations.",
-            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что дополнительные часы + вечерняя учёба для сертификатов = сильные доказательства карьерных амбиций. Это логичная оценка личности на основе преданного профессионального поведения! Когда кто-то постоянно инвестирует время в карьерное развитие, мы можем разумно сделать вывод об их амбициях. 'Might' было бы слишком неуверенно при таком ясном амбициозном поведении, 'would' нуждается в условии, а 'must' было бы слишком категорично о чьих-то внутренних мотивациях."
+            incorrectFeedback: "Almost! 'Could' is perfect because extra hours + evening study for certifications = strong evidence of career ambition. It's logical personality assessment based on dedicated professional behavior! When someone consistently invests time in career development, we can reasonably conclude about their ambitions. 'Might' would also work, though 'could' fits better given such clear ambitious behavior, 'would' needs a condition, and 'must' would be too definitive about someone's internal motivations.",
+            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что дополнительные часы + вечерняя учёба для сертификатов = сильные доказательства карьерных амбиций. Это логичная оценка личности на основе преданного профессионального поведения! Когда кто-то постоянно инвестирует время в карьерное развитие, мы можем разумно сделать вывод об их амбициях. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком ясном амбициозном поведении, 'would' нуждается в условии, а 'must' было бы слишком категорично о чьих-то внутренних мотивациях."
         },
         {
             question: "Choose the appropriate modal verb:",
@@ -798,8 +798,8 @@ window.grammarExercises['modals']['might-vs-could-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates logical conclusion based on clear behavioral evidence of readiness.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логический вывод на основе ясных поведенческих доказательств готовности.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because joining three dating apps is strong evidence of intention to date - it's logical behavioral reasoning! When someone takes concrete steps like signing up for multiple apps, we can reasonably deduce their readiness. 'Might' would be too uncertain given such clear action-taking behavior, 'would' needs a condition, and 'must' would be too definitive about someone's emotional readiness.",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что регистрация в трёх приложениях знакомств - сильное доказательство намерения встречаться - это логичное поведенческое рассуждение! Когда кто-то предпринимает конкретные шаги, такие как регистрация в нескольких приложениях, мы можем разумно сделать вывод об их готовности. 'Might' было бы слишком неуверенно при таком ясном поведении, направленном на действие, 'would' нуждается в условии, а 'must' было бы слишком категорично о чьей-то эмоциональной готовности."
+            incorrectFeedback: "Not quite! 'Could' is perfect because joining three dating apps is strong evidence of intention to date - it's logical behavioral reasoning! When someone takes concrete steps like signing up for multiple apps, we can reasonably deduce their readiness. 'Might' would also work, though 'could' fits better given such clear action-taking behavior, 'would' needs a condition, and 'must' would be too definitive about someone's emotional readiness.",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что регистрация в трёх приложениях знакомств - сильное доказательство намерения встречаться - это логичное поведенческое рассуждение! Когда кто-то предпринимает конкретные шаги, такие как регистрация в нескольких приложениях, мы можем разумно сделать вывод об их готовности. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком ясном поведении, направленном на действие, 'would' нуждается в условии, а 'must' было бы слишком категорично о чьей-то эмоциональной готовности."
         },
         {
             question: "Pick the correct modal verb:",
@@ -830,8 +830,8 @@ window.grammarExercises['modals']['might-vs-could-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses logical assessment based on consistent committed behavior.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическую оценку на основе последовательного преданного поведения.",
-            incorrectFeedback: "Think again! 'Could' is excellent because daily gym + strict diet for six months = strong evidence of serious commitment to fitness goals. It's logical reasoning based on sustained disciplined behavior! When someone maintains such consistency, we can reasonably assess their seriousness. 'Might' would be too uncertain given such dedicated long-term behavior, 'would' needs a condition, and 'must' would be too strong for personal motivation assessment.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что ежедневный спортзал + строгая диета шесть месяцев = сильное доказательство серьёзной приверженности фитнес-целям. Это логичное рассуждение на основе устойчивого дисциплинированного поведения! Когда кто-то поддерживает такую последовательность, мы можем разумно оценить их серьёзность. 'Might' было бы слишком неуверенно при таком преданном долгосрочном поведении, 'would' нуждается в условии, а 'must' было бы слишком сильно для оценки личной мотивации."
+            incorrectFeedback: "Think again! 'Could' is excellent because daily gym + strict diet for six months = strong evidence of serious commitment to fitness goals. It's logical reasoning based on sustained disciplined behavior! When someone maintains such consistency, we can reasonably assess their seriousness. 'Might' would also work, though 'could' fits better given such dedicated long-term behavior, 'would' needs a condition, and 'must' would be too strong for personal motivation assessment.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что ежедневный спортзал + строгая диета шесть месяцев = сильное доказательство серьёзной приверженности фитнес-целям. Это логичное рассуждение на основе устойчивого дисциплинированного поведения! Когда кто-то поддерживает такую последовательность, мы можем разумно оценить их серьёзность. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком преданном долгосрочном поведении, 'would' нуждается в условии, а 'must' было бы слишком сильно для оценки личной мотивации."
         },
         {
             question: "Select the appropriate modal verb:",
@@ -871,8 +871,8 @@ window.grammarExercises['modals']['might-vs-could-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses logical deduction based on observable evidence from flight data.",
             correctFeedbackRu: "Отлично! 'Could' выражает логический вывод на основе наблюдаемых доказательств из данных полёта.",
-            incorrectFeedback: "Think again! 'Could' is perfect because circling the airport for 20 minutes is concrete evidence that suggests air traffic problems - it's logical aviation reasoning! When planes circle instead of landing, air traffic congestion is a reasonable explanation based on how airports work. 'Might' would be too uncertain when you have such clear flight tracking data showing unusual patterns.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что кружение над аэропортом 20 минут - это конкретное доказательство, которое предполагает проблемы с воздушным движением - это логичное авиационное рассуждение! Когда самолёты кружат вместо посадки, заторы воздушного движения - разумное объяснение на основе того, как работают аэропорты. 'Might' было бы слишком неуверенно при наличии таких ясных данных отслеживания полётов, показывающих необычные модели."
+            incorrectFeedback: "Think again! 'Could' is perfect because circling the airport for 20 minutes is concrete evidence that suggests air traffic problems - it's logical aviation reasoning! When planes circle instead of landing, air traffic congestion is a reasonable explanation based on how airports work. 'Might' would also work, though 'could' fits better when you have such clear flight tracking data showing unusual patterns.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что кружение над аэропортом 20 минут - это конкретное доказательство, которое предполагает проблемы с воздушным движением - это логичное авиационное рассуждение! Когда самолёты кружат вместо посадки, заторы воздушного движения - разумное объяснение на основе того, как работают аэропорты. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при наличии таких ясных данных отслеживания полётов, показывающих необычные модели."
         },
         {
             question: "Select the best modal verb:",
@@ -887,8 +887,8 @@ window.grammarExercises['modals']['might-vs-could-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates logical technical diagnosis based on symptoms and time elapsed.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логическую техническую диагностику на основе симптомов и прошедшего времени.",
-            incorrectFeedback: "Not quite! 'Could' works best because slow performance + months without updates = logical technical explanation. It's computer troubleshooting based on common causes! When devices haven't been updated for months and run slowly, software updates are a reasonable solution to consider. 'Might' would be too uncertain when the connection between time and performance is so logical.",
-            incorrectFeedbackRu: "Не совсем! 'Could' работает лучше всего, потому что медленная работа + месяцы без обновлений = логичное техническое объяснение. Это компьютерная диагностика на основе частых причин! Когда устройства не обновлялись месяцами и работают медленно, обновления программного обеспечения - разумное решение для рассмотрения. 'Might' было бы слишком неуверенно, когда связь между временем и производительностью такая логичная."
+            incorrectFeedback: "Not quite! 'Could' works best because slow performance + months without updates = logical technical explanation. It's computer troubleshooting based on common causes! When devices haven't been updated for months and run slowly, software updates are a reasonable solution to consider. 'Might' would also work, though 'could' fits better when the connection between time and performance is so logical.",
+            incorrectFeedbackRu: "Не совсем! 'Could' работает лучше всего, потому что медленная работа + месяцы без обновлений = логичное техническое объяснение. Это компьютерная диагностика на основе частых причин! Когда устройства не обновлялись месяцами и работают медленно, обновления программного обеспечения - разумное решение для рассмотрения. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда связь между временем и производительностью такая логичная."
         },
         {
             question: "Pick the appropriate modal verb:",
@@ -919,8 +919,8 @@ window.grammarExercises['modals']['might-vs-could-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong expectation based on substantial customer feedback data.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе значительных данных отзывов клиентов.",
-            incorrectFeedback: "Almost! 'Could' is perfect because five stars + 2,000 positive reviews = strong evidence of food quality. It's logical consumer reasoning based on crowd-sourced data! When thousands of people consistently rate something highly, we can reasonably expect quality. 'Might' would be too uncertain given such overwhelming positive evidence, 'would' needs a condition, and 'should' implies obligation rather than expectation based on evidence.",
-            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что пять звёзд + 2000 положительных отзывов = сильное доказательство качества еды. Это логичное потребительское рассуждение на основе краудсорсинговых данных! Когда тысячи людей постоянно высоко оценивают что-то, мы можем разумно ожидать качества. 'Might' было бы слишком неуверенно при таких подавляющих положительных доказательствах, 'would' нуждается в условии, а 'should' подразумевает обязательство, а не ожидание на основе доказательств."
+            incorrectFeedback: "Almost! 'Could' is perfect because five stars + 2,000 positive reviews = strong evidence of food quality. It's logical consumer reasoning based on crowd-sourced data! When thousands of people consistently rate something highly, we can reasonably expect quality. 'Might' would also work, though 'could' fits better given such overwhelming positive evidence, 'would' needs a condition, and 'should' implies obligation rather than expectation based on evidence.",
+            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что пять звёзд + 2000 положительных отзывов = сильное доказательство качества еды. Это логичное потребительское рассуждение на основе краудсорсинговых данных! Когда тысячи людей постоянно высоко оценивают что-то, мы можем разумно ожидать качества. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких подавляющих положительных доказательствах, 'would' нуждается в условии, а 'should' подразумевает обязательство, а не ожидание на основе доказательств."
         },
         {
             question: "Select the correct modal verb:",
@@ -967,8 +967,8 @@ window.grammarExercises['modals']['might-vs-could-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates logical technical diagnosis based on performance symptoms.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логическую техническую диагностику на основе симптомов производительности.",
-            incorrectFeedback: "Think again! 'Could' is excellent because buffering + poor quality = clear symptoms that point to bandwidth issues. It's logical internet troubleshooting based on how streaming works! When video content struggles, internet speed is a reasonable technical explanation to consider. 'Might' would be too uncertain when the symptoms so clearly suggest connection problems.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что буферизация + плохое качество = ясные симптомы, указывающие на проблемы с пропускной способностью. Это логичная диагностика интернета на основе того, как работает потоковое вещание! Когда видеоконтент с трудом воспроизводится, скорость интернета - разумное техническое объяснение для рассмотрения. 'Might' было бы слишком неуверенно, когда симптомы так ясно предполагают проблемы с подключением."
+            incorrectFeedback: "Think again! 'Could' is excellent because buffering + poor quality = clear symptoms that point to bandwidth issues. It's logical internet troubleshooting based on how streaming works! When video content struggles, internet speed is a reasonable technical explanation to consider. 'Might' would also work, though 'could' fits better when the symptoms so clearly suggest connection problems.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' отлично, потому что буферизация + плохое качество = ясные симптомы, указывающие на проблемы с пропускной способностью. Это логичная диагностика интернета на основе того, как работает потоковое вещание! Когда видеоконтент с трудом воспроизводится, скорость интернета - разумное техническое объяснение для рассмотрения. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда симптомы так ясно предполагают проблемы с подключением."
         },
         {
             question: "Select the right modal verb:",
@@ -1015,8 +1015,8 @@ window.grammarExercises['modals']['might-vs-could-page6'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses reasonable expectation based on tracking data and logistics information.",
             correctFeedbackRu: "Отлично! 'Could' выражает разумное ожидание на основе данных отслеживания и логистической информации.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because morning scan at local facility = strong evidence for same-day delivery potential. It's logical shipping reasoning based on tracking data! When packages reach local facilities in the morning, same-day delivery becomes very possible according to standard shipping practices. 'Might' would be too uncertain given such positive tracking progress, and 'will' would be too certain (deliveries can still face last-minute delays).",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что утреннее сканирование в местном центре = сильное доказательство потенциала доставки в тот же день. Это логичное рассуждение о доставке на основе данных отслеживания! Когда посылки достигают местных центров утром, доставка в тот же день становится очень возможной согласно стандартным практикам доставки. 'Might' было бы слишком неуверенно при таком положительном прогрессе отслеживания, а 'will' было бы слишком уверенно (доставки всё ещё могут столкнуться с задержками в последний момент)."
+            incorrectFeedback: "Not quite! 'Could' is perfect because morning scan at local facility = strong evidence for same-day delivery potential. It's logical shipping reasoning based on tracking data! When packages reach local facilities in the morning, same-day delivery becomes very possible according to standard shipping practices. 'Might' would also work, though 'could' fits better given such positive tracking progress, and 'will' would be too certain (deliveries can still face last-minute delays).",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что утреннее сканирование в местном центре = сильное доказательство потенциала доставки в тот же день. Это логичное рассуждение о доставке на основе данных отслеживания! Когда посылки достигают местных центров утром, доставка в тот же день становится очень возможной согласно стандартным практикам доставки. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком положительном прогрессе отслеживания, а 'will' было бы слишком уверенно (доставки всё ещё могут столкнуться с задержками в последний момент)."
         }
     ]
 };
@@ -1040,8 +1040,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong potential based on extensive training data and experience.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильный потенциал на основе обширных тренировочных данных и опыта.",
-            incorrectFeedback: "Think again! 'Could' is perfect because five years of marathon training + 50 miles per week = strong evidence of athletic capability for a sub-three-hour finish. It's logical sports reasoning based on training volume and experience! When runners maintain such high mileage consistently, they typically develop the fitness for competitive times. 'Might' would be too uncertain given such impressive training credentials.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что пять лет марафонских тренировок + 50 миль в неделю = сильное доказательство спортивной способности для финиша менее чем за три часа. Это логичное спортивное рассуждение на основе объёма тренировок и опыта! Когда бегуны поддерживают такой высокий километраж постоянно, они обычно развивают физическую форму для соревновательных времён. 'Might' было бы слишком неуверенно при таких впечатляющих тренировочных данных."
+            incorrectFeedback: "Think again! 'Could' is perfect because five years of marathon training + 50 miles per week = strong evidence of athletic capability for a sub-three-hour finish. It's logical sports reasoning based on training volume and experience! When runners maintain such high mileage consistently, they typically develop the fitness for competitive times. 'Might' would also work, though 'could' fits better given such impressive training credentials.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что пять лет марафонских тренировок + 50 миль в неделю = сильное доказательство спортивной способности для финиша менее чем за три часа. Это логичное спортивное рассуждение на основе объёма тренировок и опыта! Когда бегуны поддерживают такой высокий километраж постоянно, они обычно развивают физическую форму для соревновательных времён. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких впечатляющих тренировочных данных."
         },
         {
             question: "Select the best modal verb:",
@@ -1072,8 +1072,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates logical prediction based on known seasonal patterns in fitness.",
             correctFeedbackRu: "Отлично! 'Could' указывает на логическое предсказание на основе известных сезонных моделей в фитнесе.",
-            incorrectFeedback: "Not quite! 'Could' is excellent because packed gyms in January + New Year's resolution pattern = logical reasoning about typical fitness industry cycles. It's predictable seasonal behavior based on how gym membership traditionally works! January crowds typically fade as motivation decreases, making February crowd reduction a reasonable expectation. 'Might' would be too uncertain when this pattern is so well-documented.",
-            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что переполненные спортзалы в январе + модель новогодних обещаний = логичное рассуждение о типичных циклах фитнес-индустрии. Это предсказуемое сезонное поведение на основе того, как традиционно работает членство в спортзале! Январские толпы обычно исчезают по мере снижения мотивации, делая сокращение толп в феврале разумным ожиданием. 'Might' было бы слишком неуверенно, когда эта модель так хорошо документирована."
+            incorrectFeedback: "Not quite! 'Could' is excellent because packed gyms in January + New Year's resolution pattern = logical reasoning about typical fitness industry cycles. It's predictable seasonal behavior based on how gym membership traditionally works! January crowds typically fade as motivation decreases, making February crowd reduction a reasonable expectation. 'Might' would also work, though 'could' fits better when this pattern is so well-documented.",
+            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что переполненные спортзалы в январе + модель новогодних обещаний = логичное рассуждение о типичных циклах фитнес-индустрии. Это предсказуемое сезонное поведение на основе того, как традиционно работает членство в спортзале! Январские толпы обычно исчезают по мере снижения мотивации, делая сокращение толп в феврале разумным ожиданием. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда эта модель так хорошо документирована."
         },
         {
             question: "Choose the right modal verb:",
@@ -1104,8 +1104,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses logical assessment based on consistent healthy behavior patterns.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическую оценку на основе последовательных моделей здорового поведения.",
-            incorrectFeedback: "Think again! 'Could' is perfect because daily salads + 10,000 steps for three months = strong evidence of commitment to weight loss goals. It's logical health reasoning based on sustained lifestyle changes! When someone maintains such consistent healthy habits, we can reasonably assess their seriousness about fitness goals. 'Might' would be too uncertain given such dedicated long-term behavior patterns.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что ежедневные салаты + 10,000 шагов три месяца = сильное доказательство приверженности целям похудения. Это логичное рассуждение о здоровье на основе устойчивых изменений образа жизни! Когда кто-то поддерживает такие последовательные здоровые привычки, мы можем разумно оценить их серьёзность в отношении фитнес-целей. 'Might' было бы слишком неуверенно при таких преданных долгосрочных моделях поведения."
+            incorrectFeedback: "Think again! 'Could' is perfect because daily salads + 10,000 steps for three months = strong evidence of commitment to weight loss goals. It's logical health reasoning based on sustained lifestyle changes! When someone maintains such consistent healthy habits, we can reasonably assess their seriousness about fitness goals. 'Might' would also work, though 'could' fits better given such dedicated long-term behavior patterns.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что ежедневные салаты + 10,000 шагов три месяца = сильное доказательство приверженности целям похудения. Это логичное рассуждение о здоровье на основе устойчивых изменений образа жизни! Когда кто-то поддерживает такие последовательные здоровые привычки, мы можем разумно оценить их серьёзность в отношении фитнес-целей. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких преданных долгосрочных моделях поведения."
         },
         {
             question: "Pick the best modal verb:",
@@ -1136,8 +1136,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' indicates strong possibility based on exceptional current performance data.",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильную возможность на основе исключительных данных текущей производительности.",
-            incorrectFeedback: "Not quite! 'Could' is excellent because winning every match + no sets lost for two months = exceptional performance evidence pointing toward championship potential. It's logical sports analysis based on dominant form! When athletes show such consistent excellence, championship victory becomes a strong possibility. 'Might' would be too uncertain given such outstanding performance statistics.",
-            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что выигрыш каждого матча + отсутствие проигранных сетов два месяца = исключительные доказательства производительности, указывающие на потенциал чемпионства. Это логичный спортивный анализ на основе доминирующей формы! Когда спортсмены показывают такое последовательное превосходство, победа в чемпионате становится сильной возможностью. 'Might' было бы слишком неуверенно при такой выдающейся статистике производительности."
+            incorrectFeedback: "Not quite! 'Could' is excellent because winning every match + no sets lost for two months = exceptional performance evidence pointing toward championship potential. It's logical sports analysis based on dominant form! When athletes show such consistent excellence, championship victory becomes a strong possibility. 'Might' would also work, though 'could' fits better given such outstanding performance statistics.",
+            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что выигрыш каждого матча + отсутствие проигранных сетов два месяца = исключительные доказательства производительности, указывающие на потенциал чемпионства. Это логичный спортивный анализ на основе доминирующей формы! Когда спортсмены показывают такое последовательное превосходство, победа в чемпионате становится сильной возможностью. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при такой выдающейся статистике производительности."
         },
         {
             question: "Select the right modal verb:",
@@ -1152,8 +1152,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Could' expresses logical diagnosis based on symptom-trigger correlation.",
             correctFeedbackRu: "Правильно! 'Could' выражает логический диагноз на основе корреляции симптом-триггер.",
-            incorrectFeedback: "Almost! 'Could' is perfect because headaches after computer use + screen brightness concern = logical health reasoning about digital eye strain. It's reasonable medical self-assessment based on symptom patterns! When specific activities consistently trigger symptoms, environmental factors like brightness become logical explanations to consider. 'Might' would be too uncertain when the connection between computer use and headaches is so direct.",
-            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что головные боли после использования компьютера + беспокойство о яркости экрана = логичное рассуждение о здоровье касательно цифрового напряжения глаз. Это разумная медицинская самооценка на основе моделей симптомов! Когда конкретные действия последовательно вызывают симптомы, факторы окружающей среды, такие как яркость, становятся логичными объяснениями для рассмотрения. 'Might' было бы слишком неуверенно, когда связь между использованием компьютера и головными болями такая прямая."
+            incorrectFeedback: "Almost! 'Could' is perfect because headaches after computer use + screen brightness concern = logical health reasoning about digital eye strain. It's reasonable medical self-assessment based on symptom patterns! When specific activities consistently trigger symptoms, environmental factors like brightness become logical explanations to consider. 'Might' would also work, though 'could' fits better when the connection between computer use and headaches is so direct.",
+            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что головные боли после использования компьютера + беспокойство о яркости экрана = логичное рассуждение о здоровье касательно цифрового напряжения глаз. Это разумная медицинская самооценка на основе моделей симптомов! Когда конкретные действия последовательно вызывают симптомы, факторы окружающей среды, такие как яркость, становятся логичными объяснениями для рассмотрения. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда связь между использованием компьютера и головными болями такая прямая."
         },
         {
             question: "Pick the correct modal verb:",
@@ -1184,8 +1184,8 @@ window.grammarExercises['modals']['might-vs-could-page7'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong expectation based on intensive practice and successful execution.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе интенсивной практики и успешного выполнения.",
-            incorrectFeedback: "Think again! 'Could' is perfect because 100 practice repetitions + perfect scrimmage execution = strong evidence of play mastery that should translate to game performance. It's logical sports reasoning based on preparation quality! When teams achieve perfection in practice through repetition, game execution becomes highly probable. 'Might' would be too uncertain given such thorough preparation and demonstrated competence.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что 100 повторений практики + идеальное выполнение в тренировочной игре = сильное доказательство мастерства игры, которое должно перенестись на игровую производительность. Это логичное спортивное рассуждение на основе качества подготовки! Когда команды достигают совершенства в практике через повторение, выполнение в игре становится весьма вероятным. 'Might' было бы слишком неуверенно при такой тщательной подготовке и продемонстрированной компетентности."
+            incorrectFeedback: "Think again! 'Could' is perfect because 100 practice repetitions + perfect scrimmage execution = strong evidence of play mastery that should translate to game performance. It's logical sports reasoning based on preparation quality! When teams achieve perfection in practice through repetition, game execution becomes highly probable. 'Might' would also work, though 'could' fits better given such thorough preparation and demonstrated competence.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что 100 повторений практики + идеальное выполнение в тренировочной игре = сильное доказательство мастерства игры, которое должно перенестись на игровую производительность. Это логичное спортивное рассуждение на основе качества подготовки! Когда команды достигают совершенства в практике через повторение, выполнение в игре становится весьма вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при такой тщательной подготовке и продемонстрированной компетентности."
         }
     ]
 };
@@ -1225,8 +1225,8 @@ window.grammarExercises['modals']['might-vs-could-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong expectation based on prestigious awards and critical acclaim.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе престижных наград и признания критиков.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because three Academy Awards + 95% critical approval = substantial evidence of film quality. It's logical entertainment reasoning based on industry recognition and professional reviews! When movies receive such widespread critical acclaim, viewing worthiness becomes a strong possibility. 'Might' would be too uncertain given such overwhelming positive evidence from experts.",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что три премии Академии + 95% одобрения критиков = существенные доказательства качества фильма. Это логичное рассуждение о развлечениях на основе признания индустрии и профессиональных рецензий! Когда фильмы получают такое широкое признание критиков, стоимость просмотра становится сильной возможностью. 'Might' было бы слишком неуверенно при таких подавляющих положительных доказательствах от экспертов."
+            incorrectFeedback: "Not quite! 'Could' is perfect because three Academy Awards + 95% critical approval = substantial evidence of film quality. It's logical entertainment reasoning based on industry recognition and professional reviews! When movies receive such widespread critical acclaim, viewing worthiness becomes a strong possibility. 'Might' would also work, though 'could' fits better given such overwhelming positive evidence from experts.",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что три премии Академии + 95% одобрения критиков = существенные доказательства качества фильма. Это логичное рассуждение о развлечениях на основе признания индустрии и профессиональных рецензий! Когда фильмы получают такое широкое признание критиков, стоимость просмотра становится сильной возможностью. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких подавляющих положительных доказательствах от экспертов."
         },
         {
             question: "Pick the appropriate modal verb:",
@@ -1273,8 +1273,8 @@ window.grammarExercises['modals']['might-vs-could-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' indicates strong expectation based on professional expert opinion.",
             correctFeedbackRu: "Отлично! 'Could' указывает на сильное ожидание на основе профессионального экспертного мнения.",
-            incorrectFeedback: "Not quite! 'Could' is excellent because a glowing review + 'best in the city' designation = authoritative professional assessment that creates strong expectations. It's logical dining reasoning based on expert culinary judgment! When food critics make such strong positive statements, exceptional quality becomes highly probable. 'Might' would be too uncertain when you have such definitive professional praise.",
-            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что восторженная рецензия + обозначение 'лучший в городе' = авторитетная профессиональная оценка, которая создаёт сильные ожидания. Это логичное рассуждение о ресторанах на основе экспертного кулинарного суждения! Когда пищевые критики делают такие сильные положительные заявления, исключительное качество становится весьма вероятным. 'Might' было бы слишком неуверенно при наличии такой определённой профессиональной похвалы."
+            incorrectFeedback: "Not quite! 'Could' is excellent because a glowing review + 'best in the city' designation = authoritative professional assessment that creates strong expectations. It's logical dining reasoning based on expert culinary judgment! When food critics make such strong positive statements, exceptional quality becomes highly probable. 'Might' would also work, though 'could' fits better when you have such definitive professional praise.",
+            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что восторженная рецензия + обозначение 'лучший в городе' = авторитетная профессиональная оценка, которая создаёт сильные ожидания. Это логичное рассуждение о ресторанах на основе экспертного кулинарного суждения! Когда пищевые критики делают такие сильные положительные заявления, исключительное качество становится весьма вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при наличии такой определённой профессиональной похвалы."
         },
         {
             question: "Pick the best modal verb:",
@@ -1305,8 +1305,8 @@ window.grammarExercises['modals']['might-vs-could-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses practical possibility based on favorable scheduling conditions.",
             correctFeedbackRu: "Отлично! 'Could' выражает практическую возможность на основе благоприятных условий расписания.",
-            incorrectFeedback: "Think again! 'Could' is perfect because extended hours until 9 PM = clear evidence that after-work visits are practically feasible. It's logical time management reasoning based on schedule compatibility! When institutions offer late hours, leisurely visits become genuinely possible for working people. 'Might' would be too uncertain when the timing works so clearly in your favor.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что продлённые часы до 21:00 = ясное доказательство того, что визиты после работы практически выполнимы. Это логичное рассуждение о управлении временем на основе совместимости расписания! Когда учреждения предлагают поздние часы, неспешные визиты становятся действительно возможными для работающих людей. 'Might' было бы слишком неуверенно, когда время так ясно работает в вашу пользу."
+            incorrectFeedback: "Think again! 'Could' is perfect because extended hours until 9 PM = clear evidence that after-work visits are practically feasible. It's logical time management reasoning based on schedule compatibility! When institutions offer late hours, leisurely visits become genuinely possible for working people. 'Might' would also work, though 'could' fits better when the timing works so clearly in your favor.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что продлённые часы до 21:00 = ясное доказательство того, что визиты после работы практически выполнимы. Это логичное рассуждение о управлении временем на основе совместимости расписания! Когда учреждения предлагают поздние часы, неспешные визиты становятся действительно возможными для работающих людей. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда время так ясно работает в вашу пользу."
         },
         {
             question: "Select the right modal verb:",
@@ -1337,8 +1337,8 @@ window.grammarExercises['modals']['might-vs-could-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses logical prediction based on proven popularity and demand patterns.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическое предсказание на основе проверенной популярности и моделей спроса.",
-            incorrectFeedback: "Almost! 'Could' is perfect because worldwide stadium sellouts = strong evidence of massive fan demand that logically predicts rapid local ticket sales. It's entertainment industry reasoning based on demonstrated popularity patterns! When bands consistently sell out large venues globally, quick sellouts become highly probable. 'Might' would be too uncertain given such clear evidence of popularity.",
-            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что распродажи стадионов по всему миру = сильное доказательство массового фанатского спроса, которое логично предсказывает быстрые продажи местных билетов. Это рассуждение индустрии развлечений на основе продемонстрированных моделей популярности! Когда группы постоянно распродают большие площадки глобально, быстрые распродажи становятся весьма вероятными. 'Might' было бы слишком неуверенно при таких ясных доказательствах популярности."
+            incorrectFeedback: "Almost! 'Could' is perfect because worldwide stadium sellouts = strong evidence of massive fan demand that logically predicts rapid local ticket sales. It's entertainment industry reasoning based on demonstrated popularity patterns! When bands consistently sell out large venues globally, quick sellouts become highly probable. 'Might' would also work, though 'could' fits better given such clear evidence of popularity.",
+            incorrectFeedbackRu: "Почти! 'Could' идеален, потому что распродажи стадионов по всему миру = сильное доказательство массового фанатского спроса, которое логично предсказывает быстрые продажи местных билетов. Это рассуждение индустрии развлечений на основе продемонстрированных моделей популярности! Когда группы постоянно распродают большие площадки глобально, быстрые распродажи становятся весьма вероятными. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных доказательствах популярности."
         },
         {
             question: "Choose the best modal verb:",
@@ -1378,8 +1378,8 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses logical deduction based on market behavior and pricing strategy.",
             correctFeedbackRu: "Отлично! 'Could' выражает логический вывод на основе рыночного поведения и ценовой стратегии.",
-            incorrectFeedback: "Think again! 'Could' is perfect because six months without offers + 15% price reduction = strong evidence of seller motivation and possible desperation. It's logical real estate reasoning based on market response patterns! When properties sit unsold for months and owners make significant price cuts, desperation becomes a reasonable assessment. 'Might' would be too uncertain given such clear behavioral indicators.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что шесть месяцев без предложений + 15% снижение цены = сильное доказательство мотивации продавца и возможного отчаяния. Это логичное рассуждение о недвижимости на основе моделей рыночной реакции! Когда недвижимость месяцами не продаётся и владельцы делают значительные скидки, отчаяние становится разумной оценкой. 'Might' было бы слишком неуверенно при таких ясных поведенческих индикаторах."
+            incorrectFeedback: "Think again! 'Could' is perfect because six months without offers + 15% price reduction = strong evidence of seller motivation and possible desperation. It's logical real estate reasoning based on market response patterns! When properties sit unsold for months and owners make significant price cuts, desperation becomes a reasonable assessment. 'Might' would also work, though 'could' fits better given such clear behavioral indicators.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что шесть месяцев без предложений + 15% снижение цены = сильное доказательство мотивации продавца и возможного отчаяния. Это логичное рассуждение о недвижимости на основе моделей рыночной реакции! Когда недвижимость месяцами не продаётся и владельцы делают значительные скидки, отчаяние становится разумной оценкой. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных поведенческих индикаторах."
         },
         {
             question: "Select the best modal verb:",
@@ -1400,7 +1400,7 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
         {
             question: "Pick the appropriate modal verb:",
             questionRu: "Выберите подходящий модальный глагол:",
-            sentence: "The bank has pre-approved me for a mortgage and I have a 20% down payment saved. I _____ qualify for a good interest rate.",
+            sentence: "I have a steady job and I've never missed a payment on my credit card. I _____ get approved for a new car loan easily.",
             options: [
                 "could",
                 "might",
@@ -1408,10 +1408,10 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
                 "should"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Could' indicates strong possibility based on favorable financial credentials.",
-            correctFeedbackRu: "Отлично! 'Could' указывает на сильную возможность на основе благоприятных финансовых данных.",
-            incorrectFeedback: "Not quite! 'Could' is excellent because pre-approval + 20% down payment = strong evidence of creditworthiness that typically leads to favorable lending terms. It's logical banking reasoning based on standard lending criteria! When borrowers meet key financial benchmarks, good rates become highly probable. 'Might' would be too uncertain given such positive lending qualifications.",
-            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что предварительное одобрение + 20% первоначальный взнос = сильное доказательство кредитоспособности, которое обычно приводит к благоприятным условиям кредитования. Это логичное банковское рассуждение на основе стандартных критериев кредитования! Когда заёмщики соответствуют ключевым финансовым критериям, хорошие ставки становятся весьма вероятными. 'Might' было бы слишком неуверенно при таких положительных кредитных квалификациях."
+            correctFeedback: "Great! 'Could' indicates strong possibility based on a good payment history.",
+            correctFeedbackRu: "Отлично! 'Could' указывает на сильную возможность на основе хорошей истории платежей.",
+            incorrectFeedback: "Not quite! 'Could' is excellent because a steady job and a history of paying on time are strong evidence that a bank will trust you with a loan. It's simple logic - if you always pay your bills, lenders feel confident about you. 'Might' would also work, though 'could' fits better given such a strong, positive history.",
+            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что стабильная работа и привычка платить вовремя - сильное доказательство того, что банк вам доверится. Это простая логика - если вы всегда платите по счетам вовремя, банки уверены в вас. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при такой сильной, положительной истории."
         },
         {
             question: "Choose the right modal verb:",
@@ -1442,8 +1442,8 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses strong expectation based on professional experience and client satisfaction.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе профессионального опыта и удовлетворённости клиентов.",
-            incorrectFeedback: "Think again! 'Could' is perfect because 20 years experience + excellent reviews = strong evidence of professional competence that should translate to valuable advice. It's logical financial reasoning based on track record and client feedback! When advisors have such credentials, quality guidance becomes highly probable. 'Might' would be too uncertain given such impressive professional qualifications.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что 20 лет опыта + отличные отзывы = сильное доказательство профессиональной компетентности, которая должна перейти в ценные советы. Это логичное финансовое рассуждение на основе послужного списка и отзывов клиентов! Когда у консультантов есть такие данные, качественное руководство становится весьма вероятным. 'Might' было бы слишком неуверенно при таких впечатляющих профессиональных квалификациях."
+            incorrectFeedback: "Think again! 'Could' is perfect because 20 years experience + excellent reviews = strong evidence of professional competence that should translate to valuable advice. It's logical financial reasoning based on track record and client feedback! When advisors have such credentials, quality guidance becomes highly probable. 'Might' would also work, though 'could' fits better given such impressive professional qualifications.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что 20 лет опыта + отличные отзывы = сильное доказательство профессиональной компетентности, которая должна перейти в ценные советы. Это логичное финансовое рассуждение на основе послужного списка и отзывов клиентов! Когда у консультантов есть такие данные, качественное руководство становится весьма вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких впечатляющих профессиональных квалификациях."
         },
         {
             question: "Pick the best modal verb:",
@@ -1474,8 +1474,8 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Great! 'Could' expresses logical investment assessment based on growth indicators and market trends.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическую инвестиционную оценку на основе показателей роста и рыночных тенденций.",
-            incorrectFeedback: "Almost! 'Could' is excellent because new business development + 20% property value increase = strong evidence of neighborhood growth that typically indicates good investment potential. It's logical real estate reasoning based on economic development patterns! When areas show such positive growth indicators, investment value becomes highly probable. 'Might' would be too uncertain given such clear positive trends.",
-            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что развитие новых бизнесов + 20% рост стоимости недвижимости = сильное доказательство роста района, которое обычно указывает на хороший инвестиционный потенциал. Это логичное рассуждение о недвижимости на основе моделей экономического развития! Когда области показывают такие позитивные индикаторы роста, инвестиционная ценность становится весьма вероятной. 'Might' было бы слишком неуверенно при таких ясных позитивных тенденциях."
+            incorrectFeedback: "Almost! 'Could' is excellent because new business development + 20% property value increase = strong evidence of neighborhood growth that typically indicates good investment potential. It's logical real estate reasoning based on economic development patterns! When areas show such positive growth indicators, investment value becomes highly probable. 'Might' would also work, though 'could' fits better given such clear positive trends.",
+            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что развитие новых бизнесов + 20% рост стоимости недвижимости = сильное доказательство роста района, которое обычно указывает на хороший инвестиционный потенциал. Это логичное рассуждение о недвижимости на основе моделей экономического развития! Когда области показывают такие позитивные индикаторы роста, инвестиционная ценность становится весьма вероятной. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных позитивных тенденциях."
         },
         {
             question: "Select the right modal verb:",
@@ -1506,8 +1506,8 @@ window.grammarExercises['modals']['might-vs-could-page9'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Could' expresses positive financial assessment based on professional budget analysis.",
             correctFeedbackRu: "Отлично! 'Could' выражает положительную финансовую оценку на основе профессионального анализа бюджета.",
-            incorrectFeedback: "Not quite! 'Could' is perfect because spending 15% less than income = clear evidence of positive cash flow that creates strong potential for emergency fund building. It's logical financial planning based on surplus calculation! When people consistently spend less than they earn, savings goals become highly achievable. 'Might' would be too uncertain when the math is so clearly in your favor.",
-            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что трата на 15% меньше дохода = ясное доказательство положительного денежного потока, которое создаёт сильный потенциал для создания фонда экстренных случаев. Это логичное финансовое планирование на основе расчёта избытка! Когда люди постоянно тратят меньше, чем зарабатывают, цели сбережений становятся весьма достижимыми. 'Might' было бы слишком неуверенно, когда математика так ясно в вашу пользу."
+            incorrectFeedback: "Not quite! 'Could' is perfect because spending 15% less than income = clear evidence of positive cash flow that creates strong potential for emergency fund building. It's logical financial planning based on surplus calculation! When people consistently spend less than they earn, savings goals become highly achievable. 'Might' would also work, though 'could' fits better when the math is so clearly in your favor.",
+            incorrectFeedbackRu: "Не совсем! 'Could' идеален, потому что трата на 15% меньше дохода = ясное доказательство положительного денежного потока, которое создаёт сильный потенциал для создания фонда экстренных случаев. Это логичное финансовое планирование на основе расчёта избытка! Когда люди постоянно тратят меньше, чем зарабатывают, цели сбережений становятся весьма достижимыми. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда математика так ясно в вашу пользу."
         },
         {
             question: "Choose the best modal verb:",
@@ -1537,7 +1537,7 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "The city has installed 50 new electric vehicle charging stations this year and offers tax incentives for EV purchases. Electric car adoption _____ increase significantly in our area.",
+            sentence: "The local library has extended its opening hours and now offers free Wi-Fi for visitors. The number of visitors _____ increase significantly this year.",
             options: [
                 "could",
                 "might",
@@ -1545,10 +1545,10 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
                 "must"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Could' expresses logical prediction based on infrastructure development and government incentives.",
-            correctFeedbackRu: "Отлично! 'Could' выражает логическое предсказание на основе развития инфраструктуры и государственных стимулов.",
-            incorrectFeedback: "Think again! 'Could' is perfect because 50 charging stations + tax incentives = strong evidence of conditions that typically drive EV adoption. It's logical urban planning reasoning based on infrastructure investment patterns! When cities create charging networks and financial incentives, electric vehicle growth becomes highly probable. 'Might' would be too uncertain given such substantial supportive infrastructure.",
-            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что 50 зарядных станций + налоговые льготы = сильное доказательство условий, которые обычно способствуют принятию электромобилей. Это логичное рассуждение городского планирования на основе моделей инвестиций в инфраструктуру! Когда города создают сети зарядки и финансовые стимулы, рост электромобилей становится весьма вероятным. 'Might' было бы слишком неуверенно при такой существенной поддерживающей инфраструктуре."
+            correctFeedback: "Excellent! 'Could' expresses logical prediction based on clear, practical improvements.",
+            correctFeedbackRu: "Отлично! 'Could' выражает логическое предсказание на основе ясных, практичных улучшений.",
+            incorrectFeedback: "Think again! 'Could' is perfect because longer hours + free Wi-Fi = strong reasons why more people would want to visit. It's simple cause and effect: when a place becomes more convenient and useful, more people tend to use it. 'Might' would also work, though 'could' fits better given such clear, practical improvements.",
+            incorrectFeedbackRu: "Подумайте ещё! 'Could' идеален, потому что более долгие часы работы + бесплатный Wi-Fi = веские причины, почему больше людей захотят приходить. Это простая причина и следствие: когда место становится удобнее и полезнее, им пользуется больше людей. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных, практичных улучшениях."
         },
         {
             question: "Select the best modal verb:",
@@ -1595,8 +1595,8 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Could' indicates logical expectation based on improved services and communication systems.",
             correctFeedbackRu: "Правильно! 'Could' указывает на логическое ожидание на основе улучшенных услуг и систем коммуникации.",
-            incorrectFeedback: "Almost! 'Could' is excellent because e-waste acceptance + email reminders = enhanced recycling infrastructure and communication that typically increases participation rates. It's logical environmental policy reasoning based on service improvement patterns! When cities make recycling easier and provide regular reminders, participation typically grows. 'Might' would be too uncertain given such systematic improvements.",
-            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что приём электронных отходов + напоминания по электронной почте = улучшенная инфраструктура переработки и коммуникация, которая обычно увеличивает уровень участия. Это логичное рассуждение экологической политики на основе моделей улучшения услуг! Когда города делают переработку проще и предоставляют регулярные напоминания, участие обычно растёт. 'Might' было бы слишком неуверенно при таких систематических улучшениях."
+            incorrectFeedback: "Almost! 'Could' is excellent because e-waste acceptance + email reminders = enhanced recycling infrastructure and communication that typically increases participation rates. It's logical environmental policy reasoning based on service improvement patterns! When cities make recycling easier and provide regular reminders, participation typically grows. 'Might' would also work, though 'could' fits better given such systematic improvements.",
+            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что приём электронных отходов + напоминания по электронной почте = улучшенная инфраструктура переработки и коммуникация, которая обычно увеличивает уровень участия. Это логичное рассуждение экологической политики на основе моделей улучшения услуг! Когда города делают переработку проще и предоставляют регулярные напоминания, участие обычно растёт. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких систематических улучшениях."
         },
         {
             question: "Select the correct modal verb:",
@@ -1627,8 +1627,8 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Could' expresses logical health assessment based on documented air quality data.",
             correctFeedbackRu: "Отлично! 'Could' выражает логическую оценку здоровья на основе задокументированных данных качества воздуха.",
-            incorrectFeedback: "Not quite! 'Could' is excellent because three days of 'unhealthy' air quality = clear evidence of conditions that pose health risks for outdoor exercise. It's logical public health reasoning based on environmental monitoring data! When air quality reaches unhealthy levels, exercise harm becomes medically probable. 'Might' would be too uncertain when health authorities have specific data showing dangerous conditions.",
-            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что три дня 'нездорового' качества воздуха = ясное доказательство условий, которые представляют риски для здоровья при упражнениях на открытом воздухе. Это логичное рассуждение общественного здравоохранения на основе данных экологического мониторинга! Когда качество воздуха достигает нездорового уровня, вред от упражнений становится медицински вероятным. 'Might' было бы слишком неуверенно, когда органы здравоохранения имеют конкретные данные, показывающие опасные условия."
+            incorrectFeedback: "Not quite! 'Could' is excellent because three days of 'unhealthy' air quality = clear evidence of conditions that pose health risks for outdoor exercise. It's logical public health reasoning based on environmental monitoring data! When air quality reaches unhealthy levels, exercise harm becomes medically probable. 'Might' would also work, though 'could' fits better when health authorities have specific data showing dangerous conditions.",
+            incorrectFeedbackRu: "Не совсем! 'Could' отлично, потому что три дня 'нездорового' качества воздуха = ясное доказательство условий, которые представляют риски для здоровья при упражнениях на открытом воздухе. Это логичное рассуждение общественного здравоохранения на основе данных экологического мониторинга! Когда качество воздуха достигает нездорового уровня, вред от упражнений становится медицински вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит, когда органы здравоохранения имеют конкретные данные, показывающие опасные условия."
         },
         {
             question: "Choose the appropriate modal verb:",
@@ -1659,13 +1659,13 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Could' expresses logical assessment based on infrastructure scale and usage growth data.",
             correctFeedbackRu: "Правильно! 'Could' выражает логическую оценку на основе масштаба инфраструктуры и данных роста использования.",
-            incorrectFeedback: "Try again! 'Could' is perfect because 200 stations + tripled usage = strong evidence of program adoption that typically indicates transportation behavior change. It's logical urban mobility reasoning based on utilization statistics! When bike-share programs show such growth, car dependency reduction becomes highly probable. 'Might' would be too uncertain given such clear success indicators.",
-            incorrectFeedbackRu: "Попробуйте ещё раз! 'Could' идеален, потому что 200 станций + утроенное использование = сильное доказательство принятия программы, которое обычно указывает на изменение транспортного поведения. Это логичное рассуждение городской мобильности на основе статистики использования! Когда программы велопроката показывают такой рост, сокращение зависимости от автомобилей становится весьма вероятным. 'Might' было бы слишком неуверенно при таких ясных индикаторах успеха."
+            incorrectFeedback: "Try again! 'Could' is perfect because 200 stations + tripled usage = strong evidence of program adoption that typically indicates transportation behavior change. It's logical urban mobility reasoning based on utilization statistics! When bike-share programs show such growth, car dependency reduction becomes highly probable. 'Might' would also work, though 'could' fits better given such clear success indicators.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! 'Could' идеален, потому что 200 станций + утроенное использование = сильное доказательство принятия программы, которое обычно указывает на изменение транспортного поведения. Это логичное рассуждение городской мобильности на основе статистики использования! Когда программы велопроката показывают такой рост, сокращение зависимости от автомобилей становится весьма вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таких ясных индикаторах успеха."
         },
         {
             question: "Pick the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "The community garden has a waiting list of 30 people, but I heard they're looking for a larger plot of land. They _____ expand and accommodate more gardeners next season.",
+            sentence: "The small restaurant has a long line every weekend, and I heard the owners are looking at the empty shop next door. They _____ open a bigger dining room next year.",
             options: [
                 "might",
                 "could",
@@ -1675,13 +1675,13 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Might' expresses hopeful speculation based on partial information about expansion plans.",
             correctFeedbackRu: "Отлично! 'Might' выражает надеющиеся предположения на основе частичной информации о планах расширения.",
-            incorrectFeedback: "Not quite! 'Might' is ideal because while high demand (30-person waiting list) suggests need for expansion, land acquisition involves many uncertainties - zoning approvals, funding, suitable locations, community support. You heard they're looking but have no concrete information about success, making expansion hopeful speculation rather than logical prediction.",
-            incorrectFeedbackRu: "Не совсем! 'Might' идеален, потому что хотя высокий спрос (лист ожидания на 30 человек) предполагает необходимость расширения, приобретение земли включает много неопределённостей - разрешения на зонирование, финансирование, подходящие места, поддержка сообщества. Вы слышали, что они ищут, но не имеете конкретной информации об успехе, делая расширение надеющимися предположениями, а не логическим предсказанием."
+            incorrectFeedback: "Not quite! 'Might' is ideal because while the long line shows there's demand, opening a bigger space involves many uncertainties - the price, the landlord's agreement, and having enough money saved. You heard they're looking but have no concrete information about it actually happening, making expansion hopeful speculation rather than logical prediction.",
+            incorrectFeedbackRu: "Не совсем! 'Might' идеален, потому что хотя длинная очередь показывает спрос, открытие большего зала включает много неопределённостей - цену, согласие владельца помещения и достаточно накопленных денег. Вы слышали, что они присматриваются, но не имеете конкретной информации о том, что это действительно произойдёт, делая расширение надеющимися предположениями, а не логическим предсказанием."
         },
         {
             question: "Choose the best modal verb:",
             questionRu: "Выберите лучший модальный глагол:",
-            sentence: "The city has hired a consulting firm with expertise in urban planning and they've already completed successful projects in five similar cities. The downtown revitalization plan _____ be well-designed and effective.",
+            sentence: "The new chef has ten years of experience and has already redesigned the menus at five other popular restaurants. The new menu _____ be delicious and popular with customers.",
             options: [
                 "could",
                 "might",
@@ -1689,10 +1689,10 @@ window.grammarExercises['modals']['might-vs-could-page10'] = {
                 "must"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Could' expresses strong expectation based on professional expertise and proven track record.",
+            correctFeedback: "Perfect! 'Could' expresses strong expectation based on professional experience and a proven track record.",
             correctFeedbackRu: "Отлично! 'Could' выражает сильное ожидание на основе профессионального опыта и проверенного послужного списка.",
-            incorrectFeedback: "Almost! 'Could' is excellent because urban planning expertise + five successful similar projects = strong evidence of professional competence that should translate to quality work. It's logical municipal reasoning based on consultant track records! When cities hire firms with relevant experience and proven success, effective plans become highly probable. 'Might' would be too uncertain given such impressive professional credentials.",
-            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что экспертиза городского планирования + пять успешных похожих проектов = сильное доказательство профессиональной компетентности, которая должна перейти в качественную работу. Это логичное муниципальное рассуждение на основе послужных списков консультантов! Когда города нанимают фирмы с соответствующим опытом и проверенным успехом, эффективные планы становятся весьма вероятными. 'Might' было бы слишком неуверенно при таких впечатляющих профессиональных данных."
+            incorrectFeedback: "Almost! 'Could' is excellent because ten years of experience + five successful restaurant menus = strong evidence of skill that should lead to good food. It's simple, logical reasoning based on the chef's track record! When someone has relevant experience and proven success, good results become highly probable. 'Might' would also work, though 'could' fits better given such an impressive background.",
+            incorrectFeedbackRu: "Почти! 'Could' отлично, потому что десять лет опыта + пять успешных ресторанных меню = сильное доказательство мастерства, которое должно привести к хорошей еде. Это простое, логичное рассуждение на основе послужного списка шеф-повара! Когда у человека есть соответствующий опыт и проверенный успех, хороший результат становится весьма вероятным. 'Might' тоже было бы уместно, хотя 'could' лучше подходит при таком впечатляющем опыте."
         }
     ]
 };
@@ -1969,13 +1969,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page3'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The startup has secured major funding and recruited top talent from big tech companies. They ____ become the next industry leader.",
+            sentence: "The new bakery has a great location on the main street and hired the best baker in town. It ____ become the most popular bakery in the neighborhood.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Great! 'Could' is correct for potential based on strong business indicators.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для потенциала на основе сильных бизнес-показателей.",
-            incorrectFeedback: "Not quite. Use 'could' because major funding and top talent are strong evidence of potential for industry leadership.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что крупное финансирование и лучшие таланты - сильные доказательства потенциала для лидерства в отрасли."
+            correctFeedback: "Great! 'Could' is correct for potential based on strong, clear evidence.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для потенциала на основе сильных, ясных доказательств.",
+            incorrectFeedback: "Not quite. Use 'could' because a great location and a talented baker are strong evidence that the bakery has real potential to succeed.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что отличное расположение и талантливый пекарь - сильные доказательства реального потенциала пекарни для успеха."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2088,13 +2088,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page4'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The consulting firm has successfully completed similar projects for Fortune 500 companies. They ____ deliver exactly what we need for our business transformation.",
+            sentence: "The repair shop has successfully fixed this exact problem for many other customers before. They ____ fix our washing machine quickly and correctly.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Great! 'Could' is correct for expectation based on proven track record.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе проверенного послужного списка.",
-            incorrectFeedback: "Not quite. Use 'could' because success with Fortune 500 companies provides strong evidence of their capability to deliver results.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что успех с компаниями Fortune 500 предоставляет сильные доказательства их способности достигать результатов."
+            correctFeedback: "Great! 'Could' is correct for expectation based on proven experience.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе проверенного опыта.",
+            incorrectFeedback: "Not quite. Use 'could' because success fixing this exact problem for other customers provides strong evidence of their ability to deliver results.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что успех в решении именно этой проблемы для других клиентов предоставляет сильные доказательства их способности достигать результатов."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2154,13 +2154,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page4'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The startup's mobile app has reached one million downloads and received venture capital funding. They ____ become a major player in the tech industry.",
+            sentence: "The food truck has become so popular that there's a long line of customers every lunchtime. It ____ open a second location downtown next year.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Great! 'Could' is correct for potential assessment based on success metrics.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для оценки потенциала на основе показателей успеха.",
-            incorrectFeedback: "Not quite. Use 'could' because one million downloads and VC funding are strong indicators of potential for industry success.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что миллион скачиваний и венчурное финансирование - сильные показатели потенциала для успеха в отрасли."
+            correctFeedback: "Great! 'Could' is correct for potential assessment based on clear signs of success.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для оценки потенциала на основе ясных признаков успеха.",
+            incorrectFeedback: "Not quite. Use 'could' because a long line of customers every day is a strong indicator of potential for further success.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что длинная очередь клиентов каждый день - сильный показатель потенциала для дальнейшего успеха."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2542,13 +2542,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page8'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The financial advisor has 20 years of experience and manages portfolios worth over $500 million. Her investment strategy ____ significantly improve our retirement savings.",
+            sentence: "The personal trainer has 20 years of experience and has helped hundreds of clients get fit. Her exercise plan ____ significantly improve your health.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Excellent! 'Could' is correct for strong potential based on proven professional track record.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для сильного потенциала на основе проверенного профессионального послужного списка.",
-            incorrectFeedback: "Not quite. Use 'could' because 20 years of experience and $500 million in managed assets are strong indicators of investment expertise.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что 20 лет опыта и 500 миллионов долларов в управляемых активах - сильные показатели инвестиционной экспертизы."
+            correctFeedback: "Excellent! 'Could' is correct for strong potential based on proven professional experience.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для сильного потенциала на основе проверенного профессионального опыта.",
+            incorrectFeedback: "Not quite. Use 'could' because 20 years of experience and hundreds of successful clients are strong indicators of the trainer's expertise.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что 20 лет опыта и сотни успешных клиентов - сильные показатели экспертизы тренера."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2586,13 +2586,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page8'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The mortgage broker has secured loans for over 1,000 families and maintains relationships with 50 different lenders. She ____ find us the best possible interest rate.",
+            sentence: "The travel agent has booked trips for hundreds of happy customers and knows all the best hotels in the city. She ____ find us the best possible deal for our vacation.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Perfect! 'Could' is correct for expectation based on extensive network and experience.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе обширной сети и опыта.",
-            incorrectFeedback: "Not quite. Use 'could' because 1,000 families served and 50 lender relationships indicate strong ability to secure competitive rates.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что обслуживание 1000 семей и отношения с 50 кредиторами указывают на сильную способность обеспечить конкурентные ставки."
+            correctFeedback: "Perfect! 'Could' is correct for expectation based on wide experience and knowledge.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе большого опыта и знаний.",
+            incorrectFeedback: "Not quite. Use 'could' because hundreds of happy customers and deep knowledge of the city's hotels indicate a strong ability to find a great deal.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что сотни довольных клиентов и глубокое знание отелей города указывают на сильную способность найти отличное предложение."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2608,13 +2608,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page8'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The startup has innovative technology, venture capital backing, and partnerships with major corporations. Their business model ____ disrupt the entire industry.",
+            sentence: "The small shop has a clever new product, loyal customers, and a great spot on the main street. Their business ____ become very successful in the coming years.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Excellent! 'Could' is correct for disruption potential based on strong business foundations.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для потенциала disruption на основе сильных бизнес-оснований.",
-            incorrectFeedback: "Not quite. Use 'could' because innovative technology, VC backing, and corporate partnerships are powerful indicators of industry disruption potential.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что инновационные технологии, венчурная поддержка и корпоративные партнёрства - мощные показатели потенциала disruption отрасли."
+            correctFeedback: "Excellent! 'Could' is correct for success potential based on strong foundations.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для потенциала успеха на основе прочных оснований.",
+            incorrectFeedback: "Not quite. Use 'could' because a clever product, loyal customers, and a great location are powerful indicators of business success potential.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что удачный продукт, преданные клиенты и отличное расположение - мощные показатели потенциала успеха бизнеса."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",
@@ -2727,13 +2727,13 @@ window.grammarExercises['modals']['might-vs-could-gap-page9'] = {
         {
             question: "Complete the sentence with 'might' or 'could':",
             questionRu: "Заполните предложение словом 'might' или 'could':",
-            sentence: "The urban planning consultant has successfully redesigned transportation systems in 12 major cities and reduced traffic by an average of 35%. Her proposal for our city ____ solve our chronic congestion problems.",
+            sentence: "The traffic officer has already fixed the same kind of dangerous crossing in ten other neighborhoods, and cars move much more safely there now. Her plan for our street ____ solve our traffic problems too.",
             correctAnswer: "could",
             options: ["might", "could", "must", "will"],
-            correctFeedback: "Excellent! 'Could' is correct for expectation based on proven urban planning expertise.",
-            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе проверенной экспертизы городского планирования.",
-            incorrectFeedback: "Not quite. Use 'could' because success in 12 major cities with 35% average traffic reduction demonstrates strong capability to address congestion issues.",
-            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что успех в 12 крупных городах со средним сокращением трафика на 35% демонстрирует сильную способность решать проблемы заторов."
+            correctFeedback: "Excellent! 'Could' is correct for expectation based on proven experience.",
+            correctFeedbackRu: "Отлично! 'Could' правильно для ожидания на основе проверенного опыта.",
+            incorrectFeedback: "Not quite. Use 'could' because success fixing the same problem in ten other neighborhoods demonstrates a strong ability to solve our traffic issues too.",
+            incorrectFeedbackRu: "Не совсем. Используйте 'could', потому что успех в решении такой же проблемы в десяти других районах демонстрирует сильную способность решить и наши проблемы с движением."
         },
         {
             question: "Complete the sentence with 'might' or 'could':",

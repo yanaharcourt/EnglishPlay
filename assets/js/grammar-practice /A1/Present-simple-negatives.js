@@ -720,7 +720,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page5'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "We ___ work overtime without compensation.",
+            sentence: "We ___ start work at six o'clock.",
             options: [
                 "don't",
                 "doesn't",
@@ -728,8 +728,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page5'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'We don't work' expresses workplace boundaries.",
-            correctFeedbackRu: "Отлично! 'We don't work' выражает рабочие границы.",
+            correctFeedback: "Excellent! 'We don't start' describes our work time.",
+            correctFeedbackRu: "Отлично! 'We don't start' описывает наше рабочее время.",
             incorrectFeedback: "Incorrect. With 'we', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'we' используйте 'don't' + базовый глагол."
         },
@@ -784,7 +784,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page5'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "It ___ pay to ignore customer feedback.",
+            sentence: "It ___ open on Sundays.",
             options: [
                 "doesn't",
                 "don't",
@@ -792,15 +792,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page5'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'It doesn't pay' means it's not beneficial or worthwhile.",
-            correctFeedbackRu: "Правильно! 'It doesn't pay' означает, что это не выгодно или не стоит того.",
+            correctFeedback: "Correct! 'It doesn't open' describes the shop's schedule.",
+            correctFeedbackRu: "Правильно! 'It doesn't open' описывает расписание магазина.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "She ___ delegate tasks to her team.",
+            sentence: "She ___ work on Saturdays.",
             options: [
                 "doesn't",
                 "don't",
@@ -808,8 +808,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page5'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She doesn't delegate' describes management style.",
-            correctFeedbackRu: "Отлично! 'She doesn't delegate' описывает стиль управления.",
+            correctFeedback: "Perfect! 'She doesn't work' describes her work schedule.",
+            correctFeedbackRu: "Отлично! 'She doesn't work' описывает её рабочий график.",
             incorrectFeedback: "Incorrect. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'she' используйте 'doesn't' + базовый глагол."
         },
@@ -873,7 +873,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "She ___ enjoy camping in the wilderness.",
+            sentence: "She ___ enjoy camping outdoors.",
             options: [
                 "doesn't",
                 "don't",
@@ -881,8 +881,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She doesn't enjoy' expresses outdoor activity preferences.",
-            correctFeedbackRu: "Отлично! 'She doesn't enjoy' выражает предпочтения в активном отдыхе.",
+            correctFeedback: "Perfect! 'She doesn't enjoy' expresses a preference.",
+            correctFeedbackRu: "Отлично! 'She doesn't enjoy' выражает предпочтение.",
             incorrectFeedback: "Incorrect. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'she' используйте 'doesn't' + базовый глагол."
         },
@@ -921,7 +921,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "They ___ attend art exhibitions regularly.",
+            sentence: "They ___ go to the zoo often.",
             options: [
                 "don't",
                 "doesn't",
@@ -929,15 +929,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They don't attend' describes cultural interests.",
-            correctFeedbackRu: "Отлично! 'They don't attend' описывает культурные интересы.",
+            correctFeedback: "Perfect! 'They don't go' describes how often they visit.",
+            correctFeedbackRu: "Отлично! 'They don't go' описывает, как часто они ходят.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "You ___ follow fashion trends closely.",
+            sentence: "You ___ buy new clothes every month.",
             options: [
                 "don't",
                 "doesn't",
@@ -945,15 +945,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'You don't follow' describes style preferences.",
-            correctFeedbackRu: "Отлично! 'You don't follow' описывает предпочтения в стиле.",
+            correctFeedback: "Excellent! 'You don't buy' describes shopping habits.",
+            correctFeedbackRu: "Отлично! 'You don't buy' описывает привычки в покупках.",
             incorrectFeedback: "Incorrect. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "It ___ interest me to learn about astrology.",
+            sentence: "It ___ interest me to watch football.",
             options: [
                 "doesn't",
                 "don't",
@@ -961,7 +961,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page6'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'It doesn't interest' expresses lack of fascination.",
+            correctFeedback: "Correct! 'It doesn't interest' expresses a lack of interest.",
             correctFeedbackRu: "Правильно! 'It doesn't interest' выражает отсутствие интереса.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
@@ -1026,7 +1026,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page7'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "I ___ consume dairy products.",
+            sentence: "I ___ eat cheese or drink milk.",
             options: [
                 "don't",
                 "doesn't",
@@ -1034,8 +1034,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page7'] = {
                 "am not"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'I don't consume' describes dietary restrictions.",
-            correctFeedbackRu: "Правильно! 'I don't consume' описывает диетические ограничения.",
+            correctFeedback: "Correct! 'I don't eat' describes a food choice.",
+            correctFeedbackRu: "Правильно! 'I don't eat' описывает выбор еды.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
@@ -1259,7 +1259,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page8'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "They ___ accept cryptocurrency payments.",
+            sentence: "They ___ accept credit cards.",
             options: [
                 "don't",
                 "doesn't",
@@ -1267,8 +1267,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page8'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They don't accept' describes modern payment methods.",
-            correctFeedbackRu: "Отлично! 'They don't accept' описывает современные способы оплаты.",
+            correctFeedback: "Perfect! 'They don't accept' describes a payment method.",
+            correctFeedbackRu: "Отлично! 'They don't accept' описывает способ оплаты.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
@@ -1412,7 +1412,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page9'] = {
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "He ___ plagiarize content from other sources.",
+            sentence: "He ___ copy his friend's homework.",
             options: [
                 "doesn't",
                 "don't",
@@ -1420,15 +1420,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page9'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He doesn't plagiarize' shows academic integrity.",
-            correctFeedbackRu: "Правильно! 'He doesn't plagiarize' показывает академическую честность.",
+            correctFeedback: "Correct! 'He doesn't copy' shows honest behavior.",
+            correctFeedbackRu: "Правильно! 'He doesn't copy' показывает честное поведение.",
             incorrectFeedback: "Incorrect. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "They ___ provide constructive feedback to peers.",
+            sentence: "They ___ help their classmates with homework.",
             options: [
                 "don't",
                 "doesn't",
@@ -1436,8 +1436,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page9'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They don't provide' describes peer interaction styles.",
-            correctFeedbackRu: "Отлично! 'They don't provide' описывает стили взаимодействия со сверстниками.",
+            correctFeedback: "Perfect! 'They don't help' describes classroom behavior.",
+            correctFeedbackRu: "Отлично! 'They don't help' описывает поведение в классе.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
@@ -1613,7 +1613,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "You ___ save money for retirement.",
+            sentence: "You ___ save money every month.",
             options: [
                 "don't",
                 "doesn't",
@@ -1621,15 +1621,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
                 "aren't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'You don't save' addresses financial planning.",
-            correctFeedbackRu: "Отлично! 'You don't save' касается финансового планирования.",
+            correctFeedback: "Excellent! 'You don't save' describes a money habit.",
+            correctFeedbackRu: "Отлично! 'You don't save' описывает привычку с деньгами.",
             incorrectFeedback: "Incorrect. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "It ___ benefit the environment to drive everywhere.",
+            sentence: "It ___ help nature when we drive a car every day.",
             options: [
                 "doesn't",
                 "don't",
@@ -1637,8 +1637,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'It doesn't benefit' expresses environmental impact.",
-            correctFeedbackRu: "Правильно! 'It doesn't benefit' выражает воздействие на окружающую среду.",
+            correctFeedback: "Correct! 'It doesn't help' expresses a negative effect.",
+            correctFeedbackRu: "Правильно! 'It doesn't help' выражает отрицательный эффект.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
@@ -1661,7 +1661,7 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
         {
             question: "Choose the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "I ___ set long-term career goals.",
+            sentence: "I ___ make plans for next year.",
             options: [
                 "don't",
                 "doesn't",
@@ -1669,15 +1669,15 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
                 "am not"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I don't set' describes planning approaches.",
-            correctFeedbackRu: "Отлично! 'I don't set' описывает подходы к планированию.",
+            correctFeedback: "Excellent! 'I don't make' describes future plans.",
+            correctFeedbackRu: "Отлично! 'I don't make' описывает планы на будущее.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Select the correct negative form:",
             questionRu: "Выберите правильную отрицательную форму:",
-            sentence: "He ___ volunteer for environmental causes.",
+            sentence: "He ___ recycle paper and bottles.",
             options: [
                 "doesn't",
                 "don't",
@@ -1685,8 +1685,8 @@ window.grammarExercises['tenses']['present-simple-negatives-page10'] = {
                 "isn't"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He doesn't volunteer' - Perfect completion of all 10 pages of Present Simple Negatives!",
-            correctFeedbackRu: "Правильно! 'He doesn't volunteer' - Идеальное завершение всех 10 страниц Present Simple Negatives!",
+            correctFeedback: "Correct! 'He doesn't recycle' - Perfect completion of all 10 pages of Present Simple Negatives!",
+            correctFeedbackRu: "Правильно! 'He doesn't recycle' - Идеальное завершение всех 10 страниц Present Simple Negatives!",
             incorrectFeedback: "Incorrect. With 'he', use 'doesn't' + base verb. You've reached the final exercise!",
             incorrectFeedbackRu: "Неправильно. С 'he' используйте 'doesn't' + базовый глагол. Вы достигли последнего упражнения!"
         }
@@ -1857,22 +1857,22 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page2'] = {
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ approve of their relationship.",
+            sentence: "He ____ like his new neighbor.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't approve' expresses disapproval.",
-            correctFeedbackRu: "Отлично! 'He doesn't approve' выражает неодобрение.",
+            correctFeedback: "Great! 'He doesn't like' expresses his opinion.",
+            correctFeedbackRu: "Отлично! 'He doesn't like' выражает его мнение.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "She ____ tolerate rude behavior.",
+            sentence: "She ____ like loud noise.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Correct! 'She doesn't tolerate' shows personal boundaries.",
-            correctFeedbackRu: "Правильно! 'She doesn't tolerate' показывает личные границы.",
+            correctFeedback: "Correct! 'She doesn't like' expresses her feelings.",
+            correctFeedbackRu: "Правильно! 'She doesn't like' выражает её чувства.",
             incorrectFeedback: "Incorrect. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'she' используйте 'doesn't' + базовый глагол."
         },
@@ -1965,22 +1965,22 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page3'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ permit smoking on the premises.",
+            sentence: "They ____ allow smoking in the building.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'They don't permit' describes policies.",
-            correctFeedbackRu: "Идеально! 'They don't permit' описывает правила.",
+            correctFeedback: "Perfect! 'They don't allow' describes the rules.",
+            correctFeedbackRu: "Идеально! 'They don't allow' описывает правила.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ reveal personal secrets.",
+            sentence: "He ____ tell other people my secrets.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't reveal' shows trustworthiness.",
-            correctFeedbackRu: "Отлично! 'He doesn't reveal' показывает надежность.",
+            correctFeedback: "Great! 'He doesn't tell' shows he is a good friend.",
+            correctFeedbackRu: "Отлично! 'He doesn't tell' показывает, что он хороший друг.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
@@ -2020,11 +2020,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page3'] = {
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ acknowledge her mistakes easily.",
+            sentence: "She ____ say sorry easily.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'She doesn't acknowledge' describes personality traits.",
-            correctFeedbackRu: "Отлично! 'She doesn't acknowledge' описывает черты характера.",
+            correctFeedback: "Great! 'She doesn't say' describes her character.",
+            correctFeedbackRu: "Отлично! 'She doesn't say' описывает её характер.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
@@ -2042,11 +2042,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page3'] = {
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "They ____ manufacture products locally.",
+            sentence: "They ____ make toys in this town.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'They don't manufacture' describes business practices.",
-            correctFeedbackRu: "Идеально! 'They don't manufacture' описывает деловые практики.",
+            correctFeedback: "Perfect! 'They don't make' describes what a place produces.",
+            correctFeedbackRu: "Идеально! 'They don't make' описывает, что производит место.",
             incorrectFeedback: "Try again. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'they' используйте 'don't' + базовый глагол."
         }
@@ -2161,11 +2161,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page4'] = {
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ listen to podcasts while commuting.",
+            sentence: "She ____ listen to music on the bus.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'She doesn't listen' describes commute habits.",
-            correctFeedbackRu: "Идеально! 'She doesn't listen' описывает привычки поездок на работу.",
+            correctFeedback: "Perfect! 'She doesn't listen' describes her bus habits.",
+            correctFeedbackRu: "Идеально! 'She doesn't listen' описывает её привычки в автобусе.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         }
@@ -2181,110 +2181,110 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page5'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ schedule appointments on Monday mornings.",
+            sentence: "I ____ start work early in the morning.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Correct! 'I don't schedule' describes work planning preferences.",
-            correctFeedbackRu: "Правильно! 'I don't schedule' описывает предпочтения планирования работы.",
+            correctFeedback: "Correct! 'I don't start' describes my work time.",
+            correctFeedbackRu: "Правильно! 'I don't start' описывает моё рабочее время.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ share her workspace with colleagues.",
+            sentence: "She ____ work at the weekend.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Excellent! 'She doesn't share' describes office arrangements.",
-            correctFeedbackRu: "Отлично! 'She doesn't share' описывает офисные договоренности.",
+            correctFeedback: "Excellent! 'She doesn't work' describes her work schedule.",
+            correctFeedbackRu: "Отлично! 'She doesn't work' описывает её рабочий график.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "We ____ conduct interviews without HR present.",
+            sentence: "We ____ have a meeting today.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'We don't conduct' describes company policies.",
-            correctFeedbackRu: "Идеально! 'We don't conduct' описывает политику компании.",
+            correctFeedback: "Perfect! 'We don't have' describes today's schedule.",
+            correctFeedbackRu: "Идеально! 'We don't have' описывает сегодняшнее расписание.",
             incorrectFeedback: "Incorrect. With 'we', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'we' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ multitask effectively under pressure.",
+            sentence: "He ____ answer the phone at work.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't multitask' describes work performance.",
-            correctFeedbackRu: "Отлично! 'He doesn't multitask' описывает рабочую производительность.",
+            correctFeedback: "Great! 'He doesn't answer' describes his work habits.",
+            correctFeedbackRu: "Отлично! 'He doesn't answer' описывает его рабочие привычки.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ reimburse personal expenses.",
+            sentence: "They ____ work at night.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Correct! 'They don't reimburse' describes expense policies.",
-            correctFeedbackRu: "Правильно! 'They don't reimburse' описывает политику расходов.",
+            correctFeedback: "Correct! 'They don't work' describes their work hours.",
+            correctFeedbackRu: "Правильно! 'They don't work' описывает их рабочие часы.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "You ____ submit reports until Friday afternoon.",
+            sentence: "You ____ need a car for this job.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Excellent! 'You don't submit' describes deadline habits.",
-            correctFeedbackRu: "Отлично! 'You don't submit' описывает привычки соблюдения сроков.",
+            correctFeedback: "Excellent! 'You don't need' describes what the job requires.",
+            correctFeedbackRu: "Отлично! 'You don't need' описывает, что нужно для работы.",
             incorrectFeedback: "Try again. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "It ____ guarantee immediate results.",
+            sentence: "It ____ take long to finish this job.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'It doesn't guarantee' expresses limitations.",
-            correctFeedbackRu: "Идеально! 'It doesn't guarantee' выражает ограничения.",
+            correctFeedback: "Perfect! 'It doesn't take' describes how much time is needed.",
+            correctFeedbackRu: "Идеально! 'It doesn't take' описывает, сколько нужно времени.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ negotiate salaries during probation period.",
+            sentence: "She ____ like her new job.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'She doesn't negotiate' describes HR practices.",
-            correctFeedbackRu: "Отлично! 'She doesn't negotiate' описывает практики HR.",
+            correctFeedback: "Great! 'She doesn't like' describes her opinion.",
+            correctFeedbackRu: "Отлично! 'She doesn't like' описывает её мнение.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ approve budgets without proper documentation.",
+            sentence: "I ____ wear a uniform at work.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Excellent! 'I don't approve' shows financial responsibility.",
-            correctFeedbackRu: "Отлично! 'I don't approve' показывает финансовую ответственность.",
+            correctFeedback: "Excellent! 'I don't wear' describes my job.",
+            correctFeedbackRu: "Отлично! 'I don't wear' описывает мою работу.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ volunteer for additional responsibilities.",
+            sentence: "He ____ work on Sundays.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'He doesn't volunteer' describes work engagement.",
-            correctFeedbackRu: "Идеально! 'He doesn't volunteer' описывает рабочую вовлеченность.",
+            correctFeedback: "Perfect! 'He doesn't work' describes his work schedule.",
+            correctFeedbackRu: "Идеально! 'He doesn't work' описывает его рабочий график.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         }
@@ -2419,110 +2419,110 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page7'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ monitor my calorie intake daily.",
+            sentence: "I ____ eat sweets every day.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Correct! 'I don't monitor' describes health tracking habits.",
-            correctFeedbackRu: "Правильно! 'I don't monitor' описывает привычки отслеживания здоровья.",
+            correctFeedback: "Correct! 'I don't eat' describes a healthy habit.",
+            correctFeedbackRu: "Правильно! 'I don't eat' описывает полезную привычку.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ maintain a strict exercise schedule.",
+            sentence: "She ____ go to the gym every day.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Excellent! 'She doesn't maintain' describes fitness routines.",
-            correctFeedbackRu: "Отлично! 'She doesn't maintain' описывает фитнес-рутины.",
+            correctFeedback: "Excellent! 'She doesn't go' describes her exercise habits.",
+            correctFeedbackRu: "Отлично! 'She doesn't go' описывает её привычки тренировок.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "We ____ purchase organic vegetables exclusively.",
+            sentence: "We ____ eat meat on Mondays.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'We don't purchase' describes shopping choices.",
-            correctFeedbackRu: "Идеально! 'We don't purchase' описывает покупательские выборы.",
+            correctFeedback: "Perfect! 'We don't eat' describes our food choices.",
+            correctFeedbackRu: "Идеально! 'We don't eat' описывает наш выбор еды.",
             incorrectFeedback: "Incorrect. With 'we', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'we' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ consume energy drinks or coffee.",
+            sentence: "He ____ drink coffee at night.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't consume' describes beverage choices.",
-            correctFeedbackRu: "Отлично! 'He doesn't consume' описывает выбор напитков.",
+            correctFeedback: "Great! 'He doesn't drink' describes his evening habits.",
+            correctFeedbackRu: "Отлично! 'He doesn't drink' описывает его вечерние привычки.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ promote unhealthy lifestyle choices.",
+            sentence: "They ____ smoke.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Correct! 'They don't promote' describes health advocacy.",
-            correctFeedbackRu: "Правильно! 'They don't promote' описывает защиту здоровья.",
+            correctFeedback: "Correct! 'They don't smoke' describes a healthy choice.",
+            correctFeedbackRu: "Правильно! 'They don't smoke' описывает полезный выбор.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "You ____ replace meals with protein shakes.",
+            sentence: "You ____ sleep enough.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Excellent! 'You don't replace' describes eating patterns.",
-            correctFeedbackRu: "Отлично! 'You don't replace' описывает модели питания.",
+            correctFeedback: "Excellent! 'You don't sleep' describes your rest habits.",
+            correctFeedbackRu: "Отлично! 'You don't sleep' описывает ваши привычки отдыха.",
             incorrectFeedback: "Try again. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "It ____ contribute to a balanced diet.",
+            sentence: "It ____ taste good without sugar.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'It doesn't contribute' expresses nutritional value.",
-            correctFeedbackRu: "Идеально! 'It doesn't contribute' выражает питательную ценность.",
+            correctFeedback: "Perfect! 'It doesn't taste' describes the flavor.",
+            correctFeedbackRu: "Идеально! 'It doesn't taste' описывает вкус.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ weigh herself obsessively.",
+            sentence: "She ____ eat lunch at school.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'She doesn't weigh' describes healthy self-image.",
-            correctFeedbackRu: "Отлично! 'She doesn't weigh' описывает здоровое самовосприятие.",
+            correctFeedback: "Great! 'She doesn't eat' describes her daily routine.",
+            correctFeedbackRu: "Отлично! 'She doesn't eat' описывает её распорядок дня.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ restrict carbohydrates completely.",
+            sentence: "I ____ like vegetables.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Excellent! 'I don't restrict' describes balanced nutrition.",
-            correctFeedbackRu: "Отлично! 'I don't restrict' описывает сбалансированное питание.",
+            correctFeedback: "Excellent! 'I don't like' describes my food preferences.",
+            correctFeedbackRu: "Отлично! 'I don't like' описывает мои предпочтения в еде.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ prioritize sleep over social activities.",
+            sentence: "He ____ walk to school.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'He doesn't prioritize' describes lifestyle balance.",
-            correctFeedbackRu: "Идеально! 'He doesn't prioritize' описывает баланс образа жизни.",
+            correctFeedback: "Perfect! 'He doesn't walk' describes how he gets to school.",
+            correctFeedbackRu: "Идеально! 'He doesn't walk' описывает, как он добирается до школы.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         }
@@ -2582,11 +2582,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page8'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ moderate comments on their website.",
+            sentence: "They ____ check messages on their website.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Correct! 'They don't moderate' describes content management.",
-            correctFeedbackRu: "Правильно! 'They don't moderate' описывает управление контентом.",
+            correctFeedback: "Correct! 'They don't check' describes a website habit.",
+            correctFeedbackRu: "Правильно! 'They don't check' описывает привычку с сайтом.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
@@ -2604,11 +2604,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page8'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "It ____ synchronize across all platforms.",
+            sentence: "It ____ work on my old phone.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'It doesn't synchronize' describes technical limitations.",
-            correctFeedbackRu: "Идеально! 'It doesn't synchronize' описывает технические ограничения.",
+            correctFeedback: "Perfect! 'It doesn't work' describes a technical problem.",
+            correctFeedbackRu: "Идеально! 'It doesn't work' описывает техническую проблему.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
@@ -2640,7 +2640,7 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page8'] = {
             sentence: "He ____ stream content during peak hours.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'He doesn't stream' describes bandwidth management.",
+            correctFeedback: "Perfect! 'He doesn't stream' describes his internet habits.",
             correctFeedbackRu: "Идеально! 'He doesn't stream' описывает управление пропускной способностью.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
@@ -2657,11 +2657,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page9'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ retain information from cramming sessions.",
+            sentence: "I ____ like history class.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Correct! 'I don't retain' describes learning effectiveness.",
-            correctFeedbackRu: "Правильно! 'I don't retain' описывает эффективность обучения.",
+            correctFeedback: "Correct! 'I don't like' describes my school preferences.",
+            correctFeedbackRu: "Правильно! 'I don't like' описывает мои предпочтения в школе.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
@@ -2679,55 +2679,55 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page9'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "We ____ collaborate effectively in study groups.",
+            sentence: "We ____ have classes on Saturday.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'We don't collaborate' describes group dynamics.",
-            correctFeedbackRu: "Идеально! 'We don't collaborate' описывает групповую динамику.",
+            correctFeedback: "Perfect! 'We don't have' describes our school week.",
+            correctFeedbackRu: "Идеально! 'We don't have' описывает нашу учебную неделю.",
             incorrectFeedback: "Incorrect. With 'we', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'we' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ apply theoretical knowledge practically.",
+            sentence: "He ____ write with a pen.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't apply' describes learning transfer.",
-            correctFeedbackRu: "Отлично! 'He doesn't apply' описывает перенос обучения.",
+            correctFeedback: "Great! 'He doesn't write' describes what he uses.",
+            correctFeedbackRu: "Отлично! 'He doesn't write' описывает, чем он пользуется.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ encourage creative thinking methods.",
+            sentence: "They ____ do homework on Fridays.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Correct! 'They don't encourage' describes teaching approaches.",
-            correctFeedbackRu: "Правильно! 'They don't encourage' описывает подходы к преподаванию.",
+            correctFeedback: "Correct! 'They don't do' describes their school routine.",
+            correctFeedbackRu: "Правильно! 'They don't do' описывает их школьный распорядок.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "You ____ prioritize deep learning over grades.",
+            sentence: "You ____ read this book.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Excellent! 'You don't prioritize' describes educational values.",
-            correctFeedbackRu: "Отлично! 'You don't prioritize' описывает образовательные ценности.",
+            correctFeedback: "Excellent! 'You don't read' describes your reading habits.",
+            correctFeedbackRu: "Отлично! 'You don't read' описывает ваши привычки чтения.",
             incorrectFeedback: "Try again. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "It ____ enhance critical thinking skills.",
+            sentence: "It ____ take long to learn this song.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'It doesn't enhance' describes educational outcomes.",
-            correctFeedbackRu: "Идеально! 'It doesn't enhance' описывает образовательные результаты.",
+            correctFeedback: "Perfect! 'It doesn't take' describes how much time is needed.",
+            correctFeedbackRu: "Идеально! 'It doesn't take' описывает, сколько нужно времени.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
@@ -2756,11 +2756,11 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page9'] = {
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ seek feedback on his performance.",
+            sentence: "He ____ ask for help with his homework.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'He doesn't seek' describes self-improvement attitudes.",
-            correctFeedbackRu: "Идеально! 'He doesn't seek' описывает отношение к самосовершенствованию.",
+            correctFeedback: "Perfect! 'He doesn't ask' describes his study habits.",
+            correctFeedbackRu: "Идеально! 'He doesn't ask' описывает его учебные привычки.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         }
@@ -2776,99 +2776,99 @@ window.grammarExercises['tenses']['present-simple-negatives-gap-page10'] = {
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ separate recyclable materials properly.",
+            sentence: "I ____ recycle paper and glass.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Correct! 'I don't separate' describes environmental habits.",
-            correctFeedbackRu: "Правильно! 'I don't separate' описывает экологические привычки.",
+            correctFeedback: "Correct! 'I don't recycle' describes a household habit.",
+            correctFeedbackRu: "Правильно! 'I don't recycle' описывает домашнюю привычку.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ invest in renewable energy sources.",
+            sentence: "She ____ turn off the lights.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Excellent! 'She doesn't invest' describes financial choices.",
-            correctFeedbackRu: "Отлично! 'She doesn't invest' описывает финансовые выборы.",
+            correctFeedback: "Excellent! 'She doesn't turn off' describes her habits at home.",
+            correctFeedbackRu: "Отлично! 'She doesn't turn off' описывает её привычки дома.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "We ____ participate in community cleanup events.",
+            sentence: "We ____ clean the park on Saturdays.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Perfect! 'We don't participate' describes civic engagement.",
-            correctFeedbackRu: "Идеально! 'We don't participate' описывает гражданскую вовлеченность.",
+            correctFeedback: "Perfect! 'We don't clean' describes our weekend activities.",
+            correctFeedbackRu: "Идеально! 'We don't clean' описывает наши выходные занятия.",
             incorrectFeedback: "Incorrect. With 'we', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'we' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "He ____ prepare for climate change impacts.",
+            sentence: "He ____ like cold winters.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'He doesn't prepare' describes future planning.",
-            correctFeedbackRu: "Отлично! 'He doesn't prepare' описывает планирование будущего.",
+            correctFeedback: "Great! 'He doesn't like' describes his weather preferences.",
+            correctFeedbackRu: "Отлично! 'He doesn't like' описывает его отношение к погоде.",
             incorrectFeedback: "Try again. With 'he', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'he' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "They ____ address global inequality issues.",
+            sentence: "They ____ walk in the rain.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Correct! 'They don't address' describes social responsibility.",
-            correctFeedbackRu: "Правильно! 'They don't address' описывает социальную ответственность.",
+            correctFeedback: "Correct! 'They don't walk' describes their habits in bad weather.",
+            correctFeedbackRu: "Правильно! 'They don't walk' описывает их привычки в плохую погоду.",
             incorrectFeedback: "Incorrect. With 'they', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте 'don't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "You ____ consider the environmental impact.",
+            sentence: "You ____ plant flowers in your garden.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "aren't"],
-            correctFeedback: "Excellent! 'You don't consider' describes decision-making.",
-            correctFeedbackRu: "Отлично! 'You don't consider' описывает принятие решений.",
+            correctFeedback: "Excellent! 'You don't plant' describes your garden habits.",
+            correctFeedbackRu: "Отлично! 'You don't plant' описывает ваши садовые привычки.",
             incorrectFeedback: "Try again. With 'you', use 'don't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'you' используйте 'don't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "It ____ provide sustainable solutions.",
+            sentence: "It ____ rain much here in summer.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Perfect! 'It doesn't provide' describes system limitations.",
-            correctFeedbackRu: "Идеально! 'It doesn't provide' описывает системные ограничения.",
+            correctFeedback: "Perfect! 'It doesn't rain' describes the weather here.",
+            correctFeedbackRu: "Идеально! 'It doesn't rain' описывает погоду здесь.",
             incorrectFeedback: "Incorrect. With 'it', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'it' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Fill in the blank with the correct negative form:",
             questionRu: "Заполните пропуск правильной отрицательной формой:",
-            sentence: "She ____ budget for emergency situations.",
+            sentence: "She ____ waste water at home.",
             correctAnswer: "doesn't",
             options: ["doesn't", "don't", "not", "isn't"],
-            correctFeedback: "Great! 'She doesn't budget' describes financial planning.",
-            correctFeedbackRu: "Отлично! 'She doesn't budget' описывает финансовое планирование.",
+            correctFeedback: "Great! 'She doesn't waste' describes a good habit.",
+            correctFeedbackRu: "Отлично! 'She doesn't waste' описывает хорошую привычку.",
             incorrectFeedback: "Try again. With 'she', use 'doesn't' + base verb.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' используйте 'doesn't' + базовый глагол."
         },
         {
             question: "Complete the sentence with the correct negative form:",
             questionRu: "Заполните предложение правильной отрицательной формой:",
-            sentence: "I ____ understand complex international politics.",
+            sentence: "I ____ throw plastic bottles in the river.",
             correctAnswer: "don't",
             options: ["don't", "doesn't", "not", "am not"],
-            correctFeedback: "Excellent! 'I don't understand' describes knowledge limitations.",
-            correctFeedbackRu: "Отлично! 'I don't understand' описывает ограничения знаний.",
+            correctFeedback: "Excellent! 'I don't throw' describes a responsible habit.",
+            correctFeedbackRu: "Отлично! 'I don't throw' описывает ответственную привычку.",
             incorrectFeedback: "Incorrect. With 'I', use 'don't' + base verb.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте 'don't' + базовый глагол."
         },

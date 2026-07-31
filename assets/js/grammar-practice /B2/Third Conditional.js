@@ -3882,47 +3882,47 @@ window.grammarExercises['conditionals']['third-conditional-sentence-page9'] = {
 Page 10: Third Conditional - Futuristic Innovation and Global Transformation
 ============================================ */
 window.grammarExercises['conditionals']['third-conditional-sentence-page10'] = {
-    title: "Third Conditional - Futuristic Innovation and Global Transformation",
+    title: "Third Conditional - Technology, Science, and Global Progress",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "interplanetary", "communication", "networks", "had", "been", "established", "decades", "ago,", "space", "colonization", "would", "have", "progressed", "exponentially."],
-            correctAnswer: "If interplanetary communication networks had been established decades ago, space colonization would have progressed exponentially.",
-            correctFeedback: "Perfect! 'If interplanetary communication networks had been established decades ago, space colonization would have progressed exponentially.' correctly shows how advanced infrastructure would have accelerated human expansion into space.",
-            correctFeedbackRu: "Отлично! 'If interplanetary communication networks had been established decades ago, space colonization would have progressed exponentially.' правильно показывает, как продвинутая инфраструктура ускорила бы человеческую экспансию в космос.",
-            incorrectFeedback: "Try again. Remember: If + interplanetary communication networks + had been + past participle + time phrase, subject + would have + past participle + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: If + interplanetary communication networks + had been + past participle + временная фраза, подлежащее + would have + past participle + наречие."
+            words: ["If", "cities", "had", "invested", "in", "cycling", "infrastructure", "decades", "ago,", "air", "pollution", "would", "have", "decreased", "dramatically."],
+            correctAnswer: "If cities had invested in cycling infrastructure decades ago, air pollution would have decreased dramatically.",
+            correctFeedback: "Perfect! 'If cities had invested in cycling infrastructure decades ago, air pollution would have decreased dramatically.' correctly shows how past urban planning decisions would have improved environmental conditions.",
+            correctFeedbackRu: "Отлично! 'If cities had invested in cycling infrastructure decades ago, air pollution would have decreased dramatically.' правильно показывает, как решения по городскому планированию в прошлом улучшили бы экологическую ситуацию.",
+            incorrectFeedback: "Try again. Remember: If + cities + had + past participle + prepositional phrase + time phrase, subject + would have + past participle + adverb.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: If + cities + had + past participle + предложная фраза + временная фраза, подлежащее + would have + past participle + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "molecular", "manufacturing", "technologies", "had", "been", "perfected", "commercially,", "resource", "scarcity", "would", "have", "become", "obsolete."],
-            correctAnswer: "If molecular manufacturing technologies had been perfected commercially, resource scarcity would have become obsolete.",
-            correctFeedback: "Excellent! 'If molecular manufacturing technologies had been perfected commercially, resource scarcity would have become obsolete.' demonstrates how nanotechnology would have solved material limitations.",
-            correctFeedbackRu: "Отлично! 'If molecular manufacturing technologies had been perfected commercially, resource scarcity would have become obsolete.' демонстрирует, как нанотехнология решила бы проблемы материальных ограничений.",
-            incorrectFeedback: "Remember: If + molecular manufacturing technologies + had been + past participle + adverb, subject + would have + past participle + adjective.",
-            incorrectFeedbackRu: "Помните: If + molecular manufacturing technologies + had been + past participle + наречие, подлежащее + would have + past participle + прилагательное."
+            words: ["If", "recycling", "technologies", "had", "been", "adopted", "commercially,", "plastic", "waste", "would", "have", "decreased", "substantially."],
+            correctAnswer: "If recycling technologies had been adopted commercially, plastic waste would have decreased substantially.",
+            correctFeedback: "Excellent! 'If recycling technologies had been adopted commercially, plastic waste would have decreased substantially.' demonstrates how earlier industrial adoption would have reduced environmental damage.",
+            correctFeedbackRu: "Отлично! 'If recycling technologies had been adopted commercially, plastic waste would have decreased substantially.' демонстрирует, как более раннее промышленное внедрение сократило бы ущерб окружающей среде.",
+            incorrectFeedback: "Remember: If + recycling technologies + had been + past participle + adverb, subject + would have + past participle + adverb.",
+            incorrectFeedbackRu: "Помните: If + recycling technologies + had been + past participle + наречие, подлежащее + would have + past participle + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "consciousness", "uploading", "research", "had", "been", "pursued", "ethically,", "digital", "immortality", "might", "have", "been", "achieved."],
-            correctAnswer: "If consciousness uploading research had been pursued ethically, digital immortality might have been achieved.",
-            correctFeedback: "Great! 'If consciousness uploading research had been pursued ethically, digital immortality might have been achieved.' shows how neuroscience breakthroughs could have transformed human existence.",
-            correctFeedbackRu: "Отлично! 'If consciousness uploading research had been pursued ethically, digital immortality might have been achieved.' показывает, как прорывы в нейронауке могли трансформировать человеческое существование.",
-            incorrectFeedback: "Check the modal: If + consciousness uploading research + had been + past participle + adverb, subject + might have been + past participle.",
-            incorrectFeedbackRu: "Проверьте модальный: If + consciousness uploading research + had been + past participle + наречие, подлежащее + might have been + past participle."
+            words: ["If", "vaccine", "research", "had", "been", "funded", "adequately,", "the", "pandemic", "might", "have", "been", "contained", "sooner."],
+            correctAnswer: "If vaccine research had been funded adequately, the pandemic might have been contained sooner.",
+            correctFeedback: "Great! 'If vaccine research had been funded adequately, the pandemic might have been contained sooner.' shows how earlier scientific investment could have limited the spread of disease.",
+            correctFeedbackRu: "Отлично! 'If vaccine research had been funded adequately, the pandemic might have been contained sooner.' показывает, как более раннее научное финансирование могло ограничить распространение болезни.",
+            incorrectFeedback: "Check the modal: If + vaccine research + had been + past participle + adverb, subject + might have been + past participle + adverb.",
+            incorrectFeedbackRu: "Проверьте модальный глагол: If + vaccine research + had been + past participle + наречие, подлежащее + might have been + past participle + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "antimatter", "propulsion", "systems", "had", "been", "developed", "successfully,", "interstellar", "travel", "would", "have", "become", "feasible."],
-            correctAnswer: "If antimatter propulsion systems had been developed successfully, interstellar travel would have become feasible.",
-            correctFeedback: "Perfect! 'If antimatter propulsion systems had been developed successfully, interstellar travel would have become feasible.' expresses how exotic physics would have enabled exploration beyond our solar system.",
-            correctFeedbackRu: "Отлично! 'If antimatter propulsion systems had been developed successfully, interstellar travel would have become feasible.' выражает, как экзотическая физика обеспечила бы исследование за пределами нашей солнечной системы.",
-            incorrectFeedback: "Use: If + antimatter propulsion systems + had been + past participle + adverb, subject + would have + past participle + adjective.",
-            incorrectFeedbackRu: "Используйте: If + antimatter propulsion systems + had been + past participle + наречие, подлежащее + would have + past participle + прилагательное."
+            words: ["If", "electric", "vehicle", "technology", "had", "been", "developed", "successfully,", "fossil", "fuel", "dependency", "would", "have", "decreased", "significantly."],
+            correctAnswer: "If electric vehicle technology had been developed successfully, fossil fuel dependency would have decreased significantly.",
+            correctFeedback: "Perfect! 'If electric vehicle technology had been developed successfully, fossil fuel dependency would have decreased significantly.' expresses how earlier innovation would have reduced reliance on oil and gas.",
+            correctFeedbackRu: "Отлично! 'If electric vehicle technology had been developed successfully, fossil fuel dependency would have decreased significantly.' выражает, как более ранние инновации сократили бы зависимость от нефти и газа.",
+            incorrectFeedback: "Use: If + electric vehicle technology + had been + past participle + adverb, subject + would have + past participle + adverb.",
+            incorrectFeedbackRu: "Используйте: If + electric vehicle technology + had been + past participle + наречие, подлежащее + would have + past participle + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3947,22 +3947,22 @@ window.grammarExercises['conditionals']['third-conditional-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "telepathic", "communication", "interfaces", "had", "been", "invented", "safely,", "language", "barriers", "would", "have", "been", "eliminated", "permanently."],
-            correctAnswer: "If telepathic communication interfaces had been invented safely, language barriers would have been eliminated permanently.",
-            correctFeedback: "Perfect! 'If telepathic communication interfaces had been invented safely, language barriers would have been eliminated permanently.' expresses how mind-to-mind communication would have unified humanity.",
-            correctFeedbackRu: "Отлично! 'If telepathic communication interfaces had been invented safely, language barriers would have been eliminated permanently.' выражает, как общение сознание к сознанию объединило бы человечество.",
-            incorrectFeedback: "Check the passive: If + telepathic communication interfaces + had been + past participle + adverb, subject + would have been + past participle + adverb.",
-            incorrectFeedbackRu: "Проверьте пассивное: If + telepathic communication interfaces + had been + past participle + наречие, подлежащее + would have been + past participle + наречие."
+            words: ["If", "rural", "communities", "had", "received", "reliable", "internet", "access,", "educational", "opportunities", "would", "have", "expanded", "significantly."],
+            correctAnswer: "If rural communities had received reliable internet access, educational opportunities would have expanded significantly.",
+            correctFeedback: "Perfect! 'If rural communities had received reliable internet access, educational opportunities would have expanded significantly.' expresses how better infrastructure would have improved access to learning.",
+            correctFeedbackRu: "Отлично! 'If rural communities had received reliable internet access, educational opportunities would have expanded significantly.' выражает, как улучшенная инфраструктура расширила бы доступ к обучению.",
+            incorrectFeedback: "Check your structure: If + rural communities + had + past participle + adjective + object, subject + would have + past participle + adverb.",
+            incorrectFeedbackRu: "Проверьте структуру: If + rural communities + had + past participle + прилагательное + дополнение, подлежащее + would have + past participle + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "time", "dilation", "fields", "had", "been", "harnessed", "technologically,", "temporal", "research", "would", "have", "revolutionized", "scientific", "understanding."],
-            correctAnswer: "If time dilation fields had been harnessed technologically, temporal research would have revolutionized scientific understanding.",
-            correctFeedback: "Excellent! 'If time dilation fields had been harnessed technologically, temporal research would have revolutionized scientific understanding.' shows how mastering spacetime would have transformed physics.",
-            correctFeedbackRu: "Отлично! 'If time dilation fields had been harnessed technologically, temporal research would have revolutionized scientific understanding.' показывает, как овладение пространством-временем трансформировало бы физику.",
-            incorrectFeedback: "Use: If + time dilation fields + had been + past participle + adverb, subject + would have + past participle + adjective + object.",
-            incorrectFeedbackRu: "Используйте: If + time dilation fields + had been + past participle + наречие, подлежащее + would have + past participle + прилагательное + дополнение."
+            words: ["If", "astronomers", "had", "built", "more", "powerful", "telescopes", "sooner,", "space", "research", "would", "have", "revolutionized", "scientific", "understanding."],
+            correctAnswer: "If astronomers had built more powerful telescopes sooner, space research would have revolutionized scientific understanding.",
+            correctFeedback: "Excellent! 'If astronomers had built more powerful telescopes sooner, space research would have revolutionized scientific understanding.' shows how better equipment would have transformed our knowledge of the universe.",
+            correctFeedbackRu: "Отлично! 'If astronomers had built more powerful telescopes sooner, space research would have revolutionized scientific understanding.' показывает, как лучшее оборудование трансформировало бы наши знания о вселенной.",
+            incorrectFeedback: "Use: If + astronomers + had + past participle + adjective + object + adverb, subject + would have + past participle + adjective + object.",
+            incorrectFeedbackRu: "Используйте: If + astronomers + had + past participle + прилагательное + дополнение + наречие, подлежащее + would have + past participle + прилагательное + дополнение."
         },
         {
             question: "Form a correct sentence using these words:",
@@ -3977,12 +3977,12 @@ window.grammarExercises['conditionals']['third-conditional-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "dimensional", "portal", "technology", "had", "been", "mastered", "theoretically,", "parallel", "universe", "exploration", "might", "have", "commenced", "successfully."],
-            correctAnswer: "If dimensional portal technology had been mastered theoretically, parallel universe exploration might have commenced successfully.",
-            correctFeedback: "Perfect! 'If dimensional portal technology had been mastered theoretically, parallel universe exploration might have commenced successfully.' expresses how theoretical physics breakthroughs could have opened infinite possibilities. You've completed all 100 Sentence Building exercises for Third Conditional!",
-            correctFeedbackRu: "Отлично! 'If dimensional portal technology had been mastered theoretically, parallel universe exploration might have commenced successfully.' выражает, как прорывы в теоретической физике могли открыть бесконечные возможности. Вы завершили все 100 упражнений Sentence Building для Third Conditional!",
-            incorrectFeedback: "Check your structure: If + dimensional portal technology + had been + past participle + adverb, subject + might have + past participle + adverb.",
-            incorrectFeedbackRu: "Проверьте структуру: If + dimensional portal technology + had been + past participle + наречие, подлежащее + might have + past participle + наречие."
+            words: ["If", "large-scale", "battery", "storage", "had", "been", "mastered", "earlier,", "renewable", "energy", "adoption", "might", "have", "progressed", "successfully."],
+            correctAnswer: "If large-scale battery storage had been mastered earlier, renewable energy adoption might have progressed successfully.",
+            correctFeedback: "Perfect! 'If large-scale battery storage had been mastered earlier, renewable energy adoption might have progressed successfully.' expresses how earlier technological progress could have accelerated the shift to clean energy. You've completed all 100 Sentence Building exercises for Third Conditional!",
+            correctFeedbackRu: "Отлично! 'If large-scale battery storage had been mastered earlier, renewable energy adoption might have progressed successfully.' выражает, как более ранний технологический прогресс мог бы ускорить переход к чистой энергии. Вы завершили все 100 упражнений Sentence Building для Third Conditional!",
+            incorrectFeedback: "Check your structure: If + large-scale battery storage + had been + past participle + adverb, subject + might have + past participle + adverb.",
+            incorrectFeedbackRu: "Проверьте структуру: If + large-scale battery storage + had been + past participle + наречие, подлежащее + might have + past participle + наречие."
         }
     ]
 };

@@ -16,162 +16,162 @@ window.grammarExercises['articles']['articles-abstract-nouns-page1'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ importance of education cannot be overstated in modern society.",
+            sentence: "_____ solid education gives young people far more choices in life.",
             options: [
                 "The",
-                "An",
                 "A",
+                "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're talking about the specific importance of education, not importance in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной важности образования, а не о важности в общем.",
-            incorrectFeedback: "Not quite right. When abstract nouns are followed by 'of + specific noun', we use 'the' to make it definite. The importance OF education is specific, not general importance.",
-            incorrectFeedbackRu: "Не совсем правильно. Когда абстрактные существительные сопровождаются 'of + конкретное существительное', мы используем 'the', чтобы сделать это определённым. Важность образования конкретна, не общая важность."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'solid education' describes one particular kind or instance of education — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'solid education' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of education (as in 'solid education'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'solid education'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ beauty of classical music inspires people across generations.",
+            sentence: "_____ hard work eventually pays off, even when progress feels painfully slow.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is correct because we're referring to the specific beauty of classical music, not beauty in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной красоте классической музыки, а не о красоте в общем.",
-            incorrectFeedback: "Try again. When an abstract noun is made specific by 'of + noun phrase', we use 'the'. The beauty OF classical music is definite and specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактное существительное становится конкретным благодаря 'of + словосочетание', мы используем 'the'. Красота классической музыки определённа и конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'hard work' is used in its general, generic sense — the sentence is about hard work as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'hard work' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'hard work' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'hard work' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ power of positive thinking can transform your entire outlook on life.",
+            sentence: "_____ courage she showed during the rescue inspired the entire town.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is used because we're discussing the specific power of positive thinking, made definite by the 'of' phrase.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную силу позитивного мышления, сделанную определённой фразой с 'of'.",
-            incorrectFeedback: "Almost there! Abstract nouns become definite when followed by 'of + specific concept'. The power OF positive thinking is not general power, but the specific power that comes from thinking positively.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные становятся определёнными, когда за ними следует 'of + конкретное понятие'. Сила позитивного мышления — не общая сила, а конкретная сила, которая исходит от позитивного мышления."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'she showed during the rescue' makes 'courage' specific — the sentence refers to this particular courage, not courage in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she showed during the rescue' делает 'courage' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she showed during the rescue' narrows 'courage' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she showed during the rescue' делает 'courage' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ value of hard work becomes evident when you achieve your goals.",
+            sentence: "_____ wisdom comes with experience, not simply with age.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'The' is needed because 'value of hard work' refers to the specific value that hard work brings, not value in general.",
-            correctFeedbackRu: "Правильно! 'The' нужен, потому что 'value of hard work' относится к конкретной ценности, которую приносит упорный труд, а не к ценности в общем.",
-            incorrectFeedback: "Not quite. Remember that abstract nouns with 'of + noun' become specific and require 'the'. We're talking about the particular value that comes from working hard.",
-            incorrectFeedbackRu: "Не совсем. Помните, что абстрактные существительные с 'of + существительное' становятся конкретными и требуют 'the'. Мы говорим о конкретной ценности, которая происходит от упорной работы."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'wisdom' is used in its general, generic sense — the sentence is about wisdom as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'wisdom' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'wisdom' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'wisdom' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ freedom of expression is fundamental to democratic societies.",
+            sentence: "_____ patience he showed with his youngest students earned him great respect.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're referring to the specific freedom of expression, not freedom in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной свободе выражения, а не о свободе в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified with 'of + noun', they become definite. The freedom OF expression is a specific type of freedom.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + существительное', они становятся определёнными. Свобода выражения — это конкретный тип свободы."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'he showed with his youngest students' makes 'patience' specific — the sentence refers to this particular patience, not patience in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'he showed with his youngest students' делает 'patience' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'he showed with his youngest students' narrows 'patience' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'he showed with his youngest students' делает 'patience' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ complexity of human emotions makes psychology a fascinating field.",
+            sentence: "_____ honesty builds trust that no amount of charm can replace.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific complexity of human emotions, not complexity in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную сложность человеческих эмоций, а не сложность в общем.",
-            incorrectFeedback: "Try again. Abstract nouns followed by 'of + specific noun phrase' become definite and need 'the'. The complexity OF human emotions is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные, за которыми следует 'of + конкретное словосочетание', становятся определёнными и нуждаются в 'the'. Сложность человеческих эмоций конкретна."
+            correctFeedback: "Correct! No article is needed here because 'honesty' is used in its general, generic sense — the sentence is about honesty as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'honesty' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'honesty' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'honesty' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ wisdom of ancient philosophers still guides us today.",
+            sentence: "_____ kindness costs nothing but means everything to someone in need.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific wisdom of ancient philosophers, not wisdom in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной мудрости древних философов, а не о мудрости в общем.",
-            incorrectFeedback: "Almost! When abstract nouns are made specific by 'of + particular group/thing', we use 'the'. The wisdom OF ancient philosophers is definite and specific.",
-            incorrectFeedbackRu: "Почти! Когда абстрактные существительные становятся конкретными благодаря 'of + конкретная группа/вещь', мы используем 'the'. Мудрость древних философов определённа и конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'kindness' is used in its general, generic sense — the sentence is about kindness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'kindness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'kindness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'kindness' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ courage of healthcare workers during the pandemic was truly inspiring.",
+            sentence: "_____ ambition that drove him to leave home at eighteen never really faded.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're talking about the specific courage shown by healthcare workers, not courage in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном мужестве, проявленном медицинскими работниками, а не о мужестве в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns with 'of + specific people/group' become definite and require 'the'. The courage OF healthcare workers is specific to that group.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные с 'of + конкретные люди/группа' становятся определёнными и требуют 'the'. Мужество медицинских работников относится конкретно к этой группе."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'that drove him to leave home at eighteen' makes 'ambition' specific — the sentence refers to this particular ambition, not ambition in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that drove him to leave home at eighteen' делает 'ambition' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that drove him to leave home at eighteen' narrows 'ambition' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that drove him to leave home at eighteen' делает 'ambition' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ impact of climate change affects every aspect of our planet.",
+            sentence: "_____ discipline is the bridge between goals and real achievement.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is correct because we're discussing the specific impact of climate change, not impact in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное воздействие изменения климата, а не воздействие в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified with 'of + particular phenomenon', they need 'the'. The impact OF climate change is definite and specific.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретное явление', им нужен 'the'. Воздействие изменения климата определённо и конкретно."
+            correctFeedback: "Correct! No article is needed here because 'discipline' is used in its general, generic sense — the sentence is about discipline as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'discipline' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'discipline' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'discipline' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ significance of cultural diversity enriches our global community.",
+            sentence: "_____ determination she showed throughout her recovery amazed her doctors.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is used because we're referring to the specific significance of cultural diversity, not significance in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной значимости культурного разнообразия, а не о значимости в общем.",
-            incorrectFeedback: "Try again. Abstract nouns become definite when followed by 'of + specific concept'. The significance OF cultural diversity is particular, not general significance.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные становятся определёнными, когда за ними следует 'of + конкретное понятие'. Значимость культурного разнообразия конкретна, не общая значимость."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'she showed throughout her recovery' makes 'determination' specific — the sentence refers to this particular determination, not determination in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she showed throughout her recovery' narrows 'determination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -185,162 +185,162 @@ window.grammarExercises['articles']['articles-abstract-nouns-page2'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ tiger is an endangered species that needs our protection.",
+            sentence: "_____ music brings people together across cultures and generations.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic usage referring to all tigers as a species, not one specific tiger.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общего употребления, относящегося ко всем тиграм как виду, а не к одному конкретному тигру.",
-            incorrectFeedback: "Not quite right. For generic reference to a whole species or class, we use 'the' + singular noun. 'The tiger' means all tigers, the species in general.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общей ссылки на весь вид или класс мы используем 'the' + единственное число. 'The tiger' означает всех тигров, вид в целом."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'music' is used in its general, generic sense — the sentence is about music as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'music' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'music' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'music' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ elephant has been revered in many cultures throughout history.",
+            sentence: "_____ love between the two sisters was complicated by years of old resentment.",
             options: [
-                "The",
-                "An",
+                "no article",
                 "A",
-                "no article"
+                "An",
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to elephants as a species, not a specific elephant.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на слонов как вид, а не на конкретного слона.",
-            incorrectFeedback: "Think again. When we talk about an entire species or animal class in general, we use 'the' + singular noun. The elephant represents all elephants.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда мы говорим о целом виде или классе животных в общем, мы используем 'the' + единственное число. Слон представляет всех слонов."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'between the two sisters' makes 'love' specific — the sentence refers to this particular love, not love in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'between the two sisters' делает 'love' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between the two sisters' narrows 'love' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between the two sisters' делает 'love' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ human brain is capable of incredible creativity and innovation.",
+            sentence: "_____ happy life does not depend on how much money you earn.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to the human brain in general, representing all human brains.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на человеческий мозг в целом, представляющий все человеческие мозги.",
-            incorrectFeedback: "Try again. For generic statements about human anatomy or characteristics, we use 'the' + singular noun. The human brain refers to human brains in general.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о человеческой анатомии или характеристиках мы используем 'the' + единственное число. Человеческий мозг относится к человеческим мозгам в общем."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'happy life' describes one particular kind or instance of life — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'happy life' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of life (as in 'happy life'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'happy life'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ computer has revolutionized the way we work and communicate.",
+            sentence: "_____ nature has its own quiet way of healing what people break.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used for generic reference to computers as an invention or technology class, not one specific computer.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на компьютеры как изобретение или класс технологий, а не на один конкретный компьютер.",
-            incorrectFeedback: "Not quite. When discussing inventions or technology in general terms, we use 'the' + singular noun. The computer represents the invention/technology as a whole.",
-            incorrectFeedbackRu: "Не совсем. При обсуждении изобретений или технологий в общих терминах мы используем 'the' + единственное число. Компьютер представляет изобретение/технологию в целом."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'nature' is used in its general, generic sense — the sentence is about nature as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'nature' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'nature' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'nature' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ piano is considered one of the most versatile musical instruments.",
+            sentence: "_____ time we spent together that summer remains one of my happiest memories.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is correct for generic reference to the piano as a type of instrument, not one specific piano.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на пианино как тип инструмента, а не на одно конкретное пианино.",
-            incorrectFeedback: "Think again. For generic statements about musical instruments, inventions, or classes of things, we use 'the' + singular noun. The piano means pianos in general.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о музыкальных инструментах, изобретениях или классах вещей мы используем 'the' + единственное число. Пианино означает пианино в общем."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'we spent together that summer' makes 'time' specific — the sentence refers to this particular time, not time in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'we spent together that summer' делает 'time' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'we spent together that summer' narrows 'time' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'we spent together that summer' делает 'time' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ whale is the largest mammal on Earth.",
+            sentence: "_____ peace begins with a single honest conversation, not with grand gestures.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is used for generic reference to whales as a species or animal class, not one specific whale.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на китов как вид или класс животных, а не на одного конкретного кита.",
-            incorrectFeedback: "Try again. When making general statements about animal species, we use 'the' + singular noun for generic reference. The whale represents all whales.",
-            incorrectFeedbackRu: "Попробуйте снова. При создании общих утверждений о видах животных мы используем 'the' + единственное число для общей ссылки. Кит представляет всех китов."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'peace' is used in its general, generic sense — the sentence is about peace as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'peace' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'peace' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'peace' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ internet has transformed global communication in unprecedented ways.",
+            sentence: "_____ strange happiness settled over the house once the exams were finally over.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because 'internet' is a unique global system - there's only one internet.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что 'интернет' — это уникальная глобальная система — интернет только один.",
-            incorrectFeedback: "Almost! The internet is unique - there's only one global internet system, so it always takes 'the', similar to 'the sun' or 'the moon'.",
-            incorrectFeedbackRu: "Почти! Интернет уникален — есть только одна глобальная интернет-система, поэтому всегда используется 'the', как с 'the sun' или 'the moon'."
+            correctFeedback: "Correct! 'A' is used because 'strange happiness' describes one particular kind or instance of happiness — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'strange happiness' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of happiness (as in 'strange happiness'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'strange happiness'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ bicycle remains an efficient and environmentally friendly mode of transport.",
+            sentence: "_____ art displayed in the small gallery attracted visitors from across the region.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to bicycles as a means of transportation, not one specific bicycle.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на велосипеды как средство транспорта, а не на один конкретный велосипед.",
-            incorrectFeedback: "Not quite right. For generic statements about inventions or types of transportation, we use 'the' + singular noun. The bicycle represents bicycles as a category.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений об изобретениях или типах транспорта мы используем 'the' + единственное число. Велосипед представляет велосипеды как категорию."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'displayed in the small gallery' makes 'art' specific — the sentence refers to this particular art, not art in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'displayed in the small gallery' делает 'art' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'displayed in the small gallery' narrows 'art' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'displayed in the small gallery' делает 'art' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ smartphone has become an essential tool in modern life.",
+            sentence: "_____ silence can say more than words ever could.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to smartphones as a technology or device category, not one specific phone.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на смартфоны как технологию или категорию устройств, а не на один конкретный телефон.",
-            incorrectFeedback: "Think again. When discussing modern inventions or technology categories in general terms, we use 'the' + singular noun. The smartphone means smartphones in general.",
-            incorrectFeedbackRu: "Подумайте ещё раз. При обсуждении современных изобретений или категорий технологий в общих терминах мы используем 'the' + единственное число. Смартфон означает смартфоны в общем."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'silence' is used in its general, generic sense — the sentence is about silence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'silence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'silence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'silence' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ heart pumps blood throughout the entire human body.",
+            sentence: "_____ health of the local population improved dramatically after the new clinic opened.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used for generic reference to the human heart as an organ, representing all human hearts in general.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на человеческое сердце как орган, представляющий все человеческие сердца в общем.",
-            incorrectFeedback: "Try again. For generic statements about human anatomy or body parts, we use 'the' + singular noun. The heart refers to the human heart in general.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о человеческой анатомии или частях тела мы используем 'the' + единственное число. Сердце относится к человеческому сердцу в общем."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'of the local population' makes 'health' specific — the sentence refers to this particular health, not health in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the local population' делает 'health' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the local population' narrows 'health' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the local population' делает 'health' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -354,71 +354,71 @@ window.grammarExercises['articles']['articles-abstract-nouns-page3'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ nature of scientific research requires patience and methodical thinking.",
+            sentence: "_____ rough justice was served the moment the crowd recognised him.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific nature of scientific research, not nature in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную природу научных исследований, а не природу в общем.",
-            incorrectFeedback: "Not quite right. When abstract nouns are made specific by 'of + particular field/activity', we use 'the'. The nature OF scientific research is definite.",
-            incorrectFeedbackRu: "Не совсем правильно. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретная область/деятельность', мы используем 'the'. Природа научных исследований определённа."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'A' is used because 'rough justice' describes one particular kind or instance of justice — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'rough justice' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of justice (as in 'rough justice'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'rough justice'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ dolphin demonstrates remarkable intelligence and social behavior.",
+            sentence: "_____ poverty forces millions of families to choose between food and medicine.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to dolphins as a species, representing all dolphins in general.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на дельфинов как вид, представляющий всех дельфинов в общем.",
-            incorrectFeedback: "Think again. For generic statements about animal species and their characteristics, we use 'the' + singular noun. The dolphin means dolphins as a species.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах животных и их характеристиках мы используем 'the' + единственное число. Дельфин означает дельфинов как вид."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'poverty' is used in its general, generic sense — the sentence is about poverty as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'poverty' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'poverty' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'poverty' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ essence of true leadership lies in inspiring others to achieve their potential.",
+            sentence: "_____ corruption within the city council was finally exposed by local journalists.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific essence of true leadership, not essence in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной сущности истинного лидерства, а не о сущности в общем.",
-            incorrectFeedback: "Try again. Abstract nouns followed by 'of + specific concept' become definite and require 'the'. The essence OF true leadership is particular.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные, за которыми следует 'of + конкретное понятие', становятся определёнными и требуют 'the'. Сущность истинного лидерства конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'within the city council' makes 'corruption' specific — the sentence refers to this particular corruption, not corruption in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'within the city council' делает 'corruption' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'within the city council' narrows 'corruption' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'within the city council' делает 'corruption' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ microscope has enabled scientists to explore the invisible world of microorganisms.",
+            sentence: "_____ inequality tends to widen whenever education becomes unaffordable.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used for generic reference to the microscope as a scientific instrument, not one specific microscope.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на микроскоп как научный инструмент, а не на один конкретный микроскоп.",
-            incorrectFeedback: "Not quite. For generic statements about scientific instruments or inventions, we use 'the' + singular noun. The microscope represents the invention as a whole.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о научных инструментах или изобретениях мы используем 'the' + единственное число. Микроскоп представляет изобретение в целом."
+            correctFeedback: "Correct! No article is needed here because 'inequality' is used in its general, generic sense — the sentence is about inequality as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'inequality' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'inequality' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'inequality' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ influence of social media on modern communication patterns is undeniable.",
+            sentence: "_____ unemployment among young graduates reached a worrying new high last spring.",
             options: [
                 "The",
                 "A",
@@ -426,90 +426,90 @@ window.grammarExercises['articles']['articles-abstract-nouns-page3'] = {
                 "no article"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is needed because we're discussing the specific influence of social media, not influence in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы обсуждаем конкретное влияние социальных сетей, а не влияние в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified with 'of + particular phenomenon', they become definite. The influence OF social media is specific.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретное явление', они становятся определёнными. Влияние социальных сетей конкретно."
+            correctFeedback: "Correct! 'The' is required because 'among young graduates' makes 'unemployment' specific — the sentence refers to this particular unemployment, not unemployment in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'among young graduates' делает 'unemployment' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'among young graduates' narrows 'unemployment' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'among young graduates' делает 'unemployment' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ shark has evolved into one of the ocean's most efficient predators.",
+            sentence: "_____ censorship rarely eliminates ideas; it usually just drives them underground.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to sharks as a species, representing all sharks in evolutionary terms.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на акул как вид, представляющий всех акул в эволюционном смысле.",
-            incorrectFeedback: "Try again. For generic statements about animal species and their evolution, we use 'the' + singular noun. The shark means sharks as a species.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о видах животных и их эволюции мы используем 'the' + единственное число. Акула означает акул как вид."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'censorship' is used in its general, generic sense — the sentence is about censorship as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'censorship' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'censorship' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'censorship' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ depth of philosophical thought distinguishes humans from other species.",
+            sentence: "_____ propaganda works best when people do not realise they are being persuaded.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific depth of philosophical thought, not depth in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной глубине философской мысли, а не о глубине в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns with 'of + specific type/concept' become definite and need 'the'. The depth OF philosophical thought is particular.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные с 'of + конкретный тип/понятие' становятся определёнными и нуждаются в 'the'. Глубина философской мысли конкретна."
+            correctFeedback: "Correct! No article is needed here because 'propaganda' is used in its general, generic sense — the sentence is about propaganda as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'propaganda' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'propaganda' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'propaganda' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ telescope has revolutionized our understanding of the universe.",
+            sentence: "_____ crime committed against the elderly couple shocked the whole neighbourhood.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is correct for generic reference to the telescope as an astronomical instrument, not one specific telescope.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на телескоп как астрономический инструмент, а не на один конкретный телескоп.",
-            incorrectFeedback: "Not quite right. For generic statements about scientific instruments that changed our world, we use 'the' + singular noun. The telescope represents the invention.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о научных инструментах, изменивших наш мир, мы используем 'the' + единственное число. Телескоп представляет изобретение."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'committed against the elderly couple' makes 'crime' specific — the sentence refers to this particular crime, not crime in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'committed against the elderly couple' делает 'crime' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'committed against the elderly couple' narrows 'crime' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'committed against the elderly couple' делает 'crime' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ balance between work and personal life is crucial for mental wellbeing.",
+            sentence: "_____ tolerance allows people with different beliefs to live side by side peacefully.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're discussing the specific balance between work and personal life, not balance in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы обсуждаем конкретный баланс между работой и личной жизнью, а не баланс в общем.",
-            incorrectFeedback: "Think again. Abstract nouns specified by 'between + specific elements' become definite. The balance BETWEEN work and personal life is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, уточнённые с помощью 'between + конкретные элементы', становятся определёнными. Баланс МЕЖДУ работой и личной жизнью конкретен."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'tolerance' is used in its general, generic sense — the sentence is about tolerance as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'tolerance' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'tolerance' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'tolerance' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ responsibility of protecting our environment belongs to every generation.",
+            sentence: "_____ equality promised in the new constitution still has not been fully achieved.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're referring to the specific responsibility of protecting our environment, not responsibility in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной ответственности за защиту окружающей среды, а не об ответственности в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are made specific by 'of + particular action/duty', we use 'the'. The responsibility OF protecting our environment is definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретное действие/обязанность', мы используем 'the'. Ответственность за защиту окружающей среды определённа."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'promised in the new constitution' makes 'equality' specific — the sentence refers to this particular equality, not equality in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'promised in the new constitution' делает 'equality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'promised in the new constitution' narrows 'equality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'promised in the new constitution' делает 'equality' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -523,162 +523,162 @@ window.grammarExercises['articles']['articles-abstract-nouns-page4'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ effectiveness of online learning depends largely on student motivation.",
+            sentence: "_____ research requires patience, curiosity, and a willingness to be wrong.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific effectiveness of online learning, not effectiveness in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную эффективность онлайн-обучения, а не эффективность в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific method/system' become definite and require 'the'. The effectiveness OF online learning is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретный метод/система', становятся определёнными и требуют 'the'. Эффективность онлайн-обучения конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'research' is used in its general, generic sense — the sentence is about research as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'research' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'research' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'research' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ calculator transformed mathematical calculations in educational settings.",
+            sentence: "_____ experience she gained working abroad gave her a completely new perspective on her career.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to the calculator as an educational tool, not one specific calculator.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на калькулятор как образовательный инструмент, а не на один конкретный калькулятор.",
-            incorrectFeedback: "Think again. For generic statements about educational tools or inventions, we use 'the' + singular noun. The calculator represents calculators as a category.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений об образовательных инструментах или изобретениях мы используем 'the' + единственное число. Калькулятор представляет калькуляторы как категорию."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'she gained working abroad' makes 'experience' specific — the sentence refers to this particular experience, not experience in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she gained working abroad' делает 'experience' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she gained working abroad' narrows 'experience' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she gained working abroad' делает 'experience' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ complexity of international law requires specialized legal expertise.",
+            sentence: "_____ unexpected innovation turned a small startup into a global brand overnight.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific complexity of international law, not complexity in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной сложности международного права, а не о сложности в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular field/subject', they become definite. The complexity OF international law is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретная область/предмет', они становятся определёнными. Сложность международного права конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'An' is used because 'unexpected innovation' describes one particular kind or instance of innovation — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'An' используется, потому что 'unexpected innovation' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of innovation (as in 'unexpected innovation'), English treats the noun as countable and uses 'An'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'unexpected innovation'), существительное становится исчисляемым и требует артикль 'An'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ penguin has adapted remarkably well to extreme Antarctic conditions.",
+            sentence: "_____ teamwork turns individual talent into results no one could achieve alone.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to penguins as a species, representing all penguins and their adaptations.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на пингвинов как вид, представляющий всех пингвинов и их адаптации.",
-            incorrectFeedback: "Not quite. For generic statements about animal species and their adaptations, we use 'the' + singular noun. The penguin means penguins as a species.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о видах животных и их адаптациях мы используем 'the' + единственное число. Пингвин означает пингвинов как вид."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'teamwork' is used in its general, generic sense — the sentence is about teamwork as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'teamwork' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'teamwork' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'teamwork' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ quality of healthcare services varies significantly between different countries.",
+            sentence: "_____ professionalism shown by the entire hospital staff reassured frightened patients and families alike.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific quality of healthcare services, not quality in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное качество медицинских услуг, а не качество в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific services/systems' become definite and require 'the'. The quality OF healthcare services is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретные услуги/системы' становятся определёнными и требуют 'the'. Качество медицинских услуг конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'shown by the entire hospital staff' makes 'professionalism' specific — the sentence refers to this particular professionalism, not professionalism in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the entire hospital staff' делает 'professionalism' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the entire hospital staff' narrows 'professionalism' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the entire hospital staff' делает 'professionalism' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ printer has fundamentally changed how we produce and share documents.",
+            sentence: "_____ feedback helps people improve far faster than praise alone ever could.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to the printer as an office technology, not one specific printer.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на принтер как офисную технологию, а не на один конкретный принтер.",
-            incorrectFeedback: "Try again. For generic statements about office technology or modern inventions, we use 'the' + singular noun. The printer represents the technology as a whole.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений об офисных технологиях или современных изобретениях мы используем 'the' + единственное число. Принтер представляет технологию в целом."
+            correctFeedback: "Correct! No article is needed here because 'feedback' is used in its general, generic sense — the sentence is about feedback as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'feedback' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'feedback' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'feedback' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ integration of technology in education has created new learning opportunities.",
+            sentence: "_____ renewed motivation pushed him to finish the marathon he had once abandoned.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific integration of technology in education, not integration in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной интеграции технологий в образование, а не об интеграции в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'of + particular element + in + specific context' become definite. The integration OF technology IN education is specific.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'of + конкретный элемент + in + конкретный контекст', становятся определёнными. Интеграция технологий в образование конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'renewed motivation' describes one particular kind or instance of motivation — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'renewed motivation' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of motivation (as in 'renewed motivation'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'renewed motivation'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ octopus demonstrates extraordinary problem-solving abilities in marine research.",
+            sentence: "_____ creativity behind the award-winning campaign came from a team of first-year students.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to octopuses as a species, representing all octopuses and their intelligence.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на осьминогов как вид, представляющий всех осьминогов и их интеллект.",
-            incorrectFeedback: "Not quite right. For generic statements about animal species and their cognitive abilities, we use 'the' + singular noun. The octopus means octopuses as a species.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о видах животных и их когнитивных способностях мы используем 'the' + единственное число. Осьминог означает осьминогов как вид."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'behind the award-winning campaign' makes 'creativity' specific — the sentence refers to this particular creativity, not creativity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind the award-winning campaign' делает 'creativity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the award-winning campaign' narrows 'creativity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the award-winning campaign' делает 'creativity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ accessibility of higher education remains a challenge in many developing nations.",
+            sentence: "_____ expertise takes years of deliberate practice to develop properly.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific accessibility of higher education, not accessibility in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную доступность высшего образования, а не доступность в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific type of education' become definite and require 'the'. The accessibility OF higher education is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретный тип образования', становятся определёнными и требуют 'the'. Доступность высшего образования конкретна."
+            correctFeedback: "Correct! No article is needed here because 'expertise' is used in its general, generic sense — the sentence is about expertise as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'expertise' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'expertise' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'expertise' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ collaboration between universities and industries fosters innovation and research.",
+            sentence: "_____ leadership shown by the young captain held the team together during the crisis.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific collaboration between universities and industries, not collaboration in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном сотрудничестве между университетами и промышленностью, а не о сотрудничестве в общем.",
-            incorrectFeedback: "Try again. Abstract nouns specified by 'between + specific groups/entities' become definite. The collaboration BETWEEN universities and industries is particular.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные, уточнённые с помощью 'between + конкретные группы/субъекты', становятся определёнными. Сотрудничество МЕЖДУ университетами и промышленностью конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'shown by the young captain' makes 'leadership' specific — the sentence refers to this particular leadership, not leadership in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the young captain' делает 'leadership' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the young captain' narrows 'leadership' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the young captain' делает 'leadership' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -692,39 +692,39 @@ window.grammarExercises['articles']['articles-abstract-nouns-page5'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ evolution of human language reflects our cognitive development over millennia.",
+            sentence: "_____ daily ritual of writing three pages kept her mind sharp for decades.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific evolution of human language, not evolution in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную эволюцию человеческого языка, а не эволюцию в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific human characteristic' become definite and require 'the'. The evolution OF human language is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретная человеческая характеристика', становятся определёнными и требуют 'the'. Эволюция человеческого языка конкретна."
+            correctFeedback: "Correct! 'A' is used because 'daily ritual' describes one particular kind or instance of ritual — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'daily ritual' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of ritual (as in 'daily ritual'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'daily ritual'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ violin produces some of the most expressive sounds in classical music.",
+            sentence: "_____ heritage belongs to everyone, not only to the people who created it.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to the violin as a musical instrument, not one specific violin.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на скрипку как музыкальный инструмент, а не на одну конкретную скрипку.",
-            incorrectFeedback: "Think again. For generic statements about musical instruments and their characteristics, we use 'the' + singular noun. The violin represents violins as a category.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о музыкальных инструментах и их характеристиках мы используем 'the' + единственное число. Скрипка представляет скрипки как категорию."
+            correctFeedback: "Correct! No article is needed here because 'heritage' is used in its general, generic sense — the sentence is about heritage as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'heritage' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'heritage' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'heritage' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ preservation of cultural heritage requires continuous effort from local communities.",
+            sentence: "_____ diversity found in the city's food markets reflects decades of immigration.",
             options: [
                 "The",
                 "A",
@@ -732,122 +732,122 @@ window.grammarExercises['articles']['articles-abstract-nouns-page5'] = {
                 "no article"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific preservation of cultural heritage, not preservation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном сохранении культурного наследия, а не о сохранении в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular type of heritage', they become definite. The preservation OF cultural heritage is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретный тип наследия', они становятся определёнными. Сохранение культурного наследия конкретно."
+            correctFeedback: "Correct! 'The' is required because 'found in the city's food markets' makes 'diversity' specific — the sentence refers to this particular diversity, not diversity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'found in the city's food markets' делает 'diversity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'found in the city's food markets' narrows 'diversity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'found in the city's food markets' делает 'diversity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ eagle symbolizes freedom and strength in many world cultures.",
+            sentence: "_____ community thrives when neighbours actually look out for one another.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to eagles as a symbol, representing all eagles in cultural contexts.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на орлов как символ, представляющий всех орлов в культурных контекстах.",
-            incorrectFeedback: "Not quite. For generic statements about animals as cultural symbols, we use 'the' + singular noun. The eagle means eagles as a symbolic representation.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о животных как культурных символах мы используем 'the' + единственное число. Орёл означает орлов как символическое представление."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'community' is used in its general, generic sense — the sentence is about community as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'community' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'community' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'community' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ diversity of world religions enriches global understanding and tolerance.",
+            sentence: "_____ hospitality shown by the family who took them in left a lasting impression on the travellers.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific diversity of world religions, not diversity in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное разнообразие мировых религий, а не разнообразие в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific category/group' become definite and require 'the'. The diversity OF world religions is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретная категория/группа' становятся определёнными и требуют 'the'. Разнообразие мировых религий конкретно."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'shown by the family who took them in' makes 'hospitality' specific — the sentence refers to this particular hospitality, not hospitality in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the family who took them in' делает 'hospitality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the family who took them in' narrows 'hospitality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the family who took them in' делает 'hospitality' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ camera has documented historical events and social changes throughout the centuries.",
+            sentence: "_____ folklore preserves lessons that formal history books often overlook.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to the camera as a documentary tool, not one specific camera.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на камеру как документальный инструмент, а не на одну конкретную камеру.",
-            incorrectFeedback: "Try again. For generic statements about inventions that changed how we record history, we use 'the' + singular noun. The camera represents the invention as a whole.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений об изобретениях, изменивших способ записи истории, мы используем 'the' + единственное число. Камера представляет изобретение в целом."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'folklore' is used in its general, generic sense — the sentence is about folklore as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'folklore' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'folklore' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'folklore' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ justice system reflects the values and priorities of a society.",
+            sentence: "_____ patriotism should never be confused with blind loyalty to a government.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'The' is used because we're referring to a specific system — the justice system of a given society.",
-            correctFeedbackRu: "Верно! 'The' используется, потому что мы говорим о конкретной системе — судебной системе определённого общества.",
-            incorrectFeedback: "Almost! 'The' is required because we're discussing a known institutional concept: the justice system.",
-            incorrectFeedbackRu: "Почти! Здесь нужен 'the', потому что мы говорим об известной институциональной системе — судебной системе."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'patriotism' is used in its general, generic sense — the sentence is about patriotism as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'patriotism' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'patriotism' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'patriotism' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ innovation of digital platforms has changed how people consume media.",
+            sentence: "_____ tradition of sharing a meal before sunset brings the whole extended family together each year.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Exactly! 'The' is correct because we're referring to the specific innovation of digital platforms, made definite by the 'of' phrase.",
-            correctFeedbackRu: "Именно! 'The' правильно, потому что мы говорим о конкретной инновации цифровых платформ, определённой фразой с 'of'.",
-            incorrectFeedback: "Not quite. When abstract nouns are followed by 'of + specific noun', we use 'the'. The innovation OF digital platforms is definite.",
-            incorrectFeedbackRu: "Не совсем. Когда абстрактные существительные сопровождаются 'of + конкретное существительное', используется 'the'. Инновация цифровых платформ определённа."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'of sharing a meal before sunset' makes 'tradition' specific — the sentence refers to this particular tradition, not tradition in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of sharing a meal before sunset' делает 'tradition' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of sharing a meal before sunset' narrows 'tradition' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of sharing a meal before sunset' делает 'tradition' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ empathy shown by the volunteers during the crisis was deeply moving.",
+            sentence: "_____ nostalgia can make even ordinary childhood memories feel magical.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're referring to the specific empathy shown by the volunteers, not empathy in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной эмпатии, проявленной волонтёрами, а не об эмпатии в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are made specific by a following phrase, we use 'the'. The empathy SHOWN BY the volunteers is definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные конкретизируются последующей фразой, используется 'the'. Эмпатия, проявленная волонтёрами, определённа."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'nostalgia' is used in its general, generic sense — the sentence is about nostalgia as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'nostalgia' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'nostalgia' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'nostalgia' используется в общем смысле."
         },
         {
-            question: "Choose the correct article:",
+            question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ harmony between tradition and modernity is difficult to achieve in rapidly changing societies.",
+            sentence: "_____ identity she rediscovered after moving abroad gave her a new sense of confidence.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Exactly! 'The' is correct because we're referring to the specific harmony between two defined concepts — tradition and modernity.",
-            correctFeedbackRu: "Именно так! 'The' правильно, потому что мы говорим о конкретной гармонии между двумя определёнными понятиями — традицией и современностью.",
-            incorrectFeedback: "Not quite. When abstract nouns refer to a specific balance between two named things, we use 'the'. The harmony BETWEEN tradition and modernity is particular.",
-            incorrectFeedbackRu: "Не совсем. Когда абстрактное существительное обозначает конкретный баланс между двумя названными вещами, используется 'the'. Гармония МЕЖДУ традицией и современностью конкретна."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'she rediscovered after moving abroad' makes 'identity' specific — the sentence refers to this particular identity, not identity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she rediscovered after moving abroad' narrows 'identity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -861,71 +861,71 @@ window.grammarExercises['articles']['articles-abstract-nouns-page6'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ advancement of artificial intelligence poses both opportunities and ethical challenges.",
+            sentence: "_____ information spreads faster online than fact-checkers can ever keep up with.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific advancement of artificial intelligence, not advancement in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное развитие искусственного интеллекта, а не развитие в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific technology/field' become definite and require 'the'. The advancement OF artificial intelligence is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретная технология/область', становятся определёнными и требуют 'the'. Развитие искусственного интеллекта конкретно."
+            correctFeedback: "Correct! No article is needed here because 'information' is used in its general, generic sense — the sentence is about information as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'information' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'information' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'information' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ robot is increasingly being used in manufacturing and healthcare industries.",
+            sentence: "_____ discovery of the ancient shipwreck rewrote an entire chapter of maritime history.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to robots as a technology category, not one specific robot.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на роботов как категорию технологий, а не на одного конкретного робота.",
-            incorrectFeedback: "Think again. For generic statements about modern technology and its applications, we use 'the' + singular noun. The robot represents robots as a technological category.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о современных технологиях и их применении мы используем 'the' + единственное число. Робот представляет роботов как технологическую категорию."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'of the ancient shipwreck' makes 'discovery' specific — the sentence refers to this particular discovery, not discovery in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the ancient shipwreck' делает 'discovery' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the ancient shipwreck' narrows 'discovery' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the ancient shipwreck' делает 'discovery' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ potential of renewable energy sources could transform global power generation.",
+            sentence: "_____ new technology allowed doctors to detect the disease years earlier than before.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific potential of renewable energy sources, not potential in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном потенциале возобновляемых источников энергии, а не о потенциале в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular energy sources', they become definite. The potential OF renewable energy sources is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные источники энергии', они становятся определёнными. Потенциал возобновляемых источников энергии конкретен."
+            correctFeedback: "Correct! 'A' is used because 'new technology' describes one particular kind or instance of technology — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'new technology' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of technology (as in 'new technology'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'new technology'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ laser has revolutionized medical procedures and industrial applications.",
+            sentence: "_____ progress rarely happens in a straight line; setbacks are part of the process.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to the laser as a technological innovation, not one specific laser.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на лазер как технологическую инновацию, а не на один конкретный лазер.",
-            incorrectFeedback: "Not quite. For generic statements about scientific innovations and their impact, we use 'the' + singular noun. The laser represents laser technology as a whole.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о научных инновациях и их влиянии мы используем 'the' + единственное число. Лазер представляет лазерную технологию в целом."
+            correctFeedback: "Correct! No article is needed here because 'progress' is used in its general, generic sense — the sentence is about progress as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'progress' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'progress' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'progress' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ reliability of satellite communication systems ensures global connectivity.",
+            sentence: "_____ evidence presented at the trial convinced even the most skeptical jurors.",
             options: [
                 "The",
                 "A",
@@ -933,90 +933,90 @@ window.grammarExercises['articles']['articles-abstract-nouns-page6'] = {
                 "no article"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific reliability of satellite communication systems, not reliability in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную надёжность спутниковых систем связи, а не надёжность в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific technological systems' become definite and require 'the'. The reliability OF satellite communication systems is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретные технологические системы' становятся определёнными и требуют 'the'. Надёжность спутниковых систем связи конкретна."
+            correctFeedback: "Correct! 'The' is required because 'presented at the trial' makes 'evidence' specific — the sentence refers to this particular evidence, not evidence in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'presented at the trial' делает 'evidence' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'presented at the trial' narrows 'evidence' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'presented at the trial' делает 'evidence' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ cheetah remains the fastest land animal despite habitat challenges.",
+            sentence: "_____ automation has quietly replaced thousands of repetitive factory jobs.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to cheetahs as a species, representing all cheetahs and their speed characteristics.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на гепардов как вид, представляющий всех гепардов и их скоростные характеристики.",
-            incorrectFeedback: "Try again. For generic statements about animal species and their natural abilities, we use 'the' + singular noun. The cheetah means cheetahs as a species.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о видах животных и их природных способностях мы используем 'the' + единственное число. Гепард означает гепардов как вид."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'automation' is used in its general, generic sense — the sentence is about automation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'automation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'automation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'automation' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ efficiency of solar panels has improved dramatically over the past decade.",
+            sentence: "_____ childlike curiosity kept her asking questions long after the lecture had ended.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific efficiency of solar panels, not efficiency in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной эффективности солнечных панелей, а не об эффективности в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'of + particular devices/technology' become definite. The efficiency OF solar panels is specific.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'of + конкретные устройства/технология', становятся определёнными. Эффективность солнечных панелей конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'A' is used because 'childlike curiosity' describes one particular kind or instance of curiosity — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'childlike curiosity' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of curiosity (as in 'childlike curiosity'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'childlike curiosity'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ satellite enables precise navigation and weather monitoring worldwide.",
+            sentence: "_____ precision required for the surgery left no room for even the smallest error.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to satellites as a space technology, not one specific satellite.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на спутники как космическую технологию, а не на один конкретный спутник.",
-            incorrectFeedback: "Not quite right. For generic statements about space technology and its functions, we use 'the' + singular noun. The satellite represents satellite technology as a whole.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о космических технологиях и их функциях мы используем 'the' + единственное число. Спутник представляет спутниковую технологию в целом."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'required for the surgery' makes 'precision' specific — the sentence refers to this particular precision, not precision in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'required for the surgery' делает 'precision' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'required for the surgery' narrows 'precision' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'required for the surgery' делает 'precision' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ sustainability of modern agriculture depends on innovative farming techniques.",
+            sentence: "_____ logic alone cannot solve problems that are fundamentally emotional.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific sustainability of modern agriculture, not sustainability in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную устойчивость современного сельского хозяйства, а не устойчивость в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific agricultural systems' become definite and require 'the'. The sustainability OF modern agriculture is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретные сельскохозяйственные системы', становятся определёнными и требуют 'the'. Устойчивость современного сельского хозяйства конкретна."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'logic' is used in its general, generic sense — the sentence is about logic as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'logic' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'logic' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'logic' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ precision of modern medical equipment allows for minimally invasive surgeries.",
+            sentence: "_____ efficiency of the new assembly line impressed investors from the very first quarter.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific precision of modern medical equipment, not precision in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной точности современного медицинского оборудования, а не о точности в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular medical technology', they become definite. The precision OF modern medical equipment is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретная медицинская технология', они становятся определёнными. Точность современного медицинского оборудования конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'of the new assembly line' makes 'efficiency' specific — the sentence refers to this particular efficiency, not efficiency in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the new assembly line' narrows 'efficiency' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1030,162 +1030,162 @@ window.grammarExercises['articles']['articles-abstract-nouns-page7'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ psychology of consumer behavior influences modern marketing strategies.",
+            sentence: "_____ fierce rivalry developed between the two young chess players.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific psychology of consumer behavior, not psychology in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную психологию потребительского поведения, а не психологию в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific type of behavior' become definite and require 'the'. The psychology OF consumer behavior is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретный тип поведения', становятся определёнными и требуют 'the'. Психология потребительского поведения конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'fierce rivalry' describes one particular kind or instance of rivalry — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'fierce rivalry' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of rivalry (as in 'fierce rivalry'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'fierce rivalry'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ honeybee plays a crucial role in pollinating plants and maintaining ecosystems.",
+            sentence: "_____ gratitude turns whatever we already have into more than enough.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to honeybees as a species, representing all honeybees and their ecological function.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на медоносных пчёл как вид, представляющий всех медоносных пчёл и их экологическую функцию.",
-            incorrectFeedback: "Think again. For generic statements about insect species and their ecological roles, we use 'the' + singular noun. The honeybee means honeybees as a species.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах насекомых и их экологических ролях мы используем 'the' + единственное число. Медоносная пчела означает медоносных пчёл как вид."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'gratitude' is used in its general, generic sense — the sentence is about gratitude as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'gratitude' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'gratitude' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'gratitude' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ dynamics of team collaboration determine project success in most organizations.",
+            sentence: "_____ empathy the nurse showed toward frightened patients made a difficult night far more bearable.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific dynamics of team collaboration, not dynamics in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной динамике командного сотрудничества, а не о динамике в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular type of interaction', they become definite. The dynamics OF team collaboration is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретный тип взаимодействия', они становятся определёнными. Динамика командного сотрудничества конкретна."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'the nurse showed toward frightened patients' makes 'empathy' specific — the sentence refers to this particular empathy, not empathy in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'the nurse showed toward frightened patients' делает 'empathy' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'the nurse showed toward frightened patients' narrows 'empathy' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'the nurse showed toward frightened patients' делает 'empathy' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ smartphone has fundamentally altered how people communicate and access information.",
+            sentence: "_____ generosity is measured by what you give, not by what you have left over.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to smartphones as a communication technology, not one specific phone.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на смартфоны как технологию связи, а не на один конкретный телефон.",
-            incorrectFeedback: "Not quite. For generic statements about communication technology and social change, we use 'the' + singular noun. The smartphone represents the technology as a whole.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о технологиях связи и социальных изменениях мы используем 'the' + единственное число. Смартфон представляет технологию в целом."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'generosity' is used in its general, generic sense — the sentence is about generosity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'generosity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'generosity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'generosity' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ influence of peer pressure affects decision-making processes in adolescents.",
+            sentence: "_____ cooperation between the two research labs produced results neither team could have reached alone.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific influence of peer pressure, not influence in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное влияние давления сверстников, а не влияние в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific social phenomenon' become definite and require 'the'. The influence OF peer pressure is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретное социальное явление' становятся определёнными и требуют 'the'. Влияние давления сверстников конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'between the two research labs' makes 'cooperation' specific — the sentence refers to this particular cooperation, not cooperation in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'between the two research labs' делает 'cooperation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between the two research labs' narrows 'cooperation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between the two research labs' делает 'cooperation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ butterfly undergoes complete metamorphosis during its fascinating life cycle.",
+            sentence: "_____ forgiveness often frees the person who forgives more than the person forgiven.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to butterflies as insects, representing all butterflies and their development process.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на бабочек как насекомых, представляющий всех бабочек и их процесс развития.",
-            incorrectFeedback: "Try again. For generic statements about insect species and their biological processes, we use 'the' + singular noun. The butterfly means butterflies as a species.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о видах насекомых и их биологических процессах мы используем 'the' + единственное число. Бабочка означает бабочек как вид."
+            correctFeedback: "Correct! No article is needed here because 'forgiveness' is used in its general, generic sense — the sentence is about forgiveness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'forgiveness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'forgiveness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'forgiveness' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ relationship between stress and physical health is well-documented in medical research.",
+            sentence: "_____ humility allows truly skilled people to keep on learning.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific relationship between stress and physical health, not relationships in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной связи между стрессом и физическим здоровьем, а не о связях в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'between + specific elements' become definite. The relationship BETWEEN stress and physical health is particular.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'between + конкретные элементы', становятся определёнными. Связь МЕЖДУ стрессом и физическим здоровьем конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'humility' is used in its general, generic sense — the sentence is about humility as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'humility' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'humility' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'humility' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ laptop has become an essential tool for remote work and digital nomadism.",
+            sentence: "_____ loyalty the old dog showed his owner never wavered, even during the hardest years.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to laptops as a portable computing technology, not one specific laptop.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на ноутбуки как портативную вычислительную технологию, а не на один конкретный ноутбук.",
-            incorrectFeedback: "Not quite right. For generic statements about computing technology and modern work patterns, we use 'the' + singular noun. The laptop represents the technology category.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о вычислительных технологиях и современных моделях работы мы используем 'the' + единственное число. Ноутбук представляет категорию технологий."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'the old dog showed his owner' makes 'loyalty' specific — the sentence refers to this particular loyalty, not loyalty in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'the old dog showed his owner' делает 'loyalty' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'the old dog showed his owner' narrows 'loyalty' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'the old dog showed his owner' делает 'loyalty' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ motivation of employees directly correlates with workplace productivity and satisfaction.",
+            sentence: "_____ jealousy can quietly poison even the strongest friendships.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific motivation of employees, not motivation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную мотивацию сотрудников, а не мотивацию в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific group of people' become definite and require 'the'. The motivation OF employees is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретная группа людей', становятся определёнными и требуют 'the'. Мотивация сотрудников конкретна."
+            correctFeedback: "Correct! No article is needed here because 'jealousy' is used in its general, generic sense — the sentence is about jealousy as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'jealousy' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'jealousy' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'jealousy' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ adaptation of children to new environments depends on supportive family structures.",
+            sentence: "_____ trust built between the two nations took decades of careful diplomacy to establish.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific adaptation of children to new environments, not adaptation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной адаптации детей к новой среде, а не об адаптации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular group + to + specific conditions', they become definite. The adaptation OF children TO new environments is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретная группа + to + конкретные условия', они становятся определёнными. Адаптация детей к новой среде конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'built between the two nations' makes 'trust' specific — the sentence refers to this particular trust, not trust in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'built between the two nations' делает 'trust' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'built between the two nations' narrows 'trust' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'built between the two nations' делает 'trust' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1199,162 +1199,162 @@ window.grammarExercises['articles']['articles-abstract-nouns-page8'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ deterioration of air quality in urban areas requires immediate governmental action.",
+            sentence: "_____ sustainability must guide every decision a company makes today, not just its marketing.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific deterioration of air quality in urban areas, not deterioration in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное ухудшение качества воздуха в городских районах, а не ухудшение в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific environmental condition + in + particular location' become definite and require 'the'. The deterioration OF air quality IN urban areas is specific.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретное экологическое состояние + in + конкретное место', становятся определёнными и требуют 'the'. Ухудшение качества воздуха в городских районах конкретно."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'sustainability' is used in its general, generic sense — the sentence is about sustainability as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'sustainability' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'sustainability' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'sustainability' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ polar bear has become a symbol of climate change and Arctic conservation efforts.",
+            sentence: "_____ waste produced by the packaging industry has become impossible for landfills to handle.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to polar bears as a species, representing all polar bears in environmental contexts.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на белых медведей как вид, представляющий всех белых медведей в экологических контекстах.",
-            incorrectFeedback: "Think again. For generic statements about endangered species and their symbolic significance, we use 'the' + singular noun. The polar bear means polar bears as a species.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений об исчезающих видах и их символическом значении мы используем 'the' + единственное число. Белый медведь означает белых медведей как вид."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'produced by the packaging industry' makes 'waste' specific — the sentence refers to this particular waste, not waste in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'produced by the packaging industry' делает 'waste' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'produced by the packaging industry' narrows 'waste' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'produced by the packaging industry' делает 'waste' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ depletion of natural resources threatens future economic stability worldwide.",
+            sentence: "_____ severe drought forced thousands of farmers to abandon their land.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific depletion of natural resources, not depletion in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном истощении природных ресурсов, а не об истощении в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular environmental resources', they become definite. The depletion OF natural resources is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные экологические ресурсы', они становятся определёнными. Истощение природных ресурсов конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'severe drought' describes one particular kind or instance of drought — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'severe drought' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of drought (as in 'severe drought'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'severe drought'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ wind turbine has emerged as a viable alternative to traditional fossil fuel power generation.",
+            sentence: "_____ biodiversity collapses quickly once a single key species disappears.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to wind turbines as renewable energy technology, not one specific turbine.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на ветряные турбины как технологию возобновляемой энергии, а не на одну конкретную турбину.",
-            incorrectFeedback: "Not quite. For generic statements about renewable energy technology and environmental solutions, we use 'the' + singular noun. The wind turbine represents the technology as a whole.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о технологиях возобновляемой энергии и экологических решениях мы используем 'the' + единственное число. Ветряная турбина представляет технологию в целом."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'biodiversity' is used in its general, generic sense — the sentence is about biodiversity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'biodiversity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'biodiversity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'biodiversity' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ conservation of marine ecosystems demands international cooperation and funding.",
+            sentence: "_____ conservation of the coral reef became a priority after the first mass bleaching event.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific conservation of marine ecosystems, not conservation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную охрану морских экосистем, а не охрану в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific environmental systems' become definite and require 'the'. The conservation OF marine ecosystems is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретные экологические системы' становятся определёнными и требуют 'the'. Охрана морских экосистем конкретна."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'of the coral reef' makes 'conservation' specific — the sentence refers to this particular conservation, not conservation in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the coral reef' делает 'conservation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the coral reef' narrows 'conservation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the coral reef' делает 'conservation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ coral reef supports incredible biodiversity but faces unprecedented bleaching events.",
+            sentence: "_____ deforestation destroys habitats far faster than new forests can ever grow.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to coral reefs as marine ecosystems, representing all coral reefs globally.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на коралловые рифы как морские экосистемы, представляющий все коралловые рифы в мире.",
-            incorrectFeedback: "Try again. For generic statements about marine ecosystems and environmental challenges, we use 'the' + singular noun. The coral reef means coral reefs as an ecosystem type.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о морских экосистемах и экологических проблемах мы используем 'the' + единственное число. Коралловый риф означает коралловые рифы как тип экосистемы."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'deforestation' is used in its general, generic sense — the sentence is about deforestation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'deforestation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'deforestation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'deforestation' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ implementation of circular economy principles could reduce global waste production significantly.",
+            sentence: "_____ remarkable resilience helped the coastal town rebuild within a single year.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific implementation of circular economy principles, not implementation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном внедрении принципов циркулярной экономики, а не о внедрении в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'of + particular economic principles' become definite. The implementation OF circular economy principles is specific.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'of + конкретные экономические принципы', становятся определёнными. Внедрение принципов циркулярной экономики конкретно."
+            correctFeedback: "Correct! 'A' is used because 'remarkable resilience' describes one particular kind or instance of resilience — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'remarkable resilience' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of resilience (as in 'remarkable resilience'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'remarkable resilience'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ electric vehicle represents a significant step toward sustainable urban transportation.",
+            sentence: "_____ pollution caused by the old factory poisoned the river for nearly two decades.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to electric vehicles as sustainable transport technology, not one specific vehicle.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на электромобили как технологию устойчивого транспорта, а не на один конкретный автомобиль.",
-            incorrectFeedback: "Not quite right. For generic statements about sustainable transportation technology, we use 'the' + singular noun. The electric vehicle represents the technology category.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о технологиях устойчивого транспорта мы используем 'the' + единственное число. Электромобиль представляет категорию технологий."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'caused by the old factory' makes 'pollution' specific — the sentence refers to this particular pollution, not pollution in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'caused by the old factory' делает 'pollution' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'caused by the old factory' narrows 'pollution' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'caused by the old factory' делает 'pollution' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ restoration of degraded forests requires long-term commitment and scientific expertise.",
+            sentence: "_____ erosion strips away fertile topsoil that took centuries to form.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific restoration of degraded forests, not restoration in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное восстановление деградированных лесов, а не восстановление в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific environmental areas' become definite and require 'the'. The restoration OF degraded forests is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретные экологические зоны', становятся определёнными и требуют 'the'. Восстановление деградированных лесов конкретно."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'erosion' is used in its general, generic sense — the sentence is about erosion as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'erosion' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'erosion' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'erosion' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ transition to sustainable agriculture practices benefits both farmers and environmental health.",
+            sentence: "_____ contamination found in the local water supply forced the town to shut down its wells.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific transition to sustainable agriculture practices, not transitions in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном переходе к устойчивым сельскохозяйственным практикам, а не о переходах в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'to + particular agricultural methods', they become definite. The transition TO sustainable agriculture practices is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'to + конкретные сельскохозяйственные методы', они становятся определёнными. Переход к устойчивым сельскохозяйственным практикам конкретен."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'found in the local water supply' makes 'contamination' specific — the sentence refers to this particular contamination, not contamination in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'found in the local water supply' делает 'contamination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'found in the local water supply' narrows 'contamination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'found in the local water supply' делает 'contamination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1368,71 +1368,71 @@ window.grammarExercises['articles']['articles-abstract-nouns-page9'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ emergence of quantum computing promises to revolutionize data processing capabilities.",
+            sentence: "_____ unusually vivid imagination helped her write five novels before she turned thirty.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific emergence of quantum computing, not emergence in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное появление квантовых вычислений, а не появление в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific technological development' become definite and require 'the'. The emergence OF quantum computing is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретное технологическое развитие', становятся определёнными и требуют 'the'. Появление квантовых вычислений конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'An' is used because 'unusually vivid imagination' describes one particular kind or instance of imagination — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'An' используется, потому что 'unusually vivid imagination' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of imagination (as in 'unusually vivid imagination'), English treats the noun as countable and uses 'An'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'unusually vivid imagination'), существительное становится исчисляемым и требует артикль 'An'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ drone has transformed surveillance, delivery services, and agricultural monitoring.",
+            sentence: "_____ foresight separates leaders who merely react from leaders who actually plan ahead.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to drones as modern technology, representing all drones and their applications.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на дроны как современную технологию, представляющую все дроны и их применение.",
-            incorrectFeedback: "Think again. For generic statements about modern aviation technology and its diverse uses, we use 'the' + singular noun. The drone means drones as a technology category.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о современных авиационных технологиях и их разнообразном использовании мы используем 'the' + единственное число. Дрон означает дроны как категорию технологий."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'foresight' is used in its general, generic sense — the sentence is about foresight as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'foresight' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'foresight' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'foresight' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ convergence of artificial intelligence and biotechnology opens unprecedented research possibilities.",
+            sentence: "_____ adaptability shown by small local shops during the crisis kept the whole high street alive.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific convergence of artificial intelligence and biotechnology, not convergence in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной конвергенции искусственного интеллекта и биотехнологий, а не о конвергенции в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular technologies', they become definite. The convergence OF artificial intelligence AND biotechnology is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные технологии', они становятся определёнными. Конвергенция искусственного интеллекта и биотехнологий конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'shown by small local shops during the crisis' makes 'adaptability' specific — the sentence refers to this particular adaptability, not adaptability in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by small local shops during the crisis' делает 'adaptability' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by small local shops during the crisis' narrows 'adaptability' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by small local shops during the crisis' делает 'adaptability' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ 3D printer enables rapid prototyping and customized manufacturing across various industries.",
+            sentence: "_____ entrepreneurship thrives wherever people are free to take risks and fail safely.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to 3D printers as manufacturing technology, not one specific printer.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на 3D-принтеры как производственную технологию, а не на один конкретный принтер.",
-            incorrectFeedback: "Not quite. For generic statements about manufacturing technology and industrial innovation, we use 'the' + singular noun. The 3D printer represents the technology as a whole.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о производственных технологиях и промышленных инновациях мы используем 'the' + единственное число. 3D-принтер представляет технологию в целом."
+            correctFeedback: "Correct! No article is needed here because 'entrepreneurship' is used in its general, generic sense — the sentence is about entrepreneurship as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'entrepreneurship' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'entrepreneurship' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'entrepreneurship' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ acceleration of digital transformation has reshaped business operations globally.",
+            sentence: "_____ digitalization of the entire filing system cut the office's paperwork by nearly half.",
             options: [
                 "The",
                 "A",
@@ -1440,90 +1440,90 @@ window.grammarExercises['articles']['articles-abstract-nouns-page9'] = {
                 "no article"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific acceleration of digital transformation, not acceleration in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное ускорение цифровой трансформации, а не ускорение в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific business/technological process' become definite and require 'the'. The acceleration OF digital transformation is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретный бизнес/технологический процесс' становятся определёнными и требуют 'the'. Ускорение цифровой трансформации конкретно."
+            correctFeedback: "Correct! 'The' is required because 'of the entire filing system' makes 'digitalization' specific — the sentence refers to this particular digitalization, not digitalization in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the entire filing system' делает 'digitalization' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the entire filing system' narrows 'digitalization' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the entire filing system' делает 'digitalization' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ virtual reality headset provides immersive experiences in gaming, education, and training.",
+            sentence: "_____ versatility makes certain employees valuable no matter how the market shifts.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to VR headsets as immersive technology, not one specific device.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на VR-гарнитуры как иммерсивную технологию, а не на одно конкретное устройство.",
-            incorrectFeedback: "Try again. For generic statements about immersive technology and its applications, we use 'the' + singular noun. The virtual reality headset represents the technology category.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений об иммерсивных технологиях и их применении мы используем 'the' + единственное число. VR-гарнитура представляет категорию технологий."
+            correctAnswer: 1,
+            correctFeedback: "Correct! No article is needed here because 'versatility' is used in its general, generic sense — the sentence is about versatility as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'versatility' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'versatility' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'versatility' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ sophistication of machine learning algorithms continues to advance at remarkable speed.",
+            sentence: "_____ resourcefulness often matters more in a crisis than any amount of formal training.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific sophistication of machine learning algorithms, not sophistication in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной сложности алгоритмов машинного обучения, а не о сложности в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'of + particular computational systems' become definite. The sophistication OF machine learning algorithms is specific.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'of + конкретные вычислительные системы', становятся определёнными. Сложность алгоритмов машинного обучения конкретна."
+            correctFeedback: "Correct! No article is needed here because 'resourcefulness' is used in its general, generic sense — the sentence is about resourcefulness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'resourcefulness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'resourcefulness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'resourcefulness' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ blockchain ensures secure and transparent transactions in digital financial systems.",
+            sentence: "_____ initiative taken by a single nurse during the shortage saved the entire ward from running out of supplies.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to blockchain as distributed ledger technology, representing the technology as a whole.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на блокчейн как технологию распределённого реестра, представляющую технологию в целом.",
-            incorrectFeedback: "Not quite right. For generic statements about financial technology and security systems, we use 'the' + singular noun. The blockchain means blockchain technology in general.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о финансовых технологиях и системах безопасности мы используем 'the' + единственное число. Блокчейн означает технологию блокчейн в общем."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'taken by a single nurse during the shortage' makes 'initiative' specific — the sentence refers to this particular initiative, not initiative in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'taken by a single nurse during the shortage' делает 'initiative' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'taken by a single nurse during the shortage' narrows 'initiative' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'taken by a single nurse during the shortage' делает 'initiative' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ integration of renewable energy sources into existing power grids presents technical challenges.",
+            sentence: "_____ collaboration between rival labs eventually produced the breakthrough vaccine.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific integration of renewable energy sources into existing power grids, not integration in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную интеграцию возобновляемых источников энергии в существующие энергосети, а не интеграцию в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific energy systems + into + particular infrastructure' become definite. The integration OF renewable energy sources INTO existing power grids is specific.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретные энергосистемы + into + конкретная инфраструктура', становятся определёнными. Интеграция возобновляемых источников энергии в существующие энергосети конкретна."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'collaboration' is used in its general, generic sense — the sentence is about collaboration as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'collaboration' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'collaboration' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'collaboration' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ evolution of autonomous vehicles depends on advanced sensor technology and regulatory frameworks.",
+            sentence: "_____ ingenuity behind the makeshift water filter saved the entire village during the emergency.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific evolution of autonomous vehicles, not evolution in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной эволюции автономных транспортных средств, а не об эволюции в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular vehicle technology', they become definite. The evolution OF autonomous vehicles is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретная автомобильная технология', они становятся определёнными. Эволюция автономных транспортных средств конкретна."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'The' is required because 'behind the makeshift water filter' makes 'ingenuity' specific — the sentence refers to this particular ingenuity, not ingenuity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the makeshift water filter' narrows 'ingenuity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1537,166 +1537,165 @@ window.grammarExercises['articles']['articles-abstract-nouns-page10'] = {
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ eradication of poverty remains one of humanity's greatest challenges in the 21st century.",
+            sentence: "_____ globalization connects distant economies in ways few people predicted thirty years ago.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific eradication of poverty, not eradication in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное искоренение бедности, а не искоренение в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific global issue' become definite and require 'the'. The eradication OF poverty is particular.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретная глобальная проблема', становятся определёнными и требуют 'the'. Искоренение бедности конкретно."
+            correctAnswer: 3,
+            correctFeedback: "Correct! No article is needed here because 'globalization' is used in its general, generic sense — the sentence is about globalization as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'globalization' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'globalization' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'globalization' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ smartphone has bridged communication gaps between different cultures and continents.",
+            sentence: "_____ famine that struck the region in the 1980s is still remembered by every family who lived through it.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to smartphones as global communication technology, representing the technology's impact worldwide.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на смартфоны как глобальную технологию связи, представляющую воздействие технологии по всему миру.",
-            incorrectFeedback: "Think again. For generic statements about communication technology and global connectivity, we use 'the' + singular noun. The smartphone means smartphones as a transformative technology.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о технологиях связи и глобальной связности мы используем 'the' + единственное число. Смартфон означает смартфоны как преобразующую технологию."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'that struck the region in the 1980s' makes 'famine' specific — the sentence refers to this particular famine, not famine in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that struck the region in the 1980s' делает 'famine' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that struck the region in the 1980s' narrows 'famine' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that struck the region in the 1980s' делает 'famine' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ promotion of gender equality requires sustained efforts across all sectors of society.",
+            sentence: "_____ growing tension between the two neighbouring countries worried diplomats for months.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific promotion of gender equality, not promotion in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном продвижении гендерного равенства, а не о продвижении в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular social goal', they become definite. The promotion OF gender equality is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретная социальная цель', они становятся определёнными. Продвижение гендерного равенства конкретно."
+            correctAnswer: 3,
+            correctFeedback: "Correct! 'A' is used because 'growing tension' describes one particular kind or instance of tension — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'growing tension' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of tension (as in 'growing tension'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'growing tension'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ hummingbird demonstrates extraordinary flight capabilities that inspire biomimetic engineering.",
+            sentence: "_____ interdependence among the world's economies means a crisis rarely stays local for long.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is correct for generic reference to hummingbirds as a species, representing all hummingbirds and their unique abilities.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на колибри как вид, представляющий всех колибри и их уникальные способности.",
-            incorrectFeedback: "Not quite. For generic statements about bird species and their remarkable characteristics, we use 'the' + singular noun. The hummingbird means hummingbirds as a species.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о видах птиц и их замечательных характеристиках мы используем 'the' + единственное число. Колибри означает колибри как вид."
+            correctAnswer: 2,
+            correctFeedback: "Correct! No article is needed here because 'interdependence' is used in its general, generic sense — the sentence is about interdependence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'interdependence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'interdependence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'interdependence' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ mitigation of global warming demands coordinated international climate policies.",
+            sentence: "_____ diplomacy practised by the retiring ambassador prevented the dispute from turning into open conflict.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "The",
+                "no article",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific mitigation of global warming, not mitigation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное смягчение глобального потепления, а не смягчение в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific environmental crisis' become definite and require 'the'. The mitigation OF global warming is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретный экологический кризис' становятся определёнными и требуют 'the'. Смягчение глобального потепления конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'practised by the retiring ambassador' makes 'diplomacy' specific — the sentence refers to this particular diplomacy, not diplomacy in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'practised by the retiring ambassador' делает 'diplomacy' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'practised by the retiring ambassador' narrows 'diplomacy' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'practised by the retiring ambassador' делает 'diplomacy' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ artificial neural network mimics brain functions to solve complex computational problems.",
+            sentence: "_____ multiculturalism shapes the everyday life of almost every major city today.",
             options: [
-                "The",
+                "no article",
                 "A",
                 "An",
-                "no article"
+                "The"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct for generic reference to artificial neural networks as AI technology, not one specific network.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на искусственные нейронные сети как технологию ИИ, а не на одну конкретную сеть.",
-            incorrectFeedback: "Try again. For generic statements about artificial intelligence systems and computational models, we use 'the' + singular noun. The artificial neural network represents the technology as a whole.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о системах искусственного интеллекта и вычислительных моделях мы используем 'the' + единственное число. Искусственная нейронная сеть представляет технологию в целом."
+            correctFeedback: "Correct! No article is needed here because 'multiculturalism' is used in its general, generic sense — the sentence is about multiculturalism as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'multiculturalism' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'multiculturalism' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'multiculturalism' используется в общем смысле."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ enhancement of global food security requires innovative agricultural technologies and policies.",
+            sentence: "_____ remarkable solidarity united the small town after the factory closed.",
             options: [
                 "The",
                 "A",
                 "An",
                 "no article"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific enhancement of global food security, not enhancement in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном улучшении глобальной продовольственной безопасности, а не об улучшении в общем.",
-            incorrectFeedback: "Almost there! Abstract nouns specified by 'of + particular global issue' become definite. The enhancement OF global food security is specific.",
-            incorrectFeedbackRu: "Почти! Абстрактные существительные, уточнённые с помощью 'of + конкретная глобальная проблема', становятся определёнными. Улучшение глобальной продовольственной безопасности конкретно."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'A' is used because 'remarkable solidarity' describes one particular kind or instance of solidarity — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'remarkable solidarity' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of solidarity (as in 'remarkable solidarity'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'remarkable solidarity'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ cryptocurrency has challenged traditional banking systems and monetary policies worldwide.",
+            sentence: "_____ disparity between rural and urban schools has widened despite years of government funding.",
             options: [
-                "The",
                 "A",
-                "An",
-                "no article"
+                "no article",
+                "The",
+                "An"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Perfect! 'The' is used for generic reference to cryptocurrency as digital financial technology, representing cryptocurrencies as a category.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на криптовалюту как цифровую финансовую технологию, представляющую криптовалюты как категорию.",
-            incorrectFeedback: "Not quite right. For generic statements about financial technology and economic systems, we use 'the' + singular noun. The cryptocurrency means cryptocurrencies in general.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о финансовых технологиях и экономических системах мы используем 'the' + единственное число. Криптовалюта означает криптовалюты в общем."
+            correctAnswer: 2,
+            correctFeedback: "Correct! 'The' is required because 'between rural and urban schools' makes 'disparity' specific — the sentence refers to this particular disparity, not disparity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'between rural and urban schools' делает 'disparity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between rural and urban schools' narrows 'disparity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between rural and urban schools' делает 'disparity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Choose the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ preservation of indigenous languages contributes to maintaining cultural diversity globally.",
+            sentence: "_____ migration has shaped the culture of coastal cities for centuries.",
             options: [
-                "The",
-                "A",
+                "no article",
                 "An",
-                "no article"
+                "The",
+                "A"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific preservation of indigenous languages, not preservation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное сохранение коренных языков, а не сохранение в общем.",
-            incorrectFeedback: "Think again. Abstract nouns followed by 'of + specific cultural elements' become definite and require 'the'. The preservation OF indigenous languages is particular.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные, за которыми следует 'of + конкретные культурные элементы', становятся определёнными и требуют 'the'. Сохранение коренных языков конкретно."
+            correctFeedback: "Correct! No article is needed here because 'migration' is used in its general, generic sense — the sentence is about migration as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'migration' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'migration' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'migration' используется в общем смысле."
         },
         {
             question: "Select the correct article:",
             questionRu: "Выберите правильный артикль:",
-            sentence: "_____ democratization of information through digital platforms has transformed global knowledge sharing.",
+            sentence: "_____ inflation that followed the oil crisis wiped out a decade of ordinary families' savings.",
             options: [
-                "The",
-                "A",
                 "An",
-                "no article"
+                "The",
+                "no article",
+                "A"
             ],
-            correctAnswer: 0,
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific democratization of information through digital platforms, not democratization in general. You've completed all 10 pages of Articles with Abstract Nouns Multiple Choice exercises!",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной демократизации информации через цифровые платформы, а не о демократизации в общем. Вы завершили все 10 страниц упражнений Multiple Choice на тему Артикли с абстрактными существительными!",
-            incorrectFeedback: "Try again. When abstract nouns are specified with 'of + particular process + through + specific means', they become definite. The democratization OF information THROUGH digital platforms is specific.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретный процесс + through + конкретные средства', они становятся определёнными. Демократизация информации через цифровые платформы конкретна."
+            correctAnswer: 1,
+            correctFeedback: "Correct! 'The' is required because 'that followed the oil crisis' makes 'inflation' specific — the sentence refers to this particular inflation, not inflation in general. You've completed all 10 pages of Articles with Abstract Nouns Multiple Choice exercises!",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще. Вы завершили все 10 страниц упражнений Multiple Choice на тему Артикли с абстрактными существительными!",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that followed the oil crisis' narrows 'inflation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
-
 
 /* ============================================
 Console log to confirm data loading
@@ -1716,112 +1715,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page1'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ importance of financial literacy cannot be underestimated in today's economy.",
+            sentence: "____ education she received in rural France shaped her entire career.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific importance of financial literacy, not importance in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную важность финансовой грамотности, а не важность в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific concept' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретное понятие' становятся определёнными."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'she received in rural France' makes 'education' specific — the sentence refers to this particular education, not education in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she received in rural France' делает 'education' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she received in rural France' narrows 'education' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she received in rural France' делает 'education' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ strength of democratic institutions lies in their transparency and accountability.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're referring to the specific strength of democratic institutions, not strength in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной силе демократических институтов, а не о силе в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns with 'of + specific institutions' require 'the' to make them definite.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные с 'of + конкретные институты' требуют 'the' для определённости."
+            sentence: "____ hard work eventually pays off, even when progress feels painfully slow.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'hard work' is used in its general, generic sense — the sentence is about hard work as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'hard work' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'hard work' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'hard work' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ elegance of architectural design reflects cultural values and artistic vision.",
-            correctAnswer: "The",
+            sentence: "____ courage is not the absence of fear but the willingness to act despite it.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific elegance of architectural design, not elegance in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную элегантность архитектурного дизайна, а не элегантность в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular field', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретная область', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! No article is needed here because 'courage' is used in its general, generic sense — the sentence is about courage as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'courage' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'courage' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'courage' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ magnitude of scientific discoveries continues to reshape our understanding of reality.",
+            sentence: "____ wisdom of her grandmother still guides every decision the family makes.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific magnitude of scientific discoveries, not magnitude in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной величине научных открытий, а не о величине в общем.",
-            incorrectFeedback: "Try again. Abstract nouns followed by 'of + specific type of discoveries' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные, за которыми следует 'of + конкретный тип открытий', становятся определёнными и требуют 'the'."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'of her grandmother' makes 'wisdom' specific — the sentence refers to this particular wisdom, not wisdom in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of her grandmother' делает 'wisdom' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of her grandmother' narrows 'wisdom' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of her grandmother' делает 'wisdom' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ intensity of artistic expression varies across different cultural movements.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific intensity of artistic expression, not intensity in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную интенсивность художественного выражения, а не интенсивность в общем.",
-            incorrectFeedback: "Not quite. When abstract nouns are made specific by 'of + particular expression', they need 'the'.",
-            incorrectFeedbackRu: "Не совсем. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретное выражение', им нужен 'the'."
+            sentence: "____ patience is a virtue that few people manage to master.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'patience' is used in its general, generic sense — the sentence is about patience as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'patience' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'patience' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'patience' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ credibility of academic research depends on rigorous methodology and peer review.",
+            sentence: "____ honesty behind her difficult answer surprised everyone in the room.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific credibility of academic research, not credibility in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной достоверности академических исследований, а не о достоверности в общем.",
-            incorrectFeedback: "Think again. Abstract nouns with 'of + specific type of research' become definite and require 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Абстрактные существительные с 'of + конкретный тип исследований' становятся определёнными и требуют 'the'."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'behind her difficult answer' makes 'honesty' specific — the sentence refers to this particular honesty, not honesty in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind her difficult answer' делает 'honesty' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind her difficult answer' narrows 'honesty' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind her difficult answer' делает 'honesty' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ resilience of human communities emerges during times of crisis and adversity.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're discussing the specific resilience of human communities, not resilience in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную устойчивость человеческих сообществ, а не устойчивость в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular groups', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные группы', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ kindness costs nothing but means everything to someone in need.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'kindness' is used in its general, generic sense — the sentence is about kindness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'kindness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'kindness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'kindness' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ transparency of governmental processes enhances public trust and democratic participation.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is correct because we're referring to the specific transparency of governmental processes, not transparency in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной прозрачности правительственных процессов, а не о прозрачности в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific processes' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретные процессы', становятся определёнными и требуют 'the'."
+            sentence: "____ burning ambition pushed her to apply for the scholarship.",
+            correctAnswer: "A",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'A' is used because 'burning ambition' describes one particular kind or instance of ambition — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'burning ambition' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of ambition (as in 'burning ambition'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'burning ambition'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ authenticity of cultural traditions helps preserve national identity across generations.",
-            correctAnswer: "The",
+            sentence: "____ discipline is the bridge between goals and real achievement.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're discussing the specific authenticity of cultural traditions, not authenticity in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы обсуждаем конкретную подлинность культурных традиций, а не подлинность в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular traditions', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные традиции', им нужен 'the'."
+            correctFeedback: "Correct! No article is needed here because 'discipline' is used in its general, generic sense — the sentence is about discipline as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'discipline' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'discipline' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'discipline' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ sophistication of modern telecommunications enables instant global communication.",
+            sentence: "____ determination she showed throughout her recovery amazed her doctors.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific sophistication of modern telecommunications, not sophistication in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной сложности современных телекоммуникаций, а не о сложности в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific technology systems' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные технологические системы' становятся определёнными и требуют 'the'."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'she showed throughout her recovery' makes 'determination' specific — the sentence refers to this particular determination, not determination in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she showed throughout her recovery' narrows 'determination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1835,112 +1834,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page2'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ kangaroo has evolved unique locomotion methods perfectly suited for Australian terrain.",
+            sentence: "____ music at the outdoor festival was so loud that conversation became impossible.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct for generic reference to kangaroos as a species, representing all kangaroos and their adaptations.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на кенгуру как вид, представляющий всех кенгуру и их адаптации.",
-            incorrectFeedback: "Try again. Use 'the' for generic statements about animal species and their evolutionary characteristics.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the' для общих утверждений о видах животных и их эволюционных характеристиках."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'at the outdoor festival' makes 'music' specific — the sentence refers to this particular music, not music in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'at the outdoor festival' делает 'music' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'at the outdoor festival' narrows 'music' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'at the outdoor festival' делает 'music' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ steam engine revolutionized industrial production and transportation systems worldwide.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to the steam engine as a historical invention, not one specific engine.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на паровой двигатель как историческое изобретение, а не на один конкретный двигатель.",
-            incorrectFeedback: "Not quite right. For generic statements about historical inventions and their impact, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений об исторических изобретениях и их влиянии используйте 'the' + единственное число."
+            sentence: "____ love cannot be bought, no matter how much money you have.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'love' is used in its general, generic sense — the sentence is about love as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'love' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'love' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'love' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ human eye can distinguish approximately ten million different colors and shades.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to the human eye as an organ, representing all human eyes in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на человеческий глаз как орган, представляющий все человеческие глаза в общем.",
-            incorrectFeedback: "Think again. For generic statements about human anatomy and its capabilities, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о человеческой анатомии и её возможностях используйте 'the' + единственное число."
+            sentence: "____ happy life does not depend on how much money you earn.",
+            correctAnswer: "A",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'A' is used because 'happy life' describes one particular kind or instance of life — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'happy life' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of life (as in 'happy life'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'happy life'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ refrigerator has fundamentally changed food preservation and household management.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to refrigerators as household technology, not one specific appliance.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на холодильники как бытовую технологию, а не на один конкретный прибор.",
-            incorrectFeedback: "Try again. For generic statements about household appliances and their societal impact, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о бытовых приборах и их социальном воздействии используйте 'the' + единственное число."
+            sentence: "____ nature has its own quiet way of healing what people break.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'nature' is used in its general, generic sense — the sentence is about nature as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'nature' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'nature' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'nature' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ octopus possesses remarkable intelligence and problem-solving capabilities among invertebrates.",
+            sentence: "____ time we spent together that summer remains one of my happiest memories.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is correct for generic reference to octopuses as a species, representing all octopuses and their cognitive abilities.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на осьминогов как вид, представляющий всех осьминогов и их когнитивные способности.",
-            incorrectFeedback: "Not quite. For generic statements about marine species and their intelligence, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем. Для общих утверждений о морских видах и их интеллекте используйте 'the' + единственное число."
+            correctFeedback: "Correct! 'The' is required because 'we spent together that summer' makes 'time' specific — the sentence refers to this particular time, not time in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'we spent together that summer' делает 'time' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'we spent together that summer' narrows 'time' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'we spent together that summer' делает 'time' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ airplane has made global travel accessible and transformed international business.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is used for generic reference to airplanes as transportation technology, not one specific aircraft.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на самолёты как транспортную технологию, а не на один конкретный самолёт.",
-            incorrectFeedback: "Think again. For generic statements about aviation technology and global connectivity, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений об авиационной технологии и глобальной связности используйте 'the' + единственное число."
+            sentence: "____ peace begins with a single honest conversation, not with grand gestures.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'peace' is used in its general, generic sense — the sentence is about peace as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'peace' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'peace' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'peace' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ human brain processes approximately 11 million bits of information every second.",
+            sentence: "____ happiness I felt on graduation day is impossible to put into words.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct for generic reference to the human brain as an organ, representing all human brains and their processing power.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на человеческий мозг как орган, представляющий все человеческие мозги и их вычислительную мощность.",
-            incorrectFeedback: "Try again. For generic statements about human neurological capabilities, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о человеческих неврологических способностях используйте 'the' + единственное число."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'I felt on graduation day' makes 'happiness' specific — the sentence refers to this particular happiness, not happiness in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'I felt on graduation day' делает 'happiness' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'I felt on graduation day' narrows 'happiness' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'I felt on graduation day' делает 'happiness' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ washing machine has liberated countless hours of domestic labor throughout history.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to washing machines as labor-saving technology, not one specific machine.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на стиральные машины как технологию экономии труда, а не на одну конкретную машину.",
-            incorrectFeedback: "Not quite right. For generic statements about household technology and social change, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о бытовой технологии и социальных изменениях используйте 'the' + единственное число."
+            sentence: "____ fine art of cooking takes years of patient practice to master.",
+            correctAnswer: "A",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'A' is used because 'fine art' describes one particular kind or instance of art — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'fine art' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of art (as in 'fine art'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'fine art'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ penguin exhibits extraordinary adaptations to survive in extreme polar environments.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to penguins as a species, representing all penguins and their survival mechanisms.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на пингвинов как вид, представляющий всех пингвинов и их механизмы выживания.",
-            incorrectFeedback: "Think again. For generic statements about bird species and their environmental adaptations, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах птиц и их адаптации к окружающей среде используйте 'the' + единственное число."
+            sentence: "____ silence can say more than words ever could.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'silence' is used in its general, generic sense — the sentence is about silence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'silence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'silence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'silence' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ television has shaped public opinion and cultural trends for over seven decades.",
+            sentence: "____ health of the local population improved dramatically after the new clinic opened.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to television as mass media technology, representing the medium as a whole.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на телевидение как технологию массовых коммуникаций, представляющую средство в целом.",
-            incorrectFeedback: "Try again. For generic statements about media technology and cultural influence, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о медиа-технологиях и культурном влиянии используйте 'the' + единственное число."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'of the local population' makes 'health' specific — the sentence refers to this particular health, not health in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the local population' делает 'health' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the local population' narrows 'health' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the local population' делает 'health' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -1954,112 +1953,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page3'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ proliferation of nuclear weapons poses significant risks to global security and stability.",
+            sentence: "____ justice delivered by the international tribunal took nearly a decade to reach.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific proliferation of nuclear weapons, not proliferation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное распространение ядерного оружия, а не распространение в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific weapons/threats' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретное оружие/угрозы' становятся определёнными."
+            correctFeedback: "Correct! 'The' is required because 'delivered by the international tribunal' makes 'justice' specific — the sentence refers to this particular justice, not justice in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'delivered by the international tribunal' делает 'justice' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'delivered by the international tribunal' narrows 'justice' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'delivered by the international tribunal' делает 'justice' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ spider demonstrates remarkable engineering skills in web construction and prey capture.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to spiders as a species, representing all spiders and their natural abilities.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на пауков как вид, представляющий всех пауков и их природные способности.",
-            incorrectFeedback: "Not quite right. For generic statements about insect species and their natural skills, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о видах насекомых и их природных навыках используйте 'the' + единственное число."
+            sentence: "____ poverty forces millions of families to choose between food and medicine.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'poverty' is used in its general, generic sense — the sentence is about poverty as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'poverty' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'poverty' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'poverty' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ exploitation of natural resources often conflicts with environmental conservation efforts.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific exploitation of natural resources, not exploitation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной эксплуатации природных ресурсов, а не об эксплуатации в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular resources', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные ресурсы', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ corruption undermines public trust in every institution it touches.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'corruption' is used in its general, generic sense — the sentence is about corruption as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'corruption' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'corruption' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'corruption' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ automobile has fundamentally altered urban planning and suburban development patterns.",
+            sentence: "____ inequality between rural and urban incomes has barely narrowed in twenty years.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to automobiles as transportation technology, not one specific car.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на автомобили как транспортную технологию, а не на одну конкретную машину.",
-            incorrectFeedback: "Try again. For generic statements about transportation technology and urban development, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о транспортных технологиях и городском развитии используйте 'the' + единственное число."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'between rural and urban incomes' makes 'inequality' specific — the sentence refers to this particular inequality, not inequality in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'between rural and urban incomes' делает 'inequality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between rural and urban incomes' narrows 'inequality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between rural and urban incomes' делает 'inequality' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ subordination of individual rights to collective interests remains a controversial political issue.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific subordination of individual rights to collective interests, not subordination in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное подчинение индивидуальных прав коллективным интересам, а не подчинение в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific rights + to + particular interests' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные права + to + конкретные интересы' становятся определёнными и требуют 'the'."
+            sentence: "____ unemployment rises sharply whenever a major industry collapses.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'unemployment' is used in its general, generic sense — the sentence is about unemployment as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'unemployment' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'unemployment' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'unemployment' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ ant displays extraordinary organizational abilities in colony construction and resource management.",
+            sentence: "____ censorship imposed on the independent press silenced some of the country's bravest reporters.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to ants as a species, representing all ants and their social organization.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на муравьёв как вид, представляющий всех муравьёв и их социальную организацию.",
-            incorrectFeedback: "Think again. For generic statements about insect species and their collective behaviors, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах насекомых и их коллективном поведении используйте 'the' + единственное число."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'imposed on the independent press' makes 'censorship' specific — the sentence refers to this particular censorship, not censorship in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'imposed on the independent press' делает 'censorship' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'imposed on the independent press' narrows 'censorship' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'imposed on the independent press' делает 'censorship' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ fragmentation of political discourse undermines constructive dialogue and compromise.",
-            correctAnswer: "The",
+            sentence: "____ propaganda works best when people do not realise they are being persuaded.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific fragmentation of political discourse, not fragmentation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной фрагментации политического дискурса, а не о фрагментации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular type of discourse', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретный тип дискурса', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! No article is needed here because 'propaganda' is used in its general, generic sense — the sentence is about propaganda as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'propaganda' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'propaganda' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'propaganda' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ escalation of international tensions requires diplomatic intervention and multilateral cooperation.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific escalation of international tensions, not escalation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную эскалацию международной напряжённости, а не эскалацию в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific international issues' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретные международные вопросы', становятся определёнными и требуют 'the'."
+            sentence: "____ petty crime like shoplifting rarely leads to a prison sentence.",
+            correctAnswer: "A",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'A' is used because 'petty crime' describes one particular kind or instance of crime — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'petty crime' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of crime (as in 'petty crime'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'petty crime'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ deterioration of social cohesion threatens democratic stability and civic engagement.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific deterioration of social cohesion, not deterioration in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретном ухудшении социальной сплочённости, а не об ухудшении в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular social concepts', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные социальные понятия', им нужен 'the'."
+            sentence: "____ tolerance allows people with different beliefs to live side by side peacefully.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'tolerance' is used in its general, generic sense — the sentence is about tolerance as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'tolerance' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'tolerance' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'tolerance' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ consolidation of economic power among multinational corporations raises antitrust concerns.",
+            sentence: "____ equality promised in the new constitution still has not been fully achieved.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're discussing the specific consolidation of economic power among multinational corporations, not consolidation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную консолидацию экономической власти среди многонациональных корпораций, а не консолидацию в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific power + among + particular entities' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретная власть + among + конкретные субъекты' становятся определёнными и требуют 'the'."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'promised in the new constitution' makes 'equality' specific — the sentence refers to this particular equality, not equality in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'promised in the new constitution' делает 'equality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'promised in the new constitution' narrows 'equality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'promised in the new constitution' делает 'equality' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2073,112 +2072,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page4'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ validity of experimental results depends on proper methodology and statistical analysis.",
+            sentence: "____ research conducted by the university team challenged decades of accepted theory.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific validity of experimental results, not validity in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную достоверность экспериментальных результатов, а не достоверность в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific research outcomes' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные результаты исследований' становятся определёнными."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'conducted by the university team' makes 'research' specific — the sentence refers to this particular research, not research in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'conducted by the university team' делает 'research' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'conducted by the university team' narrows 'research' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'conducted by the university team' делает 'research' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ beaver creates sophisticated dam systems that transform entire watershed ecosystems.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to beavers as a species, representing all beavers and their engineering abilities.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на бобров как вид, представляющий всех бобров и их инженерные способности.",
-            incorrectFeedback: "Not quite right. For generic statements about animal species and their ecological impact, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о видах животных и их экологическом воздействии используйте 'the' + единственное число."
+            sentence: "____ experience is often the best teacher, even when the lesson is painful.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'experience' is used in its general, generic sense — the sentence is about experience as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'experience' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'experience' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'experience' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ standardization of professional qualifications facilitates international mobility and recognition.",
-            correctAnswer: "The",
+            sentence: "____ unexpected innovation turned a small startup into a global brand overnight.",
+            correctAnswer: "An",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific standardization of professional qualifications, not standardization in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной стандартизации профессиональных квалификаций, а не о стандартизации в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular qualifications', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные квалификации', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! 'An' is used because 'unexpected innovation' describes one particular kind or instance of innovation — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'An' используется, потому что 'unexpected innovation' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of innovation (as in 'unexpected innovation'), English treats the noun as countable and uses 'An'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'unexpected innovation'), существительное становится исчисляемым и требует артикль 'An'."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ microscope has revolutionized medical diagnostics and biological research capabilities.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to microscopes as scientific instruments, not one specific microscope.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на микроскопы как научные инструменты, а не на один конкретный микроскоп.",
-            incorrectFeedback: "Try again. For generic statements about scientific instruments and their research applications, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о научных инструментах и их исследовательских применениях используйте 'the' + единственное число."
+            sentence: "____ teamwork turns individual talent into results no one could achieve alone.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'teamwork' is used in its general, generic sense — the sentence is about teamwork as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'teamwork' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'teamwork' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'teamwork' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ optimization of supply chain management reduces costs and improves delivery efficiency.",
+            sentence: "____ professionalism shown by the entire hospital staff reassured frightened patients and families alike.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific optimization of supply chain management, not optimization in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную оптимизацию управления цепочкой поставок, а не оптимизацию в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific business processes' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные бизнес-процессы' становятся определёнными и требуют 'the'."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'shown by the entire hospital staff' makes 'professionalism' specific — the sentence refers to this particular professionalism, not professionalism in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the entire hospital staff' делает 'professionalism' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the entire hospital staff' narrows 'professionalism' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the entire hospital staff' делает 'professionalism' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ stethoscope remains an essential diagnostic tool in modern medical practice.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to stethoscopes as medical instruments, not one specific device.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на стетоскопы как медицинские инструменты, а не на одно конкретное устройство.",
-            incorrectFeedback: "Think again. For generic statements about medical instruments and healthcare practice, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о медицинских инструментах и медицинской практике используйте 'the' + единственное число."
+            sentence: "____ feedback helps people improve far faster than praise alone ever could.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'feedback' is used in its general, generic sense — the sentence is about feedback as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'feedback' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'feedback' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'feedback' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ diversification of investment portfolios minimizes financial risks and maximizes returns.",
+            sentence: "____ motivation behind his career change became clear only after his father's illness.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific diversification of investment portfolios, not diversification in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной диверсификации инвестиционных портфелей, а не о диверсификации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular financial instruments', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные финансовые инструменты', они становятся определёнными и нуждаются в 'the'."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'behind his career change' makes 'motivation' specific — the sentence refers to this particular motivation, not motivation in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind his career change' делает 'motivation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind his career change' narrows 'motivation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind his career change' делает 'motivation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ specialization of academic disciplines has led to increased research depth but reduced interdisciplinary collaboration.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific specialization of academic disciplines, not specialization in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную специализацию академических дисциплин, а не специализацию в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific academic areas' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретные академические области', становятся определёнными и требуют 'the'."
+            sentence: "____ rare creativity turned an ordinary product into a cultural phenomenon.",
+            correctAnswer: "A",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'A' is used because 'rare creativity' describes one particular kind or instance of creativity — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'rare creativity' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of creativity (as in 'rare creativity'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'rare creativity'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ commercialization of scientific research raises ethical questions about intellectual property rights.",
-            correctAnswer: "The",
+            sentence: "____ expertise takes years of deliberate practice to develop properly.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific commercialization of scientific research, not commercialization in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретной коммерциализации научных исследований, а не о коммерциализации в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular research activities', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные исследовательские деятельности', им нужен 'the'."
+            correctFeedback: "Correct! No article is needed here because 'expertise' is used in its general, generic sense — the sentence is about expertise as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'expertise' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'expertise' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'expertise' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ professionalization of healthcare services has improved treatment outcomes and patient safety standards.",
+            sentence: "____ leadership shown by the young captain held the team together during the crisis.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're discussing the specific professionalization of healthcare services, not professionalization in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную профессионализацию медицинских услуг, а не профессионализацию в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific service sectors' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные секторы услуг' становятся определёнными и требуют 'the'."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'shown by the young captain' makes 'leadership' specific — the sentence refers to this particular leadership, not leadership in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the young captain' делает 'leadership' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the young captain' narrows 'leadership' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the young captain' делает 'leadership' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2192,112 +2191,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page5'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ transmission of cultural knowledge occurs through storytelling and traditional practices.",
+            sentence: "____ ritual performed before every match calmed the players' nerves.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific transmission of cultural knowledge, not transmission in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную передачу культурных знаний, а не передачу в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific knowledge type' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретный тип знаний' становятся определёнными."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'performed before every match' makes 'ritual' specific — the sentence refers to this particular ritual, not ritual in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'performed before every match' делает 'ritual' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'performed before every match' narrows 'ritual' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'performed before every match' делает 'ritual' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ cello produces deep, rich tones that enhance orchestral performances and solo compositions.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to cellos as musical instruments, not one specific cello.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на виолончели как музыкальные инструменты, а не на одну конкретную виолончель.",
-            incorrectFeedback: "Not quite right. For generic statements about musical instruments and their acoustic properties, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о музыкальных инструментах и их акустических свойствах используйте 'the' + единственное число."
+            sentence: "____ heritage belongs to everyone, not only to the people who created it.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'heritage' is used in its general, generic sense — the sentence is about heritage as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'heritage' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'heritage' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'heritage' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ celebration of national holidays strengthens community bonds and cultural identity.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific celebration of national holidays, not celebration in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном праздновании национальных праздников, а не о праздновании в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular holidays', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные праздники', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ diversity strengthens a society by bringing in new ideas and perspectives.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'diversity' is used in its general, generic sense — the sentence is about diversity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'diversity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'diversity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'diversity' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ guitar has influenced popular music genres across multiple generations and cultures.",
+            sentence: "____ community that gathered after the flood rebuilt the school within a single year.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to guitars as musical instruments, representing the instrument's cultural impact.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на гитары как музыкальные инструменты, представляя культурное влияние инструмента.",
-            incorrectFeedback: "Try again. For generic statements about musical instruments and their cultural influence, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о музыкальных инструментах и их культурном влиянии используйте 'the' + единственное число."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'that gathered after the flood' makes 'community' specific — the sentence refers to this particular community, not community in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that gathered after the flood' делает 'community' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that gathered after the flood' narrows 'community' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that gathered after the flood' делает 'community' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ appreciation of artistic expression varies significantly across different cultural backgrounds.",
-            correctAnswer: "The",
+            sentence: "____ hospitality is often considered a sacred duty in rural cultures.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific appreciation of artistic expression, not appreciation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную оценку художественного выражения, а не оценку в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific expression types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные типы выражения' становятся определёнными и требуют 'the'."
+            correctFeedback: "Correct! No article is needed here because 'hospitality' is used in its general, generic sense — the sentence is about hospitality as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'hospitality' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'hospitality' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'hospitality' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ owl demonstrates exceptional hunting abilities using silent flight and acute hearing.",
+            sentence: "____ folklore surrounding the old mill kept curious children away for generations.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to owls as a species, representing all owls and their hunting adaptations.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на сов как вид, представляющий всех сов и их охотничьи адаптации.",
-            incorrectFeedback: "Think again. For generic statements about bird species and their natural abilities, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах птиц и их природных способностях используйте 'the' + единственное число."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'surrounding the old mill' makes 'folklore' specific — the sentence refers to this particular folklore, not folklore in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'surrounding the old mill' делает 'folklore' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'surrounding the old mill' narrows 'folklore' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'surrounding the old mill' делает 'folklore' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ interpretation of historical events often reflects contemporary political perspectives and biases.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific interpretation of historical events, not interpretation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной интерпретации исторических событий, а не об интерпретации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular events', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные события', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ patriotism should never be confused with blind loyalty to a government.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'patriotism' is used in its general, generic sense — the sentence is about patriotism as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'patriotism' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'patriotism' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'patriotism' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ saxophone adds distinctive jazz elements to both classical and contemporary musical arrangements.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to saxophones as musical instruments, not one specific saxophone.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на саксофоны как музыкальные инструменты, а не на один конкретный саксофон.",
-            incorrectFeedback: "Not quite right. For generic statements about musical instruments and their genre characteristics, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о музыкальных инструментах и их жанровых характеристиках используйте 'the' + единственное число."
+            sentence: "____ centuries-old tradition still shapes how the village celebrates the harvest.",
+            correctAnswer: "A",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'A' is used because 'centuries-old tradition' describes one particular kind or instance of tradition — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'centuries-old tradition' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of tradition (as in 'centuries-old tradition'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'centuries-old tradition'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ evolution of language patterns reflects social changes and technological developments.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific evolution of language patterns, not evolution in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную эволюцию языковых паттернов, а не эволюцию в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular linguistic phenomena', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные лингвистические явления', им нужен 'the'."
+            sentence: "____ nostalgia can make even ordinary childhood memories feel magical.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'nostalgia' is used in its general, generic sense — the sentence is about nostalgia as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'nostalgia' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'nostalgia' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'nostalgia' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ preservation of architectural heritage requires careful balance between modernization and conservation.",
+            sentence: "____ identity she rediscovered after moving abroad gave her a new sense of confidence.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific preservation of architectural heritage, not preservation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном сохранении архитектурного наследия, а не о сохранении в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific heritage types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные типы наследия' становятся определёнными и требуют 'the'."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'she rediscovered after moving abroad' makes 'identity' specific — the sentence refers to this particular identity, not identity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she rediscovered after moving abroad' narrows 'identity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2311,112 +2310,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ acceleration of technological innovation transforms industries at unprecedented rates.",
+            sentence: "____ information leaked from the internal database triggered an immediate government inquiry.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific acceleration of technological innovation, not acceleration in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное ускорение технологических инноваций, а не ускорение в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific innovation types' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные типы инноваций' становятся определёнными."
+            correctFeedback: "Correct! 'The' is required because 'leaked from the internal database' makes 'information' specific — the sentence refers to this particular information, not information in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'leaked from the internal database' делает 'information' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'leaked from the internal database' narrows 'information' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'leaked from the internal database' делает 'information' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ MRI scanner enables detailed imaging of internal body structures without invasive procedures.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to MRI scanners as medical technology, not one specific machine.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на МРТ-сканеры как медицинскую технологию, а не на одну конкретную машину.",
-            incorrectFeedback: "Not quite right. For generic statements about medical imaging technology, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о технологиях медицинской визуализации используйте 'the' + единственное число."
+            sentence: "____ discovery often happens by accident rather than by careful planning.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'discovery' is used in its general, generic sense — the sentence is about discovery as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'discovery' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'discovery' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'discovery' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ development of renewable energy technologies addresses climate change and energy security concerns.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific development of renewable energy technologies, not development in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном развитии технологий возобновляемой энергии, а не о развитии в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular technologies', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные технологии', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ new technology allowed doctors to detect the disease years earlier than before.",
+            correctAnswer: "A",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'A' is used because 'new technology' describes one particular kind or instance of technology — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'new technology' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of technology (as in 'new technology'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'new technology'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ GPS device has revolutionized navigation and location-based services worldwide.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to GPS devices as navigation technology, representing the technology as a whole.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на GPS-устройства как навигационную технологию, представляющую технологию в целом.",
-            incorrectFeedback: "Try again. For generic statements about navigation technology and global systems, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о навигационных технологиях и глобальных системах используйте 'the' + единственное число."
+            sentence: "____ progress rarely happens in a straight line; setbacks are part of the process.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'progress' is used in its general, generic sense — the sentence is about progress as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'progress' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'progress' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'progress' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ miniaturization of electronic components enables portable devices and wearable technology.",
+            sentence: "____ evidence presented at the trial convinced even the most skeptical jurors.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific miniaturization of electronic components, not miniaturization in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную миниатюризацию электронных компонентов, а не миниатюризацию в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific component types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные типы компонентов' становятся определёнными и требуют 'the'."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'presented at the trial' makes 'evidence' specific — the sentence refers to this particular evidence, not evidence in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'presented at the trial' делает 'evidence' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'presented at the trial' narrows 'evidence' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'presented at the trial' делает 'evidence' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ X-ray machine allows medical professionals to examine bone structures and detect injuries.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to X-ray machines as diagnostic equipment, not one specific machine.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на рентгеновские аппараты как диагностическое оборудование, а не на одну конкретную машину.",
-            incorrectFeedback: "Think again. For generic statements about medical diagnostic equipment, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о медицинском диагностическом оборудовании используйте 'the' + единственное число."
+            sentence: "____ automation has quietly replaced thousands of repetitive factory jobs.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'automation' is used in its general, generic sense — the sentence is about automation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'automation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'automation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'automation' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ automation of manufacturing processes increases productivity while reducing human error.",
+            sentence: "____ curiosity that drove Darwin's early travels eventually reshaped all of biology.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific automation of manufacturing processes, not automation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной автоматизации производственных процессов, а не об автоматизации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular processes', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные процессы', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! 'The' is required because 'that drove Darwin's early travels' makes 'curiosity' specific — the sentence refers to this particular curiosity, not curiosity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that drove Darwin's early travels' делает 'curiosity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that drove Darwin's early travels' narrows 'curiosity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that drove Darwin's early travels' делает 'curiosity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ fiber optic cable transmits data at light speed over vast distances with minimal signal loss.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to fiber optic cables as communication technology, representing the technology category.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на оптоволоконные кабели как технологию связи, представляющую категорию технологий.",
-            incorrectFeedback: "Not quite right. For generic statements about communication infrastructure and data transmission, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о коммуникационной инфраструктуре и передаче данных используйте 'the' + единственное число."
+            sentence: "____ remarkable precision separated her work from every other applicant's.",
+            correctAnswer: "A",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'A' is used because 'remarkable precision' describes one particular kind or instance of precision — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'remarkable precision' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of precision (as in 'remarkable precision'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'remarkable precision'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ digitization of medical records improves patient care coordination and treatment efficiency.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific digitization of medical records, not digitization in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную оцифровку медицинских записей, а не оцифровку в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular record types', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные типы записей', им нужен 'the'."
+            sentence: "____ logic alone cannot solve problems that are fundamentally emotional.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'logic' is used in its general, generic sense — the sentence is about logic as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'logic' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'logic' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'logic' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ advancement of space exploration technology expands human understanding of the universe.",
+            sentence: "____ efficiency of the new assembly line impressed investors from the very first quarter.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific advancement of space exploration technology, not advancement in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном развитии технологий космических исследований, а не о развитии в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific exploration technologies' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные технологии исследований' становятся определёнными и требуют 'the'."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'of the new assembly line' makes 'efficiency' specific — the sentence refers to this particular efficiency, not efficiency in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the new assembly line' narrows 'efficiency' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2430,112 +2429,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ development of social skills begins in early childhood through family interactions.",
+            sentence: "____ rivalry between the two neighbouring towns dates back more than a century.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific development of social skills, not development in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное развитие социальных навыков, а не развитие в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific skill types' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные типы навыков' становятся определёнными."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'between the two neighbouring towns' makes 'rivalry' specific — the sentence refers to this particular rivalry, not rivalry in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'between the two neighbouring towns' делает 'rivalry' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between the two neighbouring towns' narrows 'rivalry' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between the two neighbouring towns' делает 'rivalry' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ dog has been humanity's loyal companion for thousands of years across all cultures.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to dogs as a species, representing all dogs and their relationship with humans.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на собак как вид, представляющий всех собак и их отношения с людьми.",
-            incorrectFeedback: "Not quite right. For generic statements about animal species and their historical relationships with humans, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о видах животных и их исторических отношениях с людьми используйте 'the' + единственное число."
+            sentence: "____ gratitude turns whatever we already have into more than enough.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'gratitude' is used in its general, generic sense — the sentence is about gratitude as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'gratitude' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'gratitude' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'gratitude' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ formation of personal identity occurs through social experiences and cultural influences.",
-            correctAnswer: "The",
+            sentence: "____ empathy allows people to understand pain they have never personally experienced.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific formation of personal identity, not formation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном формировании личностной идентичности, а не о формировании в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular identity types', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные типы идентичности', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! No article is needed here because 'empathy' is used in its general, generic sense — the sentence is about empathy as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'empathy' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'empathy' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'empathy' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ mobile phone has transformed how people maintain relationships and share information daily.",
+            sentence: "____ generosity shown by complete strangers after the fire restored the family's faith in their neighbours.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to mobile phones as communication technology, representing their social impact.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на мобильные телефоны как технологию связи, представляющую их социальное воздействие.",
-            incorrectFeedback: "Try again. For generic statements about communication devices and social behavior, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о устройствах связи и социальном поведении используйте 'the' + единственное число."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'shown by complete strangers after the fire' makes 'generosity' specific — the sentence refers to this particular generosity, not generosity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by complete strangers after the fire' делает 'generosity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by complete strangers after the fire' narrows 'generosity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by complete strangers after the fire' делает 'generosity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ establishment of trust between individuals requires consistent actions and honest communication.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific establishment of trust between individuals, not establishment in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное установление доверия между людьми, а не установление в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific emotional bonds + between + particular groups' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные эмоциональные связи + between + конкретные группы' становятся определёнными и требуют 'the'."
+            sentence: "____ cooperation between rivals is often what finally solves the hardest problems.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'cooperation' is used in its general, generic sense — the sentence is about cooperation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'cooperation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'cooperation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'cooperation' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ cat demonstrates independent behavior while maintaining affectionate bonds with human families.",
+            sentence: "____ forgiveness she finally offered her father took nearly twenty years to arrive.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to cats as a species, representing all cats and their behavioral characteristics.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на кошек как вид, представляющий всех кошек и их поведенческие характеристики.",
-            incorrectFeedback: "Think again. For generic statements about animal species and their personality traits, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах животных и их личностных качествах используйте 'the' + единственное число."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'she finally offered her father' makes 'forgiveness' specific — the sentence refers to this particular forgiveness, not forgiveness in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she finally offered her father' делает 'forgiveness' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she finally offered her father' narrows 'forgiveness' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she finally offered her father' делает 'forgiveness' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ cultivation of empathy enhances interpersonal relationships and community cooperation.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific cultivation of empathy, not cultivation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном развитии эмпатии, а не о развитии в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular emotional qualities', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные эмоциональные качества', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ humility allows truly skilled people to keep on learning.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'humility' is used in its general, generic sense — the sentence is about humility as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'humility' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'humility' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'humility' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ acquisition of language skills demonstrates remarkable human cognitive abilities and social adaptation.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific acquisition of language skills, not acquisition in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное приобретение языковых навыков, а не приобретение в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific cognitive abilities' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретные когнитивные способности', становятся определёнными и требуют 'the'."
+            sentence: "____ fierce loyalty to his hometown team never once faded.",
+            correctAnswer: "A",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'A' is used because 'fierce loyalty' describes one particular kind or instance of loyalty — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'fierce loyalty' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of loyalty (as in 'fierce loyalty'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'fierce loyalty'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ expression of creativity varies widely among individuals and cultural groups worldwide.",
-            correctAnswer: "The",
+            sentence: "____ jealousy can quietly poison even the strongest friendships.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific expression of creativity, not expression in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретном выражении творчества, а не о выражении в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular human traits', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные человеческие качества', им нужен 'the'."
+            correctFeedback: "Correct! No article is needed here because 'jealousy' is used in its general, generic sense — the sentence is about jealousy as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'jealousy' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'jealousy' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'jealousy' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ maintenance of friendships requires mutual respect, understanding, and regular communication.",
+            sentence: "____ trust built between the two nations took decades of careful diplomacy to establish.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're discussing the specific maintenance of friendships, not maintenance in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное поддержание дружеских отношений, а не поддержание в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific relationship types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные типы отношений' становятся определёнными и требуют 'the'."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'built between the two nations' makes 'trust' specific — the sentence refers to this particular trust, not trust in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'built between the two nations' делает 'trust' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'built between the two nations' narrows 'trust' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'built between the two nations' делает 'trust' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2549,112 +2548,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page8'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ protection of endangered species requires international cooperation and conservation funding.",
+            sentence: "____ sustainability of the region's fishing industry depends entirely on strict seasonal limits.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific protection of endangered species, not protection in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную защиту исчезающих видов, а не защиту в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific animal categories' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные категории животных' становятся определёнными."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'of the region's fishing industry' makes 'sustainability' specific — the sentence refers to this particular sustainability, not sustainability in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the region's fishing industry' делает 'sustainability' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the region's fishing industry' narrows 'sustainability' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the region's fishing industry' делает 'sustainability' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ solar panel converts sunlight into electricity using photovoltaic cells and sustainable technology.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to solar panels as renewable energy technology, not one specific panel.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на солнечные панели как технологию возобновляемой энергии, а не на одну конкретную панель.",
-            incorrectFeedback: "Not quite right. For generic statements about renewable energy devices, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений об устройствах возобновляемой энергии используйте 'the' + единственное число."
+            sentence: "____ waste harms ecosystems long after its source has disappeared.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'waste' is used in its general, generic sense — the sentence is about waste as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'waste' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'waste' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'waste' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ reduction of carbon emissions must become a priority for governments and industries worldwide.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific reduction of carbon emissions, not reduction in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном сокращении выбросов углерода, а не о сокращении в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular emission types', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные типы выбросов', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ severe drought forced thousands of farmers to abandon their land.",
+            correctAnswer: "A",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'A' is used because 'severe drought' describes one particular kind or instance of drought — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'severe drought' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of drought (as in 'severe drought'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'severe drought'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ recycling bin helps households separate waste materials for proper environmental processing.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to recycling bins as waste management tools, representing the concept as a whole.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на контейнеры для переработки как инструменты управления отходами, представляющие концепцию в целом.",
-            incorrectFeedback: "Try again. For generic statements about environmental tools and waste management, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений об экологических инструментах и управлении отходами используйте 'the' + единственное число."
+            sentence: "____ biodiversity collapses quickly once a single key species disappears.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'biodiversity' is used in its general, generic sense — the sentence is about biodiversity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'biodiversity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'biodiversity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'biodiversity' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ contamination of water sources poses serious health risks to communities and wildlife.",
+            sentence: "____ conservation of the coral reef became a priority after the first mass bleaching event.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific contamination of water sources, not contamination in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное загрязнение водных источников, а не загрязнение в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific environmental resources' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные экологические ресурсы' становятся определёнными и требуют 'the'."
+            correctFeedback: "Correct! 'The' is required because 'of the coral reef' makes 'conservation' specific — the sentence refers to this particular conservation, not conservation in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the coral reef' делает 'conservation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the coral reef' narrows 'conservation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the coral reef' делает 'conservation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ bee plays a vital role in pollinating flowers and maintaining agricultural productivity.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to bees as a species, representing all bees and their ecological importance.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на пчёл как вид, представляющий всех пчёл и их экологическую важность.",
-            incorrectFeedback: "Think again. For generic statements about insect species and their environmental roles, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений о видах насекомых и их экологических ролях используйте 'the' + единственное число."
+            sentence: "____ deforestation destroys habitats far faster than new forests can ever grow.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'deforestation' is used in its general, generic sense — the sentence is about deforestation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'deforestation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'deforestation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'deforestation' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ expansion of urban areas often conflicts with natural habitat preservation efforts.",
+            sentence: "____ resilience shown by the coral after the storm surprised the marine biologists.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific expansion of urban areas, not expansion in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном расширении городских территорий, а не о расширении в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular geographical areas', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные географические области', они становятся определёнными и нуждаются в 'the'."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'shown by the coral after the storm' makes 'resilience' specific — the sentence refers to this particular resilience, not resilience in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by the coral after the storm' делает 'resilience' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the coral after the storm' narrows 'resilience' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the coral after the storm' делает 'resilience' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ electric car produces zero direct emissions and reduces dependence on fossil fuels.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to electric cars as sustainable transportation, representing the technology category.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на электромобили как устойчивый транспорт, представляющие категорию технологий.",
-            incorrectFeedback: "Not quite right. For generic statements about sustainable transportation technology, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о технологиях устойчивого транспорта используйте 'the' + единственное число."
+            sentence: "____ hidden pollution slowly poisoned the groundwater beneath the town.",
+            correctAnswer: "A",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'A' is used because 'hidden pollution' describes one particular kind or instance of pollution — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'hidden pollution' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of pollution (as in 'hidden pollution'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'hidden pollution'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ cultivation of organic food supports environmental health and reduces chemical pesticide usage.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific cultivation of organic food, not cultivation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное выращивание органической пищи, а не выращивание в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular food types', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные типы пищи', им нужен 'the'."
+            sentence: "____ erosion strips away fertile topsoil that took centuries to form.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'erosion' is used in its general, generic sense — the sentence is about erosion as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'erosion' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'erosion' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'erosion' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ preservation of forest ecosystems prevents soil erosion and maintains biodiversity balance.",
+            sentence: "____ contamination found in the local water supply forced the town to shut down its wells.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific preservation of forest ecosystems, not preservation in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном сохранении лесных экосистем, а не о сохранении в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific ecosystem types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные типы экосистем' становятся определёнными и требуют 'the'."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'found in the local water supply' makes 'contamination' specific — the sentence refers to this particular contamination, not contamination in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'found in the local water supply' делает 'contamination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'found in the local water supply' narrows 'contamination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'found in the local water supply' делает 'contamination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2668,112 +2667,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page9'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ implementation of artificial intelligence transforms business operations and decision-making processes.",
+            sentence: "____ imagination behind the film's alien landscapes took the design team almost two years to perfect.",
             correctAnswer: "The",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific implementation of artificial intelligence, not implementation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное внедрение искусственного интеллекта, а не внедрение в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific technologies' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные технологии' становятся определёнными."
+            correctFeedback: "Correct! 'The' is required because 'behind the film's alien landscapes' makes 'imagination' specific — the sentence refers to this particular imagination, not imagination in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind the film's alien landscapes' делает 'imagination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the film's alien landscapes' narrows 'imagination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the film's alien landscapes' делает 'imagination' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ smartwatch monitors health metrics and provides convenient access to digital notifications.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to smartwatches as wearable technology, not one specific device.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на умные часы как носимую технологию, а не на одно конкретное устройство.",
-            incorrectFeedback: "Not quite right. For generic statements about wearable technology and health monitoring, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений о носимых технологиях и мониторинге здоровья используйте 'the' + единственное число."
+            sentence: "____ foresight separates leaders who merely react from leaders who actually plan ahead.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'foresight' is used in its general, generic sense — the sentence is about foresight as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'foresight' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'foresight' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'foresight' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ evolution of quantum computing promises to solve complex mathematical problems efficiently.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific evolution of quantum computing, not evolution in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной эволюции квантовых вычислений, а не об эволюции в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular computing technologies', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные вычислительные технологии', они становятся определёнными и нуждаются в 'the'."
+            sentence: "____ adaptability matters more in a changing job market than any single fixed skill.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'adaptability' is used in its general, generic sense — the sentence is about adaptability as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'adaptability' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'adaptability' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'adaptability' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ tablet computer has revolutionized digital reading and portable entertainment consumption.",
+            sentence: "____ entrepreneurship behind the city's tech boom attracted investors from across the country.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to tablet computers as mobile technology, representing the device category.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на планшетные компьютеры как мобильную технологию, представляющую категорию устройств.",
-            incorrectFeedback: "Try again. For generic statements about mobile computing devices and digital media, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о мобильных вычислительных устройствах и цифровых медиа используйте 'the' + единственное число."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'behind the city's tech boom' makes 'entrepreneurship' specific — the sentence refers to this particular entrepreneurship, not entrepreneurship in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind the city's tech boom' делает 'entrepreneurship' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the city's tech boom' narrows 'entrepreneurship' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the city's tech boom' делает 'entrepreneurship' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ integration of biotechnology with medicine creates new therapeutic possibilities and treatments.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific integration of biotechnology with medicine, not integration in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретную интеграцию биотехнологий с медициной, а не интеграцию в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific technology + with + particular field' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретная технология + with + конкретная область' становятся определёнными и требуют 'the'."
+            sentence: "____ digitalization has changed how small businesses reach customers almost overnight.",
+            correctAnswer: "no article",
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! No article is needed here because 'digitalization' is used in its general, generic sense — the sentence is about digitalization as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'digitalization' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'digitalization' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'digitalization' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ gaming console delivers immersive entertainment experiences through advanced graphics and interactive gameplay.",
+            sentence: "____ versatility she showed by switching between three different roles impressed the entire management board.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct for generic reference to gaming consoles as entertainment technology, not one specific console.",
-            correctFeedbackRu: "Отлично! 'The' правильно для общей ссылки на игровые консоли как развлекательную технологию, а не на одну конкретную консоль.",
-            incorrectFeedback: "Think again. For generic statements about gaming technology and digital entertainment, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Для общих утверждений об игровых технологиях и цифровых развлечениях используйте 'the' + единственное число."
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'The' is required because 'she showed by switching between three different roles' makes 'versatility' specific — the sentence refers to this particular versatility, not versatility in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'she showed by switching between three different roles' делает 'versatility' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she showed by switching between three different roles' narrows 'versatility' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she showed by switching between three different roles' делает 'versatility' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ personalization of digital services adapts user experiences based on individual preferences and behavior.",
-            correctAnswer: "The",
+            sentence: "____ resourcefulness often matters more in a crisis than any amount of formal training.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're referring to the specific personalization of digital services, not personalization in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретной персонализации цифровых услуг, а не о персонализации в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular service types', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные типы услуг', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! No article is needed here because 'resourcefulness' is used in its general, generic sense — the sentence is about resourcefulness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'resourcefulness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'resourcefulness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'resourcefulness' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ voice assistant responds to spoken commands and provides information through natural language processing.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to voice assistants as AI technology, representing the technology category.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на голосовых помощников как технологию ИИ, представляющую категорию технологий.",
-            incorrectFeedback: "Not quite right. For generic statements about AI-powered devices and speech recognition, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений об устройствах с ИИ и распознавании речи используйте 'the' + единственное число."
+            sentence: "____ bold initiative to cut plastic packaging doubled the company's online sales.",
+            correctAnswer: "A",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'A' is used because 'bold initiative' describes one particular kind or instance of initiative — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'bold initiative' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of initiative (as in 'bold initiative'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'bold initiative'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ commercialization of space technology opens new opportunities for scientific research and exploration.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific commercialization of space technology, not commercialization in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретную коммерциализацию космических технологий, а не коммерциализацию в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular technology sectors', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные технологические секторы', им нужен 'the'."
+            sentence: "____ collaboration between rival labs eventually produced the breakthrough vaccine.",
+            correctAnswer: "no article",
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! No article is needed here because 'collaboration' is used in its general, generic sense — the sentence is about collaboration as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'collaboration' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'collaboration' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'collaboration' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ standardization of global communication protocols facilitates seamless international data exchange.",
+            sentence: "____ ingenuity behind the makeshift water filter saved the entire village during the emergency.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific standardization of global communication protocols, not standardization in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной стандартизации глобальных коммуникационных протоколов, а не о стандартизации в общем.",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific protocol types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные типы протоколов' становятся определёнными и требуют 'the'."
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! 'The' is required because 'behind the makeshift water filter' makes 'ingenuity' specific — the sentence refers to this particular ingenuity, not ingenuity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the makeshift water filter' narrows 'ingenuity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2787,112 +2786,112 @@ window.grammarExercises['articles']['articles-abstract-nouns-gap-page10'] = {
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ alleviation of global poverty requires coordinated international efforts and sustainable development programs.",
+            sentence: "____ globalization of the fashion industry pushed many small local tailors out of business.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is correct because we're discussing the specific alleviation of global poverty, not alleviation in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное облегчение глобальной бедности, а не облегчение в общем.",
-            incorrectFeedback: "Try again. Use 'the' because abstract nouns followed by 'of + specific global issues' become definite.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'the', потому что абстрактные существительные с 'of + конкретные глобальные проблемы' становятся определёнными."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'of the fashion industry' makes 'globalization' specific — the sentence refers to this particular globalization, not globalization in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'of the fashion industry' делает 'globalization' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the fashion industry' narrows 'globalization' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the fashion industry' делает 'globalization' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ airplane has made international travel accessible and connected distant cultures worldwide.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used for generic reference to airplanes as aviation technology, representing their global impact on connectivity.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на самолёты как авиационную технологию, представляющую их глобальное влияние на связность.",
-            incorrectFeedback: "Not quite right. For generic statements about aviation technology and global connectivity, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Для общих утверждений об авиационной технологии и глобальной связности используйте 'the' + единственное число."
+            sentence: "____ famine rarely results from a lack of food alone; poor distribution matters just as much.",
+            correctAnswer: "no article",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! No article is needed here because 'famine' is used in its general, generic sense — the sentence is about famine as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'famine' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'famine' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'famine' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ facilitation of cultural exchange promotes mutual understanding and international cooperation.",
-            correctAnswer: "The",
+            sentence: "____ growing tension between the two neighbouring countries worried diplomats for months.",
+            correctAnswer: "A",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is needed because we're referring to the specific facilitation of cultural exchange, not facilitation in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы говорим о конкретном содействии культурному обмену, а не о содействии в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are specified by 'of + particular exchange types', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные уточняются с помощью 'of + конкретные типы обмена', они становятся определёнными и нуждаются в 'the'."
+            correctFeedback: "Correct! 'A' is used because 'growing tension' describes one particular kind or instance of tension — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'growing tension' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of tension (as in 'growing tension'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'growing tension'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ ship has enabled global trade and cultural exchange throughout human history.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used for generic reference to ships as maritime transportation, representing their historical role in civilization.",
-            correctFeedbackRu: "Отлично! 'The' используется для общей ссылки на корабли как морской транспорт, представляющий их историческую роль в цивилизации.",
-            incorrectFeedback: "Try again. For generic statements about maritime technology and historical trade, use 'the' + singular noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Для общих утверждений о морских технологиях и исторической торговле используйте 'the' + единственное число."
+            sentence: "____ interdependence among the world's economies means a crisis rarely stays local for long.",
+            correctAnswer: "no article",
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! No article is needed here because 'interdependence' is used in its general, generic sense — the sentence is about interdependence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'interdependence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'interdependence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'interdependence' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ advancement of medical research extends human lifespan and improves quality of life globally.",
+            sentence: "____ diplomacy practised by the retiring ambassador prevented the dispute from turning into open conflict.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're discussing the specific advancement of medical research, not advancement in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы обсуждаем конкретное развитие медицинских исследований, а не развитие в общем.",
-            incorrectFeedback: "Not quite. Abstract nouns with 'of + specific research fields' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем. Абстрактные существительные с 'of + конкретные области исследований' становятся определёнными и требуют 'the'."
+            options: ["no article", "An", "The", "A"],
+            correctFeedback: "Correct! 'The' is required because 'practised by the retiring ambassador' makes 'diplomacy' specific — the sentence refers to this particular diplomacy, not diplomacy in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'practised by the retiring ambassador' делает 'diplomacy' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'practised by the retiring ambassador' narrows 'diplomacy' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'practised by the retiring ambassador' делает 'diplomacy' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ establishment of international law helps resolve conflicts and maintain peaceful relations between nations.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're referring to the specific establishment of international law, not establishment in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы говорим о конкретном установлении международного права, а не об установлении в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular legal systems', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные правовые системы', им нужен 'the'."
+            sentence: "____ multiculturalism shapes the everyday life of almost every major city today.",
+            correctAnswer: "no article",
+            options: ["An", "The", "no article", "A"],
+            correctFeedback: "Correct! No article is needed here because 'multiculturalism' is used in its general, generic sense — the sentence is about multiculturalism as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'multiculturalism' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'multiculturalism' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'multiculturalism' используется в общем смысле."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ dissemination of scientific knowledge accelerates technological progress and educational development worldwide.",
+            sentence: "____ solidarity shown by neighbouring countries after the earthquake brought aid within hours of the disaster.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is needed because we're discussing the specific dissemination of scientific knowledge, not dissemination in general.",
-            correctFeedbackRu: "Отлично! 'The' нужен, потому что мы обсуждаем конкретное распространение научных знаний, а не распространение в общем.",
-            incorrectFeedback: "Try again. When abstract nouns are specified by 'of + particular knowledge types', they become definite and need 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Когда абстрактные существительные уточняются с помощью 'of + конкретные типы знаний', они становятся определёнными и нуждаются в 'the'."
+            options: ["A", "The", "no article", "An"],
+            correctFeedback: "Correct! 'The' is required because 'shown by neighbouring countries after the earthquake' makes 'solidarity' specific — the sentence refers to this particular solidarity, not solidarity in general.",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'shown by neighbouring countries after the earthquake' делает 'solidarity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by neighbouring countries after the earthquake' narrows 'solidarity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by neighbouring countries after the earthquake' делает 'solidarity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ enhancement of global communication networks reduces geographical barriers and promotes international understanding.",
-            correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Perfect! 'The' is used because we're referring to the specific enhancement of global communication networks, not enhancement in general.",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретном улучшении глобальных коммуникационных сетей, а не об улучшении в общем.",
-            incorrectFeedback: "Not quite right. Abstract nouns followed by 'of + specific network types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Не совсем правильно. Абстрактные существительные, за которыми следует 'of + конкретные типы сетей', становятся определёнными и требуют 'the'."
+            sentence: "____ growing disparity between the two neighbourhoods became impossible to ignore.",
+            correctAnswer: "A",
+            options: ["no article", "A", "An", "The"],
+            correctFeedback: "Correct! 'A' is used because 'growing disparity' describes one particular kind or instance of disparity — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! Артикль 'A' используется, потому что 'growing disparity' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of disparity (as in 'growing disparity'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'growing disparity'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Complete the sentence with the correct article:",
             questionRu: "Заполните предложение правильным артиклем:",
-            sentence: "____ recognition of human rights establishes fundamental principles for dignity and equality worldwide.",
-            correctAnswer: "The",
+            sentence: "____ migration has shaped the culture of coastal cities for centuries.",
+            correctAnswer: "no article",
             options: ["The", "A", "An", "no article"],
-            correctFeedback: "Great! 'The' is correct because we're discussing the specific recognition of human rights, not recognition in general.",
-            correctFeedbackRu: "Отлично! 'The' правильно, потому что мы обсуждаем конкретное признание прав человека, а не признание в общем.",
-            incorrectFeedback: "Think again. When abstract nouns are made specific by 'of + particular rights categories', they need 'the'.",
-            incorrectFeedbackRu: "Подумайте ещё раз. Когда абстрактные существительные становятся конкретными благодаря 'of + конкретные категории прав', им нужен 'the'."
+            correctFeedback: "Correct! No article is needed here because 'migration' is used in its general, generic sense — the sentence is about migration as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! Здесь артикль не нужен, потому что 'migration' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'migration' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'migration' используется в общем смысле."
         },
         {
             question: "Fill in the blank with the correct article:",
             questionRu: "Заполните пропуск правильным артиклем:",
-            sentence: "____ harmonization of international standards simplifies global trade and ensures product quality consistency.",
+            sentence: "____ inflation that followed the oil crisis wiped out a decade of ordinary families' savings.",
             correctAnswer: "The",
-            options: ["The", "A", "An", "no article"],
-            correctFeedback: "Excellent! 'The' is used because we're referring to the specific harmonization of international standards, not harmonization in general. You've completed all 10 pages of Articles with Abstract Nouns Fill in the Gaps exercises!",
-            correctFeedbackRu: "Отлично! 'The' используется, потому что мы говорим о конкретной гармонизации международных стандартов, а не о гармонизации в общем. Вы завершили все 10 страниц упражнений Fill in the Gaps на тему Артикли с абстрактными существительными!",
-            incorrectFeedback: "Try again. Abstract nouns with 'of + specific standard types' become definite and require 'the'.",
-            incorrectFeedbackRu: "Попробуйте снова. Абстрактные существительные с 'of + конкретные типы стандартов' становятся определёнными и требуют 'the'."
+            options: ["A", "no article", "The", "An"],
+            correctFeedback: "Correct! 'The' is required because 'that followed the oil crisis' makes 'inflation' specific — the sentence refers to this particular inflation, not inflation in general. You've completed all 10 pages of Articles with Abstract Nouns Fill in the Gaps exercises!",
+            correctFeedbackRu: "Верно! Нужен артикль 'the', потому что уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще. Вы завершили все 10 страниц упражнений Fill in the Gaps на тему Артикли с абстрактными существительными!",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that followed the oil crisis' narrows 'inflation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -2917,102 +2916,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "significance", "of", "renewable", "energy", "grows", "every", "year."],
-            correctAnswer: "The significance of renewable energy grows every year.",
-            correctFeedback: "Perfect! 'The significance of renewable energy grows every year.' is correct. Excellent use of 'the' with abstract noun + 'of' phrase!",
-            correctFeedbackRu: "Отлично! 'The significance of renewable energy grows every year.' верно. Прекрасное использование 'the' с абстрактным существительным + фраза с 'of'!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific concept + verb + time expression.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретное понятие + глагол + выражение времени."
+            words: ["Education", "opens", "doors", "that", "would", "otherwise", "stay", "closed", "for", "many", "young", "people."],
+            correctAnswer: "Education opens doors that would otherwise stay closed for many young people.",
+            correctFeedback: "Correct! 'Education opens doors that would otherwise stay closed for many young people.' is right. No article is needed here because 'education' is used in its general, generic sense — the sentence is about education as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Education opens doors that would otherwise stay closed for many young people.' — правильный вариант. Здесь артикль не нужен, потому что 'education' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'education' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'education' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "tiger", "is", "an", "endangered", "species", "in", "many", "regions."],
-            correctAnswer: "The tiger is an endangered species in many regions.",
-            correctFeedback: "Excellent! 'The tiger is an endangered species in many regions.' is correct. Great generic usage of 'the' with animal species!",
-            correctFeedbackRu: "Отлично! 'The tiger is an endangered species in many regions.' верно. Прекрасное общее употребление 'the' с видом животных!",
-            incorrectFeedback: "Not quite right. Remember: The + animal species + is + an + adjective + noun + location phrase.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид животного + is + an + прилагательное + существительное + фраза места."
+            words: ["The", "hard", "work", "the", "whole", "team", "put", "into", "the", "launch", "finally", "paid", "off", "on", "opening", "night."],
+            correctAnswer: "The hard work the whole team put into the launch finally paid off on opening night.",
+            correctFeedback: "Correct! 'The hard work the whole team put into the launch finally paid off on opening night.' is right. 'The' is required because 'the whole team put into the launch' makes 'hard work' specific — the sentence refers to this particular hard work, not hard work in general.",
+            correctFeedbackRu: "Верно! 'The hard work the whole team put into the launch finally paid off on opening night.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'the whole team put into the launch' делает 'hard work' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'the whole team put into the launch' narrows 'hard work' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'the whole team put into the launch' делает 'hard work' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "appreciation", "of", "classical", "literature", "enhances", "critical", "thinking", "skills."],
-            correctAnswer: "The appreciation of classical literature enhances critical thinking skills.",
-            correctFeedback: "Great! 'The appreciation of classical literature enhances critical thinking skills.' is correct. Perfect use of 'the' with abstract concept!",
-            correctFeedbackRu: "Отлично! 'The appreciation of classical literature enhances critical thinking skills.' верно. Идеальное использование 'the' с абстрактным понятием!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific subject + verb + object phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретный предмет + глагол + дополнение."
+            words: ["Courage", "is", "not", "the", "absence", "of", "fear", "but", "the", "willingness", "to", "act", "despite", "it."],
+            correctAnswer: "Courage is not the absence of fear but the willingness to act despite it.",
+            correctFeedback: "Correct! 'Courage is not the absence of fear but the willingness to act despite it.' is right. No article is needed here because 'courage' is used in its general, generic sense — the sentence is about courage as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Courage is not the absence of fear but the willingness to act despite it.' — правильный вариант. Здесь артикль не нужен, потому что 'courage' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'courage' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'courage' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "elephant", "demonstrates", "remarkable", "intelligence", "and", "emotional", "depth."],
-            correctAnswer: "The elephant demonstrates remarkable intelligence and emotional depth.",
-            correctFeedback: "Perfect! 'The elephant demonstrates remarkable intelligence and emotional depth.' is correct. Excellent generic reference to elephants as a species!",
-            correctFeedbackRu: "Отлично! 'The elephant demonstrates remarkable intelligence and emotional depth.' верно. Отличная общая ссылка на слонов как вид!",
-            incorrectFeedback: "Not quite. Remember: The + animal species + verb + adjective + noun + and + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + вид животного + глагол + прилагательное + существительное + and + прилагательное + существительное."
+            words: ["Wisdom", "comes", "with", "experience,", "not", "simply", "with", "age."],
+            correctAnswer: "Wisdom comes with experience, not simply with age.",
+            correctFeedback: "Correct! 'Wisdom comes with experience, not simply with age.' is right. No article is needed here because 'wisdom' is used in its general, generic sense — the sentence is about wisdom as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Wisdom comes with experience, not simply with age.' — правильный вариант. Здесь артикль не нужен, потому что 'wisdom' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'wisdom' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'wisdom' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "mastery", "of", "digital", "skills", "determines", "professional", "success", "today."],
-            correctAnswer: "The mastery of digital skills determines professional success today.",
-            correctFeedback: "Excellent! 'The mastery of digital skills determines professional success today.' is correct. Great use of abstract noun with specific skills!",
-            correctFeedbackRu: "Отлично! 'The mastery of digital skills determines professional success today.' верно. Прекрасное использование абстрактного существительного с конкретными навыками!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific skills + verb + adjective + noun + time.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретные навыки + глагол + прилагательное + существительное + время."
+            words: ["The", "patience", "he", "showed", "with", "his", "youngest", "students", "earned", "him", "great", "respect."],
+            correctAnswer: "The patience he showed with his youngest students earned him great respect.",
+            correctFeedback: "Correct! 'The patience he showed with his youngest students earned him great respect.' is right. 'The' is required because 'he showed with his youngest students' makes 'patience' specific — the sentence refers to this particular patience, not patience in general.",
+            correctFeedbackRu: "Верно! 'The patience he showed with his youngest students earned him great respect.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'he showed with his youngest students' делает 'patience' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'he showed with his youngest students' narrows 'patience' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'he showed with his youngest students' делает 'patience' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "whale", "migrates", "thousands", "of", "miles", "across", "ocean", "basins."],
-            correctAnswer: "The whale migrates thousands of miles across ocean basins.",
-            correctFeedback: "Great! 'The whale migrates thousands of miles across ocean basins.' is correct. Perfect generic usage representing all whales!",
-            correctFeedbackRu: "Отлично! 'The whale migrates thousands of miles across ocean basins.' верно. Идеальное общее употребление, представляющее всех китов!",
-            incorrectFeedback: "Not quite right. Remember: The + animal species + verb + distance + across + location.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид животного + глагол + расстояние + across + место."
+            words: ["Honesty", "builds", "trust", "that", "no", "amount", "of", "charm", "can", "replace."],
+            correctAnswer: "Honesty builds trust that no amount of charm can replace.",
+            correctFeedback: "Correct! 'Honesty builds trust that no amount of charm can replace.' is right. No article is needed here because 'honesty' is used in its general, generic sense — the sentence is about honesty as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Honesty builds trust that no amount of charm can replace.' — правильный вариант. Здесь артикль не нужен, потому что 'honesty' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'honesty' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'honesty' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "cultivation", "of", "artistic", "talent", "requires", "patience", "and", "dedication."],
-            correctAnswer: "The cultivation of artistic talent requires patience and dedication.",
-            correctFeedback: "Perfect! 'The cultivation of artistic talent requires patience and dedication.' is correct. Excellent use of 'the' with abstract process!",
-            correctFeedbackRu: "Отлично! 'The cultivation of artistic talent requires patience and dedication.' верно. Прекрасное использование 'the' с абстрактным процессом!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific talent + verb + qualities.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретный талант + глагол + качества."
+            words: ["The", "kindness", "shown", "by", "the", "strangers", "who", "helped", "her", "restored", "her", "faith", "in", "people."],
+            correctAnswer: "The kindness shown by the strangers who helped her restored her faith in people.",
+            correctFeedback: "Correct! 'The kindness shown by the strangers who helped her restored her faith in people.' is right. 'The' is required because 'shown by the strangers who helped her' makes 'kindness' specific — the sentence refers to this particular kindness, not kindness in general.",
+            correctFeedbackRu: "Верно! 'The kindness shown by the strangers who helped her restored her faith in people.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'shown by the strangers who helped her' делает 'kindness' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the strangers who helped her' narrows 'kindness' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the strangers who helped her' делает 'kindness' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "computer", "has", "transformed", "modern", "communication", "and", "information", "processing."],
-            correctAnswer: "The computer has transformed modern communication and information processing.",
-            correctFeedback: "Excellent! 'The computer has transformed modern communication and information processing.' is correct. Great generic reference to computers as technology!",
-            correctFeedbackRu: "Отлично! 'The computer has transformed modern communication and information processing.' верно. Прекрасная общая ссылка на компьютеры как технологию!",
-            incorrectFeedback: "Not quite. Remember: The + technology + has + verb + adjective + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + технология + has + глагол + прилагательное + существительное + and + существительное + существительное."
+            words: ["Ambition", "without", "clear", "direction", "can", "lead", "to", "endless", "frustration."],
+            correctAnswer: "Ambition without clear direction can lead to endless frustration.",
+            correctFeedback: "Correct! 'Ambition without clear direction can lead to endless frustration.' is right. No article is needed here because 'ambition' is used in its general, generic sense — the sentence is about ambition as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Ambition without clear direction can lead to endless frustration.' — правильный вариант. Здесь артикль не нужен, потому что 'ambition' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'ambition' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'ambition' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "understanding", "of", "cultural", "differences", "promotes", "global", "harmony."],
-            correctAnswer: "The understanding of cultural differences promotes global harmony.",
-            correctFeedback: "Great! 'The understanding of cultural differences promotes global harmony.' is correct. Perfect use of abstract noun with specific differences!",
-            correctFeedbackRu: "Отлично! 'The understanding of cultural differences promotes global harmony.' верно. Идеальное использование абстрактного существительного с конкретными различиями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific differences + verb + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретные различия + глагол + прилагательное + существительное."
+            words: ["A", "strict", "discipline", "such", "as", "ballet", "demands", "years", "of", "dedicated", "practice."],
+            correctAnswer: "A strict discipline such as ballet demands years of dedicated practice.",
+            correctFeedback: "Correct! 'A strict discipline such as ballet demands years of dedicated practice.' is right. 'A' is used because 'strict discipline' describes one particular kind or instance of discipline — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A strict discipline such as ballet demands years of dedicated practice.' — правильный вариант. Артикль 'A' используется, потому что 'strict discipline' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of discipline (as in 'strict discipline'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'strict discipline'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "preservation", "of", "historical", "monuments", "connects", "past", "and", "present."],
-            correctAnswer: "The preservation of historical monuments connects past and present.",
-            correctFeedback: "Perfect! 'The preservation of historical monuments connects past and present.' is correct. Excellent use of 'the' with preservation concept!",
-            correctFeedbackRu: "Отлично! 'The preservation of historical monuments connects past and present.' верно. Прекрасное использование 'the' с концепцией сохранения!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + specific monuments + verb + time periods.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + конкретные памятники + глагол + временные периоды."
+            words: ["The", "determination", "she", "showed", "throughout", "her", "recovery", "amazed", "her", "doctors."],
+            correctAnswer: "The determination she showed throughout her recovery amazed her doctors.",
+            correctFeedback: "Correct! 'The determination she showed throughout her recovery amazed her doctors.' is right. 'The' is required because 'she showed throughout her recovery' makes 'determination' specific — the sentence refers to this particular determination, not determination in general.",
+            correctFeedbackRu: "Верно! 'The determination she showed throughout her recovery amazed her doctors.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she showed throughout her recovery' narrows 'determination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she showed throughout her recovery' делает 'determination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3026,102 +3025,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "dolphin", "exhibits", "complex", "social", "behaviors", "and", "communication", "patterns."],
-            correctAnswer: "The dolphin exhibits complex social behaviors and communication patterns.",
-            correctFeedback: "Perfect! 'The dolphin exhibits complex social behaviors and communication patterns.' is correct. Excellent generic reference to dolphins as a species!",
-            correctFeedbackRu: "Отлично! 'The dolphin exhibits complex social behaviors and communication patterns.' верно. Прекрасная общая ссылка на дельфинов как вид!",
-            incorrectFeedback: "Try again. Remember: The + animal species + verb + adjective + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + вид животного + глагол + прилагательное + существительное + and + существительное + существительное."
+            words: ["Music", "brings", "people", "together", "across", "cultures", "and", "generations."],
+            correctAnswer: "Music brings people together across cultures and generations.",
+            correctFeedback: "Correct! 'Music brings people together across cultures and generations.' is right. No article is needed here because 'music' is used in its general, generic sense — the sentence is about music as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Music brings people together across cultures and generations.' — правильный вариант. Здесь артикль не нужен, потому что 'music' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'music' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'music' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "exploration", "of", "space", "technology", "expands", "human", "knowledge", "boundaries."],
-            correctAnswer: "The exploration of space technology expands human knowledge boundaries.",
-            correctFeedback: "Excellent! 'The exploration of space technology expands human knowledge boundaries.' is correct. Great use of 'the' with abstract exploration concept!",
-            correctFeedbackRu: "Отлично! 'The exploration of space technology expands human knowledge boundaries.' верно. Прекрасное использование 'the' с абстрактной концепцией исследования!",
-            incorrectFeedback: "Not quite right. Remember: The + abstract noun + of + specific technology + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + абстрактное существительное + of + конкретная технология + глагол + прилагательное + существительное + существительное."
+            words: ["A", "deep", "love", "of", "music", "kept", "her", "practising", "the", "piano", "every", "single", "day."],
+            correctAnswer: "A deep love of music kept her practising the piano every single day.",
+            correctFeedback: "Correct! 'A deep love of music kept her practising the piano every single day.' is right. 'A' is used because 'deep love' describes one particular kind or instance of love — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A deep love of music kept her practising the piano every single day.' — правильный вариант. Артикль 'A' используется, потому что 'deep love' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of love (as in 'deep love'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'deep love'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "smartphone", "enables", "instant", "global", "communication", "and", "information", "access."],
-            correctAnswer: "The smartphone enables instant global communication and information access.",
-            correctFeedback: "Great! 'The smartphone enables instant global communication and information access.' is correct. Perfect generic usage representing smartphones as technology!",
-            correctFeedbackRu: "Отлично! 'The smartphone enables instant global communication and information access.' верно. Идеальное общее употребление, представляющее смартфоны как технологию!",
-            incorrectFeedback: "Try again. Remember: The + technology + verb + adjective + adjective + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + технология + глагол + прилагательное + прилагательное + существительное + and + существительное + существительное."
+            words: ["The", "life", "she", "built", "for", "herself", "after", "the", "divorce", "surprised", "everyone", "who", "had", "doubted", "her."],
+            correctAnswer: "The life she built for herself after the divorce surprised everyone who had doubted her.",
+            correctFeedback: "Correct! 'The life she built for herself after the divorce surprised everyone who had doubted her.' is right. 'The' is required because 'she built for herself after the divorce' makes 'life' specific — the sentence refers to this particular life, not life in general.",
+            correctFeedbackRu: "Верно! 'The life she built for herself after the divorce surprised everyone who had doubted her.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'she built for herself after the divorce' делает 'life' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she built for herself after the divorce' narrows 'life' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she built for herself after the divorce' делает 'life' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "development", "of", "sustainable", "agriculture", "addresses", "environmental", "concerns."],
-            correctAnswer: "The development of sustainable agriculture addresses environmental concerns.",
-            correctFeedback: "Perfect! 'The development of sustainable agriculture addresses environmental concerns.' is correct. Excellent use of abstract noun with specific agriculture type!",
-            correctFeedbackRu: "Отлично! 'The development of sustainable agriculture addresses environmental concerns.' верно. Прекрасное использование абстрактного существительного с конкретным типом сельского хозяйства!",
-            incorrectFeedback: "Not quite. Remember: The + abstract noun + of + adjective + agriculture + verb + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + абстрактное существительное + of + прилагательное + сельское хозяйство + глагол + прилагательное + существительное."
+            words: ["Nature", "has", "its", "own", "quiet", "way", "of", "healing", "what", "people", "break."],
+            correctAnswer: "Nature has its own quiet way of healing what people break.",
+            correctFeedback: "Correct! 'Nature has its own quiet way of healing what people break.' is right. No article is needed here because 'nature' is used in its general, generic sense — the sentence is about nature as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Nature has its own quiet way of healing what people break.' — правильный вариант. Здесь артикль не нужен, потому что 'nature' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'nature' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'nature' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "penguin", "has", "adapted", "perfectly", "to", "Antarctic", "living", "conditions."],
-            correctAnswer: "The penguin has adapted perfectly to Antarctic living conditions.",
-            correctFeedback: "Excellent! 'The penguin has adapted perfectly to Antarctic living conditions.' is correct. Great generic reference to penguins and their adaptations!",
-            correctFeedbackRu: "Отлично! 'The penguin has adapted perfectly to Antarctic living conditions.' верно. Прекрасная общая ссылка на пингвинов и их адаптации!",
-            incorrectFeedback: "Try again. Remember: The + animal species + has + verb + adverb + to + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + вид животного + has + глагол + наречие + to + прилагательное + прилагательное + существительное."
+            words: ["Time", "heals", "most", "wounds,", "though", "it", "rarely", "erases", "them", "completely."],
+            correctAnswer: "Time heals most wounds, though it rarely erases them completely.",
+            correctFeedback: "Correct! 'Time heals most wounds, though it rarely erases them completely.' is right. No article is needed here because 'time' is used in its general, generic sense — the sentence is about time as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Time heals most wounds, though it rarely erases them completely.' — правильный вариант. Здесь артикль не нужен, потому что 'time' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'time' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'time' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "advancement", "of", "medical", "technology", "improves", "patient", "treatment", "outcomes."],
-            correctAnswer: "The advancement of medical technology improves patient treatment outcomes.",
-            correctFeedback: "Great! 'The advancement of medical technology improves patient treatment outcomes.' is correct. Perfect use of 'the' with specific technology advancement!",
-            correctFeedbackRu: "Отлично! 'The advancement of medical technology improves patient treatment outcomes.' верно. Идеальное использование 'the' с развитием конкретной технологии!",
-            incorrectFeedback: "Not quite right. Remember: The + abstract noun + of + adjective + technology + verb + noun + noun + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + абстрактное существительное + of + прилагательное + технология + глагол + существительное + существительное + существительное."
+            words: ["The", "peace", "that", "followed", "the", "long", "negotiations", "lasted", "for", "almost", "a", "decade."],
+            correctAnswer: "The peace that followed the long negotiations lasted for almost a decade.",
+            correctFeedback: "Correct! 'The peace that followed the long negotiations lasted for almost a decade.' is right. 'The' is required because 'that followed the long negotiations' makes 'peace' specific — the sentence refers to this particular peace, not peace in general.",
+            correctFeedbackRu: "Верно! 'The peace that followed the long negotiations lasted for almost a decade.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'that followed the long negotiations' делает 'peace' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that followed the long negotiations' narrows 'peace' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that followed the long negotiations' делает 'peace' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "internet", "connects", "billions", "of", "people", "across", "different", "continents."],
-            correctAnswer: "The internet connects billions of people across different continents.",
-            correctFeedback: "Perfect! 'The internet connects billions of people across different continents.' is correct. Excellent use of 'the' with unique global system!",
-            correctFeedbackRu: "Отлично! 'The internet connects billions of people across different continents.' верно. Прекрасное использование 'the' с уникальной глобальной системой!",
-            incorrectFeedback: "Try again. Remember: The + unique system + verb + number + of + noun + across + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + уникальная система + глагол + число + of + существительное + across + прилагательное + существительное."
+            words: ["Happiness", "often", "comes", "from", "small,", "ordinary", "moments", "rather", "than", "big", "achievements."],
+            correctAnswer: "Happiness often comes from small, ordinary moments rather than big achievements.",
+            correctFeedback: "Correct! 'Happiness often comes from small, ordinary moments rather than big achievements.' is right. No article is needed here because 'happiness' is used in its general, generic sense — the sentence is about happiness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Happiness often comes from small, ordinary moments rather than big achievements.' — правильный вариант. Здесь артикль не нужен, потому что 'happiness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'happiness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'happiness' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "promotion", "of", "renewable", "energy", "reduces", "carbon", "footprint", "globally."],
-            correctAnswer: "The promotion of renewable energy reduces carbon footprint globally.",
-            correctFeedback: "Excellent! 'The promotion of renewable energy reduces carbon footprint globally.' is correct. Great use of abstract noun with specific energy type!",
-            correctFeedbackRu: "Отлично! 'The promotion of renewable energy reduces carbon footprint globally.' верно. Прекрасное использование абстрактного существительного с конкретным типом энергии!",
-            incorrectFeedback: "Not quite. Remember: The + abstract noun + of + adjective + energy + verb + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + абстрактное существительное + of + прилагательное + энергия + глагол + прилагательное + существительное + наречие."
+            words: ["The", "art", "displayed", "in", "the", "small", "gallery", "attracted", "visitors", "from", "across", "the", "region."],
+            correctAnswer: "The art displayed in the small gallery attracted visitors from across the region.",
+            correctFeedback: "Correct! 'The art displayed in the small gallery attracted visitors from across the region.' is right. 'The' is required because 'displayed in the small gallery' makes 'art' specific — the sentence refers to this particular art, not art in general.",
+            correctFeedbackRu: "Верно! 'The art displayed in the small gallery attracted visitors from across the region.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'displayed in the small gallery' делает 'art' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'displayed in the small gallery' narrows 'art' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'displayed in the small gallery' делает 'art' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "shark", "maintains", "ocean", "ecosystem", "balance", "through", "natural", "predation."],
-            correctAnswer: "The shark maintains ocean ecosystem balance through natural predation.",
-            correctFeedback: "Great! 'The shark maintains ocean ecosystem balance through natural predation.' is correct. Perfect generic reference to sharks and their ecological role!",
-            correctFeedbackRu: "Отлично! 'The shark maintains ocean ecosystem balance through natural predation.' верно. Идеальная общая ссылка на акул и их экологическую роль!",
-            incorrectFeedback: "Try again. Remember: The + animal species + verb + noun + noun + noun + through + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + вид животного + глагол + существительное + существительное + существительное + through + прилагательное + существительное."
+            words: ["An", "awkward", "silence", "fell", "over", "the", "room", "after", "his", "joke", "fell", "flat."],
+            correctAnswer: "An awkward silence fell over the room after his joke fell flat.",
+            correctFeedback: "Correct! 'An awkward silence fell over the room after his joke fell flat.' is right. 'An' is used because 'awkward silence' describes one particular kind or instance of silence — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'An awkward silence fell over the room after his joke fell flat.' — правильный вариант. Артикль 'An' используется, потому что 'awkward silence' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of silence (as in 'awkward silence'), English treats the noun as countable and uses 'An'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'awkward silence'), существительное становится исчисляемым и требует артикль 'An'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "integration", "of", "artificial", "intelligence", "transforms", "various", "industry", "sectors."],
-            correctAnswer: "The integration of artificial intelligence transforms various industry sectors.",
-            correctFeedback: "Perfect! 'The integration of artificial intelligence transforms various industry sectors.' is correct. Excellent use of 'the' with specific AI integration!",
-            correctFeedbackRu: "Отлично! 'The integration of artificial intelligence transforms various industry sectors.' верно. Прекрасное использование 'the' с интеграцией конкретного ИИ!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + intelligence + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + интеллект + глагол + прилагательное + существительное + существительное."
+            words: ["The", "health", "of", "the", "local", "population", "improved", "dramatically", "after", "the", "new", "clinic", "opened."],
+            correctAnswer: "The health of the local population improved dramatically after the new clinic opened.",
+            correctFeedback: "Correct! 'The health of the local population improved dramatically after the new clinic opened.' is right. 'The' is required because 'of the local population' makes 'health' specific — the sentence refers to this particular health, not health in general.",
+            correctFeedbackRu: "Верно! 'The health of the local population improved dramatically after the new clinic opened.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'of the local population' делает 'health' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the local population' narrows 'health' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the local population' делает 'health' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3135,102 +3134,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page3'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "acceleration", "of", "climate", "change", "threatens", "global", "food", "security."],
-            correctAnswer: "The acceleration of climate change threatens global food security.",
-            correctFeedback: "Perfect! 'The acceleration of climate change threatens global food security.' is correct. Excellent use of 'the' with specific environmental process!",
-            correctFeedbackRu: "Отлично! 'The acceleration of climate change threatens global food security.' верно. Прекрасное использование 'the' с конкретным экологическим процессом!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + climate + change + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + климат + изменение + глагол + прилагательное + существительное + существительное."
+            words: ["Justice", "must", "be", "blind", "to", "wealth,", "race,", "and", "status", "alike."],
+            correctAnswer: "Justice must be blind to wealth, race, and status alike.",
+            correctFeedback: "Correct! 'Justice must be blind to wealth, race, and status alike.' is right. No article is needed here because 'justice' is used in its general, generic sense — the sentence is about justice as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Justice must be blind to wealth, race, and status alike.' — правильный вариант. Здесь артикль не нужен, потому что 'justice' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'justice' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'justice' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "octopus", "demonstrates", "extraordinary", "problem-solving", "abilities", "in", "laboratory", "experiments."],
-            correctAnswer: "The octopus demonstrates extraordinary problem-solving abilities in laboratory experiments.",
-            correctFeedback: "Excellent! 'The octopus demonstrates extraordinary problem-solving abilities in laboratory experiments.' is correct. Great generic reference to octopuses and their intelligence!",
-            correctFeedbackRu: "Отлично! 'The octopus demonstrates extraordinary problem-solving abilities in laboratory experiments.' верно. Прекрасная общая ссылка на осьминогов и их интеллект!",
-            incorrectFeedback: "Not quite right. Remember: The + animal species + verb + adjective + compound noun + noun + in + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид животного + глагол + прилагательное + составное существительное + существительное + in + прилагательное + существительное."
+            words: ["The", "poverty", "affecting", "the", "region's", "rural", "villages", "worsened", "after", "the", "drought."],
+            correctAnswer: "The poverty affecting the region's rural villages worsened after the drought.",
+            correctFeedback: "Correct! 'The poverty affecting the region's rural villages worsened after the drought.' is right. 'The' is required because 'affecting the region's rural villages' makes 'poverty' specific — the sentence refers to this particular poverty, not poverty in general.",
+            correctFeedbackRu: "Верно! 'The poverty affecting the region's rural villages worsened after the drought.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'affecting the region's rural villages' делает 'poverty' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'affecting the region's rural villages' narrows 'poverty' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'affecting the region's rural villages' делает 'poverty' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "digitalization", "of", "financial", "services", "improves", "accessibility", "and", "efficiency."],
-            correctAnswer: "The digitalization of financial services improves accessibility and efficiency.",
-            correctFeedback: "Great! 'The digitalization of financial services improves accessibility and efficiency.' is correct. Perfect use of abstract noun with specific services!",
-            correctFeedbackRu: "Отлично! 'The digitalization of financial services improves accessibility and efficiency.' верно. Идеальное использование абстрактного существительного с конкретными услугами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + services + verb + noun + and + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + услуги + глагол + существительное + and + существительное."
+            words: ["Corruption", "undermines", "public", "trust", "in", "every", "institution", "it", "touches."],
+            correctAnswer: "Corruption undermines public trust in every institution it touches.",
+            correctFeedback: "Correct! 'Corruption undermines public trust in every institution it touches.' is right. No article is needed here because 'corruption' is used in its general, generic sense — the sentence is about corruption as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Corruption undermines public trust in every institution it touches.' — правильный вариант. Здесь артикль не нужен, потому что 'corruption' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'corruption' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'corruption' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "telescope", "enables", "astronomers", "to", "observe", "distant", "galaxies", "and", "stars."],
-            correctAnswer: "The telescope enables astronomers to observe distant galaxies and stars.",
-            correctFeedback: "Perfect! 'The telescope enables astronomers to observe distant galaxies and stars.' is correct. Excellent generic reference to telescopes as scientific instruments!",
-            correctFeedbackRu: "Отлично! 'The telescope enables astronomers to observe distant galaxies and stars.' верно. Прекрасная общая ссылка на телескопы как научные инструменты!",
-            incorrectFeedback: "Not quite. Remember: The + instrument + verb + profession + to + verb + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + инструмент + глагол + профессия + to + глагол + прилагательное + существительное + and + существительное."
+            words: ["Inequality", "tends", "to", "widen", "whenever", "education", "becomes", "unaffordable."],
+            correctAnswer: "Inequality tends to widen whenever education becomes unaffordable.",
+            correctFeedback: "Correct! 'Inequality tends to widen whenever education becomes unaffordable.' is right. No article is needed here because 'inequality' is used in its general, generic sense — the sentence is about inequality as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Inequality tends to widen whenever education becomes unaffordable.' — правильный вариант. Здесь артикль не нужен, потому что 'inequality' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'inequality' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'inequality' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "democratization", "of", "higher", "education", "creates", "opportunities", "for", "social", "mobility."],
-            correctAnswer: "The democratization of higher education creates opportunities for social mobility.",
-            correctFeedback: "Excellent! 'The democratization of higher education creates opportunities for social mobility.' is correct. Great use of 'the' with specific education democratization!",
-            correctFeedbackRu: "Отлично! 'The democratization of higher education creates opportunities for social mobility.' верно. Прекрасное использование 'the' с демократизацией конкретного образования!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + education + verb + noun + for + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + образование + глагол + существительное + for + прилагательное + существительное."
+            words: ["The", "unemployment", "among", "young", "graduates", "reached", "a", "worrying", "new", "high", "last", "spring."],
+            correctAnswer: "The unemployment among young graduates reached a worrying new high last spring.",
+            correctFeedback: "Correct! 'The unemployment among young graduates reached a worrying new high last spring.' is right. 'The' is required because 'among young graduates' makes 'unemployment' specific — the sentence refers to this particular unemployment, not unemployment in general.",
+            correctFeedbackRu: "Верно! 'The unemployment among young graduates reached a worrying new high last spring.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'among young graduates' делает 'unemployment' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'among young graduates' narrows 'unemployment' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'among young graduates' делает 'unemployment' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "ant", "creates", "sophisticated", "underground", "colonies", "with", "complex", "social", "structures."],
-            correctAnswer: "The ant creates sophisticated underground colonies with complex social structures.",
-            correctFeedback: "Great! 'The ant creates sophisticated underground colonies with complex social structures.' is correct. Perfect generic reference to ants and their social organization!",
-            correctFeedbackRu: "Отлично! 'The ant creates sophisticated underground colonies with complex social structures.' верно. Идеальная общая ссылка на муравьёв и их социальную организацию!",
-            incorrectFeedback: "Not quite right. Remember: The + insect species + verb + adjective + adjective + noun + with + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид насекомых + глагол + прилагательное + прилагательное + существительное + with + прилагательное + прилагательное + существительное."
+            words: ["Censorship", "rarely", "eliminates", "ideas;", "it", "usually", "just", "drives", "them", "underground."],
+            correctAnswer: "Censorship rarely eliminates ideas; it usually just drives them underground.",
+            correctFeedback: "Correct! 'Censorship rarely eliminates ideas; it usually just drives them underground.' is right. No article is needed here because 'censorship' is used in its general, generic sense — the sentence is about censorship as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Censorship rarely eliminates ideas; it usually just drives them underground.' — правильный вариант. Здесь артикль не нужен, потому что 'censorship' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'censorship' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'censorship' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "globalization", "of", "economic", "markets", "increases", "international", "trade", "interdependence."],
-            correctAnswer: "The globalization of economic markets increases international trade interdependence.",
-            correctFeedback: "Perfect! 'The globalization of economic markets increases international trade interdependence.' is correct. Excellent use of abstract noun with specific markets!",
-            correctFeedbackRu: "Отлично! 'The globalization of economic markets increases international trade interdependence.' верно. Прекрасное использование абстрактного существительного с конкретными рынками!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + markets + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + рынки + глагол + прилагательное + существительное + существительное."
+            words: ["The", "propaganda", "spread", "during", "the", "election", "campaign", "deepened", "divisions", "that", "still", "exist", "today."],
+            correctAnswer: "The propaganda spread during the election campaign deepened divisions that still exist today.",
+            correctFeedback: "Correct! 'The propaganda spread during the election campaign deepened divisions that still exist today.' is right. 'The' is required because 'spread during the election campaign' makes 'propaganda' specific — the sentence refers to this particular propaganda, not propaganda in general.",
+            correctFeedbackRu: "Верно! 'The propaganda spread during the election campaign deepened divisions that still exist today.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'spread during the election campaign' делает 'propaganda' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'spread during the election campaign' narrows 'propaganda' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'spread during the election campaign' делает 'propaganda' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "laser", "provides", "precise", "cutting", "capabilities", "in", "manufacturing", "and", "medical", "procedures."],
-            correctAnswer: "The laser provides precise cutting capabilities in manufacturing and medical procedures.",
-            correctFeedback: "Excellent! 'The laser provides precise cutting capabilities in manufacturing and medical procedures.' is correct. Great generic reference to lasers as technology!",
-            correctFeedbackRu: "Отлично! 'The laser provides precise cutting capabilities in manufacturing and medical procedures.' верно. Прекрасная общая ссылка на лазеры как технологию!",
-            incorrectFeedback: "Not quite. Remember: The + technology + verb + adjective + adjective + noun + in + noun + and + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + технология + глагол + прилагательное + прилагательное + существительное + in + существительное + and + прилагательное + существительное."
+            words: ["Crime", "tends", "to", "rise", "sharply", "during", "periods", "of", "economic", "hardship."],
+            correctAnswer: "Crime tends to rise sharply during periods of economic hardship.",
+            correctFeedback: "Correct! 'Crime tends to rise sharply during periods of economic hardship.' is right. No article is needed here because 'crime' is used in its general, generic sense — the sentence is about crime as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Crime tends to rise sharply during periods of economic hardship.' — правильный вариант. Здесь артикль не нужен, потому что 'crime' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'crime' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'crime' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "urbanization", "of", "rural", "areas", "transforms", "traditional", "community", "structures."],
-            correctAnswer: "The urbanization of rural areas transforms traditional community structures.",
-            correctFeedback: "Great! 'The urbanization of rural areas transforms traditional community structures.' is correct. Perfect use of 'the' with specific area urbanization!",
-            correctFeedbackRu: "Отлично! 'The urbanization of rural areas transforms traditional community structures.' верно. Идеальное использование 'the' с урбанизацией конкретных территорий!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + areas + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + территории + глагол + прилагательное + существительное + существительное."
+            words: ["A", "healthy", "tolerance", "for", "other", "opinions", "keeps", "a", "democracy", "stable."],
+            correctAnswer: "A healthy tolerance for other opinions keeps a democracy stable.",
+            correctFeedback: "Correct! 'A healthy tolerance for other opinions keeps a democracy stable.' is right. 'A' is used because 'healthy tolerance' describes one particular kind or instance of tolerance — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A healthy tolerance for other opinions keeps a democracy stable.' — правильный вариант. Артикль 'A' используется, потому что 'healthy tolerance' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of tolerance (as in 'healthy tolerance'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'healthy tolerance'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "standardization", "of", "international", "protocols", "facilitates", "global", "business", "operations."],
-            correctAnswer: "The standardization of international protocols facilitates global business operations.",
-            correctFeedback: "Perfect! 'The standardization of international protocols facilitates global business operations.' is correct. Excellent use of abstract noun with specific protocols!",
-            correctFeedbackRu: "Отлично! 'The standardization of international protocols facilitates global business operations.' верно. Прекрасное использование абстрактного существительного с конкретными протоколами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + protocols + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + протоколы + глагол + прилагательное + существительное + существительное."
+            words: ["The", "equality", "promised", "in", "the", "new", "constitution", "still", "has", "not", "been", "fully", "achieved."],
+            correctAnswer: "The equality promised in the new constitution still has not been fully achieved.",
+            correctFeedback: "Correct! 'The equality promised in the new constitution still has not been fully achieved.' is right. 'The' is required because 'promised in the new constitution' makes 'equality' specific — the sentence refers to this particular equality, not equality in general.",
+            correctFeedbackRu: "Верно! 'The equality promised in the new constitution still has not been fully achieved.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'promised in the new constitution' делает 'equality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'promised in the new constitution' narrows 'equality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'promised in the new constitution' делает 'equality' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3244,102 +3243,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page4'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "validation", "of", "research", "findings", "requires", "rigorous", "peer", "review", "processes."],
-            correctAnswer: "The validation of research findings requires rigorous peer review processes.",
-            correctFeedback: "Perfect! 'The validation of research findings requires rigorous peer review processes.' is correct. Excellent use of 'the' with specific research validation!",
-            correctFeedbackRu: "Отлично! 'The validation of research findings requires rigorous peer review processes.' верно. Прекрасное использование 'the' с валидацией конкретных исследований!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + research + findings + verb + adjective + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + исследование + находки + глагол + прилагательное + прилагательное + существительное + существительное."
+            words: ["Research", "requires", "patience,", "curiosity,", "and", "a", "willingness", "to", "be", "wrong."],
+            correctAnswer: "Research requires patience, curiosity, and a willingness to be wrong.",
+            correctFeedback: "Correct! 'Research requires patience, curiosity, and a willingness to be wrong.' is right. No article is needed here because 'research' is used in its general, generic sense — the sentence is about research as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Research requires patience, curiosity, and a willingness to be wrong.' — правильный вариант. Здесь артикль не нужен, потому что 'research' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'research' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'research' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "microscope", "revolutionized", "biological", "research", "and", "medical", "diagnostics", "worldwide."],
-            correctAnswer: "The microscope revolutionized biological research and medical diagnostics worldwide.",
-            correctFeedback: "Excellent! 'The microscope revolutionized biological research and medical diagnostics worldwide.' is correct. Great generic reference to microscopes as scientific instruments!",
-            correctFeedbackRu: "Отлично! 'The microscope revolutionized biological research and medical diagnostics worldwide.' верно. Прекрасная общая ссылка на микроскопы как научные инструменты!",
-            incorrectFeedback: "Not quite right. Remember: The + instrument + verb + adjective + noun + and + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + инструмент + глагол + прилагательное + существительное + and + прилагательное + существительное + наречие."
+            words: ["An", "unforgettable", "experience", "changed", "the", "way", "he", "saw", "his", "own", "country."],
+            correctAnswer: "An unforgettable experience changed the way he saw his own country.",
+            correctFeedback: "Correct! 'An unforgettable experience changed the way he saw his own country.' is right. 'An' is used because 'unforgettable experience' describes one particular kind or instance of experience — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'An unforgettable experience changed the way he saw his own country.' — правильный вариант. Артикль 'An' используется, потому что 'unforgettable experience' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of experience (as in 'unforgettable experience'), English treats the noun as countable and uses 'An'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'unforgettable experience'), существительное становится исчисляемым и требует артикль 'An'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "optimization", "of", "business", "processes", "increases", "productivity", "and", "reduces", "operational", "costs."],
-            correctAnswer: "The optimization of business processes increases productivity and reduces operational costs.",
-            correctFeedback: "Great! 'The optimization of business processes increases productivity and reduces operational costs.' is correct. Perfect use of abstract noun with specific processes!",
-            correctFeedbackRu: "Отлично! 'The optimization of business processes increases productivity and reduces operational costs.' верно. Идеальное использование абстрактного существительного с конкретными процессами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + business + processes + verb + noun + and + verb + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + бизнес + процессы + глагол + существительное + and + глагол + прилагательное + существительное."
+            words: ["The", "innovation", "behind", "the", "company's", "success", "came", "from", "a", "single", "junior", "engineer's", "idea."],
+            correctAnswer: "The innovation behind the company's success came from a single junior engineer's idea.",
+            correctFeedback: "Correct! 'The innovation behind the company's success came from a single junior engineer's idea.' is right. 'The' is required because 'behind the company's success' makes 'innovation' specific — the sentence refers to this particular innovation, not innovation in general.",
+            correctFeedbackRu: "Верно! 'The innovation behind the company's success came from a single junior engineer's idea.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'behind the company's success' делает 'innovation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the company's success' narrows 'innovation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the company's success' делает 'innovation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "beaver", "engineers", "complex", "dam", "systems", "that", "modify", "entire", "watersheds."],
-            correctAnswer: "The beaver engineers complex dam systems that modify entire watersheds.",
-            correctFeedback: "Perfect! 'The beaver engineers complex dam systems that modify entire watersheds.' is correct. Excellent generic reference to beavers and their engineering abilities!",
-            correctFeedbackRu: "Отлично! 'The beaver engineers complex dam systems that modify entire watersheds.' верно. Прекрасная общая ссылка на бобров и их инженерные способности!",
-            incorrectFeedback: "Not quite. Remember: The + animal species + verb + adjective + noun + noun + that + verb + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + вид животного + глагол + прилагательное + существительное + существительное + that + глагол + прилагательное + существительное."
+            words: ["Teamwork", "turns", "individual", "talent", "into", "results", "no", "one", "could", "achieve", "alone."],
+            correctAnswer: "Teamwork turns individual talent into results no one could achieve alone.",
+            correctFeedback: "Correct! 'Teamwork turns individual talent into results no one could achieve alone.' is right. No article is needed here because 'teamwork' is used in its general, generic sense — the sentence is about teamwork as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Teamwork turns individual talent into results no one could achieve alone.' — правильный вариант. Здесь артикль не нужен, потому что 'teamwork' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'teamwork' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'teamwork' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "professionalization", "of", "healthcare", "services", "improves", "patient", "safety", "standards."],
-            correctAnswer: "The professionalization of healthcare services improves patient safety standards.",
-            correctFeedback: "Excellent! 'The professionalization of healthcare services improves patient safety standards.' is correct. Great use of 'the' with specific service professionalization!",
-            correctFeedbackRu: "Отлично! 'The professionalization of healthcare services improves patient safety standards.' верно. Прекрасное использование 'the' с профессионализацией конкретных услуг!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + healthcare + services + verb + noun + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + здравоохранение + услуги + глагол + существительное + существительное + существительное."
+            words: ["Professionalism", "means", "doing", "the", "job", "well", "even", "when", "nobody", "is", "watching."],
+            correctAnswer: "Professionalism means doing the job well even when nobody is watching.",
+            correctFeedback: "Correct! 'Professionalism means doing the job well even when nobody is watching.' is right. No article is needed here because 'professionalism' is used in its general, generic sense — the sentence is about professionalism as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Professionalism means doing the job well even when nobody is watching.' — правильный вариант. Здесь артикль не нужен, потому что 'professionalism' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'professionalism' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'professionalism' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "calculator", "simplified", "mathematical", "computations", "in", "educational", "and", "professional", "settings."],
-            correctAnswer: "The calculator simplified mathematical computations in educational and professional settings.",
-            correctFeedback: "Great! 'The calculator simplified mathematical computations in educational and professional settings.' is correct. Perfect generic reference to calculators as computational tools!",
-            correctFeedbackRu: "Отлично! 'The calculator simplified mathematical computations in educational and professional settings.' верно. Идеальная общая ссылка на калькуляторы как вычислительные инструменты!",
-            incorrectFeedback: "Not quite right. Remember: The + tool + verb + adjective + noun + in + adjective + and + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + инструмент + глагол + прилагательное + существительное + in + прилагательное + and + прилагательное + существительное."
+            words: ["The", "feedback", "she", "received", "from", "her", "mentor", "completely", "changed", "how", "she", "approached", "the", "project."],
+            correctAnswer: "The feedback she received from her mentor completely changed how she approached the project.",
+            correctFeedback: "Correct! 'The feedback she received from her mentor completely changed how she approached the project.' is right. 'The' is required because 'she received from her mentor' makes 'feedback' specific — the sentence refers to this particular feedback, not feedback in general.",
+            correctFeedbackRu: "Верно! 'The feedback she received from her mentor completely changed how she approached the project.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'she received from her mentor' делает 'feedback' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she received from her mentor' narrows 'feedback' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she received from her mentor' делает 'feedback' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "diversification", "of", "investment", "portfolios", "minimizes", "financial", "risks", "effectively."],
-            correctAnswer: "The diversification of investment portfolios minimizes financial risks effectively.",
-            correctFeedback: "Perfect! 'The diversification of investment portfolios minimizes financial risks effectively.' is correct. Excellent use of abstract noun with specific portfolios!",
-            correctFeedbackRu: "Отлично! 'The diversification of investment portfolios minimizes financial risks effectively.' верно. Прекрасное использование абстрактного существительного с конкретными портфелями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + investment + portfolios + verb + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + инвестиции + портфели + глагол + прилагательное + существительное + наречие."
+            words: ["Motivation", "fades", "quickly", "without", "a", "clear", "and", "meaningful", "goal."],
+            correctAnswer: "Motivation fades quickly without a clear and meaningful goal.",
+            correctFeedback: "Correct! 'Motivation fades quickly without a clear and meaningful goal.' is right. No article is needed here because 'motivation' is used in its general, generic sense — the sentence is about motivation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Motivation fades quickly without a clear and meaningful goal.' — правильный вариант. Здесь артикль не нужен, потому что 'motivation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'motivation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'motivation' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "specialization", "of", "academic", "disciplines", "deepens", "research", "but", "limits", "interdisciplinary", "collaboration."],
-            correctAnswer: "The specialization of academic disciplines deepens research but limits interdisciplinary collaboration.",
-            correctFeedback: "Excellent! 'The specialization of academic disciplines deepens research but limits interdisciplinary collaboration.' is correct. Great use of 'the' with specific discipline specialization!",
-            correctFeedbackRu: "Отлично! 'The specialization of academic disciplines deepens research but limits interdisciplinary collaboration.' верно. Прекрасное использование 'the' со специализацией конкретных дисциплин!",
-            incorrectFeedback: "Not quite. Remember: The + abstract noun + of + adjective + disciplines + verb + noun + but + verb + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + абстрактное существительное + of + прилагательное + дисциплины + глагол + существительное + but + глагол + прилагательное + существительное."
+            words: ["The", "creativity", "behind", "the", "award-winning", "campaign", "came", "from", "a", "team", "of", "first-year", "students."],
+            correctAnswer: "The creativity behind the award-winning campaign came from a team of first-year students.",
+            correctFeedback: "Correct! 'The creativity behind the award-winning campaign came from a team of first-year students.' is right. 'The' is required because 'behind the award-winning campaign' makes 'creativity' specific — the sentence refers to this particular creativity, not creativity in general.",
+            correctFeedbackRu: "Верно! 'The creativity behind the award-winning campaign came from a team of first-year students.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'behind the award-winning campaign' делает 'creativity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the award-winning campaign' narrows 'creativity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the award-winning campaign' делает 'creativity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "stethoscope", "remains", "an", "essential", "diagnostic", "tool", "in", "modern", "medicine."],
-            correctAnswer: "The stethoscope remains an essential diagnostic tool in modern medicine.",
-            correctFeedback: "Great! 'The stethoscope remains an essential diagnostic tool in modern medicine.' is correct. Perfect generic reference to stethoscopes as medical instruments!",
-            correctFeedbackRu: "Отлично! 'The stethoscope remains an essential diagnostic tool in modern medicine.' верно. Идеальная общая ссылка на стетоскопы как медицинские инструменты!",
-            incorrectFeedback: "Try again. Remember: The + medical instrument + verb + an + adjective + adjective + noun + in + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + медицинский инструмент + глагол + an + прилагательное + прилагательное + существительное + in + прилагательное + существительное."
+            words: ["A", "rare", "expertise", "in", "maritime", "law", "helped", "her", "win", "the", "difficult", "case."],
+            correctAnswer: "A rare expertise in maritime law helped her win the difficult case.",
+            correctFeedback: "Correct! 'A rare expertise in maritime law helped her win the difficult case.' is right. 'A' is used because 'rare expertise' describes one particular kind or instance of expertise — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A rare expertise in maritime law helped her win the difficult case.' — правильный вариант. Артикль 'A' используется, потому что 'rare expertise' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of expertise (as in 'rare expertise'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'rare expertise'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "commercialization", "of", "scientific", "research", "raises", "ethical", "questions", "about", "knowledge", "ownership."],
-            correctAnswer: "The commercialization of scientific research raises ethical questions about knowledge ownership.",
-            correctFeedback: "Perfect! 'The commercialization of scientific research raises ethical questions about knowledge ownership.' is correct. Excellent use of abstract noun with specific research!",
-            correctFeedbackRu: "Отлично! 'The commercialization of scientific research raises ethical questions about knowledge ownership.' верно. Прекрасное использование абстрактного существительного с конкретными исследованиями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + research + verb + adjective + noun + about + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + исследование + глагол + прилагательное + существительное + about + существительное + существительное."
+            words: ["The", "leadership", "shown", "by", "the", "young", "captain", "held", "the", "team", "together", "during", "the", "crisis."],
+            correctAnswer: "The leadership shown by the young captain held the team together during the crisis.",
+            correctFeedback: "Correct! 'The leadership shown by the young captain held the team together during the crisis.' is right. 'The' is required because 'shown by the young captain' makes 'leadership' specific — the sentence refers to this particular leadership, not leadership in general.",
+            correctFeedbackRu: "Верно! 'The leadership shown by the young captain held the team together during the crisis.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'shown by the young captain' делает 'leadership' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the young captain' narrows 'leadership' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the young captain' делает 'leadership' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3353,102 +3352,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page5'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "transformation", "of", "cultural", "traditions", "reflects", "changing", "social", "values."],
-            correctAnswer: "The transformation of cultural traditions reflects changing social values.",
-            correctFeedback: "Perfect! 'The transformation of cultural traditions reflects changing social values.' is correct. Excellent use of 'the' with specific tradition transformation!",
-            correctFeedbackRu: "Отлично! 'The transformation of cultural traditions reflects changing social values.' верно. Прекрасное использование 'the' с трансформацией конкретных традиций!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + traditions + verb + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + традиции + глагол + прилагательное + прилагательное + существительное."
+            words: ["Ritual", "gives", "structure", "to", "lives", "that", "might", "otherwise", "feel", "chaotic."],
+            correctAnswer: "Ritual gives structure to lives that might otherwise feel chaotic.",
+            correctFeedback: "Correct! 'Ritual gives structure to lives that might otherwise feel chaotic.' is right. No article is needed here because 'ritual' is used in its general, generic sense — the sentence is about ritual as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Ritual gives structure to lives that might otherwise feel chaotic.' — правильный вариант. Здесь артикль не нужен, потому что 'ritual' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'ritual' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'ritual' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "violin", "produces", "expressive", "melodies", "that", "convey", "deep", "emotional", "meanings."],
-            correctAnswer: "The violin produces expressive melodies that convey deep emotional meanings.",
-            correctFeedback: "Excellent! 'The violin produces expressive melodies that convey deep emotional meanings.' is correct. Great generic reference to violins as musical instruments!",
-            correctFeedbackRu: "Отлично! 'The violin produces expressive melodies that convey deep emotional meanings.' верно. Прекрасная общая ссылка на скрипки как музыкальные инструменты!",
-            incorrectFeedback: "Not quite right. Remember: The + instrument + verb + adjective + noun + that + verb + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + инструмент + глагол + прилагательное + существительное + that + глагол + прилагательное + прилагательное + существительное."
+            words: ["The", "heritage", "passed", "down", "through", "five", "generations", "of", "the", "family", "was", "almost", "lost", "when", "the", "old", "house", "burned", "down."],
+            correctAnswer: "The heritage passed down through five generations of the family was almost lost when the old house burned down.",
+            correctFeedback: "Correct! 'The heritage passed down through five generations of the family was almost lost when the old house burned down.' is right. 'The' is required because 'passed down through five generations of the family' makes 'heritage' specific — the sentence refers to this particular heritage, not heritage in general.",
+            correctFeedbackRu: "Верно! 'The heritage passed down through five generations of the family was almost lost when the old house burned down.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'passed down through five generations of the family' делает 'heritage' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'passed down through five generations of the family' narrows 'heritage' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'passed down through five generations of the family' делает 'heritage' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "documentation", "of", "oral", "histories", "preserves", "community", "knowledge", "for", "future", "generations."],
-            correctAnswer: "The documentation of oral histories preserves community knowledge for future generations.",
-            correctFeedback: "Great! 'The documentation of oral histories preserves community knowledge for future generations.' is correct. Perfect use of abstract noun with specific histories!",
-            correctFeedbackRu: "Отлично! 'The documentation of oral histories preserves community knowledge for future generations.' верно. Идеальное использование абстрактного существительного с конкретными историями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + histories + verb + noun + noun + for + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + истории + глагол + существительное + существительное + for + прилагательное + существительное."
+            words: ["Diversity", "strengthens", "a", "society", "by", "bringing", "in", "new", "ideas", "and", "perspectives."],
+            correctAnswer: "Diversity strengthens a society by bringing in new ideas and perspectives.",
+            correctFeedback: "Correct! 'Diversity strengthens a society by bringing in new ideas and perspectives.' is right. No article is needed here because 'diversity' is used in its general, generic sense — the sentence is about diversity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Diversity strengthens a society by bringing in new ideas and perspectives.' — правильный вариант. Здесь артикль не нужен, потому что 'diversity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'diversity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'diversity' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "eagle", "symbolizes", "freedom", "and", "strength", "in", "numerous", "world", "cultures."],
-            correctAnswer: "The eagle symbolizes freedom and strength in numerous world cultures.",
-            correctFeedback: "Perfect! 'The eagle symbolizes freedom and strength in numerous world cultures.' is correct. Excellent generic reference to eagles as cultural symbols!",
-            correctFeedbackRu: "Отлично! 'The eagle symbolizes freedom and strength in numerous world cultures.' верно. Прекрасная общая ссылка на орлов как культурные символы!",
-            incorrectFeedback: "Not quite. Remember: The + bird species + verb + noun + and + noun + in + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + вид птиц + глагол + существительное + and + существительное + in + прилагательное + существительное + существительное."
+            words: ["Community", "thrives", "when", "neighbours", "actually", "look", "out", "for", "one", "another."],
+            correctAnswer: "Community thrives when neighbours actually look out for one another.",
+            correctFeedback: "Correct! 'Community thrives when neighbours actually look out for one another.' is right. No article is needed here because 'community' is used in its general, generic sense — the sentence is about community as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Community thrives when neighbours actually look out for one another.' — правильный вариант. Здесь артикль не нужен, потому что 'community' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'community' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'community' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "revitalization", "of", "indigenous", "languages", "strengthens", "cultural", "identity", "and", "heritage."],
-            correctAnswer: "The revitalization of indigenous languages strengthens cultural identity and heritage.",
-            correctFeedback: "Excellent! 'The revitalization of indigenous languages strengthens cultural identity and heritage.' is correct. Great use of 'the' with specific language revitalization!",
-            correctFeedbackRu: "Отлично! 'The revitalization of indigenous languages strengthens cultural identity and heritage.' верно. Прекрасное использование 'the' с возрождением конкретных языков!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + languages + verb + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + языки + глагол + прилагательное + существительное + and + существительное."
+            words: ["The", "hospitality", "shown", "by", "the", "family", "who", "took", "them", "in", "left", "a", "lasting", "impression", "on", "the", "travellers."],
+            correctAnswer: "The hospitality shown by the family who took them in left a lasting impression on the travellers.",
+            correctFeedback: "Correct! 'The hospitality shown by the family who took them in left a lasting impression on the travellers.' is right. 'The' is required because 'shown by the family who took them in' makes 'hospitality' specific — the sentence refers to this particular hospitality, not hospitality in general.",
+            correctFeedbackRu: "Верно! 'The hospitality shown by the family who took them in left a lasting impression on the travellers.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'shown by the family who took them in' делает 'hospitality' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the family who took them in' narrows 'hospitality' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the family who took them in' делает 'hospitality' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "camera", "has", "documented", "historical", "events", "and", "social", "transformations", "worldwide."],
-            correctAnswer: "The camera has documented historical events and social transformations worldwide.",
-            correctFeedback: "Great! 'The camera has documented historical events and social transformations worldwide.' is correct. Perfect generic reference to cameras as documentary tools!",
-            correctFeedbackRu: "Отлично! 'The camera has documented historical events and social transformations worldwide.' верно. Идеальная общая ссылка на камеры как документальные инструменты!",
-            incorrectFeedback: "Not quite right. Remember: The + device + has + verb + adjective + noun + and + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + устройство + has + глагол + прилагательное + существительное + and + прилагательное + существительное + наречие."
+            words: ["Folklore", "preserves", "lessons", "that", "formal", "history", "books", "often", "overlook."],
+            correctAnswer: "Folklore preserves lessons that formal history books often overlook.",
+            correctFeedback: "Correct! 'Folklore preserves lessons that formal history books often overlook.' is right. No article is needed here because 'folklore' is used in its general, generic sense — the sentence is about folklore as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Folklore preserves lessons that formal history books often overlook.' — правильный вариант. Здесь артикль не нужен, потому что 'folklore' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'folklore' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'folklore' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "celebration", "of", "cultural", "festivals", "promotes", "community", "unity", "and", "shared", "identity."],
-            correctAnswer: "The celebration of cultural festivals promotes community unity and shared identity.",
-            correctFeedback: "Perfect! 'The celebration of cultural festivals promotes community unity and shared identity.' is correct. Excellent use of abstract noun with specific festivals!",
-            correctFeedbackRu: "Отлично! 'The celebration of cultural festivals promotes community unity and shared identity.' верно. Прекрасное использование абстрактного существительного с конкретными фестивалями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + festivals + verb + noun + noun + and + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + фестивали + глагол + существительное + существительное + and + прилагательное + существительное."
+            words: ["The", "patriotism", "displayed", "during", "the", "national", "celebrations", "surprised", "even", "lifelong", "residents."],
+            correctAnswer: "The patriotism displayed during the national celebrations surprised even lifelong residents.",
+            correctFeedback: "Correct! 'The patriotism displayed during the national celebrations surprised even lifelong residents.' is right. 'The' is required because 'displayed during the national celebrations' makes 'patriotism' specific — the sentence refers to this particular patriotism, not patriotism in general.",
+            correctFeedbackRu: "Верно! 'The patriotism displayed during the national celebrations surprised even lifelong residents.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'displayed during the national celebrations' делает 'patriotism' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'displayed during the national celebrations' narrows 'patriotism' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'displayed during the national celebrations' делает 'patriotism' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "piano", "influences", "musical", "composition", "across", "classical", "and", "contemporary", "genres."],
-            correctAnswer: "The piano influences musical composition across classical and contemporary genres.",
-            correctFeedback: "Excellent! 'The piano influences musical composition across classical and contemporary genres.' is correct. Great generic reference to pianos and their musical impact!",
-            correctFeedbackRu: "Отлично! 'The piano influences musical composition across classical and contemporary genres.' верно. Прекрасная общая ссылка на пианино и их музыкальное влияние!",
-            incorrectFeedback: "Not quite. Remember: The + instrument + verb + adjective + noun + across + adjective + and + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + инструмент + глагол + прилагательное + существительное + across + прилагательное + and + прилагательное + существительное."
+            words: ["Tradition", "survives", "only", "when", "each", "generation", "chooses", "to", "keep", "it", "alive."],
+            correctAnswer: "Tradition survives only when each generation chooses to keep it alive.",
+            correctFeedback: "Correct! 'Tradition survives only when each generation chooses to keep it alive.' is right. No article is needed here because 'tradition' is used in its general, generic sense — the sentence is about tradition as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Tradition survives only when each generation chooses to keep it alive.' — правильный вариант. Здесь артикль не нужен, потому что 'tradition' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'tradition' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'tradition' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "maintenance", "of", "artistic", "traditions", "requires", "dedicated", "practitioners", "and", "institutional", "support."],
-            correctAnswer: "The maintenance of artistic traditions requires dedicated practitioners and institutional support.",
-            correctFeedback: "Great! 'The maintenance of artistic traditions requires dedicated practitioners and institutional support.' is correct. Perfect use of 'the' with specific tradition maintenance!",
-            correctFeedbackRu: "Отлично! 'The maintenance of artistic traditions requires dedicated practitioners and institutional support.' верно. Идеальное использование 'the' с поддержанием конкретных традиций!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + traditions + verb + adjective + noun + and + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + традиции + глагол + прилагательное + существительное + and + прилагательное + существительное."
+            words: ["A", "sudden", "nostalgia", "washed", "over", "her", "the", "moment", "she", "smelled", "her", "grandmother's", "cooking."],
+            correctAnswer: "A sudden nostalgia washed over her the moment she smelled her grandmother's cooking.",
+            correctFeedback: "Correct! 'A sudden nostalgia washed over her the moment she smelled her grandmother's cooking.' is right. 'A' is used because 'sudden nostalgia' describes one particular kind or instance of nostalgia — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A sudden nostalgia washed over her the moment she smelled her grandmother's cooking.' — правильный вариант. Артикль 'A' используется, потому что 'sudden nostalgia' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of nostalgia (as in 'sudden nostalgia'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'sudden nostalgia'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "interpretation", "of", "literary", "works", "varies", "across", "different", "cultural", "perspectives."],
-            correctAnswer: "The interpretation of literary works varies across different cultural perspectives.",
-            correctFeedback: "Perfect! 'The interpretation of literary works varies across different cultural perspectives.' is correct. Excellent use of abstract noun with specific works!",
-            correctFeedbackRu: "Отлично! 'The interpretation of literary works varies across different cultural perspectives.' верно. Прекрасное использование абстрактного существительного с конкретными произведениями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + works + verb + across + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + произведения + глагол + across + прилагательное + прилагательное + существительное."
+            words: ["The", "identity", "she", "rediscovered", "after", "moving", "abroad", "gave", "her", "a", "new", "sense", "of", "confidence."],
+            correctAnswer: "The identity she rediscovered after moving abroad gave her a new sense of confidence.",
+            correctFeedback: "Correct! 'The identity she rediscovered after moving abroad gave her a new sense of confidence.' is right. 'The' is required because 'she rediscovered after moving abroad' makes 'identity' specific — the sentence refers to this particular identity, not identity in general.",
+            correctFeedbackRu: "Верно! 'The identity she rediscovered after moving abroad gave her a new sense of confidence.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she rediscovered after moving abroad' narrows 'identity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she rediscovered after moving abroad' делает 'identity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3462,102 +3461,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page6'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "innovation", "of", "renewable", "technologies", "addresses", "environmental", "sustainability", "challenges."],
-            correctAnswer: "The innovation of renewable technologies addresses environmental sustainability challenges.",
-            correctFeedback: "Perfect! 'The innovation of renewable technologies addresses environmental sustainability challenges.' is correct. Excellent use of 'the' with specific technology innovation!",
-            correctFeedbackRu: "Отлично! 'The innovation of renewable technologies addresses environmental sustainability challenges.' верно. Прекрасное использование 'the' с инновацией конкретных технологий!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + technologies + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + технологии + глагол + прилагательное + существительное + существительное."
+            words: ["Information", "spreads", "faster", "online", "than", "fact-checkers", "can", "ever", "keep", "up", "with."],
+            correctAnswer: "Information spreads faster online than fact-checkers can ever keep up with.",
+            correctFeedback: "Correct! 'Information spreads faster online than fact-checkers can ever keep up with.' is right. No article is needed here because 'information' is used in its general, generic sense — the sentence is about information as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Information spreads faster online than fact-checkers can ever keep up with.' — правильный вариант. Здесь артикль не нужен, потому что 'information' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'information' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'information' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "robot", "performs", "precise", "manufacturing", "tasks", "with", "consistent", "accuracy", "and", "speed."],
-            correctAnswer: "The robot performs precise manufacturing tasks with consistent accuracy and speed.",
-            correctFeedback: "Excellent! 'The robot performs precise manufacturing tasks with consistent accuracy and speed.' is correct. Great generic reference to robots as manufacturing technology!",
-            correctFeedbackRu: "Отлично! 'The robot performs precise manufacturing tasks with consistent accuracy and speed.' верно. Прекрасная общая ссылка на роботов как производственную технологию!",
-            incorrectFeedback: "Not quite right. Remember: The + technology + verb + adjective + adjective + noun + with + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + технология + глагол + прилагательное + прилагательное + существительное + with + прилагательное + существительное + and + существительное."
+            words: ["A", "chance", "discovery", "in", "the", "lab", "led", "to", "one", "of", "the", "century's", "most", "useful", "medicines."],
+            correctAnswer: "A chance discovery in the lab led to one of the century's most useful medicines.",
+            correctFeedback: "Correct! 'A chance discovery in the lab led to one of the century's most useful medicines.' is right. 'A' is used because 'chance discovery' describes one particular kind or instance of discovery — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A chance discovery in the lab led to one of the century's most useful medicines.' — правильный вариант. Артикль 'A' используется, потому что 'chance discovery' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of discovery (as in 'chance discovery'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'chance discovery'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "amplification", "of", "genetic", "research", "capabilities", "accelerates", "medical", "breakthrough", "discoveries."],
-            correctAnswer: "The amplification of genetic research capabilities accelerates medical breakthrough discoveries.",
-            correctFeedback: "Great! 'The amplification of genetic research capabilities accelerates medical breakthrough discoveries.' is correct. Perfect use of abstract noun with specific research capabilities!",
-            correctFeedbackRu: "Отлично! 'The amplification of genetic research capabilities accelerates medical breakthrough discoveries.' верно. Идеальное использование абстрактного существительного с конкретными исследовательскими возможностями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + research + capabilities + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + исследование + возможности + глагол + прилагательное + существительное + существительное."
+            words: ["The", "technology", "behind", "the", "vaccine", "took", "less", "than", "a", "year", "to", "develop."],
+            correctAnswer: "The technology behind the vaccine took less than a year to develop.",
+            correctFeedback: "Correct! 'The technology behind the vaccine took less than a year to develop.' is right. 'The' is required because 'behind the vaccine' makes 'technology' specific — the sentence refers to this particular technology, not technology in general.",
+            correctFeedbackRu: "Верно! 'The technology behind the vaccine took less than a year to develop.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'behind the vaccine' делает 'technology' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the vaccine' narrows 'technology' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the vaccine' делает 'technology' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "satellite", "enables", "global", "positioning", "and", "weather", "monitoring", "systems", "worldwide."],
-            correctAnswer: "The satellite enables global positioning and weather monitoring systems worldwide.",
-            correctFeedback: "Perfect! 'The satellite enables global positioning and weather monitoring systems worldwide.' is correct. Excellent generic reference to satellites as space technology!",
-            correctFeedbackRu: "Отлично! 'The satellite enables global positioning and weather monitoring systems worldwide.' верно. Прекрасная общая ссылка на спутники как космическую технологию!",
-            incorrectFeedback: "Not quite. Remember: The + space technology + verb + adjective + noun + and + noun + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + космическая технология + глагол + прилагательное + существительное + and + существительное + прилагательное + существительное + наречие."
+            words: ["Progress", "rarely", "happens", "in", "a", "straight", "line;", "setbacks", "are", "part", "of", "the", "process."],
+            correctAnswer: "Progress rarely happens in a straight line; setbacks are part of the process.",
+            correctFeedback: "Correct! 'Progress rarely happens in a straight line; setbacks are part of the process.' is right. No article is needed here because 'progress' is used in its general, generic sense — the sentence is about progress as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Progress rarely happens in a straight line; setbacks are part of the process.' — правильный вариант. Здесь артикль не нужен, потому что 'progress' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'progress' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'progress' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "synchronization", "of", "digital", "networks", "ensures", "seamless", "data", "transmission", "globally."],
-            correctAnswer: "The synchronization of digital networks ensures seamless data transmission globally.",
-            correctFeedback: "Excellent! 'The synchronization of digital networks ensures seamless data transmission globally.' is correct. Great use of 'the' with specific network synchronization!",
-            correctFeedbackRu: "Отлично! 'The synchronization of digital networks ensures seamless data transmission globally.' верно. Прекрасное использование 'the' с синхронизацией конкретных сетей!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + networks + verb + adjective + noun + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + сети + глагол + прилагательное + существительное + существительное + наречие."
+            words: ["Evidence", "must", "be", "weighed", "carefully", "before", "any", "real", "conclusion", "can", "be", "drawn."],
+            correctAnswer: "Evidence must be weighed carefully before any real conclusion can be drawn.",
+            correctFeedback: "Correct! 'Evidence must be weighed carefully before any real conclusion can be drawn.' is right. No article is needed here because 'evidence' is used in its general, generic sense — the sentence is about evidence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Evidence must be weighed carefully before any real conclusion can be drawn.' — правильный вариант. Здесь артикль не нужен, потому что 'evidence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'evidence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'evidence' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "laser", "provides", "extraordinary", "precision", "in", "surgical", "procedures", "and", "industrial", "applications."],
-            correctAnswer: "The laser provides extraordinary precision in surgical procedures and industrial applications.",
-            correctFeedback: "Great! 'The laser provides extraordinary precision in surgical procedures and industrial applications.' is correct. Perfect generic reference to lasers as precision technology!",
-            correctFeedbackRu: "Отлично! 'The laser provides extraordinary precision in surgical procedures and industrial applications.' верно. Идеальная общая ссылка на лазеры как технологию точности!",
-            incorrectFeedback: "Not quite right. Remember: The + technology + verb + adjective + noun + in + adjective + noun + and + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + технология + глагол + прилагательное + существительное + in + прилагательное + существительное + and + прилагательное + существительное."
+            words: ["The", "automation", "introduced", "on", "the", "assembly", "line", "cut", "production", "time", "nearly", "in", "half."],
+            correctAnswer: "The automation introduced on the assembly line cut production time nearly in half.",
+            correctFeedback: "Correct! 'The automation introduced on the assembly line cut production time nearly in half.' is right. 'The' is required because 'introduced on the assembly line' makes 'automation' specific — the sentence refers to this particular automation, not automation in general.",
+            correctFeedbackRu: "Верно! 'The automation introduced on the assembly line cut production time nearly in half.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'introduced on the assembly line' делает 'automation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'introduced on the assembly line' narrows 'automation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'introduced on the assembly line' делает 'automation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "automation", "of", "manufacturing", "processes", "reduces", "human", "error", "and", "increases", "efficiency."],
-            correctAnswer: "The automation of manufacturing processes reduces human error and increases efficiency.",
-            correctFeedback: "Perfect! 'The automation of manufacturing processes reduces human error and increases efficiency.' is correct. Excellent use of abstract noun with specific processes!",
-            correctFeedbackRu: "Отлично! 'The automation of manufacturing processes reduces human error and increases efficiency.' верно. Прекрасное использование абстрактного существительного с конкретными процессами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + processes + verb + adjective + noun + and + verb + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + процессы + глагол + прилагательное + существительное + and + глагол + существительное."
+            words: ["Curiosity", "is", "the", "single", "trait", "that", "almost", "every", "great", "scientist", "shares."],
+            correctAnswer: "Curiosity is the single trait that almost every great scientist shares.",
+            correctFeedback: "Correct! 'Curiosity is the single trait that almost every great scientist shares.' is right. No article is needed here because 'curiosity' is used in its general, generic sense — the sentence is about curiosity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Curiosity is the single trait that almost every great scientist shares.' — правильный вариант. Здесь артикль не нужен, потому что 'curiosity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'curiosity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'curiosity' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "fiber", "optic", "cable", "transmits", "data", "at", "light", "speed", "over", "vast", "distances."],
-            correctAnswer: "The fiber optic cable transmits data at light speed over vast distances.",
-            correctFeedback: "Excellent! 'The fiber optic cable transmits data at light speed over vast distances.' is correct. Great generic reference to fiber optic cables as communication technology!",
-            correctFeedbackRu: "Отлично! 'The fiber optic cable transmits data at light speed over vast distances.' верно. Прекрасная общая ссылка на оптоволоконные кабели как технологию связи!",
-            incorrectFeedback: "Not quite. Remember: The + compound technology + verb + noun + at + noun + noun + over + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + составная технология + глагол + существительное + at + существительное + существительное + over + прилагательное + существительное."
+            words: ["The", "precision", "required", "for", "the", "surgery", "left", "no", "room", "for", "even", "the", "smallest", "error."],
+            correctAnswer: "The precision required for the surgery left no room for even the smallest error.",
+            correctFeedback: "Correct! 'The precision required for the surgery left no room for even the smallest error.' is right. 'The' is required because 'required for the surgery' makes 'precision' specific — the sentence refers to this particular precision, not precision in general.",
+            correctFeedbackRu: "Верно! 'The precision required for the surgery left no room for even the smallest error.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'required for the surgery' делает 'precision' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'required for the surgery' narrows 'precision' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'required for the surgery' делает 'precision' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "enhancement", "of", "cybersecurity", "measures", "protects", "sensitive", "information", "from", "digital", "threats."],
-            correctAnswer: "The enhancement of cybersecurity measures protects sensitive information from digital threats.",
-            correctFeedback: "Great! 'The enhancement of cybersecurity measures protects sensitive information from digital threats.' is correct. Perfect use of 'the' with specific security enhancement!",
-            correctFeedbackRu: "Отлично! 'The enhancement of cybersecurity measures protects sensitive information from digital threats.' верно. Идеальное использование 'the' с улучшением конкретной безопасности!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + cybersecurity + measures + verb + adjective + noun + from + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + кибербезопасность + меры + глагол + прилагательное + существительное + from + прилагательное + существительное."
+            words: ["A", "twisted", "logic", "of", "his", "own", "led", "him", "to", "a", "conclusion", "nobody", "else", "could", "follow."],
+            correctAnswer: "A twisted logic of his own led him to a conclusion nobody else could follow.",
+            correctFeedback: "Correct! 'A twisted logic of his own led him to a conclusion nobody else could follow.' is right. 'A' is used because 'twisted logic' describes one particular kind or instance of logic — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A twisted logic of his own led him to a conclusion nobody else could follow.' — правильный вариант. Артикль 'A' используется, потому что 'twisted logic' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of logic (as in 'twisted logic'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'twisted logic'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "proliferation", "of", "smart", "devices", "creates", "interconnected", "digital", "ecosystems", "everywhere."],
-            correctAnswer: "The proliferation of smart devices creates interconnected digital ecosystems everywhere.",
-            correctFeedback: "Perfect! 'The proliferation of smart devices creates interconnected digital ecosystems everywhere.' is correct. Excellent use of abstract noun with specific devices!",
-            correctFeedbackRu: "Отлично! 'The proliferation of smart devices creates interconnected digital ecosystems everywhere.' верно. Прекрасное использование абстрактного существительного с конкретными устройствами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + devices + verb + adjective + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + устройства + глагол + прилагательное + прилагательное + существительное + наречие."
+            words: ["The", "efficiency", "of", "the", "new", "assembly", "line", "impressed", "investors", "from", "the", "very", "first", "quarter."],
+            correctAnswer: "The efficiency of the new assembly line impressed investors from the very first quarter.",
+            correctFeedback: "Correct! 'The efficiency of the new assembly line impressed investors from the very first quarter.' is right. 'The' is required because 'of the new assembly line' makes 'efficiency' specific — the sentence refers to this particular efficiency, not efficiency in general.",
+            correctFeedbackRu: "Верно! 'The efficiency of the new assembly line impressed investors from the very first quarter.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the new assembly line' narrows 'efficiency' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the new assembly line' делает 'efficiency' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3571,102 +3570,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page7'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "cultivation", "of", "social", "intelligence", "improves", "interpersonal", "relationships", "significantly."],
-            correctAnswer: "The cultivation of social intelligence improves interpersonal relationships significantly.",
-            correctFeedback: "Perfect! 'The cultivation of social intelligence improves interpersonal relationships significantly.' is correct. Excellent use of 'the' with specific intelligence cultivation!",
-            correctFeedbackRu: "Отлично! 'The cultivation of social intelligence improves interpersonal relationships significantly.' верно. Прекрасное использование 'the' с развитием конкретного интеллекта!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + intelligence + verb + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + интеллект + глагол + прилагательное + существительное + наречие."
+            words: ["Rivalry", "can", "push", "athletes", "to", "break", "records", "they", "never", "thought", "possible."],
+            correctAnswer: "Rivalry can push athletes to break records they never thought possible.",
+            correctFeedback: "Correct! 'Rivalry can push athletes to break records they never thought possible.' is right. No article is needed here because 'rivalry' is used in its general, generic sense — the sentence is about rivalry as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Rivalry can push athletes to break records they never thought possible.' — правильный вариант. Здесь артикль не нужен, потому что 'rivalry' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'rivalry' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'rivalry' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "honeybee", "contributes", "to", "ecosystem", "stability", "through", "pollination", "activities."],
-            correctAnswer: "The honeybee contributes to ecosystem stability through pollination activities.",
-            correctFeedback: "Excellent! 'The honeybee contributes to ecosystem stability through pollination activities.' is correct. Great generic reference to honeybees and their ecological role!",
-            correctFeedbackRu: "Отлично! 'The honeybee contributes to ecosystem stability through pollination activities.' верно. Прекрасная общая ссылка на медоносных пчёл и их экологическую роль!",
-            incorrectFeedback: "Not quite right. Remember: The + insect species + verb + to + noun + noun + through + noun + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид насекомых + глагол + to + существительное + существительное + through + существительное + существительное."
+            words: ["The", "gratitude", "she", "felt", "toward", "her", "old", "teacher", "never", "really", "faded,", "even", "decades", "later."],
+            correctAnswer: "The gratitude she felt toward her old teacher never really faded, even decades later.",
+            correctFeedback: "Correct! 'The gratitude she felt toward her old teacher never really faded, even decades later.' is right. 'The' is required because 'she felt toward her old teacher' makes 'gratitude' specific — the sentence refers to this particular gratitude, not gratitude in general.",
+            correctFeedbackRu: "Верно! 'The gratitude she felt toward her old teacher never really faded, even decades later.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'she felt toward her old teacher' делает 'gratitude' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'she felt toward her old teacher' narrows 'gratitude' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'she felt toward her old teacher' делает 'gratitude' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "negotiation", "of", "workplace", "conflicts", "requires", "emotional", "intelligence", "and", "patience."],
-            correctAnswer: "The negotiation of workplace conflicts requires emotional intelligence and patience.",
-            correctFeedback: "Great! 'The negotiation of workplace conflicts requires emotional intelligence and patience.' is correct. Perfect use of abstract noun with specific conflicts!",
-            correctFeedbackRu: "Отлично! 'The negotiation of workplace conflicts requires emotional intelligence and patience.' верно. Идеальное использование абстрактного существительного с конкретными конфликтами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + workplace + conflicts + verb + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + рабочее место + конфликты + глагол + прилагательное + существительное + and + существительное."
+            words: ["Empathy", "allows", "people", "to", "understand", "pain", "they", "have", "never", "personally", "experienced."],
+            correctAnswer: "Empathy allows people to understand pain they have never personally experienced.",
+            correctFeedback: "Correct! 'Empathy allows people to understand pain they have never personally experienced.' is right. No article is needed here because 'empathy' is used in its general, generic sense — the sentence is about empathy as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Empathy allows people to understand pain they have never personally experienced.' — правильный вариант. Здесь артикль не нужен, потому что 'empathy' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'empathy' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'empathy' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "smartphone", "has", "transformed", "social", "interaction", "patterns", "among", "younger", "generations."],
-            correctAnswer: "The smartphone has transformed social interaction patterns among younger generations.",
-            correctFeedback: "Perfect! 'The smartphone has transformed social interaction patterns among younger generations.' is correct. Excellent generic reference to smartphones and social change!",
-            correctFeedbackRu: "Отлично! 'The smartphone has transformed social interaction patterns among younger generations.' верно. Прекрасная общая ссылка на смартфоны и социальные изменения!",
-            incorrectFeedback: "Not quite. Remember: The + device + has + verb + adjective + noun + noun + among + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + устройство + has + глагол + прилагательное + существительное + существительное + among + прилагательное + существительное."
+            words: ["Generosity", "is", "measured", "by", "what", "you", "give,", "not", "by", "what", "you", "have", "left", "over."],
+            correctAnswer: "Generosity is measured by what you give, not by what you have left over.",
+            correctFeedback: "Correct! 'Generosity is measured by what you give, not by what you have left over.' is right. No article is needed here because 'generosity' is used in its general, generic sense — the sentence is about generosity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Generosity is measured by what you give, not by what you have left over.' — правильный вариант. Здесь артикль не нужен, потому что 'generosity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'generosity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'generosity' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "establishment", "of", "personal", "boundaries", "maintains", "healthy", "relationships", "and", "self-respect."],
-            correctAnswer: "The establishment of personal boundaries maintains healthy relationships and self-respect.",
-            correctFeedback: "Excellent! 'The establishment of personal boundaries maintains healthy relationships and self-respect.' is correct. Great use of 'the' with specific boundary establishment!",
-            correctFeedbackRu: "Отлично! 'The establishment of personal boundaries maintains healthy relationships and self-respect.' верно. Прекрасное использование 'the' с установлением конкретных границ!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + boundaries + verb + adjective + noun + and + compound noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + границы + глагол + прилагательное + существительное + and + составное существительное."
+            words: ["The", "cooperation", "between", "the", "two", "research", "labs", "produced", "results", "neither", "team", "could", "have", "reached", "alone."],
+            correctAnswer: "The cooperation between the two research labs produced results neither team could have reached alone.",
+            correctFeedback: "Correct! 'The cooperation between the two research labs produced results neither team could have reached alone.' is right. 'The' is required because 'between the two research labs' makes 'cooperation' specific — the sentence refers to this particular cooperation, not cooperation in general.",
+            correctFeedbackRu: "Верно! 'The cooperation between the two research labs produced results neither team could have reached alone.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'between the two research labs' делает 'cooperation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between the two research labs' narrows 'cooperation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between the two research labs' делает 'cooperation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "butterfly", "undergoes", "complete", "metamorphosis", "during", "its", "remarkable", "life", "cycle."],
-            correctAnswer: "The butterfly undergoes complete metamorphosis during its remarkable life cycle.",
-            correctFeedback: "Great! 'The butterfly undergoes complete metamorphosis during its remarkable life cycle.' is correct. Perfect generic reference to butterflies and their development!",
-            correctFeedbackRu: "Отлично! 'The butterfly undergoes complete metamorphosis during its remarkable life cycle.' верно. Идеальная общая ссылка на бабочек и их развитие!",
-            incorrectFeedback: "Not quite right. Remember: The + insect species + verb + adjective + noun + during + possessive + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + вид насекомых + глагол + прилагательное + существительное + during + притяжательное + прилагательное + существительное + существительное."
+            words: ["Forgiveness", "often", "frees", "the", "person", "who", "forgives", "more", "than", "the", "person", "forgiven."],
+            correctAnswer: "Forgiveness often frees the person who forgives more than the person forgiven.",
+            correctFeedback: "Correct! 'Forgiveness often frees the person who forgives more than the person forgiven.' is right. No article is needed here because 'forgiveness' is used in its general, generic sense — the sentence is about forgiveness as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Forgiveness often frees the person who forgives more than the person forgiven.' — правильный вариант. Здесь артикль не нужен, потому что 'forgiveness' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'forgiveness' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'forgiveness' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "mediation", "of", "family", "disputes", "prevents", "long-term", "emotional", "damage", "effectively."],
-            correctAnswer: "The mediation of family disputes prevents long-term emotional damage effectively.",
-            correctFeedback: "Perfect! 'The mediation of family disputes prevents long-term emotional damage effectively.' is correct. Excellent use of abstract noun with specific disputes!",
-            correctFeedbackRu: "Отлично! 'The mediation of family disputes prevents long-term emotional damage effectively.' верно. Прекрасное использование абстрактного существительного с конкретными спорами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + family + disputes + verb + compound adjective + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + семья + споры + глагол + составное прилагательное + прилагательное + существительное + наречие."
+            words: ["The", "humility", "he", "showed", "after", "winning", "the", "award", "impressed", "his", "colleagues", "more", "than", "the", "win", "itself."],
+            correctAnswer: "The humility he showed after winning the award impressed his colleagues more than the win itself.",
+            correctFeedback: "Correct! 'The humility he showed after winning the award impressed his colleagues more than the win itself.' is right. 'The' is required because 'he showed after winning the award' makes 'humility' specific — the sentence refers to this particular humility, not humility in general.",
+            correctFeedbackRu: "Верно! 'The humility he showed after winning the award impressed his colleagues more than the win itself.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'he showed after winning the award' делает 'humility' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'he showed after winning the award' narrows 'humility' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'he showed after winning the award' делает 'humility' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "laptop", "enables", "flexible", "work", "arrangements", "and", "remote", "collaboration", "opportunities."],
-            correctAnswer: "The laptop enables flexible work arrangements and remote collaboration opportunities.",
-            correctFeedback: "Excellent! 'The laptop enables flexible work arrangements and remote collaboration opportunities.' is correct. Great generic reference to laptops and modern work!",
-            correctFeedbackRu: "Отлично! 'The laptop enables flexible work arrangements and remote collaboration opportunities.' верно. Прекрасная общая ссылка на ноутбуки и современную работу!",
-            incorrectFeedback: "Not quite. Remember: The + device + verb + adjective + noun + noun + and + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + устройство + глагол + прилагательное + существительное + существительное + and + прилагательное + существительное + существительное."
+            words: ["Loyalty", "cannot", "be", "bought;", "it", "has", "to", "be", "earned", "over", "time."],
+            correctAnswer: "Loyalty cannot be bought; it has to be earned over time.",
+            correctFeedback: "Correct! 'Loyalty cannot be bought; it has to be earned over time.' is right. No article is needed here because 'loyalty' is used in its general, generic sense — the sentence is about loyalty as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Loyalty cannot be bought; it has to be earned over time.' — правильный вариант. Здесь артикль не нужен, потому что 'loyalty' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'loyalty' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'loyalty' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "development", "of", "emotional", "resilience", "helps", "individuals", "cope", "with", "life", "challenges."],
-            correctAnswer: "The development of emotional resilience helps individuals cope with life challenges.",
-            correctFeedback: "Great! 'The development of emotional resilience helps individuals cope with life challenges.' is correct. Perfect use of 'the' with specific resilience development!",
-            correctFeedbackRu: "Отлично! 'The development of emotional resilience helps individuals cope with life challenges.' верно. Идеальное использование 'the' с развитием конкретной устойчивости!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + resilience + verb + noun + verb + with + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + устойчивость + глагол + существительное + глагол + with + существительное + существительное."
+            words: ["A", "sudden", "jealousy", "surprised", "her", "the", "moment", "she", "saw", "the", "photo."],
+            correctAnswer: "A sudden jealousy surprised her the moment she saw the photo.",
+            correctFeedback: "Correct! 'A sudden jealousy surprised her the moment she saw the photo.' is right. 'A' is used because 'sudden jealousy' describes one particular kind or instance of jealousy — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A sudden jealousy surprised her the moment she saw the photo.' — правильный вариант. Артикль 'A' используется, потому что 'sudden jealousy' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of jealousy (as in 'sudden jealousy'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'sudden jealousy'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "coordination", "of", "team", "efforts", "maximizes", "project", "success", "and", "productivity", "levels."],
-            correctAnswer: "The coordination of team efforts maximizes project success and productivity levels.",
-            correctFeedback: "Perfect! 'The coordination of team efforts maximizes project success and productivity levels.' is correct. Excellent use of abstract noun with specific efforts!",
-            correctFeedbackRu: "Отлично! 'The coordination of team efforts maximizes project success and productivity levels.' верно. Прекрасное использование абстрактного существительного с конкретными усилиями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + team + efforts + verb + noun + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + команда + усилия + глагол + существительное + существительное + and + существительное + существительное."
+            words: ["The", "trust", "built", "between", "the", "two", "nations", "took", "decades", "of", "careful", "diplomacy", "to", "establish."],
+            correctAnswer: "The trust built between the two nations took decades of careful diplomacy to establish.",
+            correctFeedback: "Correct! 'The trust built between the two nations took decades of careful diplomacy to establish.' is right. 'The' is required because 'built between the two nations' makes 'trust' specific — the sentence refers to this particular trust, not trust in general.",
+            correctFeedbackRu: "Верно! 'The trust built between the two nations took decades of careful diplomacy to establish.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'built between the two nations' делает 'trust' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'built between the two nations' narrows 'trust' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'built between the two nations' делает 'trust' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3680,102 +3679,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page8'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "conservation", "of", "marine", "biodiversity", "requires", "international", "cooperation", "and", "funding."],
-            correctAnswer: "The conservation of marine biodiversity requires international cooperation and funding.",
-            correctFeedback: "Perfect! 'The conservation of marine biodiversity requires international cooperation and funding.' is correct. Excellent use of 'the' with specific biodiversity conservation!",
-            correctFeedbackRu: "Отлично! 'The conservation of marine biodiversity requires international cooperation and funding.' верно. Прекрасное использование 'the' с сохранением конкретного биоразнообразия!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + biodiversity + verb + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + биоразнообразие + глагол + прилагательное + существительное + and + существительное."
+            words: ["Sustainability", "must", "guide", "every", "decision", "a", "company", "makes", "today,", "not", "just", "its", "marketing."],
+            correctAnswer: "Sustainability must guide every decision a company makes today, not just its marketing.",
+            correctFeedback: "Correct! 'Sustainability must guide every decision a company makes today, not just its marketing.' is right. No article is needed here because 'sustainability' is used in its general, generic sense — the sentence is about sustainability as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Sustainability must guide every decision a company makes today, not just its marketing.' — правильный вариант. Здесь артикль не нужен, потому что 'sustainability' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'sustainability' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'sustainability' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "solar", "panel", "converts", "sunlight", "into", "clean", "electricity", "without", "harmful", "emissions."],
-            correctAnswer: "The solar panel converts sunlight into clean electricity without harmful emissions.",
-            correctFeedback: "Excellent! 'The solar panel converts sunlight into clean electricity without harmful emissions.' is correct. Great generic reference to solar panels as renewable technology!",
-            correctFeedbackRu: "Отлично! 'The solar panel converts sunlight into clean electricity without harmful emissions.' верно. Прекрасная общая ссылка на солнечные панели как возобновляемую технологию!",
-            incorrectFeedback: "Not quite right. Remember: The + renewable technology + verb + noun + into + adjective + noun + without + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + возобновляемая технология + глагол + существительное + into + прилагательное + существительное + without + прилагательное + существительное."
+            words: ["A", "shocking", "waste", "of", "food", "happens", "in", "restaurants", "every", "single", "night."],
+            correctAnswer: "A shocking waste of food happens in restaurants every single night.",
+            correctFeedback: "Correct! 'A shocking waste of food happens in restaurants every single night.' is right. 'A' is used because 'shocking waste' describes one particular kind or instance of waste — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A shocking waste of food happens in restaurants every single night.' — правильный вариант. Артикль 'A' используется, потому что 'shocking waste' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of waste (as in 'shocking waste'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'shocking waste'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "restoration", "of", "wetland", "ecosystems", "improves", "water", "quality", "and", "wildlife", "habitats."],
-            correctAnswer: "The restoration of wetland ecosystems improves water quality and wildlife habitats.",
-            correctFeedback: "Great! 'The restoration of wetland ecosystems improves water quality and wildlife habitats.' is correct. Perfect use of abstract noun with specific ecosystems!",
-            correctFeedbackRu: "Отлично! 'The restoration of wetland ecosystems improves water quality and wildlife habitats.' верно. Идеальное использование абстрактного существительного с конкретными экосистемами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + wetland + ecosystems + verb + noun + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + болотные + экосистемы + глагол + существительное + существительное + and + существительное + существительное."
+            words: ["The", "drought", "that", "lasted", "nearly", "five", "years", "permanently", "changed", "the", "region's", "agriculture."],
+            correctAnswer: "The drought that lasted nearly five years permanently changed the region's agriculture.",
+            correctFeedback: "Correct! 'The drought that lasted nearly five years permanently changed the region's agriculture.' is right. 'The' is required because 'that lasted nearly five years' makes 'drought' specific — the sentence refers to this particular drought, not drought in general.",
+            correctFeedbackRu: "Верно! 'The drought that lasted nearly five years permanently changed the region's agriculture.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'that lasted nearly five years' делает 'drought' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that lasted nearly five years' narrows 'drought' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that lasted nearly five years' делает 'drought' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "electric", "vehicle", "reduces", "urban", "air", "pollution", "and", "noise", "levels", "significantly."],
-            correctAnswer: "The electric vehicle reduces urban air pollution and noise levels significantly.",
-            correctFeedback: "Perfect! 'The electric vehicle reduces urban air pollution and noise levels significantly.' is correct. Excellent generic reference to electric vehicles as sustainable transport!",
-            correctFeedbackRu: "Отлично! 'The electric vehicle reduces urban air pollution and noise levels significantly.' верно. Прекрасная общая ссылка на электромобили как устойчивый транспорт!",
-            incorrectFeedback: "Not quite. Remember: The + sustainable transport + verb + adjective + noun + noun + and + noun + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + устойчивый транспорт + глагол + прилагательное + существительное + существительное + and + существительное + существительное + наречие."
+            words: ["Biodiversity", "collapses", "quickly", "once", "a", "single", "key", "species", "disappears."],
+            correctAnswer: "Biodiversity collapses quickly once a single key species disappears.",
+            correctFeedback: "Correct! 'Biodiversity collapses quickly once a single key species disappears.' is right. No article is needed here because 'biodiversity' is used in its general, generic sense — the sentence is about biodiversity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Biodiversity collapses quickly once a single key species disappears.' — правильный вариант. Здесь артикль не нужен, потому что 'biodiversity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'biodiversity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'biodiversity' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "mitigation", "of", "carbon", "emissions", "demands", "immediate", "action", "from", "all", "sectors."],
-            correctAnswer: "The mitigation of carbon emissions demands immediate action from all sectors.",
-            correctFeedback: "Excellent! 'The mitigation of carbon emissions demands immediate action from all sectors.' is correct. Great use of 'the' with specific emission mitigation!",
-            correctFeedbackRu: "Отлично! 'The mitigation of carbon emissions demands immediate action from all sectors.' верно. Прекрасное использование 'the' со смягчением конкретных выбросов!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + carbon + emissions + verb + adjective + noun + from + all + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + углерод + выбросы + глагол + прилагательное + существительное + from + все + существительное."
+            words: ["Conservation", "works", "best", "when", "local", "communities", "are", "involved", "from", "the", "very", "start."],
+            correctAnswer: "Conservation works best when local communities are involved from the very start.",
+            correctFeedback: "Correct! 'Conservation works best when local communities are involved from the very start.' is right. No article is needed here because 'conservation' is used in its general, generic sense — the sentence is about conservation as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Conservation works best when local communities are involved from the very start.' — правильный вариант. Здесь артикль не нужен, потому что 'conservation' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'conservation' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'conservation' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "wind", "turbine", "generates", "renewable", "energy", "without", "depleting", "natural", "resources."],
-            correctAnswer: "The wind turbine generates renewable energy without depleting natural resources.",
-            correctFeedback: "Great! 'The wind turbine generates renewable energy without depleting natural resources.' is correct. Perfect generic reference to wind turbines as clean technology!",
-            correctFeedbackRu: "Отлично! 'The wind turbine generates renewable energy without depleting natural resources.' верно. Идеальная общая ссылка на ветряные турбины как чистую технологию!",
-            incorrectFeedback: "Not quite right. Remember: The + renewable technology + verb + adjective + noun + without + verb + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + возобновляемая технология + глагол + прилагательное + существительное + without + глагол + прилагательное + существительное."
+            words: ["The", "deforestation", "along", "the", "river", "basin", "has", "already", "displaced", "several", "indigenous", "communities."],
+            correctAnswer: "The deforestation along the river basin has already displaced several indigenous communities.",
+            correctFeedback: "Correct! 'The deforestation along the river basin has already displaced several indigenous communities.' is right. 'The' is required because 'along the river basin' makes 'deforestation' specific — the sentence refers to this particular deforestation, not deforestation in general.",
+            correctFeedbackRu: "Верно! 'The deforestation along the river basin has already displaced several indigenous communities.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'along the river basin' делает 'deforestation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'along the river basin' narrows 'deforestation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'along the river basin' делает 'deforestation' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "implementation", "of", "recycling", "programs", "reduces", "waste", "accumulation", "in", "landfills."],
-            correctAnswer: "The implementation of recycling programs reduces waste accumulation in landfills.",
-            correctFeedback: "Perfect! 'The implementation of recycling programs reduces waste accumulation in landfills.' is correct. Excellent use of abstract noun with specific programs!",
-            correctFeedbackRu: "Отлично! 'The implementation of recycling programs reduces waste accumulation in landfills.' верно. Прекрасное использование абстрактного существительного с конкретными программами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + recycling + programs + verb + noun + noun + in + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + переработка + программы + глагол + существительное + существительное + in + существительное."
+            words: ["Resilience", "allows", "ecosystems", "to", "recover", "from", "damage", "that", "once", "seemed", "permanent."],
+            correctAnswer: "Resilience allows ecosystems to recover from damage that once seemed permanent.",
+            correctFeedback: "Correct! 'Resilience allows ecosystems to recover from damage that once seemed permanent.' is right. No article is needed here because 'resilience' is used in its general, generic sense — the sentence is about resilience as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Resilience allows ecosystems to recover from damage that once seemed permanent.' — правильный вариант. Здесь артикль не нужен, потому что 'resilience' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'resilience' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'resilience' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "coral", "reef", "supports", "extraordinary", "marine", "life", "diversity", "in", "tropical", "oceans."],
-            correctAnswer: "The coral reef supports extraordinary marine life diversity in tropical oceans.",
-            correctFeedback: "Excellent! 'The coral reef supports extraordinary marine life diversity in tropical oceans.' is correct. Great generic reference to coral reefs as marine ecosystems!",
-            correctFeedbackRu: "Отлично! 'The coral reef supports extraordinary marine life diversity in tropical oceans.' верно. Прекрасная общая ссылка на коралловые рифы как морские экосистемы!",
-            incorrectFeedback: "Not quite. Remember: The + marine ecosystem + verb + adjective + adjective + noun + noun + in + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + морская экосистема + глагол + прилагательное + прилагательное + существительное + существительное + in + прилагательное + существительное."
+            words: ["The", "pollution", "caused", "by", "the", "old", "factory", "poisoned", "the", "river", "for", "nearly", "two", "decades."],
+            correctAnswer: "The pollution caused by the old factory poisoned the river for nearly two decades.",
+            correctFeedback: "Correct! 'The pollution caused by the old factory poisoned the river for nearly two decades.' is right. 'The' is required because 'caused by the old factory' makes 'pollution' specific — the sentence refers to this particular pollution, not pollution in general.",
+            correctFeedbackRu: "Верно! 'The pollution caused by the old factory poisoned the river for nearly two decades.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'caused by the old factory' делает 'pollution' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'caused by the old factory' narrows 'pollution' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'caused by the old factory' делает 'pollution' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "promotion", "of", "sustainable", "agriculture", "protects", "soil", "health", "and", "biodiversity."],
-            correctAnswer: "The promotion of sustainable agriculture protects soil health and biodiversity.",
-            correctFeedback: "Great! 'The promotion of sustainable agriculture protects soil health and biodiversity.' is correct. Perfect use of 'the' with specific agriculture promotion!",
-            correctFeedbackRu: "Отлично! 'The promotion of sustainable agriculture protects soil health and biodiversity.' верно. Идеальное использование 'the' с продвижением конкретного сельского хозяйства!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + agriculture + verb + noun + noun + and + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + сельское хозяйство + глагол + существительное + существительное + and + существительное."
+            words: ["A", "slow", "erosion", "of", "public", "trust", "followed", "years", "of", "broken", "promises."],
+            correctAnswer: "A slow erosion of public trust followed years of broken promises.",
+            correctFeedback: "Correct! 'A slow erosion of public trust followed years of broken promises.' is right. 'A' is used because 'slow erosion' describes one particular kind or instance of erosion — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A slow erosion of public trust followed years of broken promises.' — правильный вариант. Артикль 'A' используется, потому что 'slow erosion' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of erosion (as in 'slow erosion'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'slow erosion'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "reduction", "of", "plastic", "consumption", "minimizes", "environmental", "pollution", "and", "ecosystem", "damage."],
-            correctAnswer: "The reduction of plastic consumption minimizes environmental pollution and ecosystem damage.",
-            correctFeedback: "Perfect! 'The reduction of plastic consumption minimizes environmental pollution and ecosystem damage.' is correct. Excellent use of abstract noun with specific consumption!",
-            correctFeedbackRu: "Отлично! 'The reduction of plastic consumption minimizes environmental pollution and ecosystem damage.' верно. Прекрасное использование абстрактного существительного с конкретным потреблением!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + plastic + consumption + verb + adjective + noun + and + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + пластик + потребление + глагол + прилагательное + существительное + and + существительное + существительное."
+            words: ["The", "contamination", "found", "in", "the", "local", "water", "supply", "forced", "the", "town", "to", "shut", "down", "its", "wells."],
+            correctAnswer: "The contamination found in the local water supply forced the town to shut down its wells.",
+            correctFeedback: "Correct! 'The contamination found in the local water supply forced the town to shut down its wells.' is right. 'The' is required because 'found in the local water supply' makes 'contamination' specific — the sentence refers to this particular contamination, not contamination in general.",
+            correctFeedbackRu: "Верно! 'The contamination found in the local water supply forced the town to shut down its wells.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'found in the local water supply' делает 'contamination' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'found in the local water supply' narrows 'contamination' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'found in the local water supply' делает 'contamination' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3789,102 +3788,102 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page9'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "emergence", "of", "artificial", "intelligence", "reshapes", "business", "operations", "and", "decision-making", "processes."],
-            correctAnswer: "The emergence of artificial intelligence reshapes business operations and decision-making processes.",
-            correctFeedback: "Perfect! 'The emergence of artificial intelligence reshapes business operations and decision-making processes.' is correct. Excellent use of 'the' with specific AI emergence!",
-            correctFeedbackRu: "Отлично! 'The emergence of artificial intelligence reshapes business operations and decision-making processes.' верно. Прекрасное использование 'the' с появлением конкретного ИИ!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + intelligence + verb + noun + noun + and + compound noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + интеллект + глагол + существительное + существительное + and + составное существительное + существительное."
+            words: ["Imagination", "lets", "children", "build", "entire", "worlds", "out", "of", "cardboard", "boxes."],
+            correctAnswer: "Imagination lets children build entire worlds out of cardboard boxes.",
+            correctFeedback: "Correct! 'Imagination lets children build entire worlds out of cardboard boxes.' is right. No article is needed here because 'imagination' is used in its general, generic sense — the sentence is about imagination as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Imagination lets children build entire worlds out of cardboard boxes.' — правильный вариант. Здесь артикль не нужен, потому что 'imagination' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'imagination' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'imagination' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "drone", "delivers", "medical", "supplies", "to", "remote", "locations", "efficiently", "and", "safely."],
-            correctAnswer: "The drone delivers medical supplies to remote locations efficiently and safely.",
-            correctFeedback: "Excellent! 'The drone delivers medical supplies to remote locations efficiently and safely.' is correct. Great generic reference to drones as delivery technology!",
-            correctFeedbackRu: "Отлично! 'The drone delivers medical supplies to remote locations efficiently and safely.' верно. Прекрасная общая ссылка на дроны как технологию доставки!",
-            incorrectFeedback: "Not quite right. Remember: The + technology + verb + adjective + noun + to + adjective + noun + adverb + and + adverb.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + технология + глагол + прилагательное + существительное + to + прилагательное + существительное + наречие + and + наречие."
+            words: ["The", "foresight", "shown", "by", "the", "town's", "original", "planners", "spared", "the", "city", "from", "decades", "of", "traffic", "chaos."],
+            correctAnswer: "The foresight shown by the town's original planners spared the city from decades of traffic chaos.",
+            correctFeedback: "Correct! 'The foresight shown by the town's original planners spared the city from decades of traffic chaos.' is right. 'The' is required because 'shown by the town's original planners' makes 'foresight' specific — the sentence refers to this particular foresight, not foresight in general.",
+            correctFeedbackRu: "Верно! 'The foresight shown by the town's original planners spared the city from decades of traffic chaos.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'shown by the town's original planners' делает 'foresight' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'shown by the town's original planners' narrows 'foresight' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'shown by the town's original planners' делает 'foresight' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "convergence", "of", "biotechnology", "and", "medicine", "creates", "revolutionary", "treatment", "possibilities."],
-            correctAnswer: "The convergence of biotechnology and medicine creates revolutionary treatment possibilities.",
-            correctFeedback: "Great! 'The convergence of biotechnology and medicine creates revolutionary treatment possibilities.' is correct. Perfect use of abstract noun with specific fields!",
-            correctFeedbackRu: "Отлично! 'The convergence of biotechnology and medicine creates revolutionary treatment possibilities.' верно. Идеальное использование абстрактного существительного с конкретными областями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + biotechnology + and + medicine + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + биотехнология + and + медицина + глагол + прилагательное + существительное + существительное."
+            words: ["Adaptability", "matters", "more", "in", "a", "changing", "job", "market", "than", "any", "single", "fixed", "skill."],
+            correctAnswer: "Adaptability matters more in a changing job market than any single fixed skill.",
+            correctFeedback: "Correct! 'Adaptability matters more in a changing job market than any single fixed skill.' is right. No article is needed here because 'adaptability' is used in its general, generic sense — the sentence is about adaptability as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Adaptability matters more in a changing job market than any single fixed skill.' — правильный вариант. Здесь артикль не нужен, потому что 'adaptability' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'adaptability' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'adaptability' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "virtual", "reality", "headset", "provides", "immersive", "educational", "experiences", "for", "students", "worldwide."],
-            correctAnswer: "The virtual reality headset provides immersive educational experiences for students worldwide.",
-            correctFeedback: "Perfect! 'The virtual reality headset provides immersive educational experiences for students worldwide.' is correct. Excellent generic reference to VR technology in education!",
-            correctFeedbackRu: "Отлично! 'The virtual reality headset provides immersive educational experiences for students worldwide.' верно. Прекрасная общая ссылка на VR-технологию в образовании!",
-            incorrectFeedback: "Not quite. Remember: The + compound technology + verb + adjective + adjective + noun + for + noun + adverb.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + составная технология + глагол + прилагательное + прилагательное + существительное + for + существительное + наречие."
+            words: ["Entrepreneurship", "thrives", "wherever", "people", "are", "free", "to", "take", "risks", "and", "fail", "safely."],
+            correctAnswer: "Entrepreneurship thrives wherever people are free to take risks and fail safely.",
+            correctFeedback: "Correct! 'Entrepreneurship thrives wherever people are free to take risks and fail safely.' is right. No article is needed here because 'entrepreneurship' is used in its general, generic sense — the sentence is about entrepreneurship as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Entrepreneurship thrives wherever people are free to take risks and fail safely.' — правильный вариант. Здесь артикль не нужен, потому что 'entrepreneurship' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'entrepreneurship' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'entrepreneurship' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "digitalization", "of", "healthcare", "records", "improves", "patient", "care", "coordination", "significantly."],
-            correctAnswer: "The digitalization of healthcare records improves patient care coordination significantly.",
-            correctFeedback: "Excellent! 'The digitalization of healthcare records improves patient care coordination significantly.' is correct. Great use of 'the' with specific record digitalization!",
-            correctFeedbackRu: "Отлично! 'The digitalization of healthcare records improves patient care coordination significantly.' верно. Прекрасное использование 'the' с оцифровкой конкретных записей!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + healthcare + records + verb + noun + noun + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + здравоохранение + записи + глагол + существительное + существительное + существительное + наречие."
+            words: ["The", "digitalization", "of", "the", "entire", "filing", "system", "cut", "the", "office's", "paperwork", "by", "nearly", "half."],
+            correctAnswer: "The digitalization of the entire filing system cut the office's paperwork by nearly half.",
+            correctFeedback: "Correct! 'The digitalization of the entire filing system cut the office's paperwork by nearly half.' is right. 'The' is required because 'of the entire filing system' makes 'digitalization' specific — the sentence refers to this particular digitalization, not digitalization in general.",
+            correctFeedbackRu: "Верно! 'The digitalization of the entire filing system cut the office's paperwork by nearly half.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'of the entire filing system' делает 'digitalization' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'of the entire filing system' narrows 'digitalization' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'of the entire filing system' делает 'digitalization' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "3D", "printer", "enables", "rapid", "prototyping", "and", "customized", "manufacturing", "solutions."],
-            correctAnswer: "The 3D printer enables rapid prototyping and customized manufacturing solutions.",
-            correctFeedback: "Great! 'The 3D printer enables rapid prototyping and customized manufacturing solutions.' is correct. Perfect generic reference to 3D printing technology!",
-            correctFeedbackRu: "Отлично! 'The 3D printer enables rapid prototyping and customized manufacturing solutions.' верно. Идеальная общая ссылка на технологию 3D-печати!",
-            incorrectFeedback: "Not quite right. Remember: The + manufacturing technology + verb + adjective + noun + and + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + производственная технология + глагол + прилагательное + существительное + and + прилагательное + прилагательное + существительное."
+            words: ["Versatility", "makes", "certain", "employees", "valuable", "no", "matter", "how", "the", "market", "shifts."],
+            correctAnswer: "Versatility makes certain employees valuable no matter how the market shifts.",
+            correctFeedback: "Correct! 'Versatility makes certain employees valuable no matter how the market shifts.' is right. No article is needed here because 'versatility' is used in its general, generic sense — the sentence is about versatility as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Versatility makes certain employees valuable no matter how the market shifts.' — правильный вариант. Здесь артикль не нужен, потому что 'versatility' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'versatility' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'versatility' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "sophistication", "of", "machine", "learning", "algorithms", "advances", "predictive", "analytics", "capabilities."],
-            correctAnswer: "The sophistication of machine learning algorithms advances predictive analytics capabilities.",
-            correctFeedback: "Perfect! 'The sophistication of machine learning algorithms advances predictive analytics capabilities.' is correct. Excellent use of abstract noun with specific algorithms!",
-            correctFeedbackRu: "Отлично! 'The sophistication of machine learning algorithms advances predictive analytics capabilities.' верно. Прекрасное использование абстрактного существительного с конкретными алгоритмами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + machine + learning + algorithms + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + машинное + обучение + алгоритмы + глагол + прилагательное + существительное + существительное."
+            words: ["The", "resourcefulness", "the", "stranded", "hikers", "showed", "for", "three", "days", "was", "later", "described", "in", "the", "rescue", "report."],
+            correctAnswer: "The resourcefulness the stranded hikers showed for three days was later described in the rescue report.",
+            correctFeedback: "Correct! 'The resourcefulness the stranded hikers showed for three days was later described in the rescue report.' is right. 'The' is required because 'the stranded hikers showed for three days' makes 'resourcefulness' specific — the sentence refers to this particular resourcefulness, not resourcefulness in general.",
+            correctFeedbackRu: "Верно! 'The resourcefulness the stranded hikers showed for three days was later described in the rescue report.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'the stranded hikers showed for three days' делает 'resourcefulness' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'the stranded hikers showed for three days' narrows 'resourcefulness' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'the stranded hikers showed for three days' делает 'resourcefulness' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "blockchain", "ensures", "secure", "transactions", "and", "transparent", "record", "keeping", "systems."],
-            correctAnswer: "The blockchain ensures secure transactions and transparent record keeping systems.",
-            correctFeedback: "Excellent! 'The blockchain ensures secure transactions and transparent record keeping systems.' is correct. Great generic reference to blockchain as financial technology!",
-            correctFeedbackRu: "Отлично! 'The blockchain ensures secure transactions and transparent record keeping systems.' верно. Прекрасная общая ссылка на блокчейн как финансовую технологию!",
-            incorrectFeedback: "Not quite. Remember: The + financial technology + verb + adjective + noun + and + adjective + noun + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + финансовая технология + глагол + прилагательное + существительное + and + прилагательное + существительное + прилагательное + существительное."
+            words: ["Initiative", "is", "exactly", "what", "separates", "good", "employees", "from", "great", "ones."],
+            correctAnswer: "Initiative is exactly what separates good employees from great ones.",
+            correctFeedback: "Correct! 'Initiative is exactly what separates good employees from great ones.' is right. No article is needed here because 'initiative' is used in its general, generic sense — the sentence is about initiative as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Initiative is exactly what separates good employees from great ones.' — правильный вариант. Здесь артикль не нужен, потому что 'initiative' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'initiative' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'initiative' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "personalization", "of", "learning", "experiences", "adapts", "to", "individual", "student", "needs", "effectively."],
-            correctAnswer: "The personalization of learning experiences adapts to individual student needs effectively.",
-            correctFeedback: "Great! 'The personalization of learning experiences adapts to individual student needs effectively.' is correct. Perfect use of 'the' with specific experience personalization!",
-            correctFeedbackRu: "Отлично! 'The personalization of learning experiences adapts to individual student needs effectively.' верно. Идеальное использование 'the' с персонализацией конкретных опытов!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + learning + experiences + verb + to + adjective + noun + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + обучение + опыты + глагол + to + прилагательное + существительное + существительное + наречие."
+            words: ["A", "close", "collaboration", "between", "the", "two", "design", "teams", "produced", "the", "award-winning", "app."],
+            correctAnswer: "A close collaboration between the two design teams produced the award-winning app.",
+            correctFeedback: "Correct! 'A close collaboration between the two design teams produced the award-winning app.' is right. 'A' is used because 'close collaboration' describes one particular kind or instance of collaboration — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A close collaboration between the two design teams produced the award-winning app.' — правильный вариант. Артикль 'A' используется, потому что 'close collaboration' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of collaboration (as in 'close collaboration'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'close collaboration'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "expansion", "of", "quantum", "computing", "research", "promises", "unprecedented", "computational", "power."],
-            correctAnswer: "The expansion of quantum computing research promises unprecedented computational power.",
-            correctFeedback: "Perfect! 'The expansion of quantum computing research promises unprecedented computational power.' is correct. Excellent use of abstract noun with specific research!",
-            correctFeedbackRu: "Отлично! 'The expansion of quantum computing research promises unprecedented computational power.' верно. Прекрасное использование абстрактного существительного с конкретными исследованиями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + quantum + computing + research + verb + adjective + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + квантовые + вычисления + исследование + глагол + прилагательное + прилагательное + существительное."
+            words: ["The", "ingenuity", "behind", "the", "makeshift", "water", "filter", "saved", "the", "entire", "village", "during", "the", "emergency."],
+            correctAnswer: "The ingenuity behind the makeshift water filter saved the entire village during the emergency.",
+            correctFeedback: "Correct! 'The ingenuity behind the makeshift water filter saved the entire village during the emergency.' is right. 'The' is required because 'behind the makeshift water filter' makes 'ingenuity' specific — the sentence refers to this particular ingenuity, not ingenuity in general.",
+            correctFeedbackRu: "Верно! 'The ingenuity behind the makeshift water filter saved the entire village during the emergency.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'behind the makeshift water filter' narrows 'ingenuity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'behind the makeshift water filter' делает 'ingenuity' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
@@ -3898,109 +3897,105 @@ window.grammarExercises['articles']['articles-abstract-nouns-sentence-page10'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "eradication", "of", "global", "poverty", "requires", "sustained", "international", "cooperation", "efforts."],
-            correctAnswer: "The eradication of global poverty requires sustained international cooperation efforts.",
-            correctFeedback: "Perfect! 'The eradication of global poverty requires sustained international cooperation efforts.' is correct. Excellent use of 'the' with specific poverty eradication!",
-            correctFeedbackRu: "Отлично! 'The eradication of global poverty requires sustained international cooperation efforts.' верно. Прекрасное использование 'the' с искоренением конкретной бедности!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + poverty + verb + adjective + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + бедность + глагол + прилагательное + прилагательное + существительное + существительное."
+            words: ["Globalization", "connects", "distant", "economies", "in", "ways", "few", "people", "predicted", "thirty", "years", "ago."],
+            correctAnswer: "Globalization connects distant economies in ways few people predicted thirty years ago.",
+            correctFeedback: "Correct! 'Globalization connects distant economies in ways few people predicted thirty years ago.' is right. No article is needed here because 'globalization' is used in its general, generic sense — the sentence is about globalization as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Globalization connects distant economies in ways few people predicted thirty years ago.' — правильный вариант. Здесь артикль не нужен, потому что 'globalization' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'globalization' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'globalization' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "airplane", "has", "connected", "distant", "cultures", "and", "facilitated", "global", "trade", "networks."],
-            correctAnswer: "The airplane has connected distant cultures and facilitated global trade networks.",
-            correctFeedback: "Excellent! 'The airplane has connected distant cultures and facilitated global trade networks.' is correct. Great generic reference to airplanes and their global impact!",
-            correctFeedbackRu: "Отлично! 'The airplane has connected distant cultures and facilitated global trade networks.' верно. Прекрасная общая ссылка на самолёты и их глобальное влияние!",
-            incorrectFeedback: "Not quite right. Remember: The + transportation + has + verb + adjective + noun + and + verb + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + транспорт + has + глагол + прилагательное + существительное + and + глагол + прилагательное + существительное + существительное."
+            words: ["A", "severe", "famine", "forced", "thousands", "of", "families", "to", "leave", "their", "villages."],
+            correctAnswer: "A severe famine forced thousands of families to leave their villages.",
+            correctFeedback: "Correct! 'A severe famine forced thousands of families to leave their villages.' is right. 'A' is used because 'severe famine' describes one particular kind or instance of famine — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A severe famine forced thousands of families to leave their villages.' — правильный вариант. Артикль 'A' используется, потому что 'severe famine' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of famine (as in 'severe famine'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'severe famine'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "harmonization", "of", "international", "standards", "facilitates", "seamless", "global", "commerce", "operations."],
-            correctAnswer: "The harmonization of international standards facilitates seamless global commerce operations.",
-            correctFeedback: "Great! 'The harmonization of international standards facilitates seamless global commerce operations.' is correct. Perfect use of abstract noun with specific standards!",
-            correctFeedbackRu: "Отлично! 'The harmonization of international standards facilitates seamless global commerce operations.' верно. Идеальное использование абстрактного существительного с конкретными стандартами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + standards + verb + adjective + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + стандарты + глагол + прилагательное + прилагательное + существительное + существительное."
+            words: ["The", "tension", "between", "the", "striking", "workers", "and", "management", "finally", "eased", "after", "the", "new", "contract", "was", "signed."],
+            correctAnswer: "The tension between the striking workers and management finally eased after the new contract was signed.",
+            correctFeedback: "Correct! 'The tension between the striking workers and management finally eased after the new contract was signed.' is right. 'The' is required because 'between the striking workers and management' makes 'tension' specific — the sentence refers to this particular tension, not tension in general.",
+            correctFeedbackRu: "Верно! 'The tension between the striking workers and management finally eased after the new contract was signed.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'between the striking workers and management' делает 'tension' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between the striking workers and management' narrows 'tension' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between the striking workers and management' делает 'tension' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "ship", "enabled", "early", "civilizations", "to", "explore", "new", "continents", "and", "establish", "trade", "routes."],
-            correctAnswer: "The ship enabled early civilizations to explore new continents and establish trade routes.",
-            correctFeedback: "Perfect! 'The ship enabled early civilizations to explore new continents and establish trade routes.' is correct. Excellent generic reference to ships and historical exploration!",
-            correctFeedbackRu: "Отлично! 'The ship enabled early civilizations to explore new continents and establish trade routes.' верно. Прекрасная общая ссылка на корабли и историческое исследование!",
-            incorrectFeedback: "Not quite. Remember: The + transportation + verb + adjective + noun + to + verb + adjective + noun + and + verb + noun + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: The + транспорт + глагол + прилагательное + существительное + to + глагол + прилагательное + существительное + and + глагол + существительное + существительное."
+            words: ["Interdependence", "among", "the", "world's", "economies", "means", "a", "crisis", "rarely", "stays", "local", "for", "long."],
+            correctAnswer: "Interdependence among the world's economies means a crisis rarely stays local for long.",
+            correctFeedback: "Correct! 'Interdependence among the world's economies means a crisis rarely stays local for long.' is right. No article is needed here because 'interdependence' is used in its general, generic sense — the sentence is about interdependence as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Interdependence among the world's economies means a crisis rarely stays local for long.' — правильный вариант. Здесь артикль не нужен, потому что 'interdependence' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'interdependence' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'interdependence' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "dissemination", "of", "scientific", "knowledge", "accelerates", "technological", "progress", "and", "innovation", "worldwide."],
-            correctAnswer: "The dissemination of scientific knowledge accelerates technological progress and innovation worldwide.",
-            correctFeedback: "Excellent! 'The dissemination of scientific knowledge accelerates technological progress and innovation worldwide.' is correct. Great use of 'the' with specific knowledge dissemination!",
-            correctFeedbackRu: "Отлично! 'The dissemination of scientific knowledge accelerates technological progress and innovation worldwide.' верно. Прекрасное использование 'the' с распространением конкретных знаний!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + knowledge + verb + adjective + noun + and + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + знания + глагол + прилагательное + существительное + and + существительное + наречие."
+            words: ["Diplomacy", "often", "achieves", "more", "in", "a", "quiet", "room", "than", "any", "public", "statement", "ever", "could."],
+            correctAnswer: "Diplomacy often achieves more in a quiet room than any public statement ever could.",
+            correctFeedback: "Correct! 'Diplomacy often achieves more in a quiet room than any public statement ever could.' is right. No article is needed here because 'diplomacy' is used in its general, generic sense — the sentence is about diplomacy as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Diplomacy often achieves more in a quiet room than any public statement ever could.' — правильный вариант. Здесь артикль не нужен, потому что 'diplomacy' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'diplomacy' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'diplomacy' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "recognition", "of", "human", "rights", "establishes", "fundamental", "principles", "for", "global", "justice."],
-            correctAnswer: "The recognition of human rights establishes fundamental principles for global justice.",
-            correctFeedback: "Great! 'The recognition of human rights establishes fundamental principles for global justice.' is correct. Perfect use of abstract noun with specific rights!",
-            correctFeedbackRu: "Отлично! 'The recognition of human rights establishes fundamental principles for global justice.' верно. Идеальное использование абстрактного существительного с конкретными правами!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + human + rights + verb + adjective + noun + for + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + человеческие + права + глагол + прилагательное + существительное + for + прилагательное + существительное."
+            words: ["The", "multiculturalism", "celebrated", "at", "the", "annual", "street", "festival", "drew", "visitors", "from", "every", "corner", "of", "the", "country."],
+            correctAnswer: "The multiculturalism celebrated at the annual street festival drew visitors from every corner of the country.",
+            correctFeedback: "Correct! 'The multiculturalism celebrated at the annual street festival drew visitors from every corner of the country.' is right. 'The' is required because 'celebrated at the annual street festival' makes 'multiculturalism' specific — the sentence refers to this particular multiculturalism, not multiculturalism in general.",
+            correctFeedbackRu: "Верно! 'The multiculturalism celebrated at the annual street festival drew visitors from every corner of the country.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'celebrated at the annual street festival' делает 'multiculturalism' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'celebrated at the annual street festival' narrows 'multiculturalism' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'celebrated at the annual street festival' делает 'multiculturalism' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "facilitation", "of", "cultural", "exchange", "promotes", "mutual", "understanding", "between", "diverse", "communities."],
-            correctAnswer: "The facilitation of cultural exchange promotes mutual understanding between diverse communities.",
-            correctFeedback: "Perfect! 'The facilitation of cultural exchange promotes mutual understanding between diverse communities.' is correct. Excellent use of 'the' with specific exchange facilitation!",
-            correctFeedbackRu: "Отлично! 'The facilitation of cultural exchange promotes mutual understanding between diverse communities.' верно. Прекрасное использование 'the' с содействием конкретному обмену!",
-            incorrectFeedback: "Not quite right. Remember: The + abstract noun + of + adjective + exchange + verb + adjective + noun + between + adjective + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: The + абстрактное существительное + of + прилагательное + обмен + глагол + прилагательное + существительное + between + прилагательное + существительное."
+            words: ["Solidarity", "grows", "fastest", "in", "communities", "that", "have", "already", "faced", "hardship", "together."],
+            correctAnswer: "Solidarity grows fastest in communities that have already faced hardship together.",
+            correctFeedback: "Correct! 'Solidarity grows fastest in communities that have already faced hardship together.' is right. No article is needed here because 'solidarity' is used in its general, generic sense — the sentence is about solidarity as a concept overall, not one specific instance.",
+            correctFeedbackRu: "Верно! 'Solidarity grows fastest in communities that have already faced hardship together.' — правильный вариант. Здесь артикль не нужен, потому что 'solidarity' употребляется в общем, обобщённом значении — речь идёт о понятии в целом, а не о конкретном случае.",
+            incorrectFeedback: "Not quite. Zero article is correct here — there is no 'of + specific noun', no relative clause, and no adjective + countable use. 'solidarity' is general, so it takes no article.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен нулевой артикль: нет уточняющего 'of...', нет придаточного предложения, и существительное не употреблено как исчисляемое — 'solidarity' используется в общем смысле."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "enhancement", "of", "global", "communication", "networks", "reduces", "geographical", "barriers", "effectively."],
-            correctAnswer: "The enhancement of global communication networks reduces geographical barriers effectively.",
-            correctFeedback: "Excellent! 'The enhancement of global communication networks reduces geographical barriers effectively.' is correct. Great use of abstract noun with specific networks!",
-            correctFeedbackRu: "Отлично! 'The enhancement of global communication networks reduces geographical barriers effectively.' верно. Прекрасное использование абстрактного существительного с конкретными сетями!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + noun + networks + verb + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + существительное + сети + глагол + прилагательное + существительное + наречие."
+            words: ["The", "disparity", "between", "rural", "and", "urban", "schools", "has", "widened", "despite", "years", "of", "government", "funding."],
+            correctAnswer: "The disparity between rural and urban schools has widened despite years of government funding.",
+            correctFeedback: "Correct! 'The disparity between rural and urban schools has widened despite years of government funding.' is right. 'The' is required because 'between rural and urban schools' makes 'disparity' specific — the sentence refers to this particular disparity, not disparity in general.",
+            correctFeedbackRu: "Верно! 'The disparity between rural and urban schools has widened despite years of government funding.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'between rural and urban schools' делает 'disparity' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще.",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'between rural and urban schools' narrows 'disparity' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'between rural and urban schools' делает 'disparity' конкретным(ой), поэтому требуется определённый артикль."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "establishment", "of", "international", "law", "provides", "frameworks", "for", "peaceful", "conflict", "resolution."],
-            correctAnswer: "The establishment of international law provides frameworks for peaceful conflict resolution.",
-            correctFeedback: "Great! 'The establishment of international law provides frameworks for peaceful conflict resolution.' is correct. Perfect use of 'the' with specific law establishment!",
-            correctFeedbackRu: "Отлично! 'The establishment of international law provides frameworks for peaceful conflict resolution.' верно. Идеальное использование 'the' с установлением конкретного права!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + adjective + law + verb + noun + for + adjective + noun + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + прилагательное + право + глагол + существительное + for + прилагательное + существительное + существительное."
+            words: ["A", "mass", "migration", "followed", "the", "collapse", "of", "the", "region's", "fishing", "industry."],
+            correctAnswer: "A mass migration followed the collapse of the region's fishing industry.",
+            correctFeedback: "Correct! 'A mass migration followed the collapse of the region's fishing industry.' is right. 'A' is used because 'mass migration' describes one particular kind or instance of migration — the noun is treated as countable here, not as the abstract concept in general.",
+            correctFeedbackRu: "Верно! 'A mass migration followed the collapse of the region's fishing industry.' — правильный вариант. Артикль 'A' используется, потому что 'mass migration' описывает конкретный вид или пример — здесь существительное исчисляемое, а не абстрактное понятие в общем.",
+            incorrectFeedback: "Not quite. When an adjective describes one particular kind of migration (as in 'mass migration'), English treats the noun as countable and uses 'A'.",
+            incorrectFeedbackRu: "Не совсем. Когда прилагательное описывает конкретный вид или пример (например, 'mass migration'), существительное становится исчисляемым и требует артикль 'A'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "democratization", "of", "information", "access", "empowers", "citizens", "and", "strengthens", "democratic", "institutions", "globally."],
-            correctAnswer: "The democratization of information access empowers citizens and strengthens democratic institutions globally.",
-            correctFeedback: "Perfect! 'The democratization of information access empowers citizens and strengthens democratic institutions globally.' is correct. Excellent use of abstract noun with specific access! You've completed all 10 pages of Articles with Abstract Nouns Sentence Building exercises!",
-            correctFeedbackRu: "Отлично! 'The democratization of information access empowers citizens and strengthens democratic institutions globally.' верно. Прекрасное использование абстрактного существительного с конкретным доступом! Вы завершили все 10 страниц упражнений Sentence Building на тему Артикли с абстрактными существительными!",
-            incorrectFeedback: "Try again. Remember: The + abstract noun + of + information + access + verb + noun + and + verb + adjective + noun + adverb.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: The + абстрактное существительное + of + информация + доступ + глагол + существительное + and + глагол + прилагательное + существительное + наречие."
+            words: ["The", "inflation", "that", "followed", "the", "oil", "crisis", "wiped", "out", "a", "decade", "of", "ordinary", "families'", "savings."],
+            correctAnswer: "The inflation that followed the oil crisis wiped out a decade of ordinary families' savings.",
+            correctFeedback: "Correct! 'The inflation that followed the oil crisis wiped out a decade of ordinary families' savings.' is right. 'The' is required because 'that followed the oil crisis' makes 'inflation' specific — the sentence refers to this particular inflation, not inflation in general. You've completed all 10 pages of Articles with Abstract Nouns Sentence Building exercises!",
+            correctFeedbackRu: "Верно! 'The inflation that followed the oil crisis wiped out a decade of ordinary families' savings.' — правильный вариант. Нужен артикль 'the', потому что уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой) — речь идёт именно об этом случае, а не о понятии вообще. Вы завершили все 10 страниц упражнений Sentence Building на тему Артикли с абстрактными существительными!",
+            incorrectFeedback: "Not quite. Use 'the' here — the phrase 'that followed the oil crisis' narrows 'inflation' down to one specific instance, so the definite article is required.",
+            incorrectFeedbackRu: "Не совсем. Здесь нужен 'the' — уточнение 'that followed the oil crisis' делает 'inflation' конкретным(ой), поэтому требуется определённый артикль."
         }
     ]
 };
 
-
-/* ============================================
-Console log to confirm data loading
-============================================ */
 console.log("Articles with abstract nouns Sentence Building exercises (Pages 1-10) loaded successfully!");
 console.log("===== ARTICLES WITH ABSTRACT NOUNS SENTENCE BUILDING PAGES 1-10 COMPLETED =====");

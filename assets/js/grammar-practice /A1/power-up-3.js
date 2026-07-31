@@ -1987,12 +1987,12 @@ window.grammarExercises['power-up-3']['power-up-3-page18'] = {
             question: "Choose the correct adjective:",
             questionRu: "Выберите правильное прилагательное:",
             sentence: "The film was really _. I loved it!",
-            options: ["bored", "boring", "interested", "excite"],
+            options: ["interested", "interesting", "interest", "interests"],
             correctAnswer: 1,
             correctFeedback: "Correct! We use '-ing' adjectives to describe the thing that causes the feeling.",
             correctFeedbackRu: "Правильно! Прилагательные на '-ing' описывают то, что вызывает чувство.",
-            incorrectFeedback: "Not quite. The film causes the feeling, so we describe it with '-ing': 'The film was boring', not 'bored'.",
-            incorrectFeedbackRu: "Не совсем. Фильм вызывает чувство, поэтому его описывают формой '-ing': 'The film was boring', а не 'bored'."
+            incorrectFeedback: "Not quite. The film causes the feeling, so we describe it with '-ing': 'The film was interesting', not 'interested'.",
+            incorrectFeedbackRu: "Не совсем. Фильм вызывает чувство, поэтому его описывают формой '-ing': 'The film was interesting', а не 'interested'."
         },
         {
             question: "Choose the correct adjective:",

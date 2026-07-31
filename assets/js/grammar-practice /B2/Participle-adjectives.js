@@ -1382,18 +1382,18 @@ window.grammarExercises['adjectives']['participle-adjectives-page9'] = {
         {
             question: "Choose the correct participle adjective:",
             questionRu: "Выберите правильное причастное прилагательное:",
-            sentence: "The diplomatic negotiations were extremely _______ and required months of careful deliberation between nations.",
+            sentence: "The diplomatic negotiations became increasingly _______ once the smaller nations began demanding separate agreements.",
             options: [
-                "complex",
-                "complicating",
                 "complicated",
+                "complicating",
+                "complication",
                 "complicate"
             ],
-            correctAnswer: 2,
-            correctFeedback: "Correct! We use 'complicated' (-ed form) to describe a completed state. **Rule: Past participles show completed states or conditions.**",
-            correctFeedbackRu: "Правильно! Мы используем 'complicated' (форма -ed) для описания завершенного состояния. **Правило: причастия прошедшего времени показывают завершенные состояния или условия.**",
-            incorrectFeedback: "Incorrect. **Rule: Use past participle (-ed) to show completed state.** The negotiations ARE complicated (complex state), not complicating (making others complex).",
-            incorrectFeedbackRu: "Неправильно. **Правило: используйте причастие прошедшего времени (-ed) для показа завершенного состояния.** Переговоры ARE complicated (сложное состояние), не complicating (усложняют других)."
+            correctAnswer: 0,
+            correctFeedback: "Correct! We use 'complicated' (-ed form) because the negotiations are in a resulting state - the new demands complicated them, so they became complicated. **Rule: -ed participles describe the resulting state something is in.**",
+            correctFeedbackRu: "Правильно! Мы используем 'complicated' (форма -ed), потому что переговоры находятся в результирующем состоянии - новые требования усложнили их, и поэтому они стали complicated. **Правило: причастия -ed описывают результирующее состояние чего-либо.**",
+            incorrectFeedback: "Incorrect. **Rule: Use -ed to describe the state something is left in after being affected.** 'Complicating' would describe negotiations actively complicating something else, 'complication' is a noun, and 'complicate' is the base verb - none can follow 'became' as an adjective here.",
+            incorrectFeedbackRu: "Неправильно. **Правило: используйте -ed для описания состояния, в котором что-то оказалось после воздействия.** 'Complicating' описывало бы переговоры, активно усложняющие что-то другое, 'complication' - существительное, а 'complicate' - базовый глагол - ни одно из них не может стоять после 'became' как прилагательное."
         },
         {
             question: "Choose the correct participle adjective:",
@@ -2465,13 +2465,13 @@ window.grammarExercises['adjectives']['participle-adjectives-gap-page7'] = {
         {
             question: "Complete the sentence with the correct participle adjective:",
             questionRu: "Заполните предложение правильным причастным прилагательным:",
-            sentence: "The diplomatic negotiations were extremely ____ and required careful consideration of multiple cultural perspectives.",
-            correctAnswer: "complex",
-            options: ["complicated", "complicating", "complex", "complexity"],
-            correctFeedback: "Excellent! 'Complex' is correct because it's a regular adjective describing intricate quality. **Rule: Some words are regular adjectives, not participles.**",
-            correctFeedbackRu: "Отлично! 'Complex' правильно, потому что это обычное прилагательное, описывающее сложное качество. **Правило: некоторые слова - обычные прилагательные, а не причастия.**",
-            incorrectFeedback: "Try again. Use 'complex' because it's a descriptive adjective showing intricate nature. **Rule: Not all adjectives are participles.**",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'complex', потому что это описательное прилагательное, показывающее сложную природу. **Правило: не все прилагательные являются причастиями.**"
+            sentence: "The trade delegation's proposal was remarkably ____ and addressed the interests of every member nation.",
+            correctAnswer: "nuanced",
+            options: ["nuancing", "nuanced", "nuance", "nuances"],
+            correctFeedback: "Excellent! 'Nuanced' is correct because it's a regular adjective describing something with subtle, carefully-considered detail. **Rule: Some words that look like participles are actually regular adjectives with their own fixed meaning.**",
+            correctFeedbackRu: "Отлично! 'Nuanced' правильно, потому что это обычное прилагательное, описывающее нечто с тонкими, тщательно продуманными деталями. **Правило: некоторые слова, похожие на причастия, на самом деле являются обычными прилагательными с собственным устойчивым значением.**",
+            incorrectFeedback: "Try again. Use 'nuanced' - it functions as a fixed descriptive adjective here, not as a verb form. **Rule: 'Nuance' as a verb is rare; 'nuanced' as an adjective describes subtle, well-considered detail.**",
+            incorrectFeedbackRu: "Попробуйте снова. Здесь 'nuanced' функционирует как устойчивое описательное прилагательное, а не как форма глагола. **Правило: 'nuance' как глагол используется редко; 'nuanced' как прилагательное описывает тонкую, продуманную деталь.**"
         },
         {
             question: "Complete the sentence with the correct participle adjective:",

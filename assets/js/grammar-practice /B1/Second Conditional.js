@@ -1193,25 +1193,25 @@ Page 8: Advanced Hypothetical Reasoning and Complex Structures
 window.grammarExercises['conditionals']['second-conditional-page8'] = {
     title: "Second Conditional - Advanced Hypothetical Reasoning and Complex Structures", multipleChoice: [
         {
-            question: "Complete the complex reasoning scenario:",
-            questionRu: "Дополните сценарий сложного рассуждения:",
-            sentence: "If gravity ___ twice as strong, buildings ___ be shorter and humans ___ develop different body structures.",
+            question: "Complete the money and lifestyle scenario:",
+            questionRu: "Дополните сценарий о деньгах и образе жизни:",
+            sentence: "If I ___ more money, I ___ buy a bigger house and my family ___ feel much happier.",
             options: [
-                "were / would / would",
-                "is / will / will",
-                "were / will / would",
-                "was / would / would"
+                "had / would / would",
+                "have / will / will",
+                "had / will / would",
+                "have / would / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If gravity were twice as strong, buildings would be shorter and humans would develop different body structures' - complex scientific hypothesis with multiple consequences.",
-            correctFeedbackRu: "Идеально! 'If gravity were twice as strong, buildings would be shorter and humans would develop different body structures' - сложная научная гипотеза с множественными последствиями.",
-            incorrectFeedback: "Use 'were' for hypothetical scientific conditions and 'would' for multiple logical consequences.",
-            incorrectFeedbackRu: "Используйте 'were' для гипотетических научных условий и 'would' для множественных логических последствий."
+            correctFeedback: "Perfect! 'If I had more money, I would buy a bigger house and my family would feel much happier' - simple hypothesis about money with two results.",
+            correctFeedbackRu: "Идеально! 'If I had more money, I would buy a bigger house and my family would feel much happier' - простая гипотеза о деньгах с двумя результатами.",
+            incorrectFeedback: "Use 'had' for the hypothetical condition and 'would' for both results in Second Conditional.",
+            incorrectFeedbackRu: "Используйте 'had' для гипотетического условия и 'would' для обоих результатов во втором условном."
         },
         {
-            question: "Choose the philosophical contemplation:",
-            questionRu: "Выберите философское размышление:",
-            sentence: "If free will ___ an illusion, moral responsibility ___ need to be completely redefined.",
+            question: "Choose the job satisfaction scenario:",
+            questionRu: "Выберите сценарий об удовлетворённости работой:",
+            sentence: "If my job ___ less stressful, I ___ enjoy my life much more.",
             options: [
                 "were / would",
                 "is / will",
@@ -1219,42 +1219,42 @@ window.grammarExercises['conditionals']['second-conditional-page8'] = {
                 "was / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If free will were an illusion, moral responsibility would need to be completely redefined' - deep philosophical hypothesis.",
-            correctFeedbackRu: "Отлично! 'If free will were an illusion, moral responsibility would need to be completely redefined' - глубокая философская гипотеза.",
-            incorrectFeedback: "Philosophical concepts use Second Conditional to explore abstract hypothetical scenarios.",
-            incorrectFeedbackRu: "Философские концепции используют второй тип условного наклонения для исследования абстрактных гипотетических сценариев."
+            correctFeedback: "Excellent! 'If my job were less stressful, I would enjoy my life much more' - simple hypothesis about work and happiness.",
+            correctFeedbackRu: "Отлично! 'If my job were less stressful, I would enjoy my life much more' - простая гипотеза о работе и счастье.",
+            incorrectFeedback: "Use Second Conditional ('were' and 'would') to imagine a different situation at work.",
+            incorrectFeedbackRu: "Используйте второй тип условного наклонения ('were' и 'would'), чтобы представить другую ситуацию на работе."
         },
         {
-            question: "Select the economic theory application:",
-            questionRu: "Выберите применение экономической теории:",
-            sentence: "If all countries ___ a universal basic income, global economic inequality ___ dramatically shift.",
+            question: "Select the workplace change scenario:",
+            questionRu: "Выберите сценарий изменений на работе:",
+            sentence: "If my company ___ a four-day work week, employees ___ feel less tired.",
             options: [
-                "implemented / would",
-                "implement / will",
-                "implemented / will",
-                "implement / would"
+                "introduced / would",
+                "introduce / will",
+                "introduced / will",
+                "introduce / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If all countries implemented a universal basic income, global economic inequality would dramatically shift' - macroeconomic policy hypothesis.",
-            correctFeedbackRu: "Отлично! 'If all countries implemented a universal basic income, global economic inequality would dramatically shift' - гипотеза макроэкономической политики.",
-            incorrectFeedback: "Economic theories use Second Conditional for hypothetical policy implementations.",
-            incorrectFeedbackRu: "Экономические теории используют второй тип условного наклонения для гипотетических внедрений политики."
+            correctFeedback: "Great! 'If my company introduced a four-day work week, employees would feel less tired' - simple hypothesis about work schedules.",
+            correctFeedbackRu: "Отлично! 'If my company introduced a four-day work week, employees would feel less tired' - простая гипотеза о рабочем графике.",
+            incorrectFeedback: "Use past simple 'introduced' after 'if' and 'would' in the main clause for this hypothetical work situation.",
+            incorrectFeedbackRu: "Используйте прошедшее простое время 'introduced' после 'if' и 'would' в главной части для этой гипотетической рабочей ситуации."
         },
         {
-            question: "Complete the psychological analysis:",
-            questionRu: "Дополните психологический анализ:",
-            sentence: "If humans ___ telepathic abilities, privacy ___ cease to exist and society ___ function completely differently.",
+            question: "Complete the language-learning scenario:",
+            questionRu: "Дополните сценарий изучения языка:",
+            sentence: "If I ___ a new language quickly, I ___ travel more confidently and I ___ make friends abroad easily.",
             options: [
-                "developed / would / would",
-                "develop / will / will",
-                "developed / will / would",
-                "develop / would / would"
+                "learned / would / would",
+                "learn / will / will",
+                "learned / will / would",
+                "learn / would / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If humans developed telepathic abilities, privacy would cease to exist and society would function completely differently' - psychological and social transformation scenario.",
-            correctFeedbackRu: "Идеально! 'If humans developed telepathic abilities, privacy would cease to exist and society would function completely differently' - сценарий психологической и социальной трансформации.",
-            incorrectFeedback: "Psychological hypotheses use past simple and 'would' for societal transformations.",
-            incorrectFeedbackRu: "Психологические гипотезы используют прошедшее простое время и 'would' для социальных трансформаций."
+            correctFeedback: "Perfect! 'If I learned a new language quickly, I would travel more confidently and I would make friends abroad easily' - hypothesis about learning a skill with two results.",
+            correctFeedbackRu: "Идеально! 'If I learned a new language quickly, I would travel more confidently and I would make friends abroad easily' - гипотеза об изучении навыка с двумя результатами.",
+            incorrectFeedback: "Use past simple 'learned' after 'if' and 'would' in both result clauses.",
+            incorrectFeedbackRu: "Используйте прошедшее простое время 'learned' после 'if' и 'would' в обеих частях с результатом."
         },
         {
             question: "Choose the historical counterfactual:",
@@ -1273,9 +1273,9 @@ window.grammarExercises['conditionals']['second-conditional-page8'] = {
             incorrectFeedbackRu: "Гипотетические сценарии изобретений используют второй тип условного наклонения: 'were' и 'would'."
         },
         {
-            question: "Select the mathematical possibility:",
-            questionRu: "Выберите математическую возможность:",
-            sentence: "If mathematics ___ based on different fundamental axioms, our understanding of reality ___ be radically altered.",
+            question: "Select the moving house scenario:",
+            questionRu: "Выберите сценарий переезда:",
+            sentence: "If our town ___ closer to the sea, more tourists ___ visit every summer.",
             options: [
                 "were / would",
                 "is / will",
@@ -1283,74 +1283,74 @@ window.grammarExercises['conditionals']['second-conditional-page8'] = {
                 "was / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If mathematics were based on different fundamental axioms, our understanding of reality would be radically altered' - mathematical philosophy hypothesis.",
-            correctFeedbackRu: "Отлично! 'If mathematics were based on different fundamental axioms, our understanding of reality would be radically altered' - гипотеза математической философии.",
-            incorrectFeedback: "Mathematical hypotheses use 'were' and 'would' for fundamental theoretical changes.",
-            incorrectFeedbackRu: "Математические гипотезы используют 'were' и 'would' для фундаментальных теоретических изменений."
+            correctFeedback: "Great! 'If our town were closer to the sea, more tourists would visit every summer' - simple hypothesis about location and travel.",
+            correctFeedbackRu: "Отлично! 'If our town were closer to the sea, more tourists would visit every summer' - простая гипотеза о месторасположении и путешествиях.",
+            incorrectFeedback: "Use 'were' (not 'was') and 'would' for this hypothetical location.",
+            incorrectFeedbackRu: "Используйте 'were' (не 'was') и 'would' для этой гипотетической ситуации с местом."
         },
         {
-            question: "Complete the biological evolution scenario:",
-            questionRu: "Дополните сценарий биологической эволюции:",
-            sentence: "If photosynthesis ___ evolved differently, the entire food chain ___ be restructured and oxygen levels ___ vary significantly.",
+            question: "Complete the biological hypothesis:",
+            questionRu: "Дополните биологическую гипотезу:",
+            sentence: "If plants ___ survive without sunlight, most life on Earth ___ look completely different.",
             options: [
-                "had / would / would",
-                "has / will / will",
-                "had / will / would",
-                "have / would / would"
+                "could / would",
+                "can / will",
+                "could / will",
+                "can / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If photosynthesis had evolved differently, the entire food chain would be restructured and oxygen levels would vary significantly' - evolutionary biology hypothesis.",
-            correctFeedbackRu: "Идеально! 'If photosynthesis had evolved differently, the entire food chain would be restructured and oxygen levels would vary significantly' - гипотеза эволюционной биологии.",
-            incorrectFeedback: "Evolutionary scenarios use 'had' for past changes and 'would' for present consequences.",
-            incorrectFeedbackRu: "Эволюционные сценарии используют 'had' для прошлых изменений и 'would' для настоящих последствий."
+            correctFeedback: "Correct! 'If plants could survive without sunlight, most life on Earth would look completely different' - Second Conditional uses 'could' (past of 'can') and 'would' for an imaginary present situation.",
+            correctFeedbackRu: "Правильно! 'If plants could survive without sunlight, most life on Earth would look completely different' - второй тип условного наклонения использует 'could' (прошедшее от 'can') и 'would' для воображаемой ситуации в настоящем.",
+            incorrectFeedback: "Remember: Second Conditional needs past simple/'could' after 'if' and 'would' in the main clause, not present or future forms.",
+            incorrectFeedbackRu: "Помните: второй тип условного наклонения требует Past Simple/'could' после 'if' и 'would' в главной части, а не форм настоящего или будущего времени."
         },
         {
-            question: "Choose the quantum physics speculation:",
-            questionRu: "Выберите спекуляцию квантовой физики:",
-            sentence: "If quantum mechanics ___ differently at macro scales, everyday objects ___ behave unpredictably.",
+            question: "Choose the weekend weather scenario:",
+            questionRu: "Выберите сценарий о погоде на выходных:",
+            sentence: "If the weather ___ better this weekend, we ___ go for a picnic in the park.",
             options: [
-                "worked / would",
-                "works / will",
-                "worked / will",
-                "work / would"
+                "were / would",
+                "is / will",
+                "were / will",
+                "was / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If quantum mechanics worked differently at macro scales, everyday objects would behave unpredictably' - quantum physics speculation.",
-            correctFeedbackRu: "Отлично! 'If quantum mechanics worked differently at macro scales, everyday objects would behave unpredictably' - спекуляция квантовой физики.",
-            incorrectFeedback: "Physics speculations use Second Conditional for hypothetical natural law variations.",
-            incorrectFeedbackRu: "Физические спекуляции используют второй тип условного наклонения для гипотетических вариаций природных законов."
+            correctFeedback: "Excellent! 'If the weather were better this weekend, we would go for a picnic in the park' - simple hypothesis about weather and free time.",
+            correctFeedbackRu: "Отлично! 'If the weather were better this weekend, we would go for a picnic in the park' - простая гипотеза о погоде и свободном времени.",
+            incorrectFeedback: "Use 'were' and 'would' for this hypothetical weather situation.",
+            incorrectFeedbackRu: "Используйте 'were' и 'would' для этой гипотетической погодной ситуации."
         },
         {
-            question: "Select the linguistic evolution theory:",
-            questionRu: "Выберите теорию эволюции языка:",
-            sentence: "If human language ___ evolved without grammar, communication ___ rely entirely on context and gestures.",
+            question: "Complete the language hypothesis:",
+            questionRu: "Дополните гипотезу о языке:",
+            sentence: "If languages ___ no grammar rules, people ___ misunderstand each other much more often.",
             options: [
                 "had / would",
-                "has / will",
+                "have / will",
                 "had / will",
                 "have / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If human language had evolved without grammar, communication would rely entirely on context and gestures' - linguistic evolution hypothesis.",
-            correctFeedbackRu: "Отлично! 'If human language had evolved without grammar, communication would rely entirely on context and gestures' - гипотеза эволюции языка.",
-            incorrectFeedback: "Language evolution theories use 'had' for past development and 'would' for current state.",
-            incorrectFeedbackRu: "Теории эволюции языка используют 'had' для прошлого развития и 'would' для текущего состояния."
+            correctFeedback: "Correct! 'If languages had no grammar rules, people would misunderstand each other much more often' - Second Conditional uses past simple 'had' (meaning 'possessed') and 'would' for an imaginary present situation.",
+            correctFeedbackRu: "Правильно! 'If languages had no grammar rules, people would misunderstand each other much more often' - второй тип условного наклонения использует прошедшее простое время 'had' (в значении 'имели') и 'would' для воображаемой ситуации в настоящем.",
+            incorrectFeedback: "Remember: Second Conditional uses past simple 'had' and 'would' for imaginary present situations.",
+            incorrectFeedbackRu: "Помните: второй тип условного наклонения использует прошедшее простое время 'had' и 'would' для воображаемых ситуаций в настоящем."
         },
         {
-            question: "Complete the consciousness exploration:",
-            questionRu: "Дополните исследование сознания:",
-            sentence: "If consciousness ___ just an emergent property of complex systems, artificial minds ___ potentially achieve genuine self-awareness.",
+            question: "Complete the job interview scenario:",
+            questionRu: "Дополните сценарий собеседования на работу:",
+            sentence: "If I ___ more confident in interviews, I ___ easily get a better job.",
             options: [
                 "were / could",
-                "is / can",
+                "am / can",
                 "were / can",
                 "was / could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If consciousness were just an emergent property of complex systems, artificial minds could potentially achieve genuine self-awareness' - consciousness theory speculation.",
-            correctFeedbackRu: "Идеально! 'If consciousness were just an emergent property of complex systems, artificial minds could potentially achieve genuine self-awareness' - спекуляция теории сознания.",
-            incorrectFeedback: "Consciousness theories use 'were' and 'could' for speculative possibilities about mind and AI.",
-            incorrectFeedbackRu: "Теории сознания используют 'were' и 'could' для спекулятивных возможностей о разуме и ИИ."
+            correctFeedback: "Perfect! 'If I were more confident in interviews, I could easily get a better job' - simple hypothesis about confidence and career.",
+            correctFeedbackRu: "Идеально! 'If I were more confident in interviews, I could easily get a better job' - простая гипотеза об уверенности и карьере.",
+            incorrectFeedback: "Use 'were' and 'could' for this hypothetical situation about confidence and opportunity.",
+            incorrectFeedbackRu: "Используйте 'were' и 'could' для этой гипотетической ситуации об уверенности и возможностях."
         }
     ]
 };
@@ -1529,73 +1529,73 @@ Page 10: Mastery Level - Complex Mixed Conditionals and Creative Applications
 window.grammarExercises['conditionals']['second-conditional-page10'] = {
     title: "Second Conditional - Complex Mixed Conditionals and Creative Applications", multipleChoice: [
         {
-            question: "Complete the artistic creativity breakthrough:",
-            questionRu: "Дополните прорыв художественного творчества:",
-            sentence: "If creative inspiration ___ as predictable as scientific formulas, artists ___ lose the mystery that ___ their work meaningful.",
+            question: "Complete the tourism and town scenario:",
+            questionRu: "Дополните сценарий о туризме и городе:",
+            sentence: "If our town ___ more tourist attractions, more visitors ___ come, which ___ local shops busier.",
             options: [
-                "were / would / makes",
-                "is / will / makes",
-                "were / will / makes",
-                "was / would / make"
+                "had / would / makes",
+                "has / will / makes",
+                "had / will / makes",
+                "have / would / make"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If creative inspiration were as predictable as scientific formulas, artists would lose the mystery that makes their work meaningful' - complex creative philosophy with embedded present truth.",
-            correctFeedbackRu: "Идеально! 'If creative inspiration were as predictable as scientific formulas, artists would lose the mystery that makes their work meaningful' - сложная философия творчества со встроенной настоящей истиной.",
-            incorrectFeedback: "Mix Second Conditional with present reality: 'were...would' for hypothesis, 'makes' for current truth.",
-            incorrectFeedbackRu: "Смешивайте второй тип условного наклонения с настоящей реальностью: 'were...would' для гипотезы, 'makes' для текущей истины."
+            correctFeedback: "Perfect! 'If our town had more tourist attractions, more visitors would come, which makes local shops busier' - hypothesis about tourism with a general truth added.",
+            correctFeedbackRu: "Идеально! 'If our town had more tourist attractions, more visitors would come, which makes local shops busier' - гипотеза о туризме с добавленной общей истиной.",
+            incorrectFeedback: "Mix Second Conditional with present reality: 'had...would' for the hypothesis, 'makes' for the general truth.",
+            incorrectFeedbackRu: "Смешивайте второй тип условного наклонения с настоящей реальностью: 'had...would' для гипотезы, 'makes' для общей истины."
         },
         {
-            question: "Choose the entrepreneurial innovation paradox:",
-            questionRu: "Выберите парадокс предпринимательских инноваций:",
-            sentence: "If every startup ___ guaranteed success, innovation ___ probably stagnate because risk-taking ___ no longer be necessary.",
+            question: "Choose the free time scenario:",
+            questionRu: "Выберите сценарий о свободном времени:",
+            sentence: "If I ___ a lot of free time every day, I ___ probably feel bored because I ___ not know what to do with it.",
             options: [
                 "had / would / would",
-                "has / will / will",
+                "have / will / will",
                 "had / will / would",
                 "have / would / would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If every startup had guaranteed success, innovation would probably stagnate because risk-taking would no longer be necessary' - business paradox with multiple conditional consequences.",
-            correctFeedbackRu: "Отлично! 'If every startup had guaranteed success, innovation would probably stagnate because risk-taking would no longer be necessary' - бизнес-парадокс с множественными условными последствиями.",
-            incorrectFeedback: "Business paradoxes use 'had' and multiple 'would' clauses for complex cause-effect chains.",
-            incorrectFeedbackRu: "Бизнес-парадоксы используют 'had' и множественные 'would' части для сложных цепей причина-следствие."
+            correctFeedback: "Excellent! 'If I had a lot of free time every day, I would probably feel bored because I would not know what to do with it' - everyday hypothesis with two connected results.",
+            correctFeedbackRu: "Отлично! 'If I had a lot of free time every day, I would probably feel bored because I would not know what to do with it' - повседневная гипотеза с двумя связанными результатами.",
+            incorrectFeedback: "Use 'had' after 'if' and 'would' in both result clauses for this everyday hypothesis.",
+            incorrectFeedbackRu: "Используйте 'had' после 'if' и 'would' в обеих частях результата для этой повседневной гипотезы."
         },
         {
-            question: "Select the educational philosophy dilemma:",
-            questionRu: "Выберите дилемму образовательной философии:",
-            sentence: "If education ___ perfectly individualized for each student, we ___ gain personalized learning but ___ potentially lose the social benefits that ___ from diverse classroom interactions.",
+            question: "Select the new job dilemma:",
+            questionRu: "Выберите дилемму о новой работе:",
+            sentence: "If I ___ my own boss, I ___ gain more freedom, but I ___ also miss the teamwork that ___ from working with colleagues.",
             options: [
-                "were / would / might / come",
-                "is / will / may / come",
-                "were / will / might / come",
-                "was / would / might / comes"
+                "were / would / might / comes",
+                "am / will / may / comes",
+                "were / will / might / comes",
+                "was / would / might / come"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If education were perfectly individualized for each student, we would gain personalized learning but might potentially lose the social benefits that come from diverse classroom interactions' - educational trade-off with mixed certainty levels.",
-            correctFeedbackRu: "Отлично! 'If education were perfectly individualized for each student, we would gain personalized learning but might potentially lose the social benefits that come from diverse classroom interactions' - образовательный компромисс со смешанными уровнями уверенности.",
-            incorrectFeedback: "Educational dilemmas mix 'would' (certain outcomes) with 'might' (possible losses) and present facts.",
-            incorrectFeedbackRu: "Образовательные дилеммы смешивают 'would' (определенные результаты) с 'might' (возможные потери) и настоящими фактами."
+            correctFeedback: "Great! 'If I were my own boss, I would gain more freedom, but I might also miss the teamwork that comes from working with colleagues' - everyday trade-off with mixed certainty levels.",
+            correctFeedbackRu: "Отлично! 'If I were my own boss, I would gain more freedom, but I might also miss the teamwork that comes from working with colleagues' - повседневный компромисс со смешанными уровнями уверенности.",
+            incorrectFeedback: "This job dilemma mixes 'would' (certain outcome) with 'might' (possible loss) and a present-tense fact.",
+            incorrectFeedbackRu: "Эта рабочая дилемма смешивает 'would' (определённый результат) с 'might' (возможная потеря) и фактом в настоящем времени."
         },
         {
-            question: "Complete the technological ethics complexity:",
-            questionRu: "Дополните сложность технологической этики:",
-            sentence: "If artificial intelligence ___ to make all medical diagnoses, accuracy ___ improve dramatically, but doctors ___ lose the intuitive skills that ___ crucial for patient care.",
+            question: "Complete the household chores scenario:",
+            questionRu: "Дополните сценарий о домашних делах:",
+            sentence: "If a robot ___ to do all the housework, cleaning ___ become much easier, but families ___ lose the time together that ___ so important for us.",
             options: [
-                "were used / would / might / are",
-                "is used / will / may / are",
-                "were used / will / might / are",
-                "was used / would / might / is"
+                "were used / would / might / is",
+                "is used / will / may / is",
+                "were used / will / might / is",
+                "was used / would / might / are"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If artificial intelligence were used to make all medical diagnoses, accuracy would improve dramatically, but doctors might lose the intuitive skills that are crucial for patient care' - technological advancement dilemma with current medical reality.",
-            correctFeedbackRu: "Идеально! 'If artificial intelligence were used to make all medical diagnoses, accuracy would improve dramatically, but doctors might lose the intuitive skills that are crucial for patient care' - дилемма технологического прогресса с текущей медицинской реальностью.",
-            incorrectFeedback: "Technology ethics scenarios combine hypothetical AI use with certain benefits, possible risks, and current truths.",
-            incorrectFeedbackRu: "Сценарии технологической этики объединяют гипотетическое использование ИИ с определенными преимуществами, возможными рисками и текущими истинами."
+            correctFeedback: "Perfect! 'If a robot were used to do all the housework, cleaning would become much easier, but families might lose the time together that is so important for us' - everyday dilemma with a certain benefit, a possible loss, and a present truth.",
+            correctFeedbackRu: "Идеально! 'If a robot were used to do all the housework, cleaning would become much easier, but families might lose the time together that is so important for us' - повседневная дилемма с определённой выгодой, возможной потерей и истиной в настоящем.",
+            incorrectFeedback: "This scenario combines hypothetical robot use with a certain benefit, a possible risk, and a present-tense truth.",
+            incorrectFeedbackRu: "Этот сценарий объединяет гипотетическое использование робота с определённой выгодой, возможным риском и истиной в настоящем времени."
         },
         {
-            question: "Choose the environmental sustainability paradox:",
-            questionRu: "Выберите парадокс экологической устойчивости:",
-            sentence: "If renewable energy ___ completely free, consumption ___ likely increase exponentially, which ___ potentially create new environmental challenges that we ___ not anticipating today.",
+            question: "Choose the online shopping scenario:",
+            questionRu: "Выберите сценарий об онлайн-покупках:",
+            sentence: "If online shopping ___ completely free of delivery costs, people ___ likely buy much more, which ___ create problems that we ___ not thinking about today.",
             options: [
                 "were / would / might / are",
                 "is / will / may / are",
@@ -1603,15 +1603,15 @@ window.grammarExercises['conditionals']['second-conditional-page10'] = {
                 "was / would / might / is"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If renewable energy were completely free, consumption would likely increase exponentially, which might potentially create new environmental challenges that we are not anticipating today' - sustainability paradox with present knowledge gaps.",
-            correctFeedbackRu: "Отлично! 'If renewable energy were completely free, consumption would likely increase exponentially, which might potentially create new environmental challenges that we are not anticipating today' - парадокс устойчивости с текущими пробелами в знаниях.",
-            incorrectFeedback: "Environmental paradoxes blend hypothetical benefits with possible unexpected consequences and current limitations.",
-            incorrectFeedbackRu: "Экологические парадоксы смешивают гипотетические преимущества с возможными неожиданными последствиями и текущими ограничениями."
+            correctFeedback: "Excellent! 'If online shopping were completely free of delivery costs, people would likely buy much more, which might create problems that we are not thinking about today' - everyday spending scenario with a present-tense gap in awareness.",
+            correctFeedbackRu: "Отлично! 'If online shopping were completely free of delivery costs, people would likely buy much more, which might create problems that we are not thinking about today' - повседневный сценарий о тратах с пробелом в осознании в настоящем времени.",
+            incorrectFeedback: "This scenario blends a hypothetical benefit with a possible unexpected consequence and a present-tense truth.",
+            incorrectFeedbackRu: "Этот сценарий сочетает гипотетическую выгоду с возможным неожиданным последствием и истиной в настоящем времени."
         },
         {
-            question: "Select the social media evolution speculation:",
-            questionRu: "Выберите спекуляцию эволюции социальных сетей:",
-            sentence: "If social media platforms ___ reading our emotions through facial recognition, connection ___ become more authentic, but privacy ___ disappear in ways that ___ fundamentally alter human relationships.",
+            question: "Select the family living scenario:",
+            questionRu: "Выберите сценарий о семье:",
+            sentence: "If everyone in my family ___ living in the same city, we ___ see each other more often, our relationships ___ grow closer, in ways that ___ really change our lives.",
             options: [
                 "were / would / would / could",
                 "are / will / will / can",
@@ -1619,47 +1619,47 @@ window.grammarExercises['conditionals']['second-conditional-page10'] = {
                 "was / would / would / can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If social media platforms were reading our emotions through facial recognition, connection would become more authentic, but privacy would disappear in ways that could fundamentally alter human relationships' - technology impact on human nature with potential transformations.",
-            correctFeedbackRu: "Отлично! 'If social media platforms were reading our emotions through facial recognition, connection would become more authentic, but privacy would disappear in ways that could fundamentally alter human relationships' - влияние технологий на человеческую природу с потенциальными трансформациями.",
-            incorrectFeedback: "Social media speculation uses multiple 'would' for certain changes and 'could' for potential deeper impacts.",
-            incorrectFeedbackRu: "Спекуляции о социальных сетях используют множественные 'would' для определенных изменений и 'could' для потенциальных более глубоких воздействий."
+            correctFeedback: "Great! 'If everyone in my family were living in the same city, we would see each other more often, our relationships would grow closer, in ways that could really change our lives' - family scenario with certain and possible outcomes.",
+            correctFeedbackRu: "Отлично! 'If everyone in my family were living in the same city, we would see each other more often, our relationships would grow closer, in ways that could really change our lives' - семейный сценарий с определёнными и возможными результатами.",
+            incorrectFeedback: "This family scenario uses multiple 'would' for certain changes and 'could' for a possible deeper impact.",
+            incorrectFeedbackRu: "Этот семейный сценарий использует несколько 'would' для определённых изменений и 'could' для возможного более глубокого воздействия."
         },
         {
-            question: "Complete the time management philosophy:",
-            questionRu: "Дополните философию управления временем:",
-            sentence: "If humans ___ immortal, the concepts of urgency and productivity ___ lose their meaning, but we ___ also risk losing the motivation that ___ from knowing our time is limited.",
+            question: "Complete the early retirement scenario:",
+            questionRu: "Дополните сценарий раннего выхода на пенсию:",
+            sentence: "If I ___ retired already, my days ___ lose their usual structure, but I ___ also enjoy the freedom that ___ from not having a fixed schedule.",
             options: [
                 "were / would / might / comes",
-                "are / will / may / comes",
+                "am / will / may / comes",
                 "were / will / might / comes",
                 "was / would / might / come"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If humans were immortal, the concepts of urgency and productivity would lose their meaning, but we might also risk losing the motivation that comes from knowing our time is limited' - existential philosophy with current psychological truth.",
-            correctFeedbackRu: "Идеально! 'If humans were immortal, the concepts of urgency and productivity would lose their meaning, but we might also risk losing the motivation that comes from knowing our time is limited' - экзистенциальная философия с текущей психологической истиной.",
-            incorrectFeedback: "Existential scenarios mix certain conceptual changes with possible psychological risks and present motivational truths.",
-            incorrectFeedbackRu: "Экзистенциальные сценарии смешивают определенные концептуальные изменения с возможными психологическими рисками и настоящими мотивационными истинами."
+            correctFeedback: "Perfect! 'If I were retired already, my days would lose their usual structure, but I might also enjoy the freedom that comes from not having a fixed schedule' - everyday hypothesis with a present-tense truth about free time.",
+            correctFeedbackRu: "Идеально! 'If I were retired already, my days would lose their usual structure, but I might also enjoy the freedom that comes from not having a fixed schedule' - повседневная гипотеза с истиной в настоящем времени о свободном времени.",
+            incorrectFeedback: "This scenario mixes a certain change with a possible benefit and a present-tense truth about freedom.",
+            incorrectFeedbackRu: "Этот сценарий смешивает определённое изменение с возможной выгодой и истиной в настоящем времени о свободе."
         },
         {
-            question: "Choose the cultural preservation dilemma:",
-            questionRu: "Выберите дилемму сохранения культуры:",
-            sentence: "If globalization ___ completely homogenize world cultures, we ___ achieve universal understanding, but we ___ simultaneously lose the diversity that ___ humanity rich and creative.",
+            question: "Select the shared language scenario:",
+            questionRu: "Выберите сценарий об общем языке:",
+            sentence: "If everyone in the world ___ speak the same language, we ___ understand each other easily, but we ___ lose the different accents and words that ___ every culture special.",
             options: [
-                "were to / would / would / makes",
+                "were to / would / would / make",
                 "will / will / will / makes",
-                "were to / will / would / makes",
-                "was to / would / would / make"
+                "were to / will / would / make",
+                "was to / would / would / makes"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'If globalization were to completely homogenize world cultures, we would achieve universal understanding, but we would simultaneously lose the diversity that makes humanity rich and creative' - cultural globalization trade-off with present human value.",
-            correctFeedbackRu: "Отлично! 'If globalization were to completely homogenize world cultures, we would achieve universal understanding, but we would simultaneously lose the diversity that makes humanity rich and creative' - компромисс культурной глобализации с настоящей человеческой ценностью.",
-            incorrectFeedback: "Cultural dilemmas use 'were to' for potential futures, 'would' for consequences, and present tense for current truths.",
-            incorrectFeedbackRu: "Культурные дилеммы используют 'were to' для потенциального будущего, 'would' для последствий и настоящее время для текущих истин."
+            correctFeedback: "Excellent! 'If everyone in the world were to speak the same language, we would understand each other easily, but we would lose the different accents and words that make every culture special' - everyday trade-off with a present-tense truth.",
+            correctFeedbackRu: "Отлично! 'If everyone in the world were to speak the same language, we would understand each other easily, but we would lose the different accents and words that make every culture special' - повседневный компромисс с истиной в настоящем времени.",
+            incorrectFeedback: "This scenario uses 'were to' for a potential future, 'would' for consequences, and present tense for a current truth.",
+            incorrectFeedbackRu: "Этот сценарий использует 'were to' для потенциального будущего, 'would' для последствий и настоящее время для текущей истины."
         },
         {
-            question: "Select the space exploration ethics:",
-            questionRu: "Выберите этику освоения космоса:",
-            sentence: "If we ___ life on other planets, we ___ face the dilemma of whether to study it without interference or to establish contact, knowing that either choice ___ irreversibly alter both civilizations.",
+            question: "Select the hidden beach scenario:",
+            questionRu: "Выберите сценарий о скрытом пляже:",
+            sentence: "If we ___ a hidden beach near our town, we ___ face the dilemma of whether to tell everyone about it or keep it secret, knowing that either choice ___ change the place forever.",
             options: [
                 "discovered / would / could",
                 "discover / will / can",
@@ -1667,26 +1667,26 @@ window.grammarExercises['conditionals']['second-conditional-page10'] = {
                 "discover / would / can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'If we discovered life on other planets, we would face the dilemma of whether to study it without interference or to establish contact, knowing that either choice could irreversibly alter both civilizations' - extraterrestrial contact ethics with potential transformative consequences.",
-            correctFeedbackRu: "Отлично! 'If we discovered life on other planets, we would face the dilemma of whether to study it without interference or to establish contact, knowing that either choice could irreversibly alter both civilizations' - этика внеземного контакта с потенциальными трансформирующими последствиями.",
-            incorrectFeedback: "Space exploration ethics use 'discovered' for hypothetical discovery, 'would' for certain dilemmas, 'could' for potential alterations.",
-            incorrectFeedbackRu: "Этика освоения космоса использует 'discovered' для гипотетического открытия, 'would' для определенных дилемм, 'could' для потенциальных изменений."
+            correctFeedback: "Great! 'If we discovered a hidden beach near our town, we would face the dilemma of whether to tell everyone about it or keep it secret, knowing that either choice could change the place forever' - everyday dilemma with potential consequences.",
+            correctFeedbackRu: "Отлично! 'If we discovered a hidden beach near our town, we would face the dilemma of whether to tell everyone about it or keep it secret, knowing that either choice could change the place forever' - повседневная дилемма с потенциальными последствиями.",
+            incorrectFeedback: "This dilemma uses 'discovered' for the hypothetical discovery, 'would' for the certain dilemma, and 'could' for the potential change.",
+            incorrectFeedbackRu: "Эта дилемма использует 'discovered' для гипотетического открытия, 'would' для определённой дилеммы и 'could' для потенциального изменения."
         },
         {
-            question: "Complete the ultimate mastery challenge:",
-            questionRu: "Дополните окончательный вызов мастерства:",
-            sentence: "If reality ___ just a sophisticated simulation and we ___ discover this truth, some people ___ find liberation in the knowledge while others ___ experience existential crisis, but ultimately it ___ change how we ___ meaning in our daily experiences.",
+            question: "Complete the final challenge:",
+            questionRu: "Дополните финальное задание:",
+            sentence: "If my hometown ___ chosen to host a big festival and organizers ___ decide to invite the whole country, some neighbors ___ feel proud, others ___ feel nervous about the crowds, but ultimately it ___ change how much everyone ___ their town.",
             options: [
-                "were / were to / would / might / wouldn't / find",
-                "is / will / will / may / won't / find",
-                "were / were to / will / might / wouldn't / find",
-                "was / were to / would / might / won't / found"
+                "were / were to / would / might / wouldn't / loves",
+                "is / will / will / may / won't / love",
+                "were / were to / will / might / wouldn't / loves",
+                "was / were to / would / might / won't / loved"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'If reality were just a sophisticated simulation and we were to discover this truth, some people would find liberation in the knowledge while others might experience existential crisis, but ultimately it wouldn't change how we find meaning in our daily experiences' - ultimate philosophical complexity combining multiple conditional structures with varying certainty levels and present human nature. Congratulations on completing all Second Conditional exercises!",
-            correctFeedbackRu: "Идеально! 'If reality were just a sophisticated simulation and we were to discover this truth, some people would find liberation in the knowledge while others might experience existential crisis, but ultimately it wouldn't change how we find meaning in our daily experiences' - окончательная философская сложность, объединяющая множественные условные структуры с различными уровнями уверенности и настоящей человеческой природой. Поздравляем с завершением всех упражнений Second Conditional!",
-            incorrectFeedback: "Master level combines 'were' (hypothesis), 'were to' (potential discovery), 'would' (certain reactions), 'might' (possible reactions), 'wouldn't' (certain continuity), and present simple (ongoing human nature).",
-            incorrectFeedbackRu: "Мастерский уровень объединяет 'were' (гипотеза), 'were to' (потенциальное открытие), 'would' (определенные реакции), 'might' (возможные реакции), 'wouldn't' (определенная непрерывность) и настоящее простое время (продолжающаяся человеческая природа)."
+            correctFeedback: "Perfect! 'If my hometown were chosen to host a big festival and organizers were to decide to invite the whole country, some neighbors would feel proud, others might feel nervous about the crowds, but ultimately it wouldn't change how much everyone loves their town' - a final challenge combining several conditional forms with present-tense human nature. Congratulations on completing all Second Conditional exercises!",
+            correctFeedbackRu: "Идеально! 'If my hometown were chosen to host a big festival and organizers were to decide to invite the whole country, some neighbors would feel proud, others might feel nervous about the crowds, but ultimately it wouldn't change how much everyone loves their town' - финальное задание, объединяющее несколько условных форм с человеческой природой в настоящем времени. Поздравляем с завершением всех упражнений Second Conditional!",
+            incorrectFeedback: "This final challenge combines 'were' (hypothesis), 'were to' (potential decision), 'would' (certain reaction), 'might' (possible reaction), 'wouldn't' (certain non-change), and present simple (ongoing truth).",
+            incorrectFeedbackRu: "Это финальное задание объединяет 'were' (гипотеза), 'were to' (потенциальное решение), 'would' (определённая реакция), 'might' (возможная реакция), 'wouldn't' (определённое отсутствие изменений) и настоящее простое время (постоянная истина)."
         }
     ]
 };
@@ -2532,114 +2532,114 @@ Page 8: Advanced Hypothetical Reasoning
 window.grammarExercises['conditionals']['second-conditional-gap-page8'] = {
     title: "Second Conditional - Advanced Hypothetical Reasoning", fillGaps: [
         {
-            question: "Complete the quantum physics speculation:",
-            questionRu: "Дополните спекуляцию квантовой физики:",
-            sentence: "If quantum entanglement ____ be harnessed for instant communication, long-distance relationships would transform completely.",
+            question: "Complete the language skill scenario:",
+            questionRu: "Дополните сценарий о языковом навыке:",
+            sentence: "If I ____ speak five languages fluently, I would work anywhere in the world.",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Perfect! 'If quantum entanglement could be harnessed' expresses hypothetical scientific advancement.",
-            correctFeedbackRu: "Идеально! 'If quantum entanglement could be harnessed' выражает гипотетический научный прогресс.",
-            incorrectFeedback: "Scientific speculations use 'could' for potential technological breakthroughs.",
-            incorrectFeedbackRu: "Научные спекуляции используют 'could' для потенциальных технологических прорывов."
+            correctFeedback: "Perfect! 'If I could speak five languages fluently' expresses a hypothetical skill and its result.",
+            correctFeedbackRu: "Идеально! 'If I could speak five languages fluently' выражает гипотетический навык и его результат.",
+            incorrectFeedback: "Use 'could' for a hypothetical present ability in Second Conditional.",
+            incorrectFeedbackRu: "Используйте 'could' для гипотетической способности в настоящем во втором условном."
         },
         {
-            question: "Fill in the consciousness theory:",
-            questionRu: "Заполните теорию сознания:",
-            sentence: "If consciousness ____ just an emergent property of neural networks, artificial minds might achieve true self-awareness.",
+            question: "Fill in the bigger house scenario:",
+            questionRu: "Заполните сценарий о доме побольше:",
+            sentence: "If our house ____ bigger, we would invite friends over more often.",
             correctAnswer: "were",
             options: ["were", "is", "was", "would be"],
-            correctFeedback: "Excellent! 'If consciousness were just an emergent property' explores deep questions about the nature of mind.",
-            correctFeedbackRu: "Отлично! 'If consciousness were just an emergent property' исследует глубокие вопросы о природе разума.",
-            incorrectFeedback: "Consciousness theories use 'were' for philosophical hypotheses about the mind.",
-            incorrectFeedbackRu: "Теории сознания используют 'were' для философских гипотез о разуме."
+            correctFeedback: "Excellent! 'If our house were bigger' expresses a simple hypothesis about home and hosting friends.",
+            correctFeedbackRu: "Отлично! 'If our house were bigger' выражает простую гипотезу о доме и приёме друзей.",
+            incorrectFeedback: "Use 'were' (not 'was') for hypothetical situations in Second Conditional, even with singular subjects.",
+            incorrectFeedbackRu: "Используйте 'were' (не 'was') для гипотетических ситуаций во втором условном, даже с единственным числом."
         },
         {
-            question: "Complete the mathematical universe hypothesis:",
-            questionRu: "Дополните гипотезу математической вселенной:",
-            sentence: "If our universe ____ based on completely different mathematical principles, physical laws would be unrecognizable.",
+            question: "Complete the higher salary scenario:",
+            questionRu: "Дополните сценарий о более высокой зарплате:",
+            sentence: "If my salary ____ higher, I would save money for a new car.",
             correctAnswer: "were",
             options: ["were", "is", "was", "would be"],
-            correctFeedback: "Great! 'If our universe were based on different principles' speculates about alternative mathematical foundations.",
-            correctFeedbackRu: "Отлично! 'If our universe were based on different principles' спекулирует об альтернативных математических основах.",
-            incorrectFeedback: "Mathematical universe scenarios use 'were' for fundamental theoretical alternatives.",
-            incorrectFeedbackRu: "Сценарии математической вселенной используют 'were' для фундаментальных теоретических альтернатив."
+            correctFeedback: "Great! 'If my salary were higher' expresses a simple hypothesis about money and saving.",
+            correctFeedbackRu: "Отлично! 'If my salary were higher' выражает простую гипотезу о деньгах и накоплениях.",
+            incorrectFeedback: "Use 'were' for this hypothetical situation about salary.",
+            incorrectFeedbackRu: "Используйте 'were' для этой гипотетической ситуации о зарплате."
         },
         {
-            question: "Fill in the evolutionary biology hypothesis:",
-            questionRu: "Заполните гипотезу эволюционной биологии:",
-            sentence: "If DNA ____ evolved to store information differently, the entire tree of life might have taken alternative forms.",
-            correctAnswer: "had",
-            options: ["had", "has", "were", "would have"],
-            correctFeedback: "Perfect! 'If DNA had evolved differently' speculates about alternative biological information systems.",
-            correctFeedbackRu: "Идеально! 'If DNA had evolved differently' спекулирует об альтернативных биологических информационных системах.",
-            incorrectFeedback: "Evolutionary scenarios use 'had evolved' for alternative biological development paths.",
-            incorrectFeedbackRu: "Эволюционные сценарии используют 'had evolved' для альтернативных путей биологического развития."
-        },
-        {
-            question: "Complete the linguistic anthropology theory:",
-            questionRu: "Дополните теорию лингвистической антропологии:",
-            sentence: "If humans ____ developed multiple forms of communication simultaneously, our cognitive abilities might be vastly different.",
+            question: "Complete the animal hypothesis:",
+            questionRu: "Дополните гипотезу о животных:",
+            sentence: "If humans ____ wings, air travel would be completely unnecessary.",
             correctAnswer: "had",
             options: ["had", "have", "were", "would have"],
-            correctFeedback: "Excellent! 'If humans had developed multiple forms' explores alternative communication evolution.",
-            correctFeedbackRu: "Отлично! 'If humans had developed multiple forms' исследует альтернативную эволюцию коммуникации.",
-            incorrectFeedback: "Communication evolution theories use 'had developed' for alternative linguistic paths.",
-            incorrectFeedbackRu: "Теории эволюции коммуникации используют 'had developed' для альтернативных лингвистических путей."
+            correctFeedback: "Correct! 'If humans had wings' imagines an impossible present situation. Second Conditional uses past simple 'had' (meaning 'possessed') after 'if' and 'would' in the main clause.",
+            correctFeedbackRu: "Правильно! 'If humans had wings' описывает невозможную ситуацию в настоящем. Второй тип условного наклонения использует прошедшее простое время 'had' (в значении 'имели') после 'if' и 'would' в главной части.",
+            incorrectFeedback: "Remember: Second Conditional uses past simple 'had' after 'if' for imaginary present situations, not 'have', 'were', or 'would have'.",
+            incorrectFeedbackRu: "Помните: второй тип условного наклонения использует прошедшее простое время 'had' после 'if' для воображаемых ситуаций в настоящем, а не 'have', 'were' или 'would have'."
         },
         {
-            question: "Fill in the cosmological speculation:",
-            questionRu: "Заполните космологическую спекуляцию:",
-            sentence: "If dark matter ____ interact with regular matter more directly, our understanding of cosmic structure would be revolutionized.",
+            question: "Complete the communication hypothesis:",
+            questionRu: "Дополните гипотезу об общении:",
+            sentence: "If people ____ read each other's minds, lies would be impossible.",
+            correctAnswer: "could",
+            options: ["could", "can", "would", "will"],
+            correctFeedback: "Correct! 'If people could read each other's minds' expresses an imaginary present ability. Second Conditional uses 'could' (past of 'can') after 'if' and 'would' in the main clause.",
+            correctFeedbackRu: "Правильно! 'If people could read each other's minds' выражает воображаемую способность в настоящем. Второй тип условного наклонения использует 'could' (прошедшее от 'can') после 'if' и 'would' в главной части.",
+            incorrectFeedback: "Remember: Second Conditional uses 'could' (not 'can') for imaginary present abilities, with 'would' in the main clause.",
+            incorrectFeedbackRu: "Помните: второй тип условного наклонения использует 'could' (не 'can') для воображаемых способностей в настоящем, с 'would' в главной части."
+        },
+        {
+            question: "Fill in the bigger apartment scenario:",
+            questionRu: "Заполните сценарий о квартире побольше:",
+            sentence: "If we ____ afford a bigger apartment, we would move to the city center.",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Great! 'If dark matter could interact' speculates about fundamental cosmic forces.",
-            correctFeedbackRu: "Отлично! 'If dark matter could interact' спекулирует о фундаментальных космических силах.",
-            incorrectFeedback: "Cosmological theories use 'could' for hypothetical interactions between cosmic phenomena.",
-            incorrectFeedbackRu: "Космологические теории используют 'could' для гипотетических взаимодействий между космическими явлениями."
+            correctFeedback: "Great! 'If we could afford a bigger apartment' expresses a hypothetical financial ability.",
+            correctFeedbackRu: "Отлично! 'If we could afford a bigger apartment' выражает гипотетическую финансовую возможность.",
+            incorrectFeedback: "Use 'could' for this hypothetical ability to afford something.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической возможности что-то себе позволить."
         },
         {
-            question: "Complete the neuroscience breakthrough:",
-            questionRu: "Дополните прорыв в нейронауке:",
-            sentence: "If scientists ____ decode all neural patterns completely, the mysteries of human behavior would finally be solved.",
+            question: "Complete the cooking skill scenario:",
+            questionRu: "Дополните сценарий о кулинарном навыке:",
+            sentence: "If she ____ cook Italian food perfectly, she would open her own restaurant.",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Perfect! 'If scientists could decode' expresses hypothetical neuroscientific advancement.",
-            correctFeedbackRu: "Идеально! 'If scientists could decode' выражает гипотетический прогресс нейронауки.",
-            incorrectFeedback: "Neuroscience breakthroughs use 'could' for potential mind-reading capabilities.",
-            incorrectFeedbackRu: "Прорывы в нейронауке используют 'could' для потенциальных способностей чтения мыслей."
+            correctFeedback: "Perfect! 'If she could cook Italian food perfectly' expresses a hypothetical skill and its result.",
+            correctFeedbackRu: "Идеально! 'If she could cook Italian food perfectly' выражает гипотетический навык и его результат.",
+            incorrectFeedback: "Use 'could' for this hypothetical cooking ability.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической кулинарной способности."
         },
         {
-            question: "Fill in the economic paradigm shift:",
-            questionRu: "Заполните сдвиг экономической парадигмы:",
-            sentence: "If automation ____ all manual labor obsolete, society would need to completely reimagine work and value.",
+            question: "Fill in the flexible schedule scenario:",
+            questionRu: "Заполните сценарий о гибком графике:",
+            sentence: "If my boss ____ my schedule more flexible, I would spend more time with my family.",
             correctAnswer: "made",
             options: ["made", "makes", "will make", "would make"],
-            correctFeedback: "Excellent! 'If automation made all labor obsolete' contemplates fundamental economic transformation.",
-            correctFeedbackRu: "Отлично! 'If automation made all labor obsolete' размышляет о фундаментальной экономической трансформации.",
-            incorrectFeedback: "Economic paradigm shifts use past simple 'made' for transformative technological changes.",
-            incorrectFeedbackRu: "Сдвиги экономической парадигмы используют прошедшее простое время 'made' для трансформирующих технологических изменений."
+            correctFeedback: "Excellent! 'If my boss made my schedule more flexible' expresses a simple hypothesis about work and family time.",
+            correctFeedbackRu: "Отлично! 'If my boss made my schedule more flexible' выражает простую гипотезу о работе и времени с семьёй.",
+            incorrectFeedback: "Use past simple 'made' after 'if' for this hypothetical work situation.",
+            incorrectFeedbackRu: "Используйте прошедшее простое время 'made' после 'if' для этой гипотетической рабочей ситуации."
         },
         {
-            question: "Complete the philosophical paradox:",
-            questionRu: "Дополните философский парадокс:",
-            sentence: "If free will ____ an illusion and determinism were absolute, moral responsibility would become meaningless.",
+            question: "Complete the close friendship scenario:",
+            questionRu: "Заполните сценарий о близкой дружбе:",
+            sentence: "If my best friend ____ closer to me, we would meet every weekend.",
             correctAnswer: "were",
             options: ["were", "is", "was", "would be"],
-            correctFeedback: "Great! 'If free will were an illusion' explores fundamental questions about human agency and responsibility.",
-            correctFeedbackRu: "Отлично! 'If free will were an illusion' исследует фундаментальные вопросы о человеческой свободе воли и ответственности.",
-            incorrectFeedback: "Philosophical paradoxes use 'were' for existential hypotheses about human nature.",
-            incorrectFeedbackRu: "Философские парадоксы используют 'were' для экзистенциальных гипотез о человеческой природе."
+            correctFeedback: "Great! 'If my best friend were closer to me' expresses a simple hypothesis about friendship and distance.",
+            correctFeedbackRu: "Отлично! 'If my best friend were closer to me' выражает простую гипотезу о дружбе и расстоянии.",
+            incorrectFeedback: "Use 'were' (not 'was') for this hypothetical situation about distance.",
+            incorrectFeedbackRu: "Используйте 'were' (не 'was') для этой гипотетической ситуации о расстоянии."
         },
         {
-            question: "Fill in the technological singularity scenario:",
-            questionRu: "Заполните сценарий технологической сингулярности:",
-            sentence: "If artificial intelligence ____ exponentially self-improve beyond human comprehension, civilization itself might transcend current limitations.",
+            question: "Fill in the prize competition scenario:",
+            questionRu: "Заполните сценарий о выигрыше в конкурсе:",
+            sentence: "If I ____ win a big prize in a competition, I would travel around the world for a year.",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Perfect! 'If AI could exponentially self-improve' contemplates the ultimate technological transformation.",
-            correctFeedbackRu: "Идеально! 'If AI could exponentially self-improve' размышляет об окончательной технологической трансформации.",
-            incorrectFeedback: "Technological singularity scenarios use 'could' for exponential AI development possibilities.",
-            incorrectFeedbackRu: "Сценарии технологической сингулярности используют 'could' для возможностей экспоненциального развития ИИ."
+            correctFeedback: "Perfect! 'If I could win a big prize' expresses a hypothetical possibility and its exciting result.",
+            correctFeedbackRu: "Идеально! 'If I could win a big prize' выражает гипотетическую возможность и её захватывающий результат.",
+            incorrectFeedback: "Use 'could' for this hypothetical possibility about winning a prize.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической возможности выиграть приз."
         }
     ]
 };
@@ -2768,114 +2768,114 @@ Page 10: Mastery Level Complex Applications
 window.grammarExercises['conditionals']['second-conditional-gap-page10'] = {
     title: "Second Conditional - Mastery Level Complex Applications", fillGaps: [
         {
-            question: "Complete the ultimate creative paradox:",
-            questionRu: "Дополните окончательный творческий парадокс:",
-            sentence: "If artistic inspiration ____ be manufactured through algorithms, would human creativity lose its essential magic?",
+            question: "Complete the cooking without a recipe scenario:",
+            questionRu: "Заполните сценарий о готовке без рецепта:",
+            sentence: "If I ____ cook without a recipe, would my meals taste as good as my grandmother's?",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Perfect! 'If artistic inspiration could be manufactured' questions the nature of human creativity versus artificial generation.",
-            correctFeedbackRu: "Идеально! 'If artistic inspiration could be manufactured' ставит под вопрос природу человеческого творчества против искусственного создания.",
-            incorrectFeedback: "Creative paradoxes use 'could' for hypothetical artificial replication of human abilities.",
-            incorrectFeedbackRu: "Творческие парадоксы используют 'could' для гипотетической искусственной репликации человеческих способностей."
+            correctFeedback: "Perfect! 'If I could cook without a recipe' asks a hypothetical question about a cooking skill.",
+            correctFeedbackRu: "Идеально! 'If I could cook without a recipe' задаёт гипотетический вопрос о кулинарном навыке.",
+            incorrectFeedback: "Use 'could' for this hypothetical cooking ability.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической кулинарной способности."
         },
         {
-            question: "Fill in the entrepreneurial innovation dilemma:",
-            questionRu: "Заполните дилемму предпринимательских инноваций:",
-            sentence: "If every business venture ____ guaranteed success, entrepreneurship would lose the very risk-taking spirit that drives innovation.",
+            question: "Fill in the guaranteed exam scenario:",
+            questionRu: "Заполните сценарий о гарантированном экзамене:",
+            sentence: "If every student ____ a guarantee to pass, would anyone still study hard for exams?",
             correctAnswer: "had",
             options: ["had", "has", "were", "would have"],
-            correctFeedback: "Excellent! 'If every venture had guaranteed success' presents a paradox where success elimination would destroy innovation.",
-            correctFeedbackRu: "Отлично! 'If every venture had guaranteed success' представляет парадокс, где устранение успеха разрушило бы инновации.",
-            incorrectFeedback: "Entrepreneurial dilemmas use 'had' for hypothetical business guarantees.",
-            incorrectFeedbackRu: "Предпринимательские дилеммы используют 'had' для гипотетических бизнес-гарантий."
+            correctFeedback: "Excellent! 'If every student had a guarantee to pass' presents a simple everyday hypothesis about motivation.",
+            correctFeedbackRu: "Отлично! 'If every student had a guarantee to pass' представляет простую повседневную гипотезу о мотивации.",
+            incorrectFeedback: "Use past simple 'had' after 'if' for this hypothetical school scenario.",
+            incorrectFeedbackRu: "Используйте прошедшее простое время 'had' после 'if' для этого гипотетического школьного сценария."
         },
         {
-            question: "Complete the educational philosophy complexity:",
-            questionRu: "Дополните сложность образовательной философии:",
-            sentence: "If learning ____ completely personalized through AI, students might gain knowledge faster but lose the collaborative discoveries that come from shared classroom experiences.",
+            question: "Complete the language app scenario:",
+            questionRu: "Заполните сценарий о приложении для изучения языка:",
+            sentence: "If my lessons ____ completely personalized for me, I might learn faster but miss the fun of studying with friends.",
             correctAnswer: "were",
             options: ["were", "is", "was", "would be"],
-            correctFeedback: "Great! 'If learning were completely personalized' explores the trade-off between individual optimization and collective learning.",
-            correctFeedbackRu: "Отлично! 'If learning were completely personalized' исследует компромисс между индивидуальной оптимизацией и коллективным обучением.",
-            incorrectFeedback: "Educational philosophy uses 'were' for hypothetical learning system transformations.",
-            incorrectFeedbackRu: "Образовательная философия использует 'were' для гипотетических трансформаций системы обучения."
+            correctFeedback: "Great! 'If my lessons were completely personalized' explores a simple everyday trade-off about learning.",
+            correctFeedbackRu: "Отлично! 'If my lessons were completely personalized' исследует простой повседневный компромисс об обучении.",
+            incorrectFeedback: "Use 'were' for this hypothetical learning situation.",
+            incorrectFeedbackRu: "Используйте 'were' для этой гипотетической учебной ситуации."
         },
         {
-            question: "Fill in the environmental sustainability paradox:",
-            questionRu: "Заполните парадокс экологической устойчивости:",
-            sentence: "If renewable energy ____ completely free and unlimited, consumption patterns might increase so dramatically that new environmental challenges would emerge.",
+            question: "Fill in the free public transport scenario:",
+            questionRu: "Заполните сценарий о бесплатном общественном транспорте:",
+            sentence: "If public transport ____ completely free, more people might use it, but buses could become too crowded during rush hour.",
             correctAnswer: "became",
             options: ["became", "becomes", "will become", "would become"],
-            correctFeedback: "Perfect! 'If renewable energy became completely free' presents a sustainability paradox where solutions create new problems.",
-            correctFeedbackRu: "Идеально! 'If renewable energy became completely free' представляет парадокс устойчивости, где решения создают новые проблемы.",
-            incorrectFeedback: "Environmental paradoxes use 'became' for transformative resource availability scenarios.",
-            incorrectFeedbackRu: "Экологические парадоксы используют 'became' для трансформирующих сценариев доступности ресурсов."
+            correctFeedback: "Perfect! 'If public transport became completely free' presents an everyday trade-off between a benefit and a new problem.",
+            correctFeedbackRu: "Идеально! 'If public transport became completely free' представляет повседневный компромисс между выгодой и новой проблемой.",
+            incorrectFeedback: "Use past simple 'became' after 'if' for this hypothetical change in price.",
+            incorrectFeedbackRu: "Используйте прошедшее простое время 'became' после 'if' для этого гипотетического изменения цены."
         },
         {
-            question: "Complete the technological ethics maze:",
-            questionRu: "Дополните лабиринт технологической этики:",
-            sentence: "If artificial intelligence ____ surpass human intelligence in every domain, humanity would face the unprecedented challenge of remaining relevant in its own creation.",
+            question: "Complete the moving city scenario:",
+            questionRu: "Заполните сценарий о переезде в другой город:",
+            sentence: "If I ____ move to a completely new city for work, I would face the challenge of making new friends and learning my way around.",
             correctAnswer: "were to",
             options: ["were to", "will", "would", "could"],
-            correctFeedback: "Excellent! 'If AI were to surpass human intelligence' contemplates the ultimate technological ethical dilemma.",
-            correctFeedbackRu: "Отлично! 'If AI were to surpass human intelligence' размышляет об окончательной технологической этической дилемме.",
-            incorrectFeedback: "Technological ethics scenarios use 'were to' for potential future AI supremacy.",
-            incorrectFeedbackRu: "Сценарии технологической этики используют 'were to' для потенциального будущего превосходства ИИ."
+            correctFeedback: "Excellent! 'If I were to move to a completely new city' expresses a hypothetical future possibility about moving.",
+            correctFeedbackRu: "Отлично! 'If I were to move to a completely new city' выражает гипотетическую будущую возможность о переезде.",
+            incorrectFeedback: "Use 'were to' for this hypothetical potential future move.",
+            incorrectFeedbackRu: "Используйте 'were to' для этого гипотетического потенциального будущего переезда."
         },
         {
-            question: "Fill in the social media evolution speculation:",
-            questionRu: "Заполните спекуляцию эволюции социальных сетей:",
-            sentence: "If social platforms ____ directly interface with human thoughts, authentic connection might increase, but the concept of privacy would become extinct.",
+            question: "Fill in the translation app scenario:",
+            questionRu: "Заполните сценарий о приложении-переводчике:",
+            sentence: "If my phone ____ translate every language instantly, travelling abroad would become so much easier.",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Great! 'If social platforms could interface with thoughts' explores the ultimate connection versus privacy trade-off.",
-            correctFeedbackRu: "Отлично! 'If social platforms could interface with thoughts' исследует окончательный компромисс между связью и приватностью.",
-            incorrectFeedback: "Social media evolution uses 'could' for hypothetical mind-interface capabilities.",
-            incorrectFeedbackRu: "Эволюция социальных сетей использует 'could' для гипотетических возможностей интерфейса с разумом."
+            correctFeedback: "Great! 'If my phone could translate every language instantly' expresses a hypothetical ability and its useful result.",
+            correctFeedbackRu: "Отлично! 'If my phone could translate every language instantly' выражает гипотетическую способность и её полезный результат.",
+            incorrectFeedback: "Use 'could' for this hypothetical technology ability.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической технологической способности."
         },
         {
-            question: "Complete the space colonization ethics:",
-            questionRu: "Дополните этику космической колонизации:",
-            sentence: "If humans ____ discover inhabited planets, we would confront the moral complexity of expansion versus preservation of alien civilizations.",
+            question: "Fill in the hidden village scenario:",
+            questionRu: "Заполните сценарий о скрытой деревне:",
+            sentence: "If we ____ find a beautiful hidden village on our trip, we would want to stay there for the whole holiday.",
             correctAnswer: "were to",
             options: ["were to", "will", "would", "could"],
-            correctFeedback: "Perfect! 'If humans were to discover inhabited planets' contemplates interplanetary ethical responsibilities.",
-            correctFeedbackRu: "Идеально! 'If humans were to discover inhabited planets' размышляет о межпланетных этических обязанностях.",
-            incorrectFeedback: "Space colonization ethics use 'were to' for potential extraterrestrial encounters.",
-            incorrectFeedbackRu: "Этика космической колонизации использует 'were to' для потенциальных внеземных встреч."
+            correctFeedback: "Perfect! 'If we were to find a beautiful hidden village' expresses a hypothetical future possibility while travelling.",
+            correctFeedbackRu: "Идеально! 'If we were to find a beautiful hidden village' выражает гипотетическую будущую возможность во время путешествия.",
+            incorrectFeedback: "Use 'were to' for this hypothetical potential discovery.",
+            incorrectFeedbackRu: "Используйте 'were to' для этого гипотетического потенциального открытия."
         },
         {
-            question: "Fill in the time management philosophy:",
-            questionRu: "Заполните философию управления временем:",
-            sentence: "If humans ____ immortal and time became infinite, the urgency that motivates achievement and the preciousness that makes moments meaningful would disappear.",
+            question: "Complete the retirement scenario:",
+            questionRu: "Заполните сценарий о выходе на пенсию:",
+            sentence: "If I ____ retired and had unlimited free time, I might lose the motivation that a busy schedule usually gives me.",
             correctAnswer: "were",
             options: ["were", "are", "was", "would be"],
-            correctFeedback: "Excellent! 'If humans were immortal' explores how time limitations create meaning and motivation.",
-            correctFeedbackRu: "Отлично! 'If humans were immortal' исследует, как временные ограничения создают смысл и мотивацию.",
-            incorrectFeedback: "Time philosophy scenarios use 'were' for hypothetical immortality conditions.",
-            incorrectFeedbackRu: "Сценарии философии времени используют 'were' для гипотетических условий бессмертия."
+            correctFeedback: "Excellent! 'If I were retired' explores how a busy schedule can create motivation.",
+            correctFeedbackRu: "Отлично! 'If I were retired' исследует, как загруженный график создаёт мотивацию.",
+            incorrectFeedback: "Use 'were' for this hypothetical retirement situation.",
+            incorrectFeedbackRu: "Используйте 'were' для этой гипотетической ситуации с выходом на пенсию."
         },
         {
-            question: "Complete the cultural preservation dilemma:",
-            questionRu: "Дополните дилемму сохранения культуры:",
-            sentence: "If globalization ____ completely homogenize all cultures, humanity would achieve universal understanding but lose the diversity that sparks creativity and innovation.",
+            question: "Fill in the same food everywhere scenario:",
+            questionRu: "Заполните сценарий об одинаковой еде везде:",
+            sentence: "If every restaurant in the world ____ serve exactly the same food, we would lose the variety that makes travelling exciting.",
             correctAnswer: "were to",
             options: ["were to", "will", "would", "could"],
-            correctFeedback: "Great! 'If globalization were to completely homogenize' presents the unity versus diversity paradox.",
-            correctFeedbackRu: "Отлично! 'If globalization were to completely homogenize' представляет парадокс единства против разнообразия.",
-            incorrectFeedback: "Cultural preservation dilemmas use 'were to' for complete homogenization scenarios.",
-            incorrectFeedbackRu: "Дилеммы сохранения культуры используют 'were to' для сценариев полной гомогенизации."
+            correctFeedback: "Great! 'If every restaurant were to serve exactly the same food' presents an everyday trade-off about food and travel.",
+            correctFeedbackRu: "Отлично! 'If every restaurant were to serve exactly the same food' представляет повседневный компромисс о еде и путешествиях.",
+            incorrectFeedback: "Use 'were to' for this hypothetical future scenario about food.",
+            incorrectFeedbackRu: "Используйте 'were to' для этого гипотетического будущего сценария о еде."
         },
         {
-            question: "Fill in the ultimate reality question:",
-            questionRu: "Заполните окончательный вопрос реальности:",
-            sentence: "If we ____ definitively prove that reality is a simulation, would this knowledge liberate us from illusions or trap us in existential despair about the meaninglessness of simulated experience?",
+            question: "Complete the final competition scenario:",
+            questionRu: "Заполните финальный сценарий о конкурсе:",
+            sentence: "If we ____ know for certain that we would win a competition, would we still enjoy the excitement of not knowing the result?",
             correctAnswer: "could",
             options: ["could", "can", "will", "would"],
-            correctFeedback: "Perfect! 'If we could definitively prove reality is a simulation' poses the ultimate philosophical question about knowledge, meaning, and existence. Congratulations on completing all Second Conditional Fill in the Gaps exercises!",
-            correctFeedbackRu: "Идеально! 'If we could definitively prove reality is a simulation' ставит окончательный философский вопрос о знании, смысле и существовании. Поздравляем с завершением всех упражнений Fill in the Gaps на Second Conditional!",
-            incorrectFeedback: "Ultimate reality questions use 'could' for hypothetical proof of existential truths.",
-            incorrectFeedbackRu: "Окончательные вопросы реальности используют 'could' для гипотетического доказательства экзистенциальных истин."
+            correctFeedback: "Perfect! 'If we could know for certain' asks a simple hypothetical question about winning and excitement. Congratulations on completing all Second Conditional Fill in the Gaps exercises!",
+            correctFeedbackRu: "Идеально! 'If we could know for certain' задаёт простой гипотетический вопрос о победе и волнении. Поздравляем с завершением всех упражнений Fill in the Gaps на Second Conditional!",
+            incorrectFeedback: "Use 'could' for this hypothetical possibility about knowing the future.",
+            incorrectFeedbackRu: "Используйте 'could' для этой гипотетической возможности знать будущее."
         }
     ]
 };

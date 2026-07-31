@@ -696,41 +696,41 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page5'] = {
             incorrectFeedbackRu: "Неправильно. С 'I' используйте базовую форму 'give'."
         },
         {
-            question: "Select the correct form for academic commitment:",
-            questionRu: "Выберите правильную форму для академических обязательств:",
-            sentence: "You ___ research for your thesis.",
+            question: "Choose the correct form for school routine:",
+            questionRu: "Выберите правильную форму для школьной рутины:",
+            sentence: "You ___ your bag before school.",
             options: [
-                "conduct",
-                "conducts",
-                "conducting",
-                "conducted"
+                "pack",
+                "packs",
+                "packing",
+                "packed"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'You conduct' shows your academic dedication.",
-            correctFeedbackRu: "Отлично! 'You conduct' показывает вашу академическую преданность.",
-            incorrectFeedback: "Incorrect. With 'you', use the base form 'conduct'.",
-            incorrectFeedbackRu: "Неправильно. С 'you' используйте базовую форму 'conduct'."
+            correctFeedback: "Perfect! 'You pack' shows your morning school routine.",
+            correctFeedbackRu: "Отлично! 'You pack' показывает вашу утреннюю школьную рутину.",
+            incorrectFeedback: "Incorrect. With 'you', use the base form 'pack'.",
+            incorrectFeedbackRu: "Неправильно. С 'you' используйте базовую форму 'pack'."
         },
         {
             question: "Choose the correct form for community life:",
             questionRu: "Выберите правильную форму для жизни сообщества:",
-            sentence: "We ___ in a friendly neighborhood.",
+            sentence: "We ___ in a small house.",
             options: [
-                "reside",
-                "resides",
-                "residing",
-                "resided"
+                "live",
+                "lives",
+                "living",
+                "lived"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'We reside' describes your community living.",
-            correctFeedbackRu: "Отлично! 'We reside' описывает вашу жизнь в сообществе.",
-            incorrectFeedback: "Incorrect. With 'we', use the base form 'reside'.",
-            incorrectFeedbackRu: "Неправильно. С 'we' используйте базовую форму 'reside'."
+            correctFeedback: "Excellent! 'We live' describes where your family stays.",
+            correctFeedbackRu: "Отлично! 'We live' описывает, где живет ваша семья.",
+            incorrectFeedback: "Incorrect. With 'we', use the base form 'live'.",
+            incorrectFeedbackRu: "Неправильно. С 'we' используйте базовую форму 'live'."
         },
         {
-            question: "Select the correct form for business routine:",
-            questionRu: "Выберите правильную форму для деловой рутины:",
-            sentence: "She ___ conferences regularly.",
+            question: "Select the correct form for party routine:",
+            questionRu: "Выберите правильную форму для организации праздника:",
+            sentence: "She ___ parties for her friends.",
             options: [
                 "organizes",
                 "organize",
@@ -744,9 +744,9 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page5'] = {
             incorrectFeedbackRu: "Неправильно. С 'she' добавьте -s, чтобы получить 'organizes'."
         },
         {
-            question: "Choose the correct form for teamwork:",
-            questionRu: "Выберите правильную форму для командной работы:",
-            sentence: "They ___ ideas in brainstorming sessions.",
+            question: "Choose the correct form for holiday tradition:",
+            questionRu: "Выберите правильную форму для праздничной традиции:",
+            sentence: "They ___ presents at Christmas.",
             options: [
                 "exchange",
                 "exchanges",
@@ -754,15 +754,15 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page5'] = {
                 "exchanged"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They exchange' is correct for collaborative work.",
-            correctFeedbackRu: "Отлично! 'They exchange' правильно для совместной работы.",
+            correctFeedback: "Perfect! 'They exchange' is correct for a group activity.",
+            correctFeedbackRu: "Отлично! 'They exchange' правильно для группового действия.",
             incorrectFeedback: "Incorrect. With 'they', use the base form 'exchange'.",
             incorrectFeedbackRu: "Неправильно. С 'they' используйте базовую форму 'exchange'."
         },
         {
-            question: "Select the correct form for leadership:",
-            questionRu: "Выберите правильную форму для лидерства:",
-            sentence: "He ___ the marketing department.",
+            question: "Select the correct form for sports routine:",
+            questionRu: "Выберите правильную форму для спортивной рутины:",
+            sentence: "He ___ the school football team.",
             options: [
                 "manages",
                 "manage",
@@ -770,8 +770,8 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page5'] = {
                 "managed"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'He manages' - leadership role with third person singular.",
-            correctFeedbackRu: "Правильно! 'He manages' - руководящая роль с третьим лицом единственного числа.",
+            correctFeedback: "Correct! 'He manages' - team leadership with third person singular.",
+            correctFeedbackRu: "Правильно! 'He manages' - руководство командой с третьим лицом единственного числа.",
             incorrectFeedback: "Incorrect. With 'he', add -s to make 'manages'.",
             incorrectFeedbackRu: "Неправильно. С 'he' добавьте -s, чтобы получить 'manages'."
         },
@@ -1114,7 +1114,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page7'] = {
         {
             question: "Choose the correct form for digital communication:",
             questionRu: "Выберите правильную форму для цифрового общения:",
-            sentence: "I ___ video calls with international clients.",
+            sentence: "I ___ video calls with my family.",
             options: [
                 "schedule",
                 "schedules",
@@ -1122,8 +1122,8 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page7'] = {
                 "scheduled"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I schedule' describes your work communication routine.",
-            correctFeedbackRu: "Отлично! 'I schedule' описывает вашу рутину рабочего общения.",
+            correctFeedback: "Excellent! 'I schedule' describes your communication routine.",
+            correctFeedbackRu: "Отлично! 'I schedule' описывает вашу рутину общения.",
             incorrectFeedback: "Incorrect. With 'I', use the base form 'schedule'.",
             incorrectFeedbackRu: "Неправильно. С 'I' используйте базовую форму 'schedule'."
         },
@@ -1250,7 +1250,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page8'] = {
         {
             question: "Choose the correct form for group transportation:",
             questionRu: "Выберите правильную форму для группового транспорта:",
-            sentence: "They ___ carpools to reduce costs.",
+            sentence: "They ___ a trip to school together.",
             options: [
                 "organize",
                 "organizes",
@@ -1570,18 +1570,18 @@ window.grammarExercises['tenses']['present-simple-daily-routines-page10'] = {
         {
             question: "Select the correct form for reading hobby:",
             questionRu: "Выберите правильную форму для хобби чтения:",
-            sentence: "She ___ mystery novels before sleep.",
+            sentence: "She ___ a story before sleep.",
             options: [
-                "devours",
-                "devour",
-                "devouring",
-                "devoured"
+                "reads",
+                "read",
+                "reading",
+                "readed"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'She devours' - reading passion with third person singular.",
-            correctFeedbackRu: "Правильно! 'She devours' - страсть к чтению с третьим лицом единственного числа.",
-            incorrectFeedback: "Incorrect. With 'she', add -s to make 'devours'.",
-            incorrectFeedbackRu: "Неправильно. С 'she' добавьте -s, чтобы получить 'devours'."
+            correctFeedback: "Correct! 'She reads' - reading habit with third person singular.",
+            correctFeedbackRu: "Правильно! 'She reads' - привычка чтения с третьим лицом единственного числа.",
+            incorrectFeedback: "Incorrect. With 'she', add -s to make 'reads'.",
+            incorrectFeedbackRu: "Неправильно. С 'she' добавьте -s, чтобы получить 'reads'."
         },
         {
             question: "Choose the correct form for sports viewing:",
@@ -2625,11 +2625,11 @@ window.grammarExercises['tenses']['present-simple-daily-routines-gap-page8'] = {
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "She ____ aromatherapy oils for relaxation.",
-            correctAnswer: "uses",
-            options: ["use", "uses", "using", "used"],
-            correctFeedback: "Perfect! 'She uses' - wellness routine with third person singular.",
-            correctFeedbackRu: "Идеально! 'She uses' - оздоровительная рутина с третьим лицом единственного числа.",
+            sentence: "She ____ a warm bath to relax.",
+            correctAnswer: "takes",
+            options: ["take", "takes", "taking", "took"],
+            correctFeedback: "Perfect! 'She takes' - relaxing routine with third person singular.",
+            correctFeedbackRu: "Идеально! 'She takes' - расслабляющая рутина с третьим лицом единственного числа.",
             incorrectFeedback: "Try again. With 'she', add -s to make 'uses'.",
             incorrectFeedbackRu: "Попробуйте снова. С 'she' добавьте -s, чтобы получить 'uses'."
         }
@@ -2721,11 +2721,11 @@ window.grammarExercises['tenses']['present-simple-daily-routines-gap-page9'] = {
         {
             question: "Fill in the blank with the correct verb form:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "You ____ networking events monthly.",
+            sentence: "You ____ birthday parties every month.",
             correctAnswer: "attend",
             options: ["attend", "attends", "attending", "attended"],
-            correctFeedback: "Great! 'You attend' shows professional networking.",
-            correctFeedbackRu: "Отлично! 'You attend' показывает профессиональное общение.",
+            correctFeedback: "Great! 'You attend' shows your social routine.",
+            correctFeedbackRu: "Отлично! 'You attend' показывает вашу социальную рутину.",
             incorrectFeedback: "Try again. With 'you', use the base form 'attend'.",
             incorrectFeedbackRu: "Попробуйте снова. С 'you' используйте базовую форму 'attend'."
         },
@@ -2997,102 +2997,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "update", "my", "calendar", "every", "morning"],
-            correctAnswer: "I update my calendar every morning.",
-            correctFeedback: "Excellent! 'I update my calendar every morning' is correct. Perfect work organization!",
-            correctFeedbackRu: "Отлично! 'I update my calendar every morning' верно. Идеальная рабочая организация!",
-            incorrectFeedback: "Try again. Remember: I + update + my calendar + every morning.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + update + my calendar + every morning."
+            words: ["I", "start", "work", "every", "morning"],
+            correctAnswer: "I start work every morning.",
+            correctFeedback: "Perfect! 'I start work every morning' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I start work every morning' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + start + work + every + morning.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + start + work + every + morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "prioritize", "your", "tasks", "by", "importance"],
-            correctAnswer: "You prioritize your tasks by importance.",
-            correctFeedback: "Perfect! 'You prioritize your tasks by importance' is correct. Great work strategy!",
-            correctFeedbackRu: "Идеально! 'You prioritize your tasks by importance' верно. Отличная рабочая стратегия!",
-            incorrectFeedback: "Not quite. The correct order is: You + prioritize + your tasks + by importance.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + prioritize + your tasks + by importance."
+            words: ["You", "answer", "phone", "calls", "at", "your", "job"],
+            correctAnswer: "You answer phone calls at your job.",
+            correctFeedback: "Excellent! 'You answer phone calls at your job' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You answer phone calls at your job' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + answer + phone + calls + at + your + job.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + answer + phone + calls + at + your + job."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "brainstorm", "ideas", "during", "team", "meetings"],
-            correctAnswer: "We brainstorm ideas during team meetings.",
-            correctFeedback: "Great job! 'We brainstorm ideas during team meetings' is correct. Perfect teamwork!",
-            correctFeedbackRu: "Отличная работа! 'We brainstorm ideas during team meetings' верно. Идеальная командная работа!",
-            incorrectFeedback: "Try again. Remember: We + brainstorm + ideas + during team meetings.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + brainstorm + ideas + during team meetings."
+            words: ["We", "eat", "lunch", "together", "at", "work"],
+            correctAnswer: "We eat lunch together at work.",
+            correctFeedback: "Correct! 'We eat lunch together at work' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We eat lunch together at work' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + eat + lunch + together + at + work.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + eat + lunch + together + at + work."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "delegates", "tasks", "to", "team", "members"],
-            correctAnswer: "She delegates tasks to team members.",
-            correctFeedback: "Excellent! 'She delegates tasks to team members' is correct. Great leadership skill!",
-            correctFeedbackRu: "Отлично! 'She delegates tasks to team members' верно. Отличный навык лидерства!",
-            incorrectFeedback: "Not correct. The right order is: She + delegates + tasks + to team members.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + delegates + tasks + to team members."
+            words: ["She", "writes", "emails", "every", "day"],
+            correctAnswer: "She writes emails every day.",
+            correctFeedback: "Great job! 'She writes emails every day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She writes emails every day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + writes + emails + every + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + writes + emails + every + day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "evaluate", "project", "progress", "weekly"],
-            correctAnswer: "They evaluate project progress weekly.",
-            correctFeedback: "Well done! 'They evaluate project progress weekly' is correct. Perfect project management!",
-            correctFeedbackRu: "Отлично сделано! 'They evaluate project progress weekly' верно. Идеальное управление проектами!",
-            incorrectFeedback: "Try again. Remember: They + evaluate + project progress + weekly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + evaluate + project progress + weekly."
+            words: ["They", "finish", "work", "at", "five"],
+            correctAnswer: "They finish work at five.",
+            correctFeedback: "Well done! 'They finish work at five' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They finish work at five' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + finish + work + at + five.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + finish + work + at + five."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "documents", "all", "important", "decisions"],
-            correctAnswer: "He documents all important decisions.",
-            correctFeedback: "Great! 'He documents all important decisions' is correct. Smart record-keeping!",
-            correctFeedbackRu: "Отлично! 'He documents all important decisions' верно. Умное ведение записей!",
-            incorrectFeedback: "Not quite right. Remember: He + documents + all important decisions.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + documents + all important decisions."
+            words: ["He", "cleans", "his", "desk", "every", "evening"],
+            correctAnswer: "He cleans his desk every evening.",
+            correctFeedback: "Great! 'He cleans his desk every evening' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He cleans his desk every evening' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + cleans + his + desk + every + evening.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + cleans + his + desk + every + evening."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "network", "with", "colleagues", "during", "lunch", "breaks"],
-            correctAnswer: "I network with colleagues during lunch breaks.",
-            correctFeedback: "Perfect! 'I network with colleagues during lunch breaks' is correct. Great professional relationship building!",
-            correctFeedbackRu: "Идеально! 'I network with colleagues during lunch breaks' верно. Отличное построение профессиональных отношений!",
-            incorrectFeedback: "Try again. The correct structure is: I + network + with colleagues + during lunch breaks.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + network + with colleagues + during lunch breaks."
+            words: ["I", "read", "the", "newspaper", "before", "work"],
+            correctAnswer: "I read the newspaper before work.",
+            correctFeedback: "Perfect! 'I read the newspaper before work' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I read the newspaper before work' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + read + the + newspaper + before + work.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + read + the + newspaper + before + work."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "backup", "your", "files", "automatically"],
-            correctAnswer: "You backup your files automatically.",
-            correctFeedback: "Excellent! 'You backup your files automatically' is correct. Perfect data protection!",
-            correctFeedbackRu: "Отлично! 'You backup your files automatically' верно. Идеальная защита данных!",
-            incorrectFeedback: "Not right. Remember: You + backup + your files + automatically.",
-            incorrectFeedbackRu: "Неверно. Помните: You + backup + your files + automatically."
+            words: ["You", "save", "your", "work", "on", "the", "computer"],
+            correctAnswer: "You save your work on the computer.",
+            correctFeedback: "Excellent! 'You save your work on the computer' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You save your work on the computer' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + save + your + work + on + the + computer.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + save + your + work + on + the + computer."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "coordinate", "schedules", "with", "other", "departments"],
-            correctAnswer: "We coordinate schedules with other departments.",
-            correctFeedback: "Great job! 'We coordinate schedules with other departments' is correct. Excellent cross-departmental collaboration!",
-            correctFeedbackRu: "Отличная работа! 'We coordinate schedules with other departments' верно. Отличное межотдельское сотрудничество!",
-            incorrectFeedback: "Try again. The correct order is: We + coordinate + schedules + with other departments.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + coordinate + schedules + with other departments."
+            words: ["We", "take", "a", "short", "break", "every", "day"],
+            correctAnswer: "We take a short break every day.",
+            correctFeedback: "Correct! 'We take a short break every day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We take a short break every day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + take + a + short + break + every + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + take + a + short + break + every + day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "mentors", "new", "employees", "every", "quarter"],
-            correctAnswer: "She mentors new employees every quarter.",
-            correctFeedback: "Perfect! 'She mentors new employees every quarter' is correct. Excellent leadership development!",
-            correctFeedbackRu: "Идеально! 'She mentors new employees every quarter' верно. Отличное развитие лидерства!",
-            incorrectFeedback: "Not quite. Remember: She + mentors + new employees + every quarter.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + mentors + new employees + every quarter."
+            words: ["She", "helps", "new", "students", "at", "school"],
+            correctAnswer: "She helps new students at school.",
+            correctFeedback: "Great job! 'She helps new students at school' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She helps new students at school' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + helps + new + students + at + school.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + helps + new + students + at + school."
         }
     ]
 };
@@ -3105,102 +3105,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "summarize", "key", "points", "after", "each", "lesson"],
-            correctAnswer: "I summarize key points after each lesson.",
-            correctFeedback: "Excellent! 'I summarize key points after each lesson' is correct. Perfect study technique!",
-            correctFeedbackRu: "Отлично! 'I summarize key points after each lesson' верно. Идеальная техника изучения!",
-            incorrectFeedback: "Try again. Remember: I + summarize + key points + after each lesson.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + summarize + key points + after each lesson."
+            words: ["I", "study", "English", "every", "evening"],
+            correctAnswer: "I study English every evening.",
+            correctFeedback: "Perfect! 'I study English every evening' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I study English every evening' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + study + English + every + evening.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + study + English + every + evening."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "research", "topics", "thoroughly", "before", "exams"],
-            correctAnswer: "You research topics thoroughly before exams.",
-            correctFeedback: "Perfect! 'You research topics thoroughly before exams' is correct. Great exam preparation!",
-            correctFeedbackRu: "Идеально! 'You research topics thoroughly before exams' верно. Отличная подготовка к экзаменам!",
-            incorrectFeedback: "Not quite. The correct order is: You + research + topics + thoroughly + before exams.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + research + topics + thoroughly + before exams."
+            words: ["You", "read", "your", "books", "before", "bed"],
+            correctAnswer: "You read your books before bed.",
+            correctFeedback: "Excellent! 'You read your books before bed' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You read your books before bed' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + read + your + books + before + bed.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + read + your + books + before + bed."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "quiz", "each", "other", "on", "difficult", "concepts"],
-            correctAnswer: "We quiz each other on difficult concepts.",
-            correctFeedback: "Great job! 'We quiz each other on difficult concepts' is correct. Perfect collaborative learning!",
-            correctFeedbackRu: "Отличная работа! 'We quiz each other on difficult concepts' верно. Идеальное совместное обучение!",
-            incorrectFeedback: "Try again. Remember: We + quiz + each other + on difficult concepts.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + quiz + each other + on difficult concepts."
+            words: ["We", "ask", "questions", "in", "class"],
+            correctAnswer: "We ask questions in class.",
+            correctFeedback: "Correct! 'We ask questions in class' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We ask questions in class' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + ask + questions + in + class.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + ask + questions + in + class."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "annotates", "her", "textbooks", "with", "colored", "pens"],
-            correctAnswer: "She annotates her textbooks with colored pens.",
-            correctFeedback: "Excellent! 'She annotates her textbooks with colored pens' is correct. Great study organization!",
-            correctFeedbackRu: "Отлично! 'She annotates her textbooks with colored pens' верно. Отличная организация учебы!",
-            incorrectFeedback: "Not correct. The right order is: She + annotates + her textbooks + with colored pens.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + annotates + her textbooks + with colored pens."
+            words: ["She", "writes", "new", "words", "in", "her", "notebook"],
+            correctAnswer: "She writes new words in her notebook.",
+            correctFeedback: "Great job! 'She writes new words in her notebook' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She writes new words in her notebook' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + writes + new + words + in + her + notebook.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + writes + new + words + in + her + notebook."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "form", "study", "circles", "for", "group", "projects"],
-            correctAnswer: "They form study circles for group projects.",
-            correctFeedback: "Well done! 'They form study circles for group projects' is correct. Perfect academic collaboration!",
-            correctFeedbackRu: "Отлично сделано! 'They form study circles for group projects' верно. Идеальное академическое сотрудничество!",
-            incorrectFeedback: "Try again. Remember: They + form + study circles + for group projects.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + form + study circles + for group projects."
+            words: ["They", "practice", "English", "together", "after", "school"],
+            correctAnswer: "They practice English together after school.",
+            correctFeedback: "Well done! 'They practice English together after school' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They practice English together after school' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + practice + English + together + after + school.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + practice + English + together + after + school."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "creates", "flashcards", "for", "vocabulary", "practice"],
-            correctAnswer: "He creates flashcards for vocabulary practice.",
-            correctFeedback: "Great! 'He creates flashcards for vocabulary practice' is correct. Smart memorization technique!",
-            correctFeedbackRu: "Отлично! 'He creates flashcards for vocabulary practice' верно. Умная техника запоминания!",
-            incorrectFeedback: "Not quite right. Remember: He + creates + flashcards + for vocabulary practice.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + creates + flashcards + for vocabulary practice."
+            words: ["He", "makes", "flashcards", "for", "new", "words"],
+            correctAnswer: "He makes flashcards for new words.",
+            correctFeedback: "Great! 'He makes flashcards for new words' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He makes flashcards for new words' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + makes + flashcards + for + new + words.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + makes + flashcards + for + new + words."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "participate", "actively", "in", "class", "discussions"],
-            correctAnswer: "I participate actively in class discussions.",
-            correctFeedback: "Perfect! 'I participate actively in class discussions' is correct. Great classroom engagement!",
-            correctFeedbackRu: "Идеально! 'I participate actively in class discussions' верно. Отличное участие в классе!",
-            incorrectFeedback: "Try again. The correct structure is: I + participate + actively + in class discussions.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + participate + actively + in class discussions."
+            words: ["I", "check", "my", "homework", "every", "night"],
+            correctAnswer: "I check my homework every night.",
+            correctFeedback: "Perfect! 'I check my homework every night' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I check my homework every night' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + check + my + homework + every + night.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + check + my + homework + every + night."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "analyze", "case", "studies", "for", "practical", "learning"],
-            correctAnswer: "You analyze case studies for practical learning.",
-            correctFeedback: "Excellent! 'You analyze case studies for practical learning' is correct. Perfect applied learning!",
-            correctFeedbackRu: "Отлично! 'You analyze case studies for practical learning' верно. Идеальное прикладное обучение!",
-            incorrectFeedback: "Not right. Remember: You + analyze + case studies + for practical learning.",
-            incorrectFeedbackRu: "Неверно. Помните: You + analyze + case studies + for practical learning."
+            words: ["You", "learn", "ten", "new", "words", "every", "week"],
+            correctAnswer: "You learn ten new words every week.",
+            correctFeedback: "Excellent! 'You learn ten new words every week' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You learn ten new words every week' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + learn + ten + new + words + every + week.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + learn + ten + new + words + every + week."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "synthesize", "information", "from", "multiple", "sources"],
-            correctAnswer: "We synthesize information from multiple sources.",
-            correctFeedback: "Great job! 'We synthesize information from multiple sources' is correct. Excellent research skills!",
-            correctFeedbackRu: "Отличная работа! 'We synthesize information from multiple sources' верно. Отличные исследовательские навыки!",
-            incorrectFeedback: "Try again. The correct order is: We + synthesize + information + from multiple sources.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + synthesize + information + from multiple sources."
+            words: ["We", "listen", "to", "the", "teacher", "carefully"],
+            correctAnswer: "We listen to the teacher carefully.",
+            correctFeedback: "Correct! 'We listen to the teacher carefully' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We listen to the teacher carefully' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + listen + to + the + teacher + carefully.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + listen + to + the + teacher + carefully."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "presents", "her", "findings", "to", "the", "class"],
-            correctAnswer: "She presents her findings to the class.",
-            correctFeedback: "Perfect! 'She presents her findings to the class' is correct. Excellent academic presentation!",
-            correctFeedbackRu: "Идеально! 'She presents her findings to the class' верно. Отличная академическая презентация!",
-            incorrectFeedback: "Not quite. Remember: She + presents + her findings + to the class.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + presents + her findings + to the class."
+            words: ["She", "shows", "her", "homework", "to", "the", "teacher"],
+            correctAnswer: "She shows her homework to the teacher.",
+            correctFeedback: "Great job! 'She shows her homework to the teacher' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She shows her homework to the teacher' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + shows + her + homework + to + the + teacher.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + shows + her + homework + to + the + teacher."
         }
     ]
 };
@@ -3213,102 +3213,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "coordinate", "family", "schedules", "on", "Sunday", "evenings"],
-            correctAnswer: "I coordinate family schedules on Sunday evenings.",
-            correctFeedback: "Excellent! 'I coordinate family schedules on Sunday evenings' is correct. Perfect family organization!",
-            correctFeedbackRu: "Отлично! 'I coordinate family schedules on Sunday evenings' верно. Идеальная семейная организация!",
-            incorrectFeedback: "Try again. Remember: I + coordinate + family schedules + on Sunday evenings.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + coordinate + family schedules + on Sunday evenings."
+            words: ["I", "make", "my", "bed", "every", "morning"],
+            correctAnswer: "I make my bed every morning.",
+            correctFeedback: "Perfect! 'I make my bed every morning' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I make my bed every morning' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + make + my + bed + every + morning.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + make + my + bed + every + morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "maintain", "household", "budgets", "meticulously"],
-            correctAnswer: "You maintain household budgets meticulously.",
-            correctFeedback: "Perfect! 'You maintain household budgets meticulously' is correct. Great financial management!",
-            correctFeedbackRu: "Идеально! 'You maintain household budgets meticulously' верно. Отличное финансовое управление!",
-            incorrectFeedback: "Not quite. The correct order is: You + maintain + household budgets + meticulously.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + maintain + household budgets + meticulously."
+            words: ["You", "help", "your", "mother", "in", "the", "kitchen"],
+            correctAnswer: "You help your mother in the kitchen.",
+            correctFeedback: "Excellent! 'You help your mother in the kitchen' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You help your mother in the kitchen' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + help + your + mother + in + the + kitchen.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + help + your + mother + in + the + kitchen."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "rotate", "household", "chores", "among", "family", "members"],
-            correctAnswer: "We rotate household chores among family members.",
-            correctFeedback: "Great job! 'We rotate household chores among family members' is correct. Perfect teamwork system!",
-            correctFeedbackRu: "Отличная работа! 'We rotate household chores among family members' верно. Идеальная система командной работы!",
-            incorrectFeedback: "Try again. Remember: We + rotate + household chores + among family members.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + rotate + household chores + among family members."
+            words: ["We", "clean", "the", "house", "on", "Saturdays"],
+            correctAnswer: "We clean the house on Saturdays.",
+            correctFeedback: "Correct! 'We clean the house on Saturdays' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We clean the house on Saturdays' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + clean + the + house + on + Saturdays.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + clean + the + house + on + Saturdays."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "decorates", "the", "house", "for", "special", "occasions"],
-            correctAnswer: "She decorates the house for special occasions.",
-            correctFeedback: "Excellent! 'She decorates the house for special occasions' is correct. Great festive spirit!",
-            correctFeedbackRu: "Отлично! 'She decorates the house for special occasions' верно. Отличный праздничный дух!",
-            incorrectFeedback: "Not correct. The right order is: She + decorates + the house + for special occasions.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + decorates + the house + for special occasions."
+            words: ["She", "waters", "the", "flowers", "every", "day"],
+            correctAnswer: "She waters the flowers every day.",
+            correctFeedback: "Great job! 'She waters the flowers every day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She waters the flowers every day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + waters + the + flowers + every + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + waters + the + flowers + every + day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "celebrate", "achievements", "together", "as", "a", "family"],
-            correctAnswer: "They celebrate achievements together as a family.",
-            correctFeedback: "Well done! 'They celebrate achievements together as a family' is correct. Perfect family bonding!",
-            correctFeedbackRu: "Отлично сделано! 'They celebrate achievements together as a family' верно. Идеальное семейное единство!",
-            incorrectFeedback: "Try again. Remember: They + celebrate + achievements + together + as a family.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + celebrate + achievements + together + as a family."
+            words: ["They", "eat", "dinner", "together", "every", "night"],
+            correctAnswer: "They eat dinner together every night.",
+            correctFeedback: "Well done! 'They eat dinner together every night' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They eat dinner together every night' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + eat + dinner + together + every + night.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + eat + dinner + together + every + night."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "repairs", "household", "items", "on", "weekends"],
-            correctAnswer: "He repairs household items on weekends.",
-            correctFeedback: "Great! 'He repairs household items on weekends' is correct. Smart home maintenance!",
-            correctFeedbackRu: "Отлично! 'He repairs household items on weekends' верно. Умное домашнее обслуживание!",
-            incorrectFeedback: "Not quite right. Remember: He + repairs + household items + on weekends.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + repairs + household items + on weekends."
+            words: ["He", "fixes", "things", "around", "the", "house"],
+            correctAnswer: "He fixes things around the house.",
+            correctFeedback: "Great! 'He fixes things around the house' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He fixes things around the house' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + fixes + things + around + the + house.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + fixes + things + around + the + house."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "archive", "important", "family", "documents", "annually"],
-            correctAnswer: "I archive important family documents annually.",
-            correctFeedback: "Perfect! 'I archive important family documents annually' is correct. Great record keeping!",
-            correctFeedbackRu: "Идеально! 'I archive important family documents annually' верно. Отличное ведение записей!",
-            incorrectFeedback: "Try again. The correct structure is: I + archive + important family documents + annually.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + archive + important family documents + annually."
+            words: ["I", "feed", "our", "cat", "every", "morning"],
+            correctAnswer: "I feed our cat every morning.",
+            correctFeedback: "Perfect! 'I feed our cat every morning' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I feed our cat every morning' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + feed + our + cat + every + morning.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + feed + our + cat + every + morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "supervise", "children's", "homework", "after", "school"],
-            correctAnswer: "You supervise children's homework after school.",
-            correctFeedback: "Excellent! 'You supervise children's homework after school' is correct. Perfect parental support!",
-            correctFeedbackRu: "Отлично! 'You supervise children's homework after school' верно. Идеальная родительская поддержка!",
-            incorrectFeedback: "Not right. Remember: You + supervise + children's homework + after school.",
-            incorrectFeedbackRu: "Неверно. Помните: You + supervise + children's homework + after school."
+            words: ["You", "help", "your", "children", "with", "homework"],
+            correctAnswer: "You help your children with homework.",
+            correctFeedback: "Excellent! 'You help your children with homework' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You help your children with homework' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + help + your + children + with + homework.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + help + your + children + with + homework."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "preserve", "family", "traditions", "through", "generations"],
-            correctAnswer: "We preserve family traditions through generations.",
-            correctFeedback: "Great job! 'We preserve family traditions through generations' is correct. Excellent cultural continuity!",
-            correctFeedbackRu: "Отличная работа! 'We preserve family traditions through generations' верно. Отличная культурная преемственность!",
-            incorrectFeedback: "Try again. The correct order is: We + preserve + family traditions + through generations.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + preserve + family traditions + through generations."
+            words: ["We", "visit", "our", "grandparents", "every", "month"],
+            correctAnswer: "We visit our grandparents every month.",
+            correctFeedback: "Correct! 'We visit our grandparents every month' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We visit our grandparents every month' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + visit + our + grandparents + every + month.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + visit + our + grandparents + every + month."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "nurtures", "plants", "in", "the", "family", "garden"],
-            correctAnswer: "She nurtures plants in the family garden.",
-            correctFeedback: "Perfect! 'She nurtures plants in the family garden' is correct. Beautiful gardening routine!",
-            correctFeedbackRu: "Идеально! 'She nurtures plants in the family garden' верно. Прекрасная садоводческая рутина!",
-            incorrectFeedback: "Not quite. Remember: She + nurtures + plants + in the family garden.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + nurtures + plants + in the family garden."
+            words: ["She", "grows", "vegetables", "in", "the", "garden"],
+            correctAnswer: "She grows vegetables in the garden.",
+            correctFeedback: "Great job! 'She grows vegetables in the garden' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She grows vegetables in the garden' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + grows + vegetables + in + the + garden.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + grows + vegetables + in + the + garden."
         }
     ]
 };
@@ -3321,102 +3321,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "track", "my", "daily", "steps", "with", "a", "fitness", "app"],
-            correctAnswer: "I track my daily steps with a fitness app.",
-            correctFeedback: "Excellent! 'I track my daily steps with a fitness app' is correct. Perfect health monitoring!",
-            correctFeedbackRu: "Отлично! 'I track my daily steps with a fitness app' верно. Идеальный мониторинг здоровья!",
-            incorrectFeedback: "Try again. Remember: I + track + my daily steps + with a fitness app.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + track + my daily steps + with a fitness app."
+            words: ["I", "walk", "to", "school", "every", "day"],
+            correctAnswer: "I walk to school every day.",
+            correctFeedback: "Perfect! 'I walk to school every day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I walk to school every day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + walk + to + school + every + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + walk + to + school + every + day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "incorporate", "mindfulness", "into", "your", "daily", "routine"],
-            correctAnswer: "You incorporate mindfulness into your daily routine.",
-            correctFeedback: "Perfect! 'You incorporate mindfulness into your daily routine' is correct. Great wellness practice!",
-            correctFeedbackRu: "Идеально! 'You incorporate mindfulness into your daily routine' верно. Отличная оздоровительная практика!",
-            incorrectFeedback: "Not quite. The correct order is: You + incorporate + mindfulness + into your daily routine.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + incorporate + mindfulness + into your daily routine."
+            words: ["You", "drink", "water", "after", "exercise"],
+            correctAnswer: "You drink water after exercise.",
+            correctFeedback: "Excellent! 'You drink water after exercise' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You drink water after exercise' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + drink + water + after + exercise.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + drink + water + after + exercise."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "participate", "in", "group", "fitness", "classes", "weekly"],
-            correctAnswer: "We participate in group fitness classes weekly.",
-            correctFeedback: "Great job! 'We participate in group fitness classes weekly' is correct. Perfect community wellness!",
-            correctFeedbackRu: "Отличная работа! 'We participate in group fitness classes weekly' верно. Идеальное общественное оздоровление!",
-            incorrectFeedback: "Try again. Remember: We + participate + in group fitness classes + weekly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + participate + in group fitness classes + weekly."
+            words: ["We", "play", "sports", "every", "weekend"],
+            correctAnswer: "We play sports every weekend.",
+            correctFeedback: "Correct! 'We play sports every weekend' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We play sports every weekend' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + play + sports + every + weekend.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + play + sports + every + weekend."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "monitors", "her", "heart", "rate", "during", "workouts"],
-            correctAnswer: "She monitors her heart rate during workouts.",
-            correctFeedback: "Excellent! 'She monitors her heart rate during workouts' is correct. Smart fitness tracking!",
-            correctFeedbackRu: "Отлично! 'She monitors her heart rate during workouts' верно. Умное отслеживание фитнеса!",
-            incorrectFeedback: "Not correct. The right order is: She + monitors + her heart rate + during workouts.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + monitors + her heart rate + during workouts."
+            words: ["She", "checks", "her", "weight", "every", "week"],
+            correctAnswer: "She checks her weight every week.",
+            correctFeedback: "Great job! 'She checks her weight every week' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She checks her weight every week' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + checks + her + weight + every + week.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + checks + her + weight + every + week."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "schedule", "regular", "medical", "checkups", "annually"],
-            correctAnswer: "They schedule regular medical checkups annually.",
-            correctFeedback: "Well done! 'They schedule regular medical checkups annually' is correct. Perfect preventive care!",
-            correctFeedbackRu: "Отлично сделано! 'They schedule regular medical checkups annually' верно. Идеальная профилактическая помощь!",
-            incorrectFeedback: "Try again. Remember: They + schedule + regular medical checkups + annually.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + schedule + regular medical checkups + annually."
+            words: ["They", "visit", "the", "doctor", "every", "year"],
+            correctAnswer: "They visit the doctor every year.",
+            correctFeedback: "Well done! 'They visit the doctor every year' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They visit the doctor every year' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + visit + the + doctor + every + year.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + visit + the + doctor + every + year."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "balances", "work", "stress", "with", "relaxation", "techniques"],
-            correctAnswer: "He balances work stress with relaxation techniques.",
-            correctFeedback: "Great! 'He balances work stress with relaxation techniques' is correct. Smart stress management!",
-            correctFeedbackRu: "Отлично! 'He balances work stress with relaxation techniques' верно. Умное управление стрессом!",
-            incorrectFeedback: "Not quite right. Remember: He + balances + work stress + with relaxation techniques.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + balances + work stress + with relaxation techniques."
+            words: ["He", "rests", "after", "a", "long", "day"],
+            correctAnswer: "He rests after a long day.",
+            correctFeedback: "Great! 'He rests after a long day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He rests after a long day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + rests + after + a + long + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + rests + after + a + long + day."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "alternate", "between", "different", "types", "of", "exercise"],
-            correctAnswer: "I alternate between different types of exercise.",
-            correctFeedback: "Perfect! 'I alternate between different types of exercise' is correct. Great variety in fitness!",
-            correctFeedbackRu: "Идеально! 'I alternate between different types of exercise' верно. Отличное разнообразие в фитнесе!",
-            incorrectFeedback: "Try again. The correct structure is: I + alternate + between different types of exercise.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + alternate + between different types of exercise."
+            words: ["I", "sleep", "eight", "hours", "every", "night"],
+            correctAnswer: "I sleep eight hours every night.",
+            correctFeedback: "Perfect! 'I sleep eight hours every night' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I sleep eight hours every night' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + sleep + eight + hours + every + night.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + sleep + eight + hours + every + night."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "prioritize", "mental", "health", "alongside", "physical", "fitness"],
-            correctAnswer: "You prioritize mental health alongside physical fitness.",
-            correctFeedback: "Excellent! 'You prioritize mental health alongside physical fitness' is correct. Perfect holistic approach!",
-            correctFeedbackRu: "Отлично! 'You prioritize mental health alongside physical fitness' верно. Идеальный целостный подход!",
-            incorrectFeedback: "Not right. Remember: You + prioritize + mental health + alongside physical fitness.",
-            incorrectFeedbackRu: "Неверно. Помните: You + prioritize + mental health + alongside physical fitness."
+            words: ["You", "eat", "fruit", "every", "morning"],
+            correctAnswer: "You eat fruit every morning.",
+            correctFeedback: "Excellent! 'You eat fruit every morning' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You eat fruit every morning' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + eat + fruit + every + morning.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + eat + fruit + every + morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "customize", "our", "diet", "plans", "for", "optimal", "nutrition"],
-            correctAnswer: "We customize our diet plans for optimal nutrition.",
-            correctFeedback: "Great job! 'We customize our diet plans for optimal nutrition' is correct. Excellent nutritional planning!",
-            correctFeedbackRu: "Отличная работа! 'We customize our diet plans for optimal nutrition' верно. Отличное планирование питания!",
-            incorrectFeedback: "Try again. The correct order is: We + customize + our diet plans + for optimal nutrition.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + customize + our diet plans + for optimal nutrition."
+            words: ["We", "go", "for", "a", "walk", "after", "dinner"],
+            correctAnswer: "We go for a walk after dinner.",
+            correctFeedback: "Correct! 'We go for a walk after dinner' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We go for a walk after dinner' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + go + for + a + walk + after + dinner.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + go + for + a + walk + after + dinner."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "establishes", "consistent", "sleep", "patterns", "for", "recovery"],
-            correctAnswer: "She establishes consistent sleep patterns for recovery.",
-            correctFeedback: "Perfect! 'She establishes consistent sleep patterns for recovery' is correct. Excellent sleep hygiene!",
-            correctFeedbackRu: "Идеально! 'She establishes consistent sleep patterns for recovery' верно. Отличная гигиена сна!",
-            incorrectFeedback: "Not quite. Remember: She + establishes + consistent sleep patterns + for recovery.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + establishes + consistent sleep patterns + for recovery."
+            words: ["She", "sleeps", "early", "every", "night"],
+            correctAnswer: "She sleeps early every night.",
+            correctFeedback: "Great job! 'She sleeps early every night' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She sleeps early every night' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + sleeps + early + every + night.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + sleeps + early + every + night."
         }
     ]
 };
@@ -3429,102 +3429,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "optimize", "my", "digital", "workspace", "for", "productivity"],
-            correctAnswer: "I optimize my digital workspace for productivity.",
-            correctFeedback: "Excellent! 'I optimize my digital workspace for productivity' is correct. Perfect digital organization!",
-            correctFeedbackRu: "Отлично! 'I optimize my digital workspace for productivity' верно. Идеальная цифровая организация!",
-            incorrectFeedback: "Try again. Remember: I + optimize + my digital workspace + for productivity.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + optimize + my digital workspace + for productivity."
+            words: ["I", "turn", "on", "my", "computer", "every", "morning"],
+            correctAnswer: "I turn on my computer every morning.",
+            correctFeedback: "Perfect! 'I turn on my computer every morning' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I turn on my computer every morning' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + turn + on + my + computer + every + morning.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + turn + on + my + computer + every + morning."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "curate", "educational", "content", "from", "multiple", "platforms"],
-            correctAnswer: "You curate educational content from multiple platforms.",
-            correctFeedback: "Perfect! 'You curate educational content from multiple platforms' is correct. Great learning strategy!",
-            correctFeedbackRu: "Идеально! 'You curate educational content from multiple platforms' верно. Отличная стратегия обучения!",
-            incorrectFeedback: "Not quite. The correct order is: You + curate + educational content + from multiple platforms.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + curate + educational content + from multiple platforms."
+            words: ["You", "send", "messages", "to", "your", "friends"],
+            correctAnswer: "You send messages to your friends.",
+            correctFeedback: "Excellent! 'You send messages to your friends' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You send messages to your friends' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + send + messages + to + your + friends.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + send + messages + to + your + friends."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "synchronize", "our", "devices", "across", "all", "platforms"],
-            correctAnswer: "We synchronize our devices across all platforms.",
-            correctFeedback: "Great job! 'We synchronize our devices across all platforms' is correct. Perfect digital integration!",
-            correctFeedbackRu: "Отличная работа! 'We synchronize our devices across all platforms' верно. Идеальная цифровая интеграция!",
-            incorrectFeedback: "Try again. Remember: We + synchronize + our devices + across all platforms.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + synchronize + our devices + across all platforms."
+            words: ["We", "watch", "videos", "together", "at", "home"],
+            correctAnswer: "We watch videos together at home.",
+            correctFeedback: "Correct! 'We watch videos together at home' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We watch videos together at home' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + watch + videos + together + at + home.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + watch + videos + together + at + home."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "automates", "repetitive", "tasks", "with", "smart", "software"],
-            correctAnswer: "She automates repetitive tasks with smart software.",
-            correctFeedback: "Excellent! 'She automates repetitive tasks with smart software' is correct. Smart efficiency solution!",
-            correctFeedbackRu: "Отлично! 'She automates repetitive tasks with smart software' верно. Умное решение для эффективности!",
-            incorrectFeedback: "Not correct. The right order is: She + automates + repetitive tasks + with smart software.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + automates + repetitive tasks + with smart software."
+            words: ["She", "takes", "photos", "with", "her", "phone"],
+            correctAnswer: "She takes photos with her phone.",
+            correctFeedback: "Great job! 'She takes photos with her phone' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She takes photos with her phone' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + takes + photos + with + her + phone.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + takes + photos + with + her + phone."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "implement", "digital", "security", "measures", "consistently"],
-            correctAnswer: "They implement digital security measures consistently.",
-            correctFeedback: "Well done! 'They implement digital security measures consistently' is correct. Perfect cybersecurity practice!",
-            correctFeedbackRu: "Отлично сделано! 'They implement digital security measures consistently' верно. Идеальная практика кибербезопасности!",
-            incorrectFeedback: "Try again. Remember: They + implement + digital security measures + consistently.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + implement + digital security measures + consistently."
+            words: ["They", "play", "games", "on", "their", "tablets"],
+            correctAnswer: "They play games on their tablets.",
+            correctFeedback: "Well done! 'They play games on their tablets' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They play games on their tablets' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + play + games + on + their + tablets.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + play + games + on + their + tablets."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "configures", "privacy", "settings", "on", "all", "applications"],
-            correctAnswer: "He configures privacy settings on all applications.",
-            correctFeedback: "Great! 'He configures privacy settings on all applications' is correct. Smart privacy protection!",
-            correctFeedbackRu: "Отлично! 'He configures privacy settings on all applications' верно. Умная защита конфиденциальности!",
-            incorrectFeedback: "Not quite right. Remember: He + configures + privacy settings + on all applications.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + configures + privacy settings + on all applications."
+            words: ["He", "types", "his", "homework", "on", "the", "computer"],
+            correctAnswer: "He types his homework on the computer.",
+            correctFeedback: "Great! 'He types his homework on the computer' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He types his homework on the computer' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + types + his + homework + on + the + computer.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + types + his + homework + on + the + computer."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "digitize", "important", "documents", "for", "easy", "access"],
-            correctAnswer: "I digitize important documents for easy access.",
-            correctFeedback: "Perfect! 'I digitize important documents for easy access' is correct. Great digital organization!",
-            correctFeedbackRu: "Идеально! 'I digitize important documents for easy access' верно. Отличная цифровая организация!",
-            incorrectFeedback: "Try again. The correct structure is: I + digitize + important documents + for easy access.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + digitize + important documents + for easy access."
+            words: ["I", "close", "my", "laptop", "before", "bed"],
+            correctAnswer: "I close my laptop before bed.",
+            correctFeedback: "Perfect! 'I close my laptop before bed' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I close my laptop before bed' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + close + my + laptop + before + bed.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + close + my + laptop + before + bed."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "leverage", "cloud", "technology", "for", "remote", "collaboration"],
-            correctAnswer: "You leverage cloud technology for remote collaboration.",
-            correctFeedback: "Excellent! 'You leverage cloud technology for remote collaboration' is correct. Perfect modern work solution!",
-            correctFeedbackRu: "Отлично! 'You leverage cloud technology for remote collaboration' верно. Идеальное современное рабочее решение!",
-            incorrectFeedback: "Not right. Remember: You + leverage + cloud technology + for remote collaboration.",
-            incorrectFeedbackRu: "Неверно. Помните: You + leverage + cloud technology + for remote collaboration."
+            words: ["You", "call", "your", "family", "on", "the", "phone"],
+            correctAnswer: "You call your family on the phone.",
+            correctFeedback: "Excellent! 'You call your family on the phone' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You call your family on the phone' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + call + your + family + on + the + phone.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + call + your + family + on + the + phone."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "integrate", "artificial", "intelligence", "into", "daily", "workflows"],
-            correctAnswer: "We integrate artificial intelligence into daily workflows.",
-            correctFeedback: "Great job! 'We integrate artificial intelligence into daily workflows' is correct. Excellent future-ready approach!",
-            correctFeedbackRu: "Отличная работа! 'We integrate artificial intelligence into daily workflows' верно. Отличный подход, готовый к будущему!",
-            incorrectFeedback: "Try again. The correct order is: We + integrate + artificial intelligence + into daily workflows.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + integrate + artificial intelligence + into daily workflows."
+            words: ["We", "use", "the", "internet", "for", "homework"],
+            correctAnswer: "We use the internet for homework.",
+            correctFeedback: "Correct! 'We use the internet for homework' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We use the internet for homework' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + use + the + internet + for + homework.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + use + the + internet + for + homework."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "personalizes", "her", "digital", "environment", "for", "maximum", "efficiency"],
-            correctAnswer: "She personalizes her digital environment for maximum efficiency.",
-            correctFeedback: "Perfect! 'She personalizes her digital environment for maximum efficiency' is correct. Excellent customization strategy!",
-            correctFeedbackRu: "Идеально! 'She personalizes her digital environment for maximum efficiency' верно. Отличная стратегия настройки!",
-            incorrectFeedback: "Not quite. Remember: She + personalizes + her digital environment + for maximum efficiency.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + personalizes + her digital environment + for maximum efficiency."
+            words: ["She", "charges", "her", "phone", "every", "night"],
+            correctAnswer: "She charges her phone every night.",
+            correctFeedback: "Great job! 'She charges her phone every night' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She charges her phone every night' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + charges + her + phone + every + night.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + charges + her + phone + every + night."
         }
     ]
 };
@@ -3537,102 +3537,102 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "volunteer", "at", "local", "charities", "every", "weekend"],
-            correctAnswer: "I volunteer at local charities every weekend.",
-            correctFeedback: "Excellent! 'I volunteer at local charities every weekend' is correct. Perfect community service!",
-            correctFeedbackRu: "Отлично! 'I volunteer at local charities every weekend' верно. Идеальная общественная служба!",
-            incorrectFeedback: "Try again. Remember: I + volunteer + at local charities + every weekend.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + volunteer + at local charities + every weekend."
+            words: ["I", "help", "my", "neighbors", "sometimes"],
+            correctAnswer: "I help my neighbors sometimes.",
+            correctFeedback: "Perfect! 'I help my neighbors sometimes' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I help my neighbors sometimes' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + help + my + neighbors + sometimes.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + help + my + neighbors + sometimes."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "foster", "meaningful", "relationships", "through", "regular", "communication"],
-            correctAnswer: "You foster meaningful relationships through regular communication.",
-            correctFeedback: "Perfect! 'You foster meaningful relationships through regular communication' is correct. Great social connection!",
-            correctFeedbackRu: "Идеально! 'You foster meaningful relationships through regular communication' верно. Отличная социальная связь!",
-            incorrectFeedback: "Not quite. The correct order is: You + foster + meaningful relationships + through regular communication.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + foster + meaningful relationships + through regular communication."
+            words: ["You", "visit", "your", "friends", "every", "weekend"],
+            correctAnswer: "You visit your friends every weekend.",
+            correctFeedback: "Excellent! 'You visit your friends every weekend' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You visit your friends every weekend' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + visit + your + friends + every + weekend.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + visit + your + friends + every + weekend."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "contribute", "to", "environmental", "conservation", "projects", "monthly"],
-            correctAnswer: "We contribute to environmental conservation projects monthly.",
-            correctFeedback: "Great job! 'We contribute to environmental conservation projects monthly' is correct. Perfect ecological responsibility!",
-            correctFeedbackRu: "Отличная работа! 'We contribute to environmental conservation projects monthly' верно. Идеальная экологическая ответственность!",
-            incorrectFeedback: "Try again. Remember: We + contribute + to environmental conservation projects + monthly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + contribute + to environmental conservation projects + monthly."
+            words: ["We", "meet", "our", "neighbors", "in", "the", "park"],
+            correctAnswer: "We meet our neighbors in the park.",
+            correctFeedback: "Correct! 'We meet our neighbors in the park' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We meet our neighbors in the park' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + meet + our + neighbors + in + the + park.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + meet + our + neighbors + in + the + park."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "advocates", "for", "social", "justice", "causes", "passionately"],
-            correctAnswer: "She advocates for social justice causes passionately.",
-            correctFeedback: "Excellent! 'She advocates for social justice causes passionately' is correct. Great civic engagement!",
-            correctFeedbackRu: "Отлично! 'She advocates for social justice causes passionately' верно. Отличная гражданская активность!",
-            incorrectFeedback: "Not correct. The right order is: She + advocates + for social justice causes + passionately.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + advocates + for social justice causes + passionately."
+            words: ["She", "speaks", "to", "new", "people", "kindly"],
+            correctAnswer: "She speaks to new people kindly.",
+            correctFeedback: "Great job! 'She speaks to new people kindly' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She speaks to new people kindly' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + speaks + to + new + people + kindly.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + speaks + to + new + people + kindly."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "organize", "community", "events", "to", "bring", "neighbors", "together"],
-            correctAnswer: "They organize community events to bring neighbors together.",
-            correctFeedback: "Well done! 'They organize community events to bring neighbors together' is correct. Perfect community building!",
-            correctFeedbackRu: "Отлично сделано! 'They organize community events to bring neighbors together' верно. Идеальное строительство сообщества!",
-            incorrectFeedback: "Try again. Remember: They + organize + community events + to bring neighbors together.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + organize + community events + to bring neighbors together."
+            words: ["They", "plan", "a", "party", "for", "the", "street"],
+            correctAnswer: "They plan a party for the street.",
+            correctFeedback: "Well done! 'They plan a party for the street' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They plan a party for the street' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + plan + a + party + for + the + street.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + plan + a + party + for + the + street."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "mentors", "young", "people", "in", "his", "professional", "field"],
-            correctAnswer: "He mentors young people in his professional field.",
-            correctFeedback: "Great! 'He mentors young people in his professional field' is correct. Excellent knowledge sharing!",
-            correctFeedbackRu: "Отлично! 'He mentors young people in his professional field' верно. Отличный обмен знаниями!",
-            incorrectFeedback: "Not quite right. Remember: He + mentors + young people + in his professional field.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + mentors + young people + in his professional field."
+            words: ["He", "teaches", "young", "children", "how", "to", "swim"],
+            correctAnswer: "He teaches young children how to swim.",
+            correctFeedback: "Great! 'He teaches young children how to swim' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He teaches young children how to swim' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + teaches + young + children + how + to + swim.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + teaches + young + children + how + to + swim."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "participate", "in", "cultural", "exchange", "programs", "annually"],
-            correctAnswer: "I participate in cultural exchange programs annually.",
-            correctFeedback: "Perfect! 'I participate in cultural exchange programs annually' is correct. Great global citizenship!",
-            correctFeedbackRu: "Идеально! 'I participate in cultural exchange programs annually' верно. Отличное глобальное гражданство!",
-            incorrectFeedback: "Try again. The correct structure is: I + participate + in cultural exchange programs + annually.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + participate + in cultural exchange programs + annually."
+            words: ["I", "join", "a", "club", "at", "my", "school"],
+            correctAnswer: "I join a club at my school.",
+            correctFeedback: "Perfect! 'I join a club at my school' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I join a club at my school' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + join + a + club + at + my + school.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + join + a + club + at + my + school."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "collaborate", "with", "diverse", "groups", "on", "shared", "goals"],
-            correctAnswer: "You collaborate with diverse groups on shared goals.",
-            correctFeedback: "Excellent! 'You collaborate with diverse groups on shared goals' is correct. Perfect inclusive cooperation!",
-            correctFeedbackRu: "Отлично! 'You collaborate with diverse groups on shared goals' верно. Идеальное инклюзивное сотрудничество!",
-            incorrectFeedback: "Not right. Remember: You + collaborate + with diverse groups + on shared goals.",
-            incorrectFeedbackRu: "Неверно. Помните: You + collaborate + with diverse groups + on shared goals."
+            words: ["You", "work", "with", "different", "people", "at", "school"],
+            correctAnswer: "You work with different people at school.",
+            correctFeedback: "Excellent! 'You work with different people at school' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You work with different people at school' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + work + with + different + people + at + school.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + work + with + different + people + at + school."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "support", "local", "businesses", "through", "conscious", "purchasing"],
-            correctAnswer: "We support local businesses through conscious purchasing.",
-            correctFeedback: "Great job! 'We support local businesses through conscious purchasing' is correct. Excellent community economics!",
-            correctFeedbackRu: "Отличная работа! 'We support local businesses through conscious purchasing' верно. Отличная общественная экономика!",
-            incorrectFeedback: "Try again. The correct order is: We + support + local businesses + through conscious purchasing.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + support + local businesses + through conscious purchasing."
+            words: ["We", "buy", "food", "from", "the", "local", "shop"],
+            correctAnswer: "We buy food from the local shop.",
+            correctFeedback: "Correct! 'We buy food from the local shop' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We buy food from the local shop' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + buy + food + from + the + local + shop.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + buy + food + from + the + local + shop."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "facilitates", "dialogue", "between", "different", "community", "groups"],
-            correctAnswer: "She facilitates dialogue between different community groups.",
-            correctFeedback: "Perfect! 'She facilitates dialogue between different community groups' is correct. Excellent bridge-building work!",
-            correctFeedbackRu: "Идеально! 'She facilitates dialogue between different community groups' верно. Отличная работа по построению мостов!",
-            incorrectFeedback: "Not quite. Remember: She + facilitates + dialogue + between different community groups.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + facilitates + dialogue + between different community groups."
+            words: ["She", "talks", "with", "her", "neighbors", "every", "day"],
+            correctAnswer: "She talks with her neighbors every day.",
+            correctFeedback: "Great job! 'She talks with her neighbors every day' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She talks with her neighbors every day' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + talks + with + her + neighbors + every + day.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + talks + with + her + neighbors + every + day."
         }
     ]
 };
@@ -3645,322 +3645,321 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "sketch", "architectural", "designs", "during", "my", "free", "time"],
-            correctAnswer: "I sketch architectural designs during my free time.",
-            correctFeedback: "Excellent! 'I sketch architectural designs during my free time' is correct. Perfect creative expression!",
-            correctFeedbackRu: "Отлично! 'I sketch architectural designs during my free time' верно. Идеальное творческое самовыражение!",
-            incorrectFeedback: "Try again. Remember: I + sketch + architectural designs + during my free time.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + sketch + architectural designs + during my free time."
+            words: ["I", "draw", "pictures", "in", "my", "free", "time"],
+            correctAnswer: "I draw pictures in my free time.",
+            correctFeedback: "Perfect! 'I draw pictures in my free time' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I draw pictures in my free time' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + draw + pictures + in + my + free + time.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + draw + pictures + in + my + free + time."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "compose", "original", "music", "on", "weekends"],
-            correctAnswer: "You compose original music on weekends.",
-            correctFeedback: "Perfect! 'You compose original music on weekends' is correct. Great musical creativity!",
-            correctFeedbackRu: "Идеально! 'You compose original music on weekends' верно. Отличная музыкальная креативность!",
-            incorrectFeedback: "Not quite. The correct order is: You + compose + original music + on weekends.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + compose + original music + on weekends."
+            words: ["You", "sing", "songs", "on", "weekends"],
+            correctAnswer: "You sing songs on weekends.",
+            correctFeedback: "Excellent! 'You sing songs on weekends' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You sing songs on weekends' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + sing + songs + on + weekends.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + sing + songs + on + weekends."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "experiment", "with", "different", "art", "mediums", "regularly"],
-            correctAnswer: "We experiment with different art mediums regularly.",
-            correctFeedback: "Great job! 'We experiment with different art mediums regularly' is correct. Perfect artistic exploration!",
-            correctFeedbackRu: "Отличная работа! 'We experiment with different art mediums regularly' верно. Идеальное художественное исследование!",
-            incorrectFeedback: "Try again. Remember: We + experiment + with different art mediums + regularly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + experiment + with different art mediums + regularly."
+            words: ["We", "paint", "pictures", "together", "at", "home"],
+            correctAnswer: "We paint pictures together at home.",
+            correctFeedback: "Correct! 'We paint pictures together at home' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We paint pictures together at home' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + paint + pictures + together + at + home.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + paint + pictures + together + at + home."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "choreographs", "dance", "routines", "for", "local", "performances"],
-            correctAnswer: "She choreographs dance routines for local performances.",
-            correctFeedback: "Excellent! 'She choreographs dance routines for local performances' is correct. Great artistic contribution!",
-            correctFeedbackRu: "Отлично! 'She choreographs dance routines for local performances' верно. Отличный художественный вклад!",
-            incorrectFeedback: "Not correct. The right order is: She + choreographs + dance routines + for local performances.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + choreographs + dance routines + for local performances."
+            words: ["She", "dances", "every", "Friday", "evening"],
+            correctAnswer: "She dances every Friday evening.",
+            correctFeedback: "Great job! 'She dances every Friday evening' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She dances every Friday evening' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + dances + every + Friday + evening.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + dances + every + Friday + evening."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "collaborate", "on", "multimedia", "art", "projects", "monthly"],
-            correctAnswer: "They collaborate on multimedia art projects monthly.",
-            correctFeedback: "Well done! 'They collaborate on multimedia art projects monthly' is correct. Perfect creative teamwork!",
-            correctFeedbackRu: "Отлично сделано! 'They collaborate on multimedia art projects monthly' верно. Идеальная творческая командная работа!",
-            incorrectFeedback: "Try again. Remember: They + collaborate + on multimedia art projects + monthly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + collaborate + on multimedia art projects + monthly."
+            words: ["They", "make", "art", "together", "every", "month"],
+            correctAnswer: "They make art together every month.",
+            correctFeedback: "Well done! 'They make art together every month' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They make art together every month' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + make + art + together + every + month.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + make + art + together + every + month."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sculpts", "miniature", "figures", "with", "incredible", "precision"],
-            correctAnswer: "He sculpts miniature figures with incredible precision.",
-            correctFeedback: "Great! 'He sculpts miniature figures with incredible precision' is correct. Amazing artistic skill!",
-            correctFeedbackRu: "Отлично! 'He sculpts miniature figures with incredible precision' верно. Удивительное художественное мастерство!",
-            incorrectFeedback: "Not quite right. Remember: He + sculpts + miniature figures + with incredible precision.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + sculpts + miniature figures + with incredible precision."
+            words: ["He", "builds", "small", "models", "with", "wood"],
+            correctAnswer: "He builds small models with wood.",
+            correctFeedback: "Great! 'He builds small models with wood' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He builds small models with wood' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + builds + small + models + with + wood.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + builds + small + models + with + wood."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "document", "urban", "landscapes", "through", "street", "photography"],
-            correctAnswer: "I document urban landscapes through street photography.",
-            correctFeedback: "Perfect! 'I document urban landscapes through street photography' is correct. Great artistic documentation!",
-            correctFeedbackRu: "Идеально! 'I document urban landscapes through street photography' верно. Отличная художественная документация!",
-            incorrectFeedback: "Try again. The correct structure is: I + document + urban landscapes + through street photography.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + document + urban landscapes + through street photography."
+            words: ["I", "take", "photos", "of", "the", "city"],
+            correctAnswer: "I take photos of the city.",
+            correctFeedback: "Perfect! 'I take photos of the city' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I take photos of the city' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + take + photos + of + the + city.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + take + photos + of + the + city."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "weave", "traditional", "patterns", "into", "contemporary", "designs"],
-            correctAnswer: "You weave traditional patterns into contemporary designs.",
-            correctFeedback: "Excellent! 'You weave traditional patterns into contemporary designs' is correct. Perfect cultural fusion!",
-            correctFeedbackRu: "Отлично! 'You weave traditional patterns into contemporary designs' верно. Идеальное слияние культур!",
-            incorrectFeedback: "Not right. Remember: You + weave + traditional patterns + into contemporary designs.",
-            incorrectFeedbackRu: "Неверно. Помните: You + weave + traditional patterns + into contemporary designs."
+            words: ["You", "make", "things", "from", "old", "boxes"],
+            correctAnswer: "You make things from old boxes.",
+            correctFeedback: "Excellent! 'You make things from old boxes' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You make things from old boxes' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + make + things + from + old + boxes.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + make + things + from + old + boxes."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "exhibit", "our", "artwork", "at", "community", "galleries"],
-            correctAnswer: "We exhibit our artwork at community galleries.",
-            correctFeedback: "Great job! 'We exhibit our artwork at community galleries' is correct. Excellent artistic sharing!",
-            correctFeedbackRu: "Отличная работа! 'We exhibit our artwork at community galleries' верно. Отличный художественный обмен!",
-            incorrectFeedback: "Try again. The correct order is: We + exhibit + our artwork + at community galleries.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + exhibit + our artwork + at community galleries."
+            words: ["We", "show", "our", "pictures", "to", "our", "friends"],
+            correctAnswer: "We show our pictures to our friends.",
+            correctFeedback: "Correct! 'We show our pictures to our friends' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We show our pictures to our friends' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + show + our + pictures + to + our + friends.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + show + our + pictures + to + our + friends."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "restores", "vintage", "paintings", "with", "meticulous", "care"],
-            correctAnswer: "She restores vintage paintings with meticulous care.",
-            correctFeedback: "Perfect! 'She restores vintage paintings with meticulous care' is correct. Beautiful art preservation!",
-            correctFeedbackRu: "Идеально! 'She restores vintage paintings with meticulous care' верно. Прекрасное сохранение искусства!",
-            incorrectFeedback: "Not quite. Remember: She + restores + vintage paintings + with meticulous care.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + restores + vintage paintings + with meticulous care."
+            words: ["She", "paints", "old", "chairs", "a", "new", "color"],
+            correctAnswer: "She paints old chairs a new color.",
+            correctFeedback: "Great job! 'She paints old chairs a new color' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She paints old chairs a new color' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + paints + old + chairs + a + new + color.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + paints + old + chairs + a + new + color."
         }
     ]
 };
 
 /* ============================================
-Page 9: Financial and Economic Routines
+Page 9: Money and Shopping Routines
 ============================================ */
 window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'] = {
-    title: "Present Simple - Financial and Economic Routines", sentenceBuilding: [
+    title: "Present Simple - Money and Shopping Routines", sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "diversify", "my", "investment", "portfolio", "quarterly"],
-            correctAnswer: "I diversify my investment portfolio quarterly.",
-            correctFeedback: "Excellent! 'I diversify my investment portfolio quarterly' is correct. Perfect financial strategy!",
-            correctFeedbackRu: "Отлично! 'I diversify my investment portfolio quarterly' верно. Идеальная финансовая стратегия!",
-            incorrectFeedback: "Try again. Remember: I + diversify + my investment portfolio + quarterly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + diversify + my investment portfolio + quarterly."
+            words: ["I", "save", "some", "money", "every", "month"],
+            correctAnswer: "I save some money every month.",
+            correctFeedback: "Perfect! 'I save some money every month' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I save some money every month' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + save + some + money + every + month.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + save + some + money + every + month."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "negotiate", "better", "rates", "with", "service", "providers"],
-            correctAnswer: "You negotiate better rates with service providers.",
-            correctFeedback: "Perfect! 'You negotiate better rates with service providers' is correct. Great money management!",
-            correctFeedbackRu: "Идеально! 'You negotiate better rates with service providers' верно. Отличное управление деньгами!",
-            incorrectFeedback: "Not quite. The correct order is: You + negotiate + better rates + with service providers.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + negotiate + better rates + with service providers."
+            words: ["You", "pay", "less", "for", "things", "on", "sale"],
+            correctAnswer: "You pay less for things on sale.",
+            correctFeedback: "Excellent! 'You pay less for things on sale' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You pay less for things on sale' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + pay + less + for + things + on + sale.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + pay + less + for + things + on + sale."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "allocate", "funds", "for", "emergency", "savings", "monthly"],
-            correctAnswer: "We allocate funds for emergency savings monthly.",
-            correctFeedback: "Great job! 'We allocate funds for emergency savings monthly' is correct. Perfect financial planning!",
-            correctFeedbackRu: "Отличная работа! 'We allocate funds for emergency savings monthly' верно. Идеальное финансовое планирование!",
-            incorrectFeedback: "Try again. Remember: We + allocate + funds + for emergency savings + monthly.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + allocate + funds + for emergency savings + monthly."
+            words: ["We", "keep", "money", "for", "emergencies"],
+            correctAnswer: "We keep money for emergencies.",
+            correctFeedback: "Correct! 'We keep money for emergencies' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We keep money for emergencies' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + keep + money + for + emergencies.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + keep + money + for + emergencies."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "analyzes", "market", "trends", "before", "making", "investments"],
-            correctAnswer: "She analyzes market trends before making investments.",
-            correctFeedback: "Excellent! 'She analyzes market trends before making investments' is correct. Smart investment approach!",
-            correctFeedbackRu: "Отлично! 'She analyzes market trends before making investments' верно. Умный инвестиционный подход!",
-            incorrectFeedback: "Not correct. The right order is: She + analyzes + market trends + before making investments.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + analyzes + market trends + before making investments."
+            words: ["She", "checks", "prices", "before", "shopping"],
+            correctAnswer: "She checks prices before shopping.",
+            correctFeedback: "Great job! 'She checks prices before shopping' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She checks prices before shopping' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + checks + prices + before + shopping.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + checks + prices + before + shopping."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "consolidate", "their", "debts", "to", "reduce", "interest", "payments"],
-            correctAnswer: "They consolidate their debts to reduce interest payments.",
-            correctFeedback: "Well done! 'They consolidate their debts to reduce interest payments' is correct. Perfect debt management!",
-            correctFeedbackRu: "Отлично сделано! 'They consolidate their debts to reduce interest payments' верно. Идеальное управление долгами!",
-            incorrectFeedback: "Try again. Remember: They + consolidate + their debts + to reduce interest payments.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + consolidate + their debts + to reduce interest payments."
+            words: ["They", "pay", "their", "bills", "every", "month"],
+            correctAnswer: "They pay their bills every month.",
+            correctFeedback: "Well done! 'They pay their bills every month' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They pay their bills every month' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + pay + their + bills + every + month.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + pay + their + bills + every + month."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "maximizes", "tax", "deductions", "through", "careful", "planning"],
-            correctAnswer: "He maximizes tax deductions through careful planning.",
-            correctFeedback: "Great! 'He maximizes tax deductions through careful planning' is correct. Smart tax strategy!",
-            correctFeedbackRu: "Отлично! 'He maximizes tax deductions through careful planning' верно. Умная налоговая стратегия!",
-            incorrectFeedback: "Not quite right. Remember: He + maximizes + tax deductions + through careful planning.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + maximizes + tax deductions + through careful planning."
+            words: ["He", "saves", "money", "for", "a", "new", "bike"],
+            correctAnswer: "He saves money for a new bike.",
+            correctFeedback: "Great! 'He saves money for a new bike' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He saves money for a new bike' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + saves + money + for + a + new + bike.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + saves + money + for + a + new + bike."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "automate", "bill", "payments", "to", "avoid", "late", "fees"],
-            correctAnswer: "I automate bill payments to avoid late fees.",
-            correctFeedback: "Perfect! 'I automate bill payments to avoid late fees' is correct. Great financial efficiency!",
-            correctFeedbackRu: "Идеально! 'I automate bill payments to avoid late fees' верно. Отличная финансовая эффективность!",
-            incorrectFeedback: "Try again. The correct structure is: I + automate + bill payments + to avoid late fees.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + automate + bill payments + to avoid late fees."
+            words: ["I", "pay", "my", "bills", "on", "time"],
+            correctAnswer: "I pay my bills on time.",
+            correctFeedback: "Perfect! 'I pay my bills on time' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I pay my bills on time' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + pay + my + bills + on + time.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + pay + my + bills + on + time."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "research", "cryptocurrency", "markets", "for", "alternative", "investments"],
-            correctAnswer: "You research cryptocurrency markets for alternative investments.",
-            correctFeedback: "Excellent! 'You research cryptocurrency markets for alternative investments' is correct. Modern investment exploration!",
-            correctFeedbackRu: "Отлично! 'You research cryptocurrency markets for alternative investments' верно. Современное инвестиционное исследование!",
-            incorrectFeedback: "Not right. Remember: You + research + cryptocurrency markets + for alternative investments.",
-            incorrectFeedbackRu: "Неверно. Помните: You + research + cryptocurrency markets + for alternative investments."
+            words: ["You", "look", "for", "cheap", "prices", "online"],
+            correctAnswer: "You look for cheap prices online.",
+            correctFeedback: "Excellent! 'You look for cheap prices online' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You look for cheap prices online' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + look + for + cheap + prices + online.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + look + for + cheap + prices + online."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "contribute", "to", "retirement", "accounts", "consistently"],
-            correctAnswer: "We contribute to retirement accounts consistently.",
-            correctFeedback: "Great job! 'We contribute to retirement accounts consistently' is correct. Excellent long-term planning!",
-            correctFeedbackRu: "Отличная работа! 'We contribute to retirement accounts consistently' верно. Отличное долгосрочное планирование!",
-            incorrectFeedback: "Try again. The correct order is: We + contribute + to retirement accounts + consistently.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + contribute + to retirement accounts + consistently."
+            words: ["We", "put", "money", "in", "the", "bank", "every", "month"],
+            correctAnswer: "We put money in the bank every month.",
+            correctFeedback: "Correct! 'We put money in the bank every month' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We put money in the bank every month' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + put + money + in + the + bank + every + month.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + put + money + in + the + bank + every + month."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "monitors", "her", "credit", "score", "monthly"],
-            correctAnswer: "She monitors her credit score monthly.",
-            correctFeedback: "Perfect! 'She monitors her credit score monthly' is correct. Smart financial health tracking!",
-            correctFeedbackRu: "Идеально! 'She monitors her credit score monthly' верно. Умное отслеживание финансового здоровья!",
-            incorrectFeedback: "Not quite. Remember: She + monitors + her credit score + monthly.",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + monitors + her credit score + monthly."
+            words: ["She", "checks", "her", "bank", "account", "every", "week"],
+            correctAnswer: "She checks her bank account every week.",
+            correctFeedback: "Great job! 'She checks her bank account every week' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She checks her bank account every week' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + checks + her + bank + account + every + week.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + checks + her + bank + account + every + week."
         }
     ]
 };
 
 /* ============================================
-Page 10: Environmental and Sustainability Routines
+Page 10: Nature and the Environment Routines
 ============================================ */
 window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10'] = {
-    title: "Present Simple - Environmental and Sustainability Routines", sentenceBuilding: [
+    title: "Present Simple - Nature and the Environment Routines", sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "minimize", "my", "carbon", "footprint", "through", "conscious", "choices"],
-            correctAnswer: "I minimize my carbon footprint through conscious choices.",
-            correctFeedback: "Excellent! 'I minimize my carbon footprint through conscious choices' is correct. Perfect environmental responsibility!",
-            correctFeedbackRu: "Отлично! 'I minimize my carbon footprint through conscious choices' верно. Идеальная экологическая ответственность!",
-            incorrectFeedback: "Try again. Remember: I + minimize + my carbon footprint + through conscious choices.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: I + minimize + my carbon footprint + through conscious choices."
+            words: ["I", "turn", "off", "the", "lights", "to", "save", "energy"],
+            correctAnswer: "I turn off the lights to save energy.",
+            correctFeedback: "Perfect! 'I turn off the lights to save energy' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I turn off the lights to save energy' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + turn + off + the + lights + to + save + energy.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + turn + off + the + lights + to + save + energy."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "compost", "organic", "waste", "in", "your", "backyard"],
-            correctAnswer: "You compost organic waste in your backyard.",
-            correctFeedback: "Perfect! 'You compost organic waste in your backyard' is correct. Great sustainable practice!",
-            correctFeedbackRu: "Идеально! 'You compost organic waste in your backyard' верно. Отличная устойчивая практика!",
-            incorrectFeedback: "Not quite. The correct order is: You + compost + organic waste + in your backyard.",
-            incorrectFeedbackRu: "Не совсем так. Правильный порядок: You + compost + organic waste + in your backyard."
+            words: ["You", "put", "your", "rubbish", "in", "the", "bin"],
+            correctAnswer: "You put your rubbish in the bin.",
+            correctFeedback: "Excellent! 'You put your rubbish in the bin' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You put your rubbish in the bin' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + put + your + rubbish + in + the + bin.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + put + your + rubbish + in + the + bin."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "harvest", "rainwater", "for", "garden", "irrigation", "systems"],
-            correctAnswer: "We harvest rainwater for garden irrigation systems.",
-            correctFeedback: "Great job! 'We harvest rainwater for garden irrigation systems' is correct. Perfect water conservation!",
-            correctFeedbackRu: "Отличная работа! 'We harvest rainwater for garden irrigation systems' верно. Идеальная экономия воды!",
-            incorrectFeedback: "Try again. Remember: We + harvest + rainwater + for garden irrigation systems.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: We + harvest + rainwater + for garden irrigation systems."
+            words: ["We", "collect", "rainwater", "for", "the", "garden"],
+            correctAnswer: "We collect rainwater for the garden.",
+            correctFeedback: "Correct! 'We collect rainwater for the garden' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We collect rainwater for the garden' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + collect + rainwater + for + the + garden.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + collect + rainwater + for + the + garden."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "upcycles", "old", "furniture", "into", "functional", "art", "pieces"],
-            correctAnswer: "She upcycles old furniture into functional art pieces.",
-            correctFeedback: "Excellent! 'She upcycles old furniture into functional art pieces' is correct. Amazing creative recycling!",
-            correctFeedbackRu: "Отлично! 'She upcycles old furniture into functional art pieces' верно. Удивительная творческая переработка!",
-            incorrectFeedback: "Not correct. The right order is: She + upcycles + old furniture + into functional art pieces.",
-            incorrectFeedbackRu: "Неверно. Правильный порядок: She + upcycles + old furniture + into functional art pieces."
+            words: ["She", "reuses", "old", "jars", "and", "boxes"],
+            correctAnswer: "She reuses old jars and boxes.",
+            correctFeedback: "Great job! 'She reuses old jars and boxes' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She reuses old jars and boxes' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + reuses + old + jars + and + boxes.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + reuses + old + jars + and + boxes."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "cultivate", "native", "plants", "to", "support", "local", "ecosystems"],
-            correctAnswer: "They cultivate native plants to support local ecosystems.",
-            correctFeedback: "Well done! 'They cultivate native plants to support local ecosystems' is correct. Perfect biodiversity support!",
-            correctFeedbackRu: "Отлично сделано! 'They cultivate native plants to support local ecosystems' верно. Идеальная поддержка биоразнообразия!",
-            incorrectFeedback: "Try again. Remember: They + cultivate + native plants + to support local ecosystems.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: They + cultivate + native plants + to support local ecosystems."
+            words: ["They", "plant", "trees", "near", "their", "house"],
+            correctAnswer: "They plant trees near their house.",
+            correctFeedback: "Well done! 'They plant trees near their house' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично сделано! 'They plant trees near their house' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: They + plant + trees + near + their + house.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: They + plant + trees + near + their + house."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "generates", "renewable", "energy", "with", "solar", "panels"],
-            correctAnswer: "He generates renewable energy with solar panels.",
-            correctFeedback: "Great! 'He generates renewable energy with solar panels' is correct. Excellent green technology!",
-            correctFeedbackRu: "Отлично! 'He generates renewable energy with solar panels' верно. Отличная зеленая технология!",
-            incorrectFeedback: "Not quite right. Remember: He + generates + renewable energy + with solar panels.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: He + generates + renewable energy + with solar panels."
+            words: ["He", "uses", "solar", "panels", "at", "his", "house"],
+            correctAnswer: "He uses solar panels at his house.",
+            correctFeedback: "Great! 'He uses solar panels at his house' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'He uses solar panels at his house' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: He + uses + solar + panels + at + his + house.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: He + uses + solar + panels + at + his + house."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "eliminate", "single-use", "plastics", "from", "my", "daily", "routine"],
-            correctAnswer: "I eliminate single-use plastics from my daily routine.",
-            correctFeedback: "Perfect! 'I eliminate single-use plastics from my daily routine' is correct. Great environmental commitment!",
-            correctFeedbackRu: "Идеально! 'I eliminate single-use plastics from my daily routine' верно. Отличная экологическая приверженность!",
-            incorrectFeedback: "Try again. The correct structure is: I + eliminate + single-use plastics + from my daily routine.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильная структура: I + eliminate + single-use plastics + from my daily routine."
+            words: ["I", "use", "a", "bag", "again", "at", "the", "shop"],
+            correctAnswer: "I use a bag again at the shop.",
+            correctFeedback: "Perfect! 'I use a bag again at the shop' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Идеально! 'I use a bag again at the shop' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: I + use + a + bag + again + at + the + shop.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: I + use + a + bag + again + at + the + shop."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "advocate", "for", "sustainable", "policies", "in", "your", "community"],
-            correctAnswer: "You advocate for sustainable policies in your community.",
-            correctFeedback: "Excellent! 'You advocate for sustainable policies in your community' is correct. Perfect environmental activism!",
-            correctFeedbackRu: "Отлично! 'You advocate for sustainable policies in your community' верно. Идеальная экологическая активность!",
-            incorrectFeedback: "Not right. Remember: You + advocate + for sustainable policies + in your community.",
-            incorrectFeedbackRu: "Неверно. Помните: You + advocate + for sustainable policies + in your community."
+            words: ["You", "talk", "about", "nature", "with", "your", "friends"],
+            correctAnswer: "You talk about nature with your friends.",
+            correctFeedback: "Excellent! 'You talk about nature with your friends' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отлично! 'You talk about nature with your friends' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: You + talk + about + nature + with + your + friends.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: You + talk + about + nature + with + your + friends."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "implement", "zero-waste", "principles", "in", "our", "household"],
-            correctAnswer: "We implement zero-waste principles in our household.",
-            correctFeedback: "Great job! 'We implement zero-waste principles in our household' is correct. Excellent sustainable living!",
-            correctFeedbackRu: "Отличная работа! 'We implement zero-waste principles in our household' верно. Отличная устойчивая жизнь!",
-            incorrectFeedback: "Try again. The correct order is: We + implement + zero-waste principles + in our household.",
-            incorrectFeedbackRu: "Попробуйте снова. Правильный порядок: We + implement + zero-waste principles + in our household."
+            words: ["We", "keep", "our", "garden", "clean", "and", "tidy"],
+            correctAnswer: "We keep our garden clean and tidy.",
+            correctFeedback: "Correct! 'We keep our garden clean and tidy' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Правильно! 'We keep our garden clean and tidy' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: We + keep + our + garden + clean + and + tidy.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: We + keep + our + garden + clean + and + tidy."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "educates", "others", "about", "climate", "change", "through", "workshops"],
-            correctAnswer: "She educates others about climate change through workshops.",
-            correctFeedback: "Perfect! 'She educates others about climate change through workshops' is correct. Amazing environmental education! You've completed all 10 pages of Sentence Building!",
-            correctFeedbackRu: "Идеально! 'She educates others about climate change through workshops' верно. Удивительное экологическое образование! Вы завершили все 10 страниц Sentence Building!",
-            incorrectFeedback: "Not quite. Remember: She + educates + others + about climate change + through workshops. Keep practicing these sentence patterns!",
-            incorrectFeedbackRu: "Не совсем так. Помните: She + educates + others + about climate change + through workshops. Продолжайте практиковать эти модели предложений!"
+            words: ["She", "teaches", "children", "about", "nature"],
+            correctAnswer: "She teaches children about nature.",
+            correctFeedback: "Great job! 'She teaches children about nature' is correct. Good, simple daily routine sentence!",
+            correctFeedbackRu: "Отличная работа! 'She teaches children about nature' верно. Простое предложение о ежедневной рутине!",
+            incorrectFeedback: "Not quite. Remember the word order: She + teaches + children + about + nature.",
+            incorrectFeedbackRu: "Неправильно. Помните порядок слов: She + teaches + children + about + nature."
         }
     ]
 };
-
 /* ============================================
 Console log to confirm data loading - ALL PAGES 1-10
 ============================================ */

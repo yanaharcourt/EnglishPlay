@@ -1758,7 +1758,7 @@ window.grammarExercises['past-tenses']['past-perfect-sequence-gap-page1'] = {
             questionRu: "Выберите подходящую конструкцию Past Perfect:",
             sentence: "The boss was angry because the team ____ the deadline again.",
             options: ["had missed", "have missed", "missed", "were missing"],
-            correctAnswer: 0,
+            correctAnswer: "had missed",
             correctFeedback: "Perfect! 'Had missed' shows the deadline was missed before the boss became angry!",
             correctFeedbackRu: "Отлично! 'Had missed' показывает, что дедлайн был пропущен до того, как босс разозлился!",
             incorrectFeedback: "The deadline was missed first, then the boss got angry. Use Past Perfect 'had missed' to show the earlier event.",

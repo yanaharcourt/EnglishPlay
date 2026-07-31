@@ -1529,31 +1529,31 @@ window.grammarExercises['modals']['should-advice-page9'] = {
 };
 
 /* ============================================
-Page 10: Should for advice - Life Decisions and Goals
+Page 10: Should for advice - Everyday Habits and Good Manners
 ============================================ */
 window.grammarExercises['modals']['should-advice-page10'] = {
-    title: "Should for advice - Life Decisions and Goals",
+    title: "Should for advice - Everyday Habits and Good Manners",
     multipleChoice: [
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Young people _____ think carefully about their career choices.",
+            sentence: "You _____ make your bed every morning.",
             options: [
                 "should",
                 "shouldn't",
-                "might",
-                "would"
+                "can",
+                "must"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Should' gives wise advice about making thoughtful career decisions.",
-            correctFeedbackRu: "Отлично! 'Should' дает мудрый совет о принятии обдуманных карьерных решений.",
-            incorrectFeedback: "Think ahead! **'Should' helps build a successful future.** Career choices affect your happiness and income for decades — rushing into decisions you'll regret later wastes time and money. 'Shouldn't' would mean **choose randomly**, which leads to job dissatisfaction. 'Might' shows possibility, and 'would' is hypothetical.",
-            incorrectFeedbackRu: "Думайте наперёд! **'Should' помогает строить успешное будущее.** Выбор карьеры влияет на ваше счастье и доходы десятилетиями — спешка с решениями, о которых потом пожалеете, тратит время и деньги. 'Shouldn't' означал бы **выбирать случайно**, что ведёт к неудовлетворённости работой. 'Might' показывает возможность, а 'would' гипотетично."
+            correctFeedback: "Excellent! 'Should' gives simple advice about a tidy daily habit.",
+            correctFeedbackRu: "Отлично! 'Should' дает простой совет о хорошей ежедневной привычке.",
+            incorrectFeedback: "Almost! The correct answer is 'should'. Making your bed every morning keeps your room tidy and is good advice. If you say 'shouldn't', it sounds like you **shouldn't** make your bed, which is odd advice. 'Can' is just about ability, and 'must' sounds too strict for a small habit like this.",
+            incorrectFeedbackRu: "Почти! Здесь правильно 'should'. Заправлять постель каждое утро — это хороший совет, который поддерживает порядок в комнате. Если сказать 'shouldn't', получится, что **не стоит** заправлять постель, а это странный совет. 'Can' говорит просто о способности, а 'must' звучит слишком строго для такой маленькой привычки."
         },
         {
             question: "Select the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "People _____ compare their lives constantly to others on social media.",
+            sentence: "People _____ shout at others when they are angry.",
             options: [
                 "shouldn't",
                 "should",
@@ -1561,15 +1561,31 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Shouldn't' gives important advice about avoiding harmful comparisons.",
-            correctFeedbackRu: "Идеально! 'Shouldn't' дает важный совет избегать вредных сравнений.",
-            incorrectFeedback: "Focus on yourself! **'Shouldn't' protects your mental health.** Everyone's journey is different — comparing your behind-the-scenes to someone's highlight reel makes you feel inadequate for no reason. 'Should' would encourage unhealthy competition that destroys self-esteem. 'Will' predicts future behavior, and 'can' means you're able to.",
-            incorrectFeedbackRu: "Сосредоточьтесь на себе! **'Shouldn't' защищает ваше психическое здоровье.** Путь каждого человека разный — сравнение ваших закулисных моментов с чьими-то лучшими кадрами заставляет чувствовать себя неполноценным без причины. 'Should' поощрял бы нездоровую конкуренцию, которая разрушает самооценку. 'Will' предсказывает будущее поведение, а 'can' означает, что вы способны."
+            correctFeedback: "Perfect! 'Shouldn't' advises against shouting when angry.",
+            correctFeedbackRu: "Отлично! 'Shouldn't' советует не кричать, когда злишься.",
+            incorrectFeedback: "Think again! The correct answer is 'shouldn't'. Shouting hurts other people's feelings and makes problems worse, so it's better to stay calm and talk quietly. 'Should' would mean **encouraging** shouting, which is unkind. 'Will' just talks about the future, and 'can' talks about ability.",
+            incorrectFeedbackRu: "Подумайте ещё раз! Правильный ответ — 'shouldn't'. Крик обижает других людей и делает проблемы хуже, поэтому лучше оставаться спокойным и говорить тихо. 'Should' означало бы **поощрение** крика, что недобро. 'Will' говорит просто о будущем, а 'can' — о способности."
         },
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "You _____ set realistic goals that you can actually achieve.",
+            sentence: "You _____ say hello to your neighbors when you see them.",
+            options: [
+                "should",
+                "shouldn't",
+                "might",
+                "would"
+            ],
+            correctAnswer: 0,
+            correctFeedback: "Great! 'Should' gives friendly advice about being polite to neighbors.",
+            correctFeedbackRu: "Отлично! 'Should' дает дружелюбный совет о вежливости с соседями.",
+            incorrectFeedback: "Not quite! 'Should' is correct here. Saying hello is a simple, friendly habit that makes your street a nicer place. 'Shouldn't' would mean **not greeting** your neighbors, which seems unfriendly. 'Might' shows possibility, and 'would' is for imaginary situations.",
+            incorrectFeedbackRu: "Не совсем! Здесь правильно 'should'. Здороваться — это простая, дружелюбная привычка, которая делает вашу улицу приятнее. 'Shouldn't' означало бы **не здороваться** с соседями, что выглядит недружелюбно. 'Might' показывает возможность, а 'would' — для воображаемых ситуаций."
+        },
+        {
+            question: "Select the correct modal verb:",
+            questionRu: "Выберите правильный модальный глагол:",
+            sentence: "Children _____ eat vegetables at every meal.",
             options: [
                 "should",
                 "shouldn't",
@@ -1577,15 +1593,15 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Should' gives practical advice about goal setting.",
-            correctFeedbackRu: "Отлично! 'Should' дает практический совет о постановке целей.",
-            incorrectFeedback: "Be realistic! **'Should' leads to actual success.** Setting impossible goals just sets you up for failure and disappointment — break big dreams into smaller, achievable steps. 'Shouldn't' would mean **set impossible goals**, which guarantees frustration. 'Might' and 'could' are about possibility, not goal planning.",
-            incorrectFeedbackRu: "Будьте реалистичны! **'Should' ведёт к настоящему успеху.** Постановка невозможных целей просто готовит вас к неудаче и разочарованию — разбивайте большие мечты на маленькие, достижимые шаги. 'Shouldn't' означал бы **ставить невозможные цели**, что гарантирует фрустрацию. 'Might' и 'could' о возможности, а не о планировании целей."
+            correctFeedback: "Perfect! 'Should' gives basic health advice about eating vegetables.",
+            correctFeedbackRu: "Идеально! 'Should' дает простой совет о здоровье насчёт овощей.",
+            incorrectFeedback: "Almost! 'Should' is right. Vegetables give children vitamins they need to grow and stay healthy. 'Shouldn't' would mean children **shouldn't eat vegetables**, which is not healthy advice. 'Might' and 'could' talk about possibility, not advice.",
+            incorrectFeedbackRu: "Почти! Правильно 'should'. Овощи дают детям витамины, нужные для роста и здоровья. 'Shouldn't' означало бы, что детям **не следует есть овощи**, а это не полезный совет. 'Might' и 'could' говорят о возможности, а не о совете."
         },
         {
-            question: "Select the correct modal verb:",
+            question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Students _____ choose their university major based only on potential salary.",
+            sentence: "You _____ leave dirty dishes in the sink for days.",
             options: [
                 "shouldn't",
                 "should",
@@ -1593,15 +1609,15 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Exactly! 'Shouldn't' gives wise advice about choosing studies based on multiple factors.",
-            correctFeedbackRu: "Точно! 'Shouldn't' дает мудрый совет о выборе учёбы на основе множества факторов.",
-            incorrectFeedback: "Think holistically! **'Shouldn't' prevents career misery.** Money is important, but spending 40 years in a job you hate for a high salary makes life miserable — consider your interests and values too. 'Should' would encourage choosing money over happiness, which creates regret. 'Will' is about future actions, and 'can' means you're able to.",
-            incorrectFeedbackRu: "Думайте целостно! **'Shouldn't' предотвращает карьерные страдания.** Деньги важны, но проводить 40 лет на работе, которую ненавидите, ради высокой зарплаты делает жизнь несчастной — учитывайте также свои интересы и ценности. 'Should' поощрял бы выбор денег над счастьем, что создаёт сожаления. 'Will' о будущих действиях, а 'can' означает, что вы способны."
+            correctFeedback: "Exactly! 'Shouldn't' advises against leaving dirty dishes for a long time.",
+            correctFeedbackRu: "Точно! 'Shouldn't' советует не оставлять грязную посуду надолго.",
+            incorrectFeedback: "Think again! 'Shouldn't' is correct. Dishes left in the sink for days can smell bad and attract insects, so it's better to wash them soon. 'Should' would mean it's fine to leave them, which is bad advice for a clean kitchen. 'Will' talks about the future, and 'can' talks about ability.",
+            incorrectFeedbackRu: "Подумайте ещё раз! Правильно 'shouldn't'. Посуда, оставленная в раковине на несколько дней, может плохо пахнуть и привлекать насекомых, поэтому лучше мыть её быстрее. 'Should' означало бы, что оставлять посуду нормально, а это плохой совет для чистой кухни. 'Will' говорит о будущем, а 'can' — о способности."
         },
         {
-            question: "Choose the correct modal verb:",
+            question: "Select the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "You _____ learn from your mistakes instead of dwelling on them.",
+            sentence: "Students _____ pack their school bag the night before.",
             options: [
                 "should",
                 "shouldn't",
@@ -1609,31 +1625,31 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Wonderful! 'Should' gives positive advice about personal growth.",
-            correctFeedbackRu: "Замечательно! 'Should' дает позитивный совет о личностном росте.",
-            incorrectFeedback: "Grow stronger! **'Should' turns setbacks into comebacks.** Mistakes teach valuable lessons that prevent future problems — dwelling on them just wastes time and energy you could use to improve. 'Shouldn't' would discourage learning and growth, which keeps you stuck. 'Might' shows possibility, and 'would' is hypothetical.",
-            incorrectFeedbackRu: "Становитесь сильнее! **'Should' превращает неудачи в возвращения.** Ошибки учат ценным урокам, которые предотвращают будущие проблемы — зацикливание на них просто тратит время и энергию, которые можно использовать для улучшения. 'Shouldn't' препятствовал бы обучению и росту, что держит вас на месте. 'Might' показывает возможность, а 'would' гипотетично."
-        },
-        {
-            question: "Select the correct modal verb:",
-            questionRu: "Выберите правильный модальный глагол:",
-            sentence: "People _____ let fear of failure stop them from trying new things.",
-            options: [
-                "shouldn't",
-                "should",
-                "will",
-                "can"
-            ],
-            correctAnswer: 0,
-            correctFeedback: "Absolutely right! 'Shouldn't' gives empowering advice about overcoming fear.",
-            correctFeedbackRu: "Абсолютно верно! 'Shouldn't' дает вдохновляющий совет о преодолении страха.",
-            incorrectFeedback: "Be brave! **'Shouldn't' unlocks your potential.** Fear of failure keeps you in your comfort zone where nothing exciting happens — the worst failure is never trying at all. 'Should' would encourage living in fear, which limits opportunities. 'Will' predicts future behavior, and 'can' means you're able to.",
-            incorrectFeedbackRu: "Будьте смелыми! **'Shouldn't' раскрывает ваш потенциал.** Страх неудачи держит вас в зоне комфорта, где ничего интересного не происходит — худшая неудача — это вообще не пытаться. 'Should' поощрял бы жизнь в страхе, что ограничивает возможности. 'Will' предсказывает будущее поведение, а 'can' означает, что вы способны."
+            correctFeedback: "Great! 'Should' gives practical advice about being organized for school.",
+            correctFeedbackRu: "Отлично! 'Should' дает практичный совет о подготовке к школе.",
+            incorrectFeedback: "Not quite! 'Should' is the best answer. Packing your bag the night before saves time in the morning and helps you remember everything. 'Shouldn't' would mean **not preparing**, which often leads to forgetting things. 'Might' shows possibility, and 'would' is hypothetical.",
+            incorrectFeedbackRu: "Не совсем! Лучший ответ — 'should'. Подготовка портфеля с вечера экономит время утром и помогает ничего не забыть. 'Shouldn't' означало бы **не готовиться заранее**, что часто приводит к забытым вещам. 'Might' показывает возможность, а 'would' гипотетично."
         },
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "You _____ invest time in building meaningful relationships.",
+            sentence: "You _____ talk loudly on your phone in a library.",
+            options: [
+                "shouldn't",
+                "should",
+                "can",
+                "must"
+            ],
+            correctAnswer: 0,
+            correctFeedback: "Perfect! 'Shouldn't' advises against being noisy in a quiet place.",
+            correctFeedbackRu: "Идеально! 'Shouldn't' советует не шуметь в тихом месте.",
+            incorrectFeedback: "Try again! 'Shouldn't' is right. Libraries are quiet places for reading and studying, so talking loudly disturbs other people. 'Should' would mean **encouraging** loud talking, which is inconsiderate. 'Can' is about ability, and 'must' is too strong here.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! Правильно 'shouldn't'. Библиотеки — тихие места для чтения и учёбы, поэтому громкие разговоры мешают другим людям. 'Should' означало бы **поощрение** громких разговоров, что невежливо. 'Can' говорит о способности, а 'must' здесь слишком сильный."
+        },
+        {
+            question: "Select the correct modal verb:",
+            questionRu: "Выберите правильный модальный глагол:",
+            sentence: "People _____ say 'excuse me' when they want to pass someone.",
             options: [
                 "should",
                 "shouldn't",
@@ -1641,15 +1657,15 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Should' gives valuable advice about prioritizing relationships.",
-            correctFeedbackRu: "Идеально! 'Should' дает ценный совет о приоритете отношений.",
-            incorrectFeedback: "Connect with others! **'Should' enriches your life.** Strong relationships provide support during tough times and multiply joy during good times — money can't buy genuine friendship. 'Shouldn't' would encourage isolation, which leads to loneliness. 'Might' and 'could' are about possibility, not life priorities.",
-            incorrectFeedbackRu: "Общайтесь с другими! **'Should' обогащает вашу жизнь.** Крепкие отношения обеспечивают поддержку в трудные времена и умножают радость в хорошие времена — за деньги не купишь настоящую дружбу. 'Shouldn't' поощрял бы изоляцию, что ведёт к одиночеству. 'Might' и 'could' о возможности, а не о жизненных приоритетах."
+            correctFeedback: "Great! 'Should' gives advice about polite everyday manners.",
+            correctFeedbackRu: "Отлично! 'Should' дает совет о вежливом поведении.",
+            incorrectFeedback: "Almost! 'Should' works well here. Saying 'excuse me' is polite and shows respect for other people's space. 'Shouldn't' would mean **not saying it**, which seems rude. 'Might' and 'could' are about possibility, not manners.",
+            incorrectFeedbackRu: "Почти! Здесь хорошо подходит 'should'. Сказать 'извините' — это вежливо и показывает уважение к личному пространству других. 'Shouldn't' означало бы **не говорить этого**, что выглядит грубо. 'Might' и 'could' о возможности, а не о манерах."
         },
         {
-            question: "Select the correct modal verb:",
+            question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Young adults _____ rush into major life decisions like marriage or buying a house.",
+            sentence: "You _____ leave your bicycle unlocked outside the shop.",
             options: [
                 "shouldn't",
                 "should",
@@ -1657,15 +1673,15 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "can"
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'Shouldn't' gives wise advice about taking time with important decisions.",
-            correctFeedbackRu: "Отлично! 'Shouldn't' дает мудрый совет не торопиться с важными решениями.",
-            incorrectFeedback: "Take your time! **'Shouldn't' prevents costly mistakes.** Big life decisions affect you for years or decades — rushing leads to divorce, financial problems, and regret. 'Should' would encourage hasty decisions that often fail. 'Will' is about future actions, and 'can' means you're able to.",
-            incorrectFeedbackRu: "Не торопитесь! **'Shouldn't' предотвращает дорогие ошибки.** Большие жизненные решения влияют на вас годами или десятилетиями — спешка ведёт к разводу, финансовым проблемам и сожалениям. 'Should' поощрял бы поспешные решения, которые часто проваливаются. 'Will' о будущих действиях, а 'can' означает, что вы способны."
+            correctFeedback: "Exactly! 'Shouldn't' gives sensible advice about protecting your bicycle.",
+            correctFeedbackRu: "Точно! 'Shouldn't' дает разумный совет о защите велосипеда.",
+            incorrectFeedback: "Think again! 'Shouldn't' is correct. An unlocked bicycle can easily be stolen, so it's safer to always lock it. 'Should' would mean it's fine to leave it unlocked, which is risky. 'Will' talks about the future, and 'can' talks about ability.",
+            incorrectFeedbackRu: "Подумайте ещё раз! Правильно 'shouldn't'. Незапертый велосипед легко могут украсть, поэтому безопаснее всегда его запирать. 'Should' означало бы, что оставлять его незапертым нормально, а это рискованно. 'Will' говорит о будущем, а 'can' — о способности."
         },
         {
-            question: "Choose the correct modal verb:",
+            question: "Select the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "You _____ celebrate small victories along the way to your bigger goals.",
+            sentence: "Families _____ eat dinner together when they can.",
             options: [
                 "should",
                 "shouldn't",
@@ -1673,26 +1689,10 @@ window.grammarExercises['modals']['should-advice-page10'] = {
                 "would"
             ],
             correctAnswer: 0,
-            correctFeedback: "Wonderful! 'Should' gives positive advice about acknowledging progress.",
-            correctFeedbackRu: "Замечательно! 'Should' дает позитивный совет о признании прогресса.",
-            incorrectFeedback: "Appreciate progress! **'Should' keeps you motivated.** Celebrating small wins gives you energy to keep going when the journey gets tough — all progress deserves recognition. 'Shouldn't' would discourage celebrating achievements, which kills motivation. 'Might' shows possibility, and 'would' is hypothetical.",
-            incorrectFeedbackRu: "Цените прогресс! **'Should' поддерживает мотивацию.** Празднование маленьких побед даёт энергию продолжать, когда путь становится трудным — весь прогресс заслуживает признания. 'Shouldn't' препятствовал бы празднованию достижений, что убивает мотивацию. 'Might' показывает возможность, а 'would' гипотетично."
-        },
-        {
-            question: "Select the correct modal verb:",
-            questionRu: "Выберите правильный модальный глагол:",
-            sentence: "People _____ define their worth based on external achievements alone.",
-            options: [
-                "shouldn't",
-                "should",
-                "will",
-                "can"
-            ],
-            correctAnswer: 0,
-            correctFeedback: "Exactly! 'Shouldn't' gives important advice about self-worth and identity.",
-            correctFeedbackRu: "Точно! 'Shouldn't' дает важный совет о самооценке и идентичности.",
-            incorrectFeedback: "Value yourself! **'Shouldn't' protects your self-esteem.** Your worth comes from who you are as a person, not just what you accomplish — kindness, integrity, and character matter more than trophies. 'Should' would encourage measuring worth by achievements only, which creates anxiety. 'Will' predicts future behavior, and 'can' means you're able to.",
-            incorrectFeedbackRu: "Цените себя! **'Shouldn't' защищает вашу самооценку.** Ваша ценность исходит из того, кто вы как личность, а не только из того, что достигаете — доброта, честность и характер важнее наград. 'Should' поощрял бы измерение ценности только достижениями, что создаёт тревогу. 'Will' предсказывает будущее поведение, а 'can' означает, что вы способны."
+            correctFeedback: "Wonderful! 'Should' gives warm advice about spending time as a family.",
+            correctFeedbackRu: "Замечательно! 'Should' дает тёплый совет о времени, проведённом всей семьёй.",
+            incorrectFeedback: "Close! 'Should' is the best choice. Eating dinner together gives families time to talk and stay close. 'Shouldn't' would mean **avoiding** family dinners, which isn't friendly advice. 'Might' shows possibility, and 'would' is hypothetical.",
+            incorrectFeedbackRu: "Близко! Лучший выбор — 'should'. Совместный ужин даёт семье время поговорить и оставаться близкими. 'Shouldn't' означало бы **избегать** семейных ужинов, а это не дружелюбный совет. 'Might' показывает возможность, а 'would' гипотетично."
         }
     ]
 };
@@ -2773,120 +2773,120 @@ window.grammarExercises['modals']['should-advice-gap-page9'] = {
 };
 
 /* ============================================
-Page 10: Should for advice - Final Review and Life Wisdom
+Page 10: Should for advice - Everyday Habits and Good Manners
 ============================================ */
 window.grammarExercises['modals']['should-advice-gap-page10'] = {
-    title: "Should for advice - Final Review and Life Wisdom",
+    title: "Should for advice - Everyday Habits and Good Manners",
     fillGaps: [
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ treat others the way you want to be treated.",
+            sentence: "You ____ say 'thank you' when someone helps you.",
             correctAnswer: "should",
             options: ["should", "shouldn't", "can", "might"],
-            correctFeedback: "Excellent! 'Should' is correct because treating others with respect and kindness creates positive relationships.",
-            correctFeedbackRu: "Отлично! 'Should' правильно, потому что уважительное и доброе отношение к другим создаёт позитивные отношения.",
-            incorrectFeedback: "Live the golden rule! **'Should' builds harmony.** Treating others with the same respect and kindness you want creates a more positive world for everyone.",
-            incorrectFeedbackRu: "Живите по золотому правилу! **'Should' строит гармонию.** Отношение к другим с тем же уважением и добротой, которые вы хотите, создаёт более позитивный мир для всех."
+            correctFeedback: "Excellent! 'Should' is correct because saying 'thank you' is polite and shows good manners.",
+            correctFeedbackRu: "Отлично! 'Should' правильно, потому что 'спасибо' — это вежливо и показывает хорошие манеры.",
+            incorrectFeedback: "Try again! **'Should' is the right choice.** Saying 'thank you' shows people you notice and appreciate their help.",
+            incorrectFeedbackRu: "Попробуйте ещё раз! **'Should' — правильный выбор.** Слово 'спасибо' показывает людям, что вы замечаете и цените их помощь."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "People ____ judge a book by its cover or a person by their appearance.",
+            sentence: "People ____ push in front of others while waiting in a queue.",
             correctAnswer: "shouldn't",
             options: ["should", "shouldn't", "will", "could"],
-            correctFeedback: "Perfect! 'Shouldn't' is correct because appearance doesn't reflect someone's character, abilities, or worth.",
-            correctFeedbackRu: "Идеально! 'Shouldn't' правильно, потому что внешность не отражает характер, способности или ценность человека.",
-            incorrectFeedback: "Look deeper! **'Shouldn't' promotes fairness.** Judging people by appearance means missing out on amazing friendships and opportunities with wonderful people who look different.",
-            incorrectFeedbackRu: "Смотрите глубже! **'Shouldn't' способствует справедливости.** Суждение о людях по внешности означает упущение удивительных дружеских отношений и возможностей с замечательными людьми, которые выглядят по-другому."
+            correctFeedback: "Perfect! 'Shouldn't' is correct because pushing in line is rude and unfair to others.",
+            correctFeedbackRu: "Идеально! 'Shouldn't' правильно, потому что лезть без очереди грубо и нечестно по отношению к другим.",
+            incorrectFeedback: "Not quite! **'Shouldn't' is the answer.** Everyone waits their turn in a queue, so pushing in front of others is unfair.",
+            incorrectFeedbackRu: "Не совсем! **'Shouldn't' — ответ.** Каждый ждёт своей очереди, поэтому лезть вперёд других нечестно."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ spend time with people who make you feel good about yourself.",
+            sentence: "You ____ knock on the door before entering a room.",
             correctAnswer: "should",
             options: ["should", "shouldn't", "might", "would"],
-            correctFeedback: "Great! 'Should' is correct because positive relationships improve mental health and personal growth.",
-            correctFeedbackRu: "Отлично! 'Should' правильно, потому что позитивные отношения улучшают психическое здоровье и личностный рост.",
-            incorrectFeedback: "Choose good company! **'Should' nurtures wellbeing.** Spending time with people who support and encourage you helps build confidence and creates a happier, healthier life.",
-            incorrectFeedbackRu: "Выбирайте хорошую компанию! **'Should' питает благополучие.** Проведение времени с людьми, которые поддерживают и поощряют вас, помогает строить уверенность и создаёт более счастливую, здоровую жизнь."
+            correctFeedback: "Great! 'Should' is correct because knocking shows respect for someone's privacy.",
+            correctFeedbackRu: "Отлично! 'Should' правильно, потому что стук в дверь показывает уважение к личному пространству.",
+            incorrectFeedback: "Almost! **'Should' shows good manners.** Knocking before entering lets people know you are coming in and respects their space.",
+            incorrectFeedbackRu: "Почти! **'Should' показывает хорошие манеры.** Стук перед входом даёт людям знать, что вы заходите, и уважает их пространство."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ let fear of making mistakes stop you from trying new things.",
+            sentence: "You ____ interrupt people while they are speaking.",
             correctAnswer: "shouldn't",
             options: ["should", "shouldn't", "can", "will"],
-            correctFeedback: "Excellent! 'Shouldn't' is correct because mistakes are natural parts of learning and growth.",
-            correctFeedbackRu: "Отлично! 'Shouldn't' правильно, потому что ошибки — естественная часть обучения и роста.",
-            incorrectFeedback: "Embrace learning! **'Shouldn't' encourages growth.** Fear of mistakes keeps you in your comfort zone and prevents discovering new talents, experiences, and opportunities for growth.",
-            incorrectFeedbackRu: "Принимайте обучение! **'Shouldn't' поощряет рост.** Страх ошибок держит вас в зоне комфорта и мешает открыть новые таланты, опыт и возможности для роста."
+            correctFeedback: "Excellent! 'Shouldn't' is correct because interrupting is impolite and shows poor manners.",
+            correctFeedbackRu: "Отлично! 'Shouldn't' правильно, потому что перебивать невежливо и показывает плохие манеры.",
+            incorrectFeedback: "Think again! **'Shouldn't' shows good manners.** Waiting for your turn to speak shows that you respect what other people are saying.",
+            incorrectFeedbackRu: "Подумайте ещё раз! **'Shouldn't' показывает хорошие манеры.** Ожидание своей очереди говорить показывает уважение к тому, что говорят другие."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ be grateful for the good things in your life.",
+            sentence: "You ____ tidy your room before your friends visit.",
             correctAnswer: "should",
             options: ["should", "shouldn't", "might", "could"],
-            correctFeedback: "Perfect! 'Should' is correct because gratitude improves happiness and mental wellbeing.",
-            correctFeedbackRu: "Идеально! 'Should' правильно, потому что благодарность улучшает счастье и психическое благополучие.",
-            incorrectFeedback: "Count your blessings! **'Should' increases happiness.** Being grateful for good things in life helps you appreciate what you have and feel more positive about your situation.",
-            incorrectFeedbackRu: "Цените благословения! **'Should' увеличивает счастье.** Благодарность за хорошие вещи в жизни помогает ценить то, что у вас есть, и чувствовать больше позитива о вашей ситуации."
+            correctFeedback: "Perfect! 'Should' is correct because a tidy room is more welcoming for guests.",
+            correctFeedbackRu: "Идеально! 'Should' правильно, потому что убранная комната приятнее для гостей.",
+            incorrectFeedback: "Close! **'Should' is a good habit.** Tidying your room before visitors arrive makes your home look nice and welcoming.",
+            incorrectFeedbackRu: "Близко! **'Should' — хорошая привычка.** Уборка комнаты перед приходом гостей делает дом красивым и уютным."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "People ____ waste time worrying about things they cannot change.",
+            sentence: "People ____ leave litter on the beach after a picnic.",
             correctAnswer: "shouldn't",
             options: ["should", "shouldn't", "will", "can"],
-            correctFeedback: "Great! 'Shouldn't' is correct because worrying about unchangeable things wastes energy and creates stress.",
-            correctFeedbackRu: "Отлично! 'Shouldn't' правильно, потому что беспокойство о неизменяемых вещах тратит энергию и создаёт стресс.",
-            incorrectFeedback: "Focus on what matters! **'Shouldn't' reduces stress.** Worrying about unchangeable things wastes mental energy that could be used for solving actual problems and improving your life.",
-            incorrectFeedbackRu: "Сосредоточьтесь на важном! **'Shouldn't' уменьшает стресс.** Беспокойство о неизменяемых вещах тратит умственную энергию, которая могла бы использоваться для решения реальных проблем и улучшения жизни."
+            correctFeedback: "Great! 'Shouldn't' is correct because leaving litter is bad for nature and other visitors.",
+            correctFeedbackRu: "Отлично! 'Shouldn't' правильно, потому что мусор вредит природе и другим посетителям.",
+            incorrectFeedback: "Think again! **'Shouldn't' protects nature.** Leaving litter on the beach harms animals and spoils the view for other people.",
+            incorrectFeedbackRu: "Подумайте ещё раз! **'Shouldn't' защищает природу.** Мусор на пляже вредит животным и портит вид для других людей."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ take care of your physical and mental health every day.",
+            sentence: "You ____ share your umbrella with a friend on a rainy day.",
             correctAnswer: "should",
             options: ["should", "shouldn't", "might", "would"],
-            correctFeedback: "Excellent! 'Should' is correct because daily self-care maintains overall wellbeing and life quality.",
-            correctFeedbackRu: "Отлично! 'Should' правильно, потому что ежедневный уход за собой поддерживает общее благополучие и качество жизни.",
-            incorrectFeedback: "Prioritize yourself! **'Should' maintains wellbeing.** Taking care of your physical and mental health daily gives you energy and resilience to handle life's challenges effectively.",
-            incorrectFeedbackRu: "Ставьте себя в приоритет! **'Should' поддерживает благополучие.** Ежедневный уход за физическим и психическим здоровьем даёт энергию и устойчивость для эффективного решения жизненных вызовов."
+            correctFeedback: "Excellent! 'Should' is correct because sharing with friends is kind and helpful.",
+            correctFeedbackRu: "Отлично! 'Should' правильно, потому что делиться с друзьями по-доброму и полезно.",
+            incorrectFeedback: "Almost! **'Should' shows kindness.** Sharing your umbrella keeps your friend dry and shows you care about them.",
+            incorrectFeedbackRu: "Почти! **'Should' показывает доброту.** Делиться зонтом помогает другу не промокнуть и показывает, что вы о нём заботитесь."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ live your life according to other people's expectations only.",
+            sentence: "You ____ shout across the room to talk to someone.",
             correctAnswer: "shouldn't",
             options: ["should", "shouldn't", "can", "will"],
-            correctFeedback: "Absolutely right! 'Shouldn't' is correct because living only for others' expectations prevents personal fulfillment.",
-            correctFeedbackRu: "Абсолютно верно! 'Shouldn't' правильно, потому что жизнь только по ожиданиям других мешает личному удовлетворению.",
-            incorrectFeedback: "Live authentically! **'Shouldn't' promotes self-fulfillment.** Living only according to others' expectations prevents you from discovering your true passions and achieving personal happiness.",
-            incorrectFeedbackRu: "Живите аутентично! **'Shouldn't' способствует самореализации.** Жизнь только согласно ожиданиям других мешает открыть истинные страсти и достичь личного счастья."
+            correctFeedback: "Absolutely right! 'Shouldn't' is correct because shouting indoors is noisy and impolite.",
+            correctFeedbackRu: "Абсолютно верно! 'Shouldn't' правильно, потому что кричать в помещении шумно и невежливо.",
+            incorrectFeedback: "Definitely not! **'Shouldn't' keeps things calm.** It's better to walk over and speak quietly than to shout across a room.",
+            incorrectFeedbackRu: "Определённо нет! **'Shouldn't' сохраняет спокойствие.** Лучше подойти и сказать тихо, чем кричать через всю комнату."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ believe in yourself and your ability to overcome challenges.",
+            sentence: "You ____ feed your pet at the same time every day.",
             correctAnswer: "should",
             options: ["should", "shouldn't", "might", "could"],
-            correctFeedback: "Perfect! 'Should' is correct because self-belief provides strength and motivation to persevere through difficulties.",
-            correctFeedbackRu: "Идеально! 'Should' правильно, потому что вера в себя даёт силу и мотивацию настойчиво преодолевать трудности.",
-            incorrectFeedback: "Have confidence! **'Should' builds resilience.** Believing in yourself and your abilities gives you the mental strength to face challenges and achieve goals others might think impossible.",
-            incorrectFeedbackRu: "Имейте уверенность! **'Should' строит стойкость.** Вера в себя и свои способности даёт умственную силу встречать вызовы и достигать целей, которые другие могут считать невозможными."
+            correctFeedback: "Perfect! 'Should' is correct because a regular feeding time keeps pets healthy.",
+            correctFeedbackRu: "Идеально! 'Should' правильно, потому что регулярное кормление поддерживает здоровье питомца.",
+            incorrectFeedback: "Close! **'Should' is good pet care.** Feeding your pet at the same time every day helps it stay healthy and happy.",
+            incorrectFeedbackRu: "Близко! **'Should' — хороший уход за питомцем.** Кормление в одно и то же время каждый день помогает питомцу оставаться здоровым и счастливым."
         },
         {
             question: "Complete the sentence with 'should' or 'shouldn't':",
             questionRu: "Заполните предложение словом 'should' или 'shouldn't':",
-            sentence: "You ____ remember that every day is a new opportunity to grow and improve.",
-            correctAnswer: "should",
+            sentence: "You ____ leave the tap running while you brush your teeth.",
+            correctAnswer: "shouldn't",
             options: ["should", "shouldn't", "will", "can"],
-            correctFeedback: "Great! 'Should' is correct because maintaining a growth mindset opens possibilities for continuous improvement.",
-            correctFeedbackRu: "Отлично! 'Should' правильно, потому что поддержание установки на рост открывает возможности для непрерывного улучшения.",
-            incorrectFeedback: "Embrace each day! **'Should' inspires hope.** Remembering that every day brings new opportunities helps you stay motivated and optimistic about your potential for positive change.",
-            incorrectFeedbackRu: "Принимайте каждый день! **'Should' вдохновляет надежду.** Запоминание того, что каждый день приносит новые возможности, помогает оставаться мотивированным и оптимистичным о потенциале позитивных изменений."
+            correctFeedback: "Great! 'Shouldn't' is correct because a running tap wastes a lot of water.",
+            correctFeedbackRu: "Отлично! 'Shouldn't' правильно, потому что открытый кран тратит много воды.",
+            incorrectFeedback: "Not quite! **'Shouldn't' saves water.** Turning off the tap while you brush your teeth saves water for everyone.",
+            incorrectFeedbackRu: "Не совсем! **'Shouldn't' экономит воду.** Выключение крана во время чистки зубов экономит воду для всех."
         }
     ]
 };
@@ -3876,110 +3876,110 @@ window.grammarExercises['modals']['should-advice-sentence-page9'] = {
 };
 
 /* ============================================
-Page 10: Should for advice - Final Wisdom and Life Philosophy
+Page 10: Should for advice - Everyday Habits and Good Manners
 ============================================ */
 window.grammarExercises['modals']['should-advice-sentence-page10'] = {
-    title: "Should for advice - Final Wisdom and Life Philosophy",
+    title: "Should for advice - Everyday Habits and Good Manners",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "should", "always", "strive", "to", "become", "a", "better", "person."],
-            correctAnswer: "You should always strive to become a better person.",
-            correctFeedback: "Perfect! 'You should always strive to become a better person.' is correct. Personal excellence advice!",
-            correctFeedbackRu: "Отлично! 'You should always strive to become a better person.' верно. Совет по личному совершенству!",
-            incorrectFeedback: "Try again. Remember: You + should + adverb + verb + to + verb + article + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: You + should + наречие + глагол + to + глагол + артикль + прилагательное + существительное."
+            words: ["You", "should", "say", "thank", "you", "when", "someone", "helps", "you."],
+            correctAnswer: "You should say thank you when someone helps you.",
+            correctFeedback: "Perfect! 'You should say thank you when someone helps you.' is correct. Good manners advice!",
+            correctFeedbackRu: "Отлично! 'You should say thank you when someone helps you.' верно. Совет о хороших манерах!",
+            incorrectFeedback: "Try again. Remember: You + should + verb + noun + noun + when + noun + verb + you.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: You + should + глагол + существительное + существительное + when + существительное + глагол + you."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "shouldn't", "let", "fear", "control", "their", "important", "life", "decisions."],
-            correctAnswer: "People shouldn't let fear control their important life decisions.",
-            correctFeedback: "Excellent! 'People shouldn't let fear control their important life decisions.' is correct. Courage advice!",
-            correctFeedbackRu: "Отлично! 'People shouldn't let fear control their important life decisions.' верно. Совет о смелости!",
-            incorrectFeedback: "Not quite. Remember: People + shouldn't + verb + noun + verb + possessive + adjective + noun + noun.",
-            incorrectFeedbackRu: "Не совсем. Помните: People + shouldn't + глагол + существительное + глагол + притяжательное + прилагательное + существительное + существительное."
+            words: ["People", "shouldn't", "push", "in", "front", "of", "others", "in", "a", "queue."],
+            correctAnswer: "People shouldn't push in front of others in a queue.",
+            correctFeedback: "Excellent! 'People shouldn't push in front of others in a queue.' is correct. Queue manners advice!",
+            correctFeedbackRu: "Отлично! 'People shouldn't push in front of others in a queue.' верно. Совет о правилах очереди!",
+            incorrectFeedback: "Not quite. Remember: People + shouldn't + verb + preposition + noun + of + noun + in + article + noun.",
+            incorrectFeedbackRu: "Не совсем. Помните: People + shouldn't + глагол + предлог + существительное + of + существительное + in + артикль + существительное."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "should", "embrace", "change", "as", "an", "opportunity", "for", "growth."],
-            correctAnswer: "You should embrace change as an opportunity for growth.",
-            correctFeedback: "Great! 'You should embrace change as an opportunity for growth.' is correct. Adaptability advice!",
-            correctFeedbackRu: "Отлично! 'You should embrace change as an opportunity for growth.' верно. Совет по адаптивности!",
-            incorrectFeedback: "Almost there! Remember: You + should + verb + noun + as + article + noun + for + noun.",
-            incorrectFeedbackRu: "Почти правильно! Помните: You + should + глагол + существительное + as + артикль + существительное + for + существительное."
+            words: ["You", "should", "knock", "on", "the", "door", "before", "you", "enter."],
+            correctAnswer: "You should knock on the door before you enter.",
+            correctFeedback: "Great! 'You should knock on the door before you enter.' is correct. Politeness advice!",
+            correctFeedbackRu: "Отлично! 'You should knock on the door before you enter.' верно. Совет о вежливости!",
+            incorrectFeedback: "Almost there! Remember: You + should + verb + on + the + noun + before + you + verb.",
+            incorrectFeedbackRu: "Почти правильно! Помните: You + should + глагол + on + the + существительное + before + you + глагол."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Individuals", "shouldn't", "judge", "their", "success", "by", "comparing", "to", "others."],
-            correctAnswer: "Individuals shouldn't judge their success by comparing to others.",
-            correctFeedback: "Perfect! 'Individuals shouldn't judge their success by comparing to others.' is correct. Self-evaluation advice!",
-            correctFeedbackRu: "Идеально! 'Individuals shouldn't judge their success by comparing to others.' верно. Совет по самооценке!",
-            incorrectFeedback: "Try again. Remember: Individuals + shouldn't + verb + possessive + noun + by + verb + to + pronoun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Individuals + shouldn't + глагол + притяжательное + существительное + by + глагол + to + местоимение."
+            words: ["You", "shouldn't", "interrupt", "people", "while", "they", "are", "talking."],
+            correctAnswer: "You shouldn't interrupt people while they are talking.",
+            correctFeedback: "Perfect! 'You shouldn't interrupt people while they are talking.' is correct. Listening manners advice!",
+            correctFeedbackRu: "Идеально! 'You shouldn't interrupt people while they are talking.' верно. Совет о правилах слушания!",
+            incorrectFeedback: "Try again. Remember: You + shouldn't + verb + noun + while + they + are + verb-ing.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: You + shouldn't + глагол + существительное + while + they + are + глагол-ing."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "should", "leave", "the", "world", "better", "than", "you", "found", "it."],
-            correctAnswer: "You should leave the world better than you found it.",
-            correctFeedback: "Wonderful! 'You should leave the world better than you found it.' is correct. Legacy advice!",
-            correctFeedbackRu: "Замечательно! 'You should leave the world better than you found it.' верно. Совет о наследии!",
-            incorrectFeedback: "Close! Remember: You + should + verb + the + noun + adjective + than + you + past verb + pronoun.",
-            incorrectFeedbackRu: "Близко! Помните: You + should + глагол + the + существительное + прилагательное + than + you + прошедший глагол + местоимение."
+            words: ["You", "should", "tidy", "your", "room", "before", "guests", "arrive."],
+            correctAnswer: "You should tidy your room before guests arrive.",
+            correctFeedback: "Wonderful! 'You should tidy your room before guests arrive.' is correct. Tidiness advice!",
+            correctFeedbackRu: "Замечательно! 'You should tidy your room before guests arrive.' верно. Совет о порядке!",
+            incorrectFeedback: "Close! Remember: You + should + verb + possessive + noun + before + noun + verb.",
+            incorrectFeedbackRu: "Близко! Помните: You + should + глагол + притяжательное + существительное + before + существительное + глагол."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "shouldn't", "waste", "precious", "time", "on", "petty", "arguments", "and", "conflicts."],
-            correctAnswer: "People shouldn't waste precious time on petty arguments and conflicts.",
-            correctFeedback: "Excellent! 'People shouldn't waste precious time on petty arguments and conflicts.' is correct. Time wisdom advice!",
-            correctFeedbackRu: "Отлично! 'People shouldn't waste precious time on petty arguments and conflicts.' верно. Совет о мудрости времени!",
-            incorrectFeedback: "Not quite right. Remember: People + shouldn't + verb + adjective + noun + on + adjective + noun + and + noun.",
-            incorrectFeedbackRu: "Не совсем правильно. Помните: People + shouldn't + глагол + прилагательное + существительное + on + прилагательное + существительное + and + существительное."
+            words: ["People", "shouldn't", "leave", "litter", "on", "the", "beach."],
+            correctAnswer: "People shouldn't leave litter on the beach.",
+            correctFeedback: "Excellent! 'People shouldn't leave litter on the beach.' is correct. Clean beach advice!",
+            correctFeedbackRu: "Отлично! 'People shouldn't leave litter on the beach.' верно. Совет о чистоте пляжа!",
+            incorrectFeedback: "Not quite right. Remember: People + shouldn't + verb + noun + on + the + noun.",
+            incorrectFeedbackRu: "Не совсем правильно. Помните: People + shouldn't + глагол + существительное + on + the + существительное."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "should", "find", "meaning", "and", "purpose", "in", "your", "daily", "actions."],
-            correctAnswer: "You should find meaning and purpose in your daily actions.",
-            correctFeedback: "Great! 'You should find meaning and purpose in your daily actions.' is correct. Purposeful living advice!",
-            correctFeedbackRu: "Отлично! 'You should find meaning and purpose in your daily actions.' верно. Совет о целенаправленной жизни!",
-            incorrectFeedback: "Almost! Remember: You + should + verb + noun + and + noun + in + possessive + adjective + noun.",
-            incorrectFeedbackRu: "Почти! Помните: You + should + глагол + существительное + and + существительное + in + притяжательное + прилагательное + существительное."
+            words: ["You", "should", "share", "your", "umbrella", "on", "a", "rainy", "day."],
+            correctAnswer: "You should share your umbrella on a rainy day.",
+            correctFeedback: "Great! 'You should share your umbrella on a rainy day.' is correct. Kindness advice!",
+            correctFeedbackRu: "Отлично! 'You should share your umbrella on a rainy day.' верно. Совет о доброте!",
+            incorrectFeedback: "Almost! Remember: You + should + verb + possessive + noun + on + a + adjective + noun.",
+            incorrectFeedbackRu: "Почти! Помните: You + should + глагол + притяжательное + существительное + on + a + прилагательное + существительное."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Humans", "shouldn't", "lose", "hope", "during", "difficult", "and", "challenging", "times."],
-            correctAnswer: "Humans shouldn't lose hope during difficult and challenging times.",
-            correctFeedback: "Perfect! 'Humans shouldn't lose hope during difficult and challenging times.' is correct. Hope and resilience advice!",
-            correctFeedbackRu: "Идеально! 'Humans shouldn't lose hope during difficult and challenging times.' верно. Совет о надежде и стойкости!",
-            incorrectFeedback: "Try again. Remember: Humans + shouldn't + verb + noun + during + adjective + and + adjective + noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Humans + shouldn't + глагол + существительное + during + прилагательное + and + прилагательное + существительное."
+            words: ["You", "shouldn't", "shout", "across", "the", "room", "to", "someone."],
+            correctAnswer: "You shouldn't shout across the room to someone.",
+            correctFeedback: "Perfect! 'You shouldn't shout across the room to someone.' is correct. Quiet manners advice!",
+            correctFeedbackRu: "Идеально! 'You shouldn't shout across the room to someone.' верно. Совет о тишине и манерах!",
+            incorrectFeedback: "Try again. Remember: You + shouldn't + verb + across + the + noun + to + pronoun.",
+            incorrectFeedbackRu: "Попробуйте снова. Помните: You + shouldn't + глагол + across + the + существительное + to + местоимение."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "should", "trust", "your", "instincts", "when", "making", "important", "choices."],
-            correctAnswer: "You should trust your instincts when making important choices.",
-            correctFeedback: "Wonderful! 'You should trust your instincts when making important choices.' is correct. Inner wisdom advice!",
-            correctFeedbackRu: "Замечательно! 'You should trust your instincts when making important choices.' верно. Совет о внутренней мудрости!",
-            incorrectFeedback: "Close! Remember: You + should + verb + possessive + noun + when + verb + adjective + noun.",
-            incorrectFeedbackRu: "Близко! Помните: You + should + глагол + притяжательное + существительное + when + глагол + прилагательное + существительное."
+            words: ["You", "should", "feed", "your", "pet", "at", "the", "same", "time", "daily."],
+            correctAnswer: "You should feed your pet at the same time daily.",
+            correctFeedback: "Wonderful! 'You should feed your pet at the same time daily.' is correct. Pet care advice!",
+            correctFeedbackRu: "Замечательно! 'You should feed your pet at the same time daily.' верно. Совет об уходе за питомцем!",
+            incorrectFeedback: "Close! Remember: You + should + verb + possessive + noun + at + the + adjective + noun + adverb.",
+            incorrectFeedbackRu: "Близко! Помните: You + should + глагол + притяжательное + существительное + at + the + прилагательное + существительное + наречие."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Everyone", "should", "remember", "that", "kindness", "costs", "nothing", "but", "means", "everything."],
-            correctAnswer: "Everyone should remember that kindness costs nothing but means everything.",
-            correctFeedback: "Excellent! 'Everyone should remember that kindness costs nothing but means everything.' is correct. Universal wisdom advice!",
-            correctFeedbackRu: "Отлично! 'Everyone should remember that kindness costs nothing but means everything.' верно. Совет о всеобщей мудрости!",
-            incorrectFeedback: "Not quite. Remember: Everyone + should + verb + that + noun + verb + pronoun + but + verb + pronoun.",
-            incorrectFeedbackRu: "Не совсем. Помните: Everyone + should + глагол + that + существительное + глагол + местоимение + but + глагол + местоимение."
+            words: ["You", "shouldn't", "leave", "the", "tap", "running", "while", "you", "brush", "your", "teeth."],
+            correctAnswer: "You shouldn't leave the tap running while you brush your teeth.",
+            correctFeedback: "Excellent! 'You shouldn't leave the tap running while you brush your teeth.' is correct. Water-saving advice!",
+            correctFeedbackRu: "Отлично! 'You shouldn't leave the tap running while you brush your teeth.' верно. Совет об экономии воды!",
+            incorrectFeedback: "Not quite. Remember: You + shouldn't + verb + the + noun + verb-ing + while + you + verb + possessive + noun.",
+            incorrectFeedbackRu: "Не совсем. Помните: You + shouldn't + глагол + the + существительное + глагол-ing + while + you + глагол + притяжательное + существительное."
         }
     ]
 };

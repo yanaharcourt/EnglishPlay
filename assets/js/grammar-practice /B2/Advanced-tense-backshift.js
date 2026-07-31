@@ -288,10 +288,10 @@ window.grammarExercises['reported']['advanced-tense-backshift-page3'] = {
             sentence: "The historian claimed that the treaty _____ in 1648, marking the end of the Thirty Years' War.",
             options: ["was signed", "is signed", "had been signed", "signed"],
             correctAnswer: 0,
-            correctFeedback: "Correct! This is a specific historical fact with a fixed date. Backshift applies — 'was signed' is the correct reported form of 'was signed' (already past simple, shifts to past perfect... but here the simple past is acceptable as an established historical fact).",
-            correctFeedbackRu: "Правильно! Это конкретный исторический факт с фиксированной датой. 'Was signed' — корректная форма для косвенной речи.",
-            incorrectFeedback: "Incorrect. For specific historical events, backshift applies. The historian claimed the treaty was signed in 1648.",
-            incorrectFeedbackRu: "Неправильно. Для конкретных исторических событий смещение применяется. The historian claimed the treaty was signed in 1648."
+            correctFeedback: "Correct! When a specific date anchors the event ('in 1648'), the time reference is already crystal clear, so the past simple 'was signed' is kept rather than pushed back further to the past perfect. This is a well-established exception to the usual backshift rule for fixed historical facts.",
+            correctFeedbackRu: "Правильно! Когда событие привязано к конкретной дате ('in 1648'), временная отсылка уже предельно ясна, поэтому прошедшее простое 'was signed' сохраняется, а не смещается дальше в прошедшее совершенное. Это устоявшееся исключение из обычного правила смещения для устоявшихся исторических фактов.",
+            incorrectFeedback: "Incorrect. With a specific date like 'in 1648' anchoring the event, English keeps the past simple ('was signed') rather than shifting further to the past perfect — the date itself removes any ambiguity about sequencing. The historian claimed the treaty was signed in 1648.",
+            incorrectFeedbackRu: "Неправильно. Когда событие привязано к конкретной дате, как 'in 1648', в английском сохраняется прошедшее простое ('was signed'), а не смещается дальше в прошедшее совершенное — сама дата снимает любую двусмысленность в последовательности событий. The historian claimed the treaty was signed in 1648."
         },
         {
             question: "Choose the correct form — decide whether backshift is needed:",
@@ -978,12 +978,12 @@ window.grammarExercises['reported']['advanced-tense-backshift-page9'] = {
             question: "Choose the correct reporting structure with appropriate backshift:",
             questionRu: "Выберите правильную структуру косвенной речи с соответствующим смещением:",
             sentence: "Direct: 'I didn't take any documents home.' → The employee _____ that she _____ any documents home.",
-            options: ["denied / had taken", "denied taking", "said / hadn't taken", "denied / took"],
+            options: ["denied / had taken", "denied / hadn't taken", "denied / has taken", "denied / took"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Deny + gerund' is one correct structure, but 'denied that + past perfect' is also correct. Past simple 'didn't take' → past perfect 'had taken' in the that-clause.",
-            correctFeedbackRu: "Правильно! 'Deny + that + прошедшее совершенное' — правильная структура. 'Didn't take' → 'had taken'.",
-            incorrectFeedback: "Incorrect. 'Deny that + past perfect' is correct. Past simple shifts to past perfect. The employee denied that she had taken any documents home.",
-            incorrectFeedbackRu: "Неправильно. 'Deny that + прошедшее совершенное'. The employee denied that she had taken any documents home."
+            correctFeedback: "Correct! 'Deny' already carries the negative meaning ('say something is not true'), so the that-clause itself must be POSITIVE: 'denied that she had taken'. Adding 'hadn't taken' would create a double negative, reversing the meaning to 'she claims she DID take them'. Past simple 'didn't take' backshifts to past perfect 'had taken'.",
+            correctFeedbackRu: "Правильно! 'Deny' уже несёт отрицательное значение ('утверждать, что что-то неправда'), поэтому само придаточное с 'that' должно быть УТВЕРДИТЕЛЬНЫМ: 'denied that she had taken'. 'Hadn't taken' создало бы двойное отрицание, изменив смысл на противоположный. Прошедшее простое 'didn't take' смещается в прошедшее совершенное 'had taken'.",
+            incorrectFeedback: "Incorrect. 'Deny' already means 'say something is not true', so the reported clause must be positive: 'denied that she had taken'. 'Hadn't taken' creates a double negative that reverses the meaning. 'Has taken' skips the required backshift, and 'took' is missing the perfect aspect.",
+            incorrectFeedbackRu: "Неправильно. 'Deny' уже означает 'утверждать, что что-то неправда', поэтому придаточное должно быть утвердительным: 'denied that she had taken'. 'Hadn't taken' создаёт двойное отрицание, меняющее смысл. 'Has taken' пропускает необходимое смещение, а в 'took' отсутствует перфектный аспект."
         },
         {
             question: "Choose the correct reporting structure with appropriate backshift:",

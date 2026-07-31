@@ -1247,7 +1247,7 @@ window.grammarExercises['modals']['must-cant-present-deduction-page8'] = {
         {
             question: "Select the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "The conference room is booked until 6 PM and it's only 4 PM now. The previous meeting _____ be finished yet.",
+            sentence: "The village elder has never learned to read, yet he can recite his clan's entire 400-year oral history without a single mistake. His memory _____ be poor.",
             options: [
                 "can't",
                 "must",
@@ -1255,31 +1255,31 @@ window.grammarExercises['modals']['must-cant-present-deduction-page8'] = {
                 "might"
             ],
             correctAnswer: 0,
-            correctFeedback: "Brilliant! 'Can't' shows logical impossibility based on time constraints and booking schedule.",
-            correctFeedbackRu: "Блестяще! 'Can't' показывает логическую невозможность на основе временных ограничений и расписания бронирования.",
-            incorrectFeedback: "Think about scheduling logic! If a room is BOOKED until 6 PM and it's ONLY 4 PM, the meeting definitely continues. 'Can't' expresses certainty it's not finished.",
-            incorrectFeedbackRu: "Подумайте о логике расписания! Если комната ЗАБРОНИРОВАНА до 6 вечера, а сейчас ТОЛЬКО 4 вечера, встреча точно продолжается. 'Can't' выражает уверенность, что она не закончилась."
+            correctFeedback: "Brilliant! 'Can't' shows logical impossibility - flawlessly reciting 400 years of oral history proves an extraordinary memory, not a poor one.",
+            correctFeedbackRu: "Блестяще! 'Can't' показывает логическую невозможность - безупречное воспроизведение 400-летней устной истории доказывает выдающуюся память, а не слабую.",
+            incorrectFeedback: "Think about oral tradition! Reciting FOUR HUNDRED YEARS of history WITHOUT A SINGLE MISTAKE is only possible with an exceptional memory. 'Can't' expresses certainty his memory isn't poor.",
+            incorrectFeedbackRu: "Подумайте об устной традиции! Воспроизведение ЧЕТЫРЁХСОТ ЛЕТ истории БЕЗ ЕДИНОЙ ОШИБКИ возможно только при исключительной памяти. 'Can't' выражает уверенность, что его память не слабая."
         },
         {
             question: "Choose the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "Lisa has flour on her apron and the kitchen smells like fresh bread. She _____ be baking.",
+            sentence: "The comedian has performed the exact same fifteen-minute routine over two thousand times, and audiences still roar with laughter every single night. His comic timing _____ be off.",
             options: [
-                "must",
                 "can't",
+                "must",
                 "would",
                 "could"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Must' expresses strong logical certainty based on multiple sensory clues.",
-            correctFeedbackRu: "Отлично! 'Must' выражает сильную логическую уверенность на основе множественных сенсорных улик.",
-            incorrectFeedback: "Follow your senses! Flour on apron PLUS fresh bread smell are convincing evidence of baking activity. 'Must' shows confidence in this deduction.",
-            incorrectFeedbackRu: "Следуйте своим чувствам! Мука на фартуке ПЛЮС запах свежего хлеба - это убедительные доказательства выпечки. 'Must' показывает уверенность в этом выводе."
+            correctFeedback: "Perfect! 'Can't' expresses logical impossibility - getting a full laugh two thousand nights in a row proves his timing is flawless, not off.",
+            correctFeedbackRu: "Отлично! 'Can't' выражает логическую невозможность - неизменный смех зала на протяжении двух тысяч вечеров доказывает безупречное чувство тайминга, а не сбой.",
+            incorrectFeedback: "Consider the evidence! Getting the SAME reaction TWO THOUSAND TIMES in a row is only possible with perfect comic timing. 'Can't' shows certainty his timing isn't off.",
+            incorrectFeedbackRu: "Рассмотрите доказательства! Получение ОДИНАКОВОЙ реакции ДВЕ ТЫСЯЧИ РАЗ подряд возможно только при идеальном чувстве тайминга. 'Can't' показывает уверенность, что его тайминг не сбит."
         },
         {
             question: "Select the correct modal verb:",
             questionRu: "Выберите правильный модальный глагол:",
-            sentence: "The exam is tomorrow and John is watching TV instead of studying. He _____ be very confident about passing.",
+            sentence: "The mediator has resolved every single dispute she has handled over twenty years without a single case going to court. Her communication skills _____ be exceptional.",
             options: [
                 "must",
                 "can't",
@@ -1287,10 +1287,10 @@ window.grammarExercises['modals']['must-cant-present-deduction-page8'] = {
                 "might"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'Must' expresses logical certainty - choosing entertainment over studying before an exam shows high confidence.",
-            correctFeedbackRu: "Отлично! 'Must' выражает логическую уверенность - выбор развлечения вместо учёбы перед экзаменом показывает высокую уверенность.",
-            incorrectFeedback: "Analyze behavior! Watching TV instead of studying the night before an exam shows he MUST be confident. Otherwise, he would be studying frantically.",
-            incorrectFeedbackRu: "Анализируйте поведение! Просмотр телевизора вместо учёбы накануне экзамена показывает, что он ДОЛЖЕН быть уверен. Иначе он бы отчаянно учился."
+            correctFeedback: "Excellent! 'Must' expresses logical certainty - a perfect twenty-year settlement record is only possible with exceptional communication skills.",
+            correctFeedbackRu: "Отлично! 'Must' выражает логическую уверенность - безупречный двадцатилетний послужной список урегулирования споров возможен только при исключительных коммуникативных навыках.",
+            incorrectFeedback: "Analyze her track record! TWENTY YEARS with EVERY dispute settled and NONE going to court is a remarkable achievement that requires exceptional skill. 'Must' shows confidence in this conclusion.",
+            incorrectFeedbackRu: "Проанализируйте её послужной список! ДВАДЦАТЬ ЛЕТ, когда КАЖДЫЙ спор был урегулирован и НИ ОДИН не дошёл до суда, - это выдающееся достижение, требующее исключительного мастерства. 'Must' показывает уверенность в этом выводе."
         },
         {
             question: "Choose the correct modal verb:",
@@ -2617,14 +2617,15 @@ window.grammarExercises['modals']['must-cant-present-deduction-gap-page8'] = {
             incorrectFeedbackRu: "Оцените эффективность здравоохранения! Лечение 10,000 пациентов без времени ожидания и со 100% успехом демонстрирует эффективные системы, а не неэффективные операции. Используйте 'can't' для логической невозможности."
         },
         {
-            question: "Form a correct sentence using these words:",
-            questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "dental", "clinic's", "patients", "never", "experience", "pain,", "heal", "within", "hours", "and", "achieve", "permanent", "perfect", "health.", "Their", "treatment", "methods", "must", "be", "innovative."],
-            correctAnswer: "The dental clinic's patients never experience pain, heal within hours and achieve permanent perfect health. Their treatment methods must be innovative.",
-            correctFeedback: "Brilliant! 'Their treatment methods must be innovative' shows logical certainty based on painless instant healing with permanent results.",
-            correctFeedbackRu: "Блестяще! 'Their treatment methods must be innovative' показывает логическую уверенность на основе безболезненного мгновенного заживления с постоянными результатами.",
-            incorrectFeedback: "Try again. Remember: Subject + must + be + adjective. Use treatment outcomes as method innovation evidence.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните: Подлежащее + must + be + прилагательное. Используйте результаты лечения как доказательство инновационности методов."
+            question: "Complete the sentence with 'must' or 'can't':",
+            questionRu: "Заполните предложение словом 'must' или 'can't':",
+            sentence: "The dental clinic's patients never experience pain, heal within hours, and achieve permanently perfect results. Their treatment methods ____ be innovative.",
+            correctAnswer: "must",
+            options: ["must", "can't", "might", "should"],
+            correctFeedback: "Brilliant! 'Must' is correct because painless treatment with hours-long healing and permanent results requires innovative techniques far beyond standard dentistry.",
+            correctFeedbackRu: "Блестяще! 'Must' правильно, потому что безболезненное лечение с заживлением за считаные часы и постоянным результатом требует инновационных методик, выходящих далеко за рамки обычной стоматологии.",
+            incorrectFeedback: "Consider the outcomes! Painless treatment, healing within hours, and permanent perfect results go far beyond what standard dental care can achieve. Use 'must' for logical certainty.",
+            incorrectFeedbackRu: "Рассмотрите результаты! Безболезненное лечение, заживление за часы и постоянный идеальный результат выходят далеко за пределы возможностей обычной стоматологии. Используйте 'must' для логической уверенности."
         },
         {
             question: "Complete the sentence with 'must' or 'can't':",

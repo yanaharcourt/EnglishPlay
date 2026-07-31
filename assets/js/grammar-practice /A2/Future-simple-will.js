@@ -179,20 +179,20 @@ window.grammarExercises['future-tenses']['future-simple-will-page2'] = {
     title: "Future Simple - Formal Situations and Facts",
     multipleChoice: [
         {
-            question: "Choose the correct formal future announcement:",
-            questionRu: "Выберите правильное формальное объявление о будущем:",
-            sentence: "The meeting ___ start at 9 AM sharp.",
+            question: "Choose the correct form for an expert opinion:",
+            questionRu: "Выберите правильную форму для мнения эксперта:",
+            sentence: "Business analysts believe remote meetings ___ replace most business trips in the future.",
             options: [
                 "will",
-                "is going to",
-                "starts",
-                "starting"
+                "are going to",
+                "replace",
+                "replacing"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'will start' is appropriate for formal announcements.",
-            correctFeedbackRu: "Правильно! 'will start' подходит для формальных объявлений.",
-            incorrectFeedback: "Incorrect. In formal contexts, 'will' is preferred for official announcements and scheduled events. It sounds more professional than 'going to'.",
-            incorrectFeedbackRu: "Неправильно. В формальных контекстах 'will' предпочтительнее для официальных объявлений и запланированных событий. Это звучит более профессионально, чем 'going to'."
+            correctFeedback: "Correct! 'will replace' is used for a general prediction based on opinion, not on visible evidence.",
+            correctFeedbackRu: "Правильно! 'will replace' используется для общего предсказания, основанного на мнении, а не на видимых доказательствах.",
+            incorrectFeedback: "Incorrect. After 'believe' and other opinion verbs, use 'will' for predictions about the future. 'Going to' is used when there is direct evidence right now, not for general opinions about long-term trends.",
+            incorrectFeedbackRu: "Неправильно. После 'believe' и других глаголов мнения используйте 'will' для предсказаний о будущем. 'Going to' используется, когда есть прямые доказательства прямо сейчас, а не для общих мнений о долгосрочных тенденциях."
         },
         {
             question: "Select the correct future fact:",
@@ -211,20 +211,20 @@ window.grammarExercises['future-tenses']['future-simple-will-page2'] = {
             incorrectFeedbackRu: "Неправильно. Используйте 'will' для будущих фактов и природных явлений, которые обязательно произойдут. Это не планы, а природные закономерности."
         },
         {
-            question: "Choose the correct business future statement:",
-            questionRu: "Выберите правильное деловое утверждение о будущем:",
-            sentence: "Our company ___ launch the new product next quarter.",
+            question: "Choose the correct form for an analyst's prediction:",
+            questionRu: "Выберите правильную форму для предсказания аналитика:",
+            sentence: "Analysts believe this new product ___ boost the company's profits next year.",
             options: [
                 "will",
                 "is going to",
-                "launch",
-                "launches"
+                "boost",
+                "boosting"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'will launch' is professional language for business plans.",
-            correctFeedbackRu: "Отлично! 'will launch' - профессиональный язык для бизнес-планов.",
-            incorrectFeedback: "Incorrect. In business contexts, 'will' is often preferred for official company announcements and strategic decisions.",
-            incorrectFeedbackRu: "Неправильно. В бизнес-контекстах 'will' часто предпочтительнее для официальных объявлений компании и стратегических решений."
+            correctFeedback: "Excellent! 'will boost' is correct because this is an opinion about the future, not a fact we can see evidence for right now.",
+            correctFeedbackRu: "Отлично! 'will boost' правильно, потому что это мнение о будущем, а не факт, доказательства которого мы видим прямо сейчас.",
+            incorrectFeedback: "Incorrect. When analysts or experts share their opinion about the future, use 'will'. 'Is going to' is for plans already decided by the speaker or evidence you can see now.",
+            incorrectFeedbackRu: "Неправильно. Когда аналитики или эксперты делятся своим мнением о будущем, используйте 'will'. 'Is going to' используется для планов, уже решённых говорящим, или доказательств, которые вы видите сейчас."
         },
         {
             question: "Select the correct academic future statement:",
@@ -291,36 +291,36 @@ window.grammarExercises['future-tenses']['future-simple-will-page2'] = {
             incorrectFeedbackRu: "Неправильно. Для широких технологических и социальных предсказаний предпочтительнее 'will', так как он выражает общие будущие тенденции, а не конкретные запланированные действия."
         },
         {
-            question: "Select the correct educational announcement:",
-            questionRu: "Выберите правильное образовательное объявление:",
-            sentence: "The university ___ offer three new degree programs next year.",
+            question: "Select the correct form for an expert's prediction:",
+            questionRu: "Выберите правильную форму для предсказания эксперта:",
+            sentence: "Education experts predict that online courses ___ transform universities worldwide.",
             options: [
                 "will",
-                "is going to",
-                "offers",
-                "offering"
+                "are going to",
+                "transform",
+                "transforming"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'will offer' is appropriate for institutional announcements.",
-            correctFeedbackRu: "Отлично! 'will offer' подходит для институциональных объявлений.",
-            incorrectFeedback: "Incorrect. Educational institutions use 'will' for official program announcements and future academic offerings.",
-            incorrectFeedbackRu: "Неправильно. Образовательные учреждения используют 'will' для официальных объявлений программ и будущих академических предложений."
+            correctFeedback: "Perfect! 'will transform' expresses a general opinion-based prediction, not a specific plan.",
+            correctFeedbackRu: "Отлично! 'will transform' выражает общее предсказание, основанное на мнении, а не конкретный план.",
+            incorrectFeedback: "Incorrect. After 'predict' and similar opinion verbs, use 'will' for the future. 'Are going to' would suggest a specific, already-decided plan rather than a general expert opinion.",
+            incorrectFeedbackRu: "Неправильно. После 'predict' и похожих глаголов мнения используйте 'will' для будущего. 'Are going to' предполагало бы конкретный, уже решённый план, а не общее мнение эксперта."
         },
         {
-            question: "Choose the correct healthcare statement:",
-            questionRu: "Выберите правильное медицинское утверждение:",
-            sentence: "The new treatment ___ be available to patients next month.",
+            question: "Choose the correct form for a doctor's belief:",
+            questionRu: "Выберите правильную форму для мнения врача:",
+            sentence: "Doctors believe this new treatment ___ save thousands of lives every year.",
             options: [
                 "will",
                 "is going to",
-                "is",
-                "being"
+                "save",
+                "saving"
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'will be available' is formal medical language.",
-            correctFeedbackRu: "Отлично! 'will be available' - формальный медицинский язык.",
-            incorrectFeedback: "Incorrect. Medical and healthcare announcements use 'will' for treatment availability and health service updates.",
-            incorrectFeedbackRu: "Неправильно. Медицинские объявления и объявления здравоохранения используют 'will' для доступности лечения и обновлений медицинских услуг."
+            correctFeedback: "Excellent! 'will save' expresses a professional opinion about the future, not a fixed plan.",
+            correctFeedbackRu: "Отлично! 'will save' выражает профессиональное мнение о будущем, а не фиксированный план.",
+            incorrectFeedback: "Incorrect. After 'believe', use 'will' to express an expert opinion about the future. 'Is going to' suggests a decided plan or visible evidence, not a professional belief about long-term results.",
+            incorrectFeedbackRu: "Неправильно. После 'believe' используйте 'will' для выражения мнения эксперта о будущем. 'Is going to' предполагает решённый план или видимые доказательства, а не профессиональное мнение о долгосрочных результатах."
         },
         {
             question: "Select the correct environmental statement:",

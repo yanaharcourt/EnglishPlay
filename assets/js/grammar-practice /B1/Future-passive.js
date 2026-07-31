@@ -975,7 +975,7 @@ window.grammarExercises['passive']['future-passive-page6'] = {
             options: [
                 "will be understood",
                 "will be understanded",
-                "will be understandеd",
+                "will be understanding",
                 "will understand"
             ],
             correctAnswer: 0,

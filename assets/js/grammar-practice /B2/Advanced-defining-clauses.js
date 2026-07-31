@@ -1757,15 +1757,15 @@ window.grammarExercises['relative']['advanced-defining-clauses-gap-page1'] = {
             incorrectFeedbackRu: "Попробуйте снова. Консультант — человек в объектной позиции — директор сослался на него. Используйте 'whom' (формальная объектная форма для людей). В менее формальном английском 'that' или ноль тоже возможны, но 'whom' наиболее правильно здесь."
         },
         {
-            question: "Fill in the gap with the correct relative pronoun or choose 'omitted'.",
-            questionRu: "Заполните пропуск правильным относительным местоимением или выберите 'опущено'.",
+            question: "Fill in the gap with the correct relative pronoun.",
+            questionRu: "Заполните пропуск правильным относительным местоимением.",
             sentence: "The infrastructure projects ____ the government prioritised in the budget attracted significant foreign investment.",
             correctAnswer: "that",
-            options: ["that", "who", "which omitted is wrong here", "them"],
+            options: ["that", "who", "whose", "them"],
             correctFeedback: "Correct! 'That' is the object of 'prioritised' — the government prioritised the projects. 'That' or 'which' are both correct for things. The pronoun can also be omitted (contact clause): 'The infrastructure projects the government prioritised...'",
             correctFeedbackRu: "Правильно! 'That' является дополнением при 'prioritised' — правительство отдало приоритет проектам. 'That' или 'which' — оба верны для предметов. Местоимение также можно опустить (контактное придаточное): 'The infrastructure projects the government prioritised...'",
-            incorrectFeedback: "Try again. Projects are things — use 'that' or 'which' in the object position. 'Who' is for people. 'Them' is a personal pronoun, not a relative pronoun. Check: did the projects prioritise something, or were they prioritised? They were prioritised — object position.",
-            incorrectFeedbackRu: "Попробуйте снова. Проекты — предметы — используйте 'that' или 'which' в объектной позиции. 'Who' — для людей. 'Them' — личное местоимение, не относительное. Проверьте: проекты что-то приоритизировали, или им отдали приоритет? Им отдали приоритет — объектная позиция."
+            incorrectFeedback: "Try again. Projects are things — use 'that' or 'which' in the object position. 'Who' is for people. 'Whose' shows possession, not a simple object relationship. 'Them' is a personal pronoun, not a relative pronoun. Check: did the projects prioritise something, or were they prioritised? They were prioritised — object position.",
+            incorrectFeedbackRu: "Попробуйте снова. Проекты — предметы — используйте 'that' или 'which' в объектной позиции. 'Who' — для людей. 'Whose' выражает принадлежность, а не простое дополнение. 'Them' — личное местоимение, не относительное. Проверьте: проекты что-то приоритизировали, или им отдали приоритет? Им отдали приоритет — объектная позиция."
         },
         {
             question: "Complete the sentence. The relative pronoun is the subject of 'led'.",

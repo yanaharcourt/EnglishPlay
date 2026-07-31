@@ -1,3 +1,10 @@
+if (typeof window.grammarExercises === 'undefined') {
+    window.grammarExercises = {};
+}
+if (!window.grammarExercises['adjectives']) {
+    window.grammarExercises['adjectives'] = {};
+}
+
 /* ============================================
 Page 1: Frequency Adverbs - Basic Position and Usage
 ============================================ */
@@ -107,14 +114,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page1'] = {
             options: [
                 "usually",
                 "usual",
-                "regularly",
+                "regularity",
                 "regular"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Usually' is the correct frequency adverb meaning 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, означающее 'обычно'.",
-            incorrectFeedback: "Not quite! We need a frequency adverb to show how often they cook together. 'Usually' means most of the time and is perfect. 'Usual' is an adjective, while 'regularly' and 'regular' don't fit as well - 'usually' is the most natural choice for typical family behavior!",
-            incorrectFeedbackRu: "Не совсем! Нам нужно наречие частотности, чтобы показать как часто они готовят вместе. 'Usually' означает обычно и идеально подходит. 'Usual' - прилагательное, а 'regularly' и 'regular' не подходят так хорошо - 'usually' самый естественный выбор для типичного семейного поведения!"
+            incorrectFeedback: "Not quite! We need a frequency adverb to show how often they cook together. 'Usually' means most of the time and is perfect. 'Usual' and 'regular' are adjectives, and 'regularity' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Не совсем! Нам нужно наречие частотности, чтобы показать как часто они готовят вместе. 'Usually' означает обычно и идеально подходит. 'Usual' и 'regular' - прилагательные, а 'regularity' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -397,14 +404,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page3'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "few times"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Rarely' comes after the 'be' verb 'is' and means 'not often'.",
             correctFeedbackRu: "Отлично! 'Rarely' ставится после глагола 'be' - 'is' и означает 'редко'.",
-            incorrectFeedback: "Good effort! With 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Rarely' means not often and is the right choice. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'few times' is a phrase, not a single adverb!",
-            incorrectFeedbackRu: "Хорошая попытка! С глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Rarely' означает редко и это правильный выбор. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'few times' - фраза, а не одно наречие!"
+            incorrectFeedback: "Good effort! With 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Rarely' means not often and is the right choice. 'Rare' is an adjective, 'rarity' is a noun, and 'few times' is a phrase, not a single adverb - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! С глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Rarely' означает редко и это правильный выбор. 'Rare' - прилагательное, 'rarity' - существительное, а 'few times' - фраза, а не одно наречие - только 'rarely' является наречием частотности!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -445,14 +452,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page3'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Usually' is the correct frequency adverb that comes before the main verb 'call'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'call'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often your friends call. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, while 'normally' is also correct but 'usually' is more common for this context!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто друзья звонят. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normally' тоже правильно, но 'usually' более распространено для этого контекста!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often your friends call. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто друзья звонят. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -518,14 +525,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page4'] = {
             options: [
                 "usually",
                 "usual",
-                "regularly",
+                "regularity",
                 "regular"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' is the correct frequency adverb that comes before the main verb 'do'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'do'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often students do homework. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, while 'regularly' could work but 'usually' is more natural for typical student behavior!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто студенты делают домашнее задание. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularly' могло бы подойти, но 'usually' более естественно для типичного поведения студентов!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often students do homework. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, and 'regularity' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто студенты делают домашнее задание. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularity' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -630,14 +637,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page4'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more common for this context!",
-            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более распространено для этого контекста!"
+            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -646,14 +653,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page4'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Rarely' is the correct frequency adverb that comes before the main verb 'visit'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'visit'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you visit museums. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы посещаете музеи. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you visit museums. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы посещаете музеи. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -751,14 +758,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page5'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Rarely' is the correct frequency adverb that comes before the main verb 'work'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'work'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often employees work late. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто сотрудники работают допоздна. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often employees work late. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто сотрудники работают допоздна. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -783,14 +790,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page5'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' is the correct frequency adverb that comes before the main verb 'checks'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'checks'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your boss checks emails. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more natural for routine business activities!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваш начальник проверяет электронную почту. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более естественно для рутинных деловых действий!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your boss checks emails. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваш начальник проверяет электронную почту. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -799,14 +806,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page5'] = {
             options: [
                 "usually",
                 "usual",
-                "typically",
+                "typicality",
                 "typical"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'typical' are adjectives, while 'typically' could work but 'usually' is more common and simpler!",
-            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'typical' - прилагательные, а 'typically' могло бы подойти, но 'usually' более распространено и проще!"
+            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'typical' are adjectives, and 'typicality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'typical' - прилагательные, а 'typicality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -888,14 +895,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page6'] = {
             options: [
                 "usually",
                 "usual",
-                "regularly",
+                "regularity",
                 "regular"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Usually' is the correct frequency adverb that comes before the main verb 'ride'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'ride'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often children ride bikes. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, while 'regularly' could work but 'usually' is more natural for typical children's activities!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто дети катаются на велосипедах. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularly' могло бы подойти, но 'usually' более естественно для типичных детских занятий!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often children ride bikes. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, and 'regularity' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто дети катаются на велосипедах. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularity' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -936,14 +943,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page6'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more common and simpler!",
-            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более распространено и проще!"
+            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -984,14 +991,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page6'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Rarely' is the correct frequency adverb that comes before the main verb 'watch'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'watch'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often you watch football matches. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы смотрите футбольные матчи. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often you watch football matches. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы смотрите футбольные матчи. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1057,14 +1064,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page7'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Rarely' is the correct frequency adverb that comes before the main verb 'eat'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'eat'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you eat ice cream in winter. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы едите мороженое зимой. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you eat ice cream in winter. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы едите мороженое зимой. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1121,14 +1128,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page7'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' is the correct frequency adverb that comes before the main verb 'has'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'has'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your family has lunch at 1 PM. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more natural for routine family activities!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваша семья обедает в час дня. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более естественно для рутинных семейных занятий!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your family has lunch at 1 PM. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваша семья обедает в час дня. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1153,14 +1160,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page7'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "few times"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Rarely' is the correct frequency adverb that comes before the main verb 'eat'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'eat'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often children eat vegetables willingly. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'few times' is a phrase, not a single adverb!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто дети едят овощи охотно. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'few times' - фраза, а не одно наречие!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often children eat vegetables willingly. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'few times' is a phrase, not a single adverb - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто дети едят овощи охотно. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'few times' - фраза, а не одно наречие - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1194,14 +1201,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page8'] = {
             options: [
                 "usually",
                 "usual",
-                "regularly",
+                "regularity",
                 "regular"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' is the correct frequency adverb that comes before the main verb 'take'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'take'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often you take the bus to work. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, while 'regularly' could work but 'usually' is more natural for routine transportation habits!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы ездите на автобусе на работу. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularly' могло бы подойти, но 'usually' более естественно для рутинных транспортных привычек!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often you take the bus to work. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, and 'regularity' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы ездите на автобусе на работу. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularity' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1226,14 +1233,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page8'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Great! 'Rarely' is the correct frequency adverb that comes before the main verb 'travel'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'travel'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you travel by plane. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы путешествуете на самолёте. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often you travel by plane. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто вы путешествуете на самолёте. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1242,14 +1249,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page8'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Try again! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more common and simpler!",
-            incorrectFeedbackRu: "Попробуйте снова! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более распространено и проще!"
+            incorrectFeedback: "Try again! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Попробуйте снова! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -1363,14 +1370,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page9'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Rarely' is the correct frequency adverb that comes before the main verb 'rains'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'rains'.",
-            incorrectFeedback: "Good try! We need a frequency adverb to show how often it rains in summer. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто идёт дождь летом. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good try! We need a frequency adverb to show how often it rains in summer. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто идёт дождь летом. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1379,14 +1386,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page9'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more common and simpler!",
-            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более распространено и проще!"
+            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -1459,14 +1466,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page9'] = {
             options: [
                 "usually",
                 "usual",
-                "regularly",
+                "regularity",
                 "regular"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Usually' is the correct frequency adverb that comes before the main verb 'wear'.",
             correctFeedbackRu: "Отлично! 'Usually' - правильное наречие частотности, которое ставится перед основным глаголом 'wear'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often people wear jackets in autumn. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, while 'regularly' could work but 'usually' is more natural for typical seasonal behavior!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто люди носят куртки осенью. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularly' могло бы подойти, но 'usually' более естественно для типичного сезонного поведения!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often people wear jackets in autumn. 'Usually' means most of the time and comes before the main verb. 'Usual' and 'regular' are adjectives, and 'regularity' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто люди носят куртки осенью. 'Usually' означает обычно и ставится перед основным глаголом. 'Usual' и 'regular' - прилагательные, а 'regularity' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Select the correct frequency adverb:",
@@ -1548,14 +1555,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page10'] = {
             options: [
                 "usually",
                 "usual",
-                "normally",
+                "normality",
                 "normal"
             ],
             correctAnswer: 0,
             correctFeedback: "Perfect! 'Usually' comes after the 'be' verb 'is' and means 'most of the time'.",
             correctFeedbackRu: "Отлично! 'Usually' ставится после глагола 'be' - 'is' и означает 'обычно'.",
-            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, while 'normally' could work but 'usually' is more common and simpler!",
-            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normally' могло бы подойти, но 'usually' более распространено и проще!"
+            incorrectFeedback: "Almost! Remember that with 'be' verbs like 'is', frequency adverbs come **after** the 'be' verb. 'Usually' means most of the time and is the best choice for A1 level. 'Usual' and 'normal' are adjectives, and 'normality' is a noun - only 'usually' is a frequency adverb that fits here!",
+            incorrectFeedbackRu: "Почти! Помните, что с глаголами 'be' как 'is', наречия частотности ставятся **после** глагола 'be'. 'Usually' означает обычно и это лучший выбор для уровня A1. 'Usual' и 'normal' - прилагательные, а 'normality' - существительное - только 'usually' является наречием частотности, которое подходит здесь!"
         },
         {
             question: "Choose the correct frequency adverb:",
@@ -1628,14 +1635,14 @@ window.grammarExercises['adjectives']['frequency-adverbs-page10'] = {
             options: [
                 "rarely",
                 "rare",
-                "seldom",
+                "rarity",
                 "not much"
             ],
             correctAnswer: 0,
             correctFeedback: "Excellent! 'Rarely' is the correct frequency adverb that comes before the main verb 'plays'.",
             correctFeedbackRu: "Отлично! 'Rarely' - правильное наречие частотности, которое ставится перед основным глаголом 'plays'.",
-            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your neighbor plays loud music at night. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'seldom' is also correct but less common for A1 level, and 'not much' is a phrase used with uncountable nouns!",
-            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваш сосед играет громкую музыку ночью. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'seldom' тоже правильно, но менее распространено для уровня A1, а 'not much' - фраза, используемая с неисчисляемыми существительными!"
+            incorrectFeedback: "Good effort! We need a frequency adverb to show how often your neighbor plays loud music at night. 'Rarely' means not often and comes before the main verb. 'Rare' is an adjective, 'rarity' is a noun, and 'not much' is a phrase used with uncountable nouns - only 'rarely' is a frequency adverb!",
+            incorrectFeedbackRu: "Хорошая попытка! Нам нужно наречие частотности, чтобы показать как часто ваш сосед играет громкую музыку ночью. 'Rarely' означает редко и ставится перед основным глаголом. 'Rare' - прилагательное, 'rarity' - существительное, а 'not much' - фраза, используемая с неисчисляемыми существительными - только 'rarely' является наречием частотности!"
         },
         {
             question: "Select the correct frequency adverb:",

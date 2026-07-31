@@ -644,151 +644,151 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page5'] = {
             question: "Choose the correct sentence with 'always':",
             questionRu: "Выберите правильное предложение с 'always':",
             options: [
-                "I always prepare presentations the night before.",
-                "I prepare always presentations the night before.",
-                "Always I prepare presentations the night before.",
-                "I prepare presentations always the night before."
+                "I always feed my cat in the morning.",
+                "I feed always my cat in the morning.",
+                "Always I feed my cat in the morning.",
+                "I feed my cat always in the morning."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I always prepare presentations the night before' - perfect work preparation habit.",
-            correctFeedbackRu: "Отлично! 'I always prepare presentations the night before' - идеальная привычка подготовки к работе.",
-            incorrectFeedback: "Incorrect. 'Always' should be placed before the main verb 'prepare'.",
-            incorrectFeedbackRu: "Неправильно. 'Always' должно стоять перед основным глаголом 'prepare'."
+            correctFeedback: "Excellent! 'I always feed my cat in the morning' - simple daily habit with 'always'.",
+            correctFeedbackRu: "Отлично! 'I always feed my cat in the morning' - простая ежедневная привычка с 'always'.",
+            incorrectFeedback: "Incorrect. 'Always' should be placed before the main verb 'feed'.",
+            incorrectFeedbackRu: "Неправильно. 'Always' должно стоять перед основным глаголом 'feed'."
         },
         {
             question: "Select the correct form with 'usually':",
             questionRu: "Выберите правильную форму с 'usually':",
             options: [
-                "She usually responds to messages within an hour.",
-                "She responds usually to messages within an hour.",
-                "Usually she responds to messages within an hour.",
-                "She responds to messages usually within an hour."
+                "She usually walks to school with her brother.",
+                "She walks usually to school with her brother.",
+                "Usually she walks to school with her brother.",
+                "She walks to school usually with her brother."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She usually responds to messages within an hour' - excellent communication habit.",
-            correctFeedbackRu: "Идеально! 'She usually responds to messages within an hour' - отличная коммуникационная привычка.",
-            incorrectFeedback: "Try again. 'Usually' should come before the main verb 'responds'.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Usually' должно стоять перед основным глаголом 'responds'."
+            correctFeedback: "Perfect! 'She usually walks to school with her brother' - simple daily routine.",
+            correctFeedbackRu: "Идеально! 'She usually walks to school with her brother' - простая ежедневная рутина.",
+            incorrectFeedback: "Try again. 'Usually' should come before the main verb 'walks'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Usually' должно стоять перед основным глаголом 'walks'."
         },
         {
             question: "Choose the correct sentence with 'often':",
             questionRu: "Выберите правильное предложение с 'often':",
             options: [
-                "We often collaborate with international teams.",
-                "We collaborate often with international teams.",
-                "Often we collaborate with international teams.",
-                "We collaborate with international teams often."
+                "We often cook dinner together at home.",
+                "We cook often dinner together at home.",
+                "Often we cook dinner together at home.",
+                "We cook dinner together often at home."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'We often collaborate with international teams' - excellent teamwork expression.",
-            correctFeedbackRu: "Отлично! 'We often collaborate with international teams' - отличное выражение командной работы.",
-            incorrectFeedback: "Incorrect. 'Often' should be placed before the main verb 'collaborate'.",
-            incorrectFeedbackRu: "Неправильно. 'Often' должно стоять перед основным глаголом 'collaborate'."
+            correctFeedback: "Great! 'We often cook dinner together at home' - nice family routine.",
+            correctFeedbackRu: "Отлично! 'We often cook dinner together at home' - приятная семейная рутина.",
+            incorrectFeedback: "Incorrect. 'Often' should be placed before the main verb 'cook'.",
+            incorrectFeedbackRu: "Неправильно. 'Often' должно стоять перед основным глаголом 'cook'."
         },
         {
             question: "Select the correct form with 'sometimes':",
             questionRu: "Выберите правильную форму с 'sometimes':",
             options: [
-                "He sometimes volunteers at the local library.",
-                "He volunteers sometimes at the local library.",
-                "Sometimes he volunteers at the local library.",
-                "He volunteers at the local library sometimes."
+                "He sometimes helps his mother in the kitchen.",
+                "He helps sometimes his mother in the kitchen.",
+                "Sometimes he helps his mother in the kitchen.",
+                "He helps his mother in the kitchen sometimes."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'He sometimes volunteers at the local library' - wonderful community service expression.",
-            correctFeedbackRu: "Отлично! 'He sometimes volunteers at the local library' - замечательное выражение общественной службы.",
-            incorrectFeedback: "Wrong. 'Sometimes' should be before the main verb 'volunteers'.",
-            incorrectFeedbackRu: "Неверно. 'Sometimes' должно стоять перед основным глаголом 'volunteers'."
+            correctFeedback: "Excellent! 'He sometimes helps his mother in the kitchen' - kind family habit.",
+            correctFeedbackRu: "Отлично! 'He sometimes helps his mother in the kitchen' - доброе семейное поведение.",
+            incorrectFeedback: "Wrong. 'Sometimes' should be before the main verb 'helps'.",
+            incorrectFeedbackRu: "Неверно. 'Sometimes' должно стоять перед основным глаголом 'helps'."
         },
         {
             question: "Choose the correct sentence with 'rarely':",
             questionRu: "Выберите правильное предложение с 'rarely':",
             options: [
-                "They rarely postpone important meetings.",
-                "They postpone rarely important meetings.",
-                "Rarely they postpone important meetings.",
-                "They postpone important meetings rarely."
+                "They rarely eat breakfast before seven o'clock.",
+                "They eat rarely breakfast before seven o'clock.",
+                "Rarely they eat breakfast before seven o'clock.",
+                "They eat breakfast before seven o'clock rarely."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They rarely postpone important meetings' - excellent time management practice.",
-            correctFeedbackRu: "Идеально! 'They rarely postpone important meetings' - отличная практика управления временем.",
-            incorrectFeedback: "Not right. 'Rarely' should come before the main verb 'postpone'.",
-            incorrectFeedbackRu: "Неверно. 'Rarely' должно стоять перед основным глаголом 'postpone'."
+            correctFeedback: "Perfect! 'They rarely eat breakfast before seven o'clock' - simple morning habit.",
+            correctFeedbackRu: "Идеально! 'They rarely eat breakfast before seven o'clock' - простая утренняя привычка.",
+            incorrectFeedback: "Not right. 'Rarely' should come before the main verb 'eat'.",
+            incorrectFeedbackRu: "Неверно. 'Rarely' должно стоять перед основным глаголом 'eat'."
         },
         {
             question: "Select the correct form with 'never':",
             questionRu: "Выберите правильную форму с 'never':",
             options: [
-                "I never compromise on quality standards.",
-                "I compromise never on quality standards.",
-                "Never I compromise on quality standards.",
-                "I compromise on quality standards never."
+                "I never forget my umbrella when it rains.",
+                "I forget never my umbrella when it rains.",
+                "Never I forget my umbrella when it rains.",
+                "I forget my umbrella never when it rains."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'I never compromise on quality standards' - excellent professional principle.",
-            correctFeedbackRu: "Отлично! 'I never compromise on quality standards' - отличный профессиональный принцип.",
-            incorrectFeedback: "Incorrect. 'Never' should be placed before the main verb 'compromise'.",
-            incorrectFeedbackRu: "Неправильно. 'Never' должно стоять перед основным глаголом 'compromise'."
+            correctFeedback: "Great! 'I never forget my umbrella when it rains' - sensible weather habit.",
+            correctFeedbackRu: "Отлично! 'I never forget my umbrella when it rains' - разумная привычка на случай дождя.",
+            incorrectFeedback: "Incorrect. 'Never' should be placed before the main verb 'forget'.",
+            incorrectFeedbackRu: "Неправильно. 'Never' должно стоять перед основным глаголом 'forget'."
         },
         {
             question: "Choose the correct sentence with 'always':",
             questionRu: "Выберите правильное предложение с 'always':",
             options: [
-                "You always double-check your calculations.",
-                "You double-check always your calculations.",
-                "Always you double-check your calculations.",
-                "You double-check your calculations always."
+                "You always brush your teeth before bed.",
+                "You brush always your teeth before bed.",
+                "Always you brush your teeth before bed.",
+                "You brush your teeth always before bed."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'You always double-check your calculations' - perfect attention to detail.",
-            correctFeedbackRu: "Отлично! 'You always double-check your calculations' - идеальное внимание к деталям.",
-            incorrectFeedback: "Try again. 'Always' should be before the main verb 'double-check'.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Always' должно стоять перед основным глаголом 'double-check'."
+            correctFeedback: "Excellent! 'You always brush your teeth before bed' - healthy nightly habit.",
+            correctFeedbackRu: "Отлично! 'You always brush your teeth before bed' - здоровая привычка перед сном.",
+            incorrectFeedback: "Try again. 'Always' should be before the main verb 'brush'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Always' должно стоять перед основным глаголом 'brush'."
         },
         {
             question: "Select the correct form with 'usually':",
             questionRu: "Выберите правильную форму с 'usually':",
             options: [
-                "She usually saves documents in multiple formats.",
-                "She saves usually documents in multiple formats.",
-                "Usually she saves documents in multiple formats.",
-                "She saves documents usually in multiple formats."
+                "She usually drinks tea with her breakfast.",
+                "She drinks usually tea with her breakfast.",
+                "Usually she drinks tea with her breakfast.",
+                "She drinks tea usually with her breakfast."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She usually saves documents in multiple formats' - smart data management habit.",
-            correctFeedbackRu: "Идеально! 'She usually saves documents in multiple formats' - умная привычка управления данными.",
-            incorrectFeedback: "Wrong. 'Usually' belongs before the main verb 'saves'.",
-            incorrectFeedbackRu: "Неверно. 'Usually' должно стоять перед основным глаголом 'saves'."
+            correctFeedback: "Perfect! 'She usually drinks tea with her breakfast' - simple morning habit.",
+            correctFeedbackRu: "Идеально! 'She usually drinks tea with her breakfast' - простая утренняя привычка.",
+            incorrectFeedback: "Wrong. 'Usually' belongs before the main verb 'drinks'.",
+            incorrectFeedbackRu: "Неверно. 'Usually' должно стоять перед основным глаголом 'drinks'."
         },
         {
             question: "Choose the correct sentence with 'often':",
             questionRu: "Выберите правильное предложение с 'often':",
             options: [
-                "We often brainstorm creative solutions together.",
-                "We brainstorm often creative solutions together.",
-                "Often we brainstorm creative solutions together.",
-                "We brainstorm creative solutions often together."
+                "We often play board games on rainy days.",
+                "We play often board games on rainy days.",
+                "Often we play board games on rainy days.",
+                "We play board games often on rainy days."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'We often brainstorm creative solutions together' - excellent collaborative approach.",
-            correctFeedbackRu: "Отлично! 'We often brainstorm creative solutions together' - отличный совместный подход.",
-            incorrectFeedback: "Incorrect. 'Often' should come before the main verb 'brainstorm'.",
-            incorrectFeedbackRu: "Неправильно. 'Often' должно стоять перед основным глаголом 'brainstorm'."
+            correctFeedback: "Great! 'We often play board games on rainy days' - fun family activity.",
+            correctFeedbackRu: "Отлично! 'We often play board games on rainy days' - веселая семейная активность.",
+            incorrectFeedback: "Incorrect. 'Often' should come before the main verb 'play'.",
+            incorrectFeedbackRu: "Неправильно. 'Often' должно стоять перед основным глаголом 'play'."
         },
         {
             question: "Select the correct form with 'sometimes':",
             questionRu: "Выберите правильную форму с 'sometimes':",
             options: [
-                "He sometimes mentors junior colleagues.",
-                "He mentors sometimes junior colleagues.",
-                "Sometimes he mentors junior colleagues.",
-                "He mentors junior colleagues sometimes."
+                "He sometimes reads stories to his little sister.",
+                "He reads sometimes stories to his little sister.",
+                "Sometimes he reads stories to his little sister.",
+                "He reads stories to his little sister sometimes."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'He sometimes mentors junior colleagues' - wonderful leadership quality expression.",
-            correctFeedbackRu: "Отлично! 'He sometimes mentors junior colleagues' - замечательное выражение лидерских качеств.",
-            incorrectFeedback: "Not correct. 'Sometimes' should be before the main verb 'mentors'.",
-            incorrectFeedbackRu: "Неправильно. 'Sometimes' должно стоять перед основным глаголом 'mentors'."
+            correctFeedback: "Excellent! 'He sometimes reads stories to his little sister' - lovely family habit.",
+            correctFeedbackRu: "Отлично! 'He sometimes reads stories to his little sister' - милая семейная привычка.",
+            incorrectFeedback: "Not correct. 'Sometimes' should be before the main verb 'reads'.",
+            incorrectFeedbackRu: "Неправильно. 'Sometimes' должно стоять перед основным глаголом 'reads'."
         }
     ]
 };
@@ -1110,52 +1110,52 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page7'] = {
 };
 
 /* ============================================
-Page 8: Professional and Business Time Expressions
+Page 8: Daily and Weekly Routines - Time Expressions
 ============================================ */
 window.grammarExercises['tenses']['present-simple-time-expressions-page8'] = {
-    title: "Present Simple - Professional and Business Time Expressions", multipleChoice: [
+    title: "Present Simple - Daily and Weekly Routines - Time Expressions", multipleChoice: [
         {
-            question: "Choose the correct sentence with 'every quarter':",
-            questionRu: "Выберите правильное предложение с 'every quarter':",
+            question: "Choose the correct sentence with 'every week':",
+            questionRu: "Выберите правильное предложение с 'every week':",
             options: [
-                "I present financial results every quarter.",
-                "I present every quarter financial results.",
-                "Every quarter I present financial results.",
-                "I every quarter present financial results."
+                "I clean my room every week.",
+                "I clean every week my room.",
+                "Every week I clean my room.",
+                "I every week clean my room."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I present financial results every quarter' - perfect business reporting routine.",
-            correctFeedbackRu: "Отлично! 'I present financial results every quarter' - идеальная рутина бизнес-отчетности.",
-            incorrectFeedback: "Incorrect. 'Every quarter' typically comes at the end of the sentence.",
-            incorrectFeedbackRu: "Неправильно. 'Every quarter' обычно ставится в конце предложения."
+            correctFeedback: "Excellent! 'I clean my room every week' - simple weekly routine.",
+            correctFeedbackRu: "Отлично! 'I clean my room every week' - простая еженедельная рутина.",
+            incorrectFeedback: "Incorrect. 'Every week' typically comes at the end of the sentence.",
+            incorrectFeedbackRu: "Неправильно. 'Every week' обычно ставится в конце предложения."
         },
         {
             question: "Select the correct form with 'rarely':",
             questionRu: "Выберите правильную форму с 'rarely':",
             options: [
-                "She rarely delegates critical decisions.",
-                "She delegates rarely critical decisions.",
-                "Rarely she delegates critical decisions.",
-                "She delegates critical decisions rarely."
+                "She rarely eats vegetables.",
+                "She eats rarely vegetables.",
+                "Rarely she eats vegetables.",
+                "She eats vegetables rarely."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She rarely delegates critical decisions' - strong leadership quality expression.",
-            correctFeedbackRu: "Идеально! 'She rarely delegates critical decisions' - выражение сильных лидерских качеств.",
-            incorrectFeedback: "Try again. 'Rarely' should come before the main verb 'delegates'.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Rarely' должно стоять перед основным глаголом 'delegates'."
+            correctFeedback: "Perfect! 'She rarely eats vegetables' - simple habit about food.",
+            correctFeedbackRu: "Идеально! 'She rarely eats vegetables' - простая привычка о еде.",
+            incorrectFeedback: "Try again. 'Rarely' should come before the main verb 'eats'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Rarely' должно стоять перед основным глаголом 'eats'."
         },
         {
             question: "Choose the correct sentence with 'every year':",
             questionRu: "Выберите правильное предложение с 'every year':",
             options: [
-                "We upgrade our software systems every year.",
-                "We upgrade every year our software systems.",
-                "Every year we upgrade our software systems.",
-                "We every year upgrade our software systems."
+                "We paint the fence every year.",
+                "We paint every year the fence.",
+                "Every year we paint the fence.",
+                "We every year paint the fence."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'We upgrade our software systems every year' - excellent technology maintenance practice.",
-            correctFeedbackRu: "Отлично! 'We upgrade our software systems every year' - отличная практика технического обслуживания.",
+            correctFeedback: "Great! 'We paint the fence every year' - simple home routine.",
+            correctFeedbackRu: "Отлично! 'We paint the fence every year' - простая домашняя рутина.",
             incorrectFeedback: "Incorrect. 'Every year' should be positioned at the end of the sentence.",
             incorrectFeedbackRu: "Неправильно. 'Every year' должно располагаться в конце предложения."
         },
@@ -1163,59 +1163,59 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page8'] = {
             question: "Select the correct form with 'always':",
             questionRu: "Выберите правильную форму с 'always':",
             options: [
-                "He always confirms appointments twenty-four hours ahead.",
-                "He confirms always appointments twenty-four hours ahead.",
-                "Always he confirms appointments twenty-four hours ahead.",
-                "He confirms appointments always twenty-four hours ahead."
+                "He always waters the plants in the morning.",
+                "He waters always the plants in the morning.",
+                "Always he waters the plants in the morning.",
+                "He waters the plants always in the morning."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'He always confirms appointments twenty-four hours ahead' - professional courtesy habit.",
-            correctFeedbackRu: "Отлично! 'He always confirms appointments twenty-four hours ahead' - привычка профессиональной вежливости.",
-            incorrectFeedback: "Wrong. 'Always' should be before the main verb 'confirms'.",
-            incorrectFeedbackRu: "Неверно. 'Always' должно стоять перед основным глаголом 'confirms'."
+            correctFeedback: "Excellent! 'He always waters the plants in the morning' - kind daily habit.",
+            correctFeedbackRu: "Отлично! 'He always waters the plants in the morning' - доброе ежедневное занятие.",
+            incorrectFeedback: "Wrong. 'Always' should be before the main verb 'waters'.",
+            incorrectFeedbackRu: "Неверно. 'Always' должно стоять перед основным глаголом 'waters'."
         },
         {
-            question: "Choose the correct sentence with 'on business trips':",
-            questionRu: "Выберите правильное предложение с 'on business trips':",
+            question: "Choose the correct sentence with 'on weekends':",
+            questionRu: "Выберите правильное предложение с 'on weekends':",
             options: [
-                "They network with industry professionals on business trips.",
-                "They network on business trips with industry professionals.",
-                "On business trips they network with industry professionals.",
-                "They on business trips network with industry professionals."
+                "They play games with their friends on weekends.",
+                "They play on weekends games with their friends.",
+                "On weekends they play games with their friends.",
+                "They on weekends play games with their friends."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'They network with industry professionals on business trips' - smart professional development.",
-            correctFeedbackRu: "Идеально! 'They network with industry professionals on business trips' - умное профессиональное развитие.",
-            incorrectFeedback: "Not right. 'On business trips' should come at the end of the sentence.",
-            incorrectFeedbackRu: "Неверно. 'On business trips' должно стоять в конце предложения."
+            correctFeedback: "Perfect! 'They play games with their friends on weekends' - fun leisure habit.",
+            correctFeedbackRu: "Идеально! 'They play games with their friends on weekends' - весёлое занятие на досуге.",
+            incorrectFeedback: "Not right. 'On weekends' should come at the end of the sentence.",
+            incorrectFeedbackRu: "Неверно. 'On weekends' должно стоять в конце предложения."
         },
         {
             question: "Select the correct form with 'usually':",
             questionRu: "Выберите правильную форму с 'usually':",
             options: [
-                "I usually archive completed projects systematically.",
-                "I archive usually completed projects systematically.",
-                "Usually I archive completed projects systematically.",
-                "I archive completed projects usually systematically."
+                "I usually wash the dishes after dinner.",
+                "I wash usually the dishes after dinner.",
+                "Usually I wash the dishes after dinner.",
+                "I wash the dishes usually after dinner."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'I usually archive completed projects systematically' - excellent organizational skill.",
-            correctFeedbackRu: "Отлично! 'I usually archive completed projects systematically' - отличный организационный навык.",
-            incorrectFeedback: "Incorrect. 'Usually' should be placed before the main verb 'archive'.",
-            incorrectFeedbackRu: "Неправильно. 'Usually' должно стоять перед основным глаголом 'archive'."
+            correctFeedback: "Great! 'I usually wash the dishes after dinner' - simple household habit.",
+            correctFeedbackRu: "Отлично! 'I usually wash the dishes after dinner' - простая домашняя привычка.",
+            incorrectFeedback: "Incorrect. 'Usually' should be placed before the main verb 'wash'.",
+            incorrectFeedbackRu: "Неправильно. 'Usually' должно стоять перед основным глаголом 'wash'."
         },
         {
             question: "Choose the correct sentence with 'every month':",
             questionRu: "Выберите правильное предложение с 'every month':",
             options: [
-                "You analyze competitor pricing strategies every month.",
-                "You analyze every month competitor pricing strategies.",
-                "Every month you analyze competitor pricing strategies.",
-                "You every month analyze competitor pricing strategies."
+                "You visit your grandmother every month.",
+                "You visit every month your grandmother.",
+                "Every month you visit your grandmother.",
+                "You every month visit your grandmother."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'You analyze competitor pricing strategies every month' - smart market research routine.",
-            correctFeedbackRu: "Отлично! 'You analyze competitor pricing strategies every month' - умная рутина исследования рынка.",
+            correctFeedback: "Excellent! 'You visit your grandmother every month' - lovely family habit.",
+            correctFeedbackRu: "Отлично! 'You visit your grandmother every month' - милая семейная привычка.",
             incorrectFeedback: "Try again. 'Every month' should be at the end of the sentence.",
             incorrectFeedbackRu: "Попробуйте снова. 'Every month' должно быть в конце предложения."
         },
@@ -1223,46 +1223,46 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page8'] = {
             question: "Select the correct form with 'often':",
             questionRu: "Выберите правильную форму с 'often':",
             options: [
-                "She often consults external experts for complex problems.",
-                "She consults often external experts for complex problems.",
-                "Often she consults external experts for complex problems.",
-                "She consults external experts often for complex problems."
+                "She often asks her friends for help.",
+                "She asks often her friends for help.",
+                "Often she asks her friends for help.",
+                "She asks her friends often for help."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She often consults external experts for complex problems' - wise problem-solving approach.",
-            correctFeedbackRu: "Идеально! 'She often consults external experts for complex problems' - мудрый подход к решению проблем.",
-            incorrectFeedback: "Wrong. 'Often' belongs before the main verb 'consults'.",
-            incorrectFeedbackRu: "Неверно. 'Often' должно стоять перед основным глаголом 'consults'."
+            correctFeedback: "Perfect! 'She often asks her friends for help' - kind and simple habit.",
+            correctFeedbackRu: "Идеально! 'She often asks her friends for help' - доброе и простое поведение.",
+            incorrectFeedback: "Wrong. 'Often' belongs before the main verb 'asks'.",
+            incorrectFeedbackRu: "Неверно. 'Often' должно стоять перед основным глаголом 'asks'."
         },
         {
-            question: "Choose the correct sentence with 'during lunch breaks':",
-            questionRu: "Выберите правильное предложение с 'during lunch breaks':",
+            question: "Choose the correct sentence with 'during recess':",
+            questionRu: "Выберите правильное предложение с 'during recess':",
             options: [
-                "We discuss project updates during lunch breaks.",
-                "We discuss during lunch breaks project updates.",
-                "During lunch breaks we discuss project updates.",
-                "We during lunch breaks discuss project updates."
+                "We play football during recess.",
+                "We play during recess football.",
+                "During recess we play football.",
+                "We during recess play football."
             ],
             correctAnswer: 0,
-            correctFeedback: "Great! 'We discuss project updates during lunch breaks' - efficient time management practice.",
-            correctFeedbackRu: "Отлично! 'We discuss project updates during lunch breaks' - эффективная практика управления временем.",
-            incorrectFeedback: "Incorrect. 'During lunch breaks' should come at the end of the sentence.",
-            incorrectFeedbackRu: "Неправильно. 'During lunch breaks' должно стоять в конце предложения."
+            correctFeedback: "Great! 'We play football during recess' - fun school-day habit.",
+            correctFeedbackRu: "Отлично! 'We play football during recess' - весёлая привычка на перемене.",
+            incorrectFeedback: "Incorrect. 'During recess' should come at the end of the sentence.",
+            incorrectFeedbackRu: "Неправильно. 'During recess' должно стоять в конце предложения."
         },
         {
             question: "Select the correct form with 'never':",
             questionRu: "Выберите правильную форму с 'never':",
             options: [
-                "He never shares confidential information inappropriately.",
-                "He shares never confidential information inappropriately.",
-                "Never he shares confidential information inappropriately.",
-                "He shares confidential information never inappropriately."
+                "He never eats candy before dinner.",
+                "He eats never candy before dinner.",
+                "Never he eats candy before dinner.",
+                "He eats candy never before dinner."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'He never shares confidential information inappropriately' - perfect professional ethics.",
-            correctFeedbackRu: "Отлично! 'He never shares confidential information inappropriately' - идеальная профессиональная этика.",
-            incorrectFeedback: "Not correct. 'Never' should be before the main verb 'shares'.",
-            incorrectFeedbackRu: "Неправильно. 'Never' должно стоять перед основным глаголом 'shares'."
+            correctFeedback: "Excellent! 'He never eats candy before dinner' - sensible daily habit.",
+            correctFeedbackRu: "Отлично! 'He never eats candy before dinner' - разумная привычка.",
+            incorrectFeedback: "Not correct. 'Never' should be before the main verb 'eats'.",
+            incorrectFeedbackRu: "Неправильно. 'Never' должно стоять перед основным глаголом 'eats'."
         }
     ]
 };
@@ -1434,14 +1434,14 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page10'] = {
             question: "Choose the correct sentence with complex time combination:",
             questionRu: "Выберите правильное предложение со сложной временной комбинацией:",
             options: [
-                "I usually update my portfolio every six months.",
-                "I update usually my portfolio every six months.",
-                "Usually I update my portfolio every six months.",
-                "I update my portfolio usually every six months."
+                "I usually tidy my desk every weekend.",
+                "I tidy usually my desk every weekend.",
+                "Usually I tidy my desk every weekend.",
+                "I tidy my desk usually every weekend."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'I usually update my portfolio every six months' - perfect professional development routine.",
-            correctFeedbackRu: "Отлично! 'I usually update my portfolio every six months' - идеальная рутина профессионального развития.",
+            correctFeedback: "Excellent! 'I usually tidy my desk every weekend' - simple, tidy routine.",
+            correctFeedbackRu: "Отлично! 'I usually tidy my desk every weekend' - простая, аккуратная рутина.",
             incorrectFeedback: "Incorrect. 'Usually' goes before the main verb, time period at the end.",
             incorrectFeedbackRu: "Неправильно. 'Usually' ставится перед основным глаголом, период времени в конце."
         },
@@ -1449,14 +1449,14 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page10'] = {
             question: "Select the correct form with multiple time expressions:",
             questionRu: "Выберите правильную форму с множественными временными выражениями:",
             options: [
-                "She rarely schedules important calls on Friday afternoons.",
-                "She schedules rarely important calls on Friday afternoons.",
-                "Rarely she schedules important calls on Friday afternoons.",
-                "She schedules important calls rarely on Friday afternoons."
+                "She rarely does homework on Saturday mornings.",
+                "She does rarely homework on Saturday mornings.",
+                "Rarely she does homework on Saturday mornings.",
+                "She does homework rarely on Saturday mornings."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She rarely schedules important calls on Friday afternoons' - smart time management strategy.",
-            correctFeedbackRu: "Идеально! 'She rarely schedules important calls on Friday afternoons' - умная стратегия управления временем.",
+            correctFeedback: "Perfect! 'She rarely does homework on Saturday mornings' - simple weekend habit.",
+            correctFeedbackRu: "Идеально! 'She rarely does homework on Saturday mornings' - простая привычка на выходных.",
             incorrectFeedback: "Try again. 'Rarely' should come before the main verb 'schedules'.",
             incorrectFeedbackRu: "Попробуйте снова. 'Rarely' должно стоять перед основным глаголом 'schedules'."
         },
@@ -1479,14 +1479,14 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page10'] = {
             question: "Select the correct form with professional time expressions:",
             questionRu: "Выберите правильную форму с профессиональными временными выражениями:",
             options: [
-                "He often conducts performance reviews during quiet periods.",
-                "He conducts often performance reviews during quiet periods.",
-                "Often he conducts performance reviews during quiet periods.",
-                "He conducts performance reviews often during quiet periods."
+                "He often reads books during quiet afternoons.",
+                "He reads often books during quiet afternoons.",
+                "Often he reads books during quiet afternoons.",
+                "He reads books often during quiet afternoons."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'He often conducts performance reviews during quiet periods' - strategic management approach.",
-            correctFeedbackRu: "Отлично! 'He often conducts performance reviews during quiet periods' - стратегический управленческий подход.",
+            correctFeedback: "Excellent! 'He often reads books during quiet afternoons' - peaceful, simple habit.",
+            correctFeedbackRu: "Отлично! 'He often reads books during quiet afternoons' - спокойная, простая привычка.",
             incorrectFeedback: "Wrong. 'Often' should be before the main verb 'conducts'.",
             incorrectFeedbackRu: "Неверно. 'Often' должно стоять перед основным глаголом 'conducts'."
         },
@@ -1524,14 +1524,14 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page10'] = {
             question: "Choose the correct sentence with educational time expressions:",
             questionRu: "Выберите правильное предложение с образовательными временными выражениями:",
             options: [
-                "You usually attend professional conferences every other year.",
-                "You attend usually professional conferences every other year.",
-                "Usually you attend professional conferences every other year.",
-                "You attend professional conferences usually every other year."
+                "You usually visit the dentist every six months.",
+                "You visit usually the dentist every six months.",
+                "Usually you visit the dentist every six months.",
+                "You visit the dentist usually every six months."
             ],
             correctAnswer: 0,
-            correctFeedback: "Excellent! 'You usually attend professional conferences every other year' - smart continuing education strategy.",
-            correctFeedbackRu: "Отлично! 'You usually attend professional conferences every other year' - умная стратегия непрерывного образования.",
+            correctFeedback: "Excellent! 'You usually visit the dentist every six months' - healthy, simple habit.",
+            correctFeedbackRu: "Отлично! 'You usually visit the dentist every six months' - полезная, простая привычка.",
             incorrectFeedback: "Try again. 'Usually' should be before the main verb 'attend'.",
             incorrectFeedbackRu: "Попробуйте снова. 'Usually' должно стоять перед основным глаголом 'attend'."
         },
@@ -1539,14 +1539,14 @@ window.grammarExercises['tenses']['present-simple-time-expressions-page10'] = {
             question: "Select the correct form with financial time expressions:",
             questionRu: "Выберите правильную форму с финансовыми временными выражениями:",
             options: [
-                "She always reviews investment portfolios at year-end.",
-                "She reviews always investment portfolios at year-end.",
-                "Always she reviews investment portfolios at year-end.",
-                "She reviews investment portfolios always at year-end."
+                "She always feeds her fish at night.",
+                "She feeds always her fish at night.",
+                "Always she feeds her fish at night.",
+                "She feeds her fish always at night."
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'She always reviews investment portfolios at year-end' - disciplined financial management habit.",
-            correctFeedbackRu: "Идеально! 'She always reviews investment portfolios at year-end' - дисциплинированная привычка финансового управления.",
+            correctFeedback: "Perfect! 'She always feeds her fish at night' - caring, simple habit.",
+            correctFeedbackRu: "Идеально! 'She always feeds her fish at night' - заботливая, простая привычка.",
             incorrectFeedback: "Wrong. 'Always' belongs before the main verb 'reviews'.",
             incorrectFeedbackRu: "Неверно. 'Always' должно стоять перед основным глаголом 'reviews'."
         },
@@ -1957,7 +1957,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-gap-page4'] =
             questionRu: "Заполните предложение правильным временным выражением:",
             sentence: "Banks are typically closed ____.",
             correctAnswer: "on Sundays",
-            options: ["in the morning", "on Sundays", "at night", "on weekdays"],
+            options: ["in the morning", "on Sundays", "on Fridays", "on weekdays"],
             correctFeedback: "Correct! Use 'on Sundays' - banks are traditionally closed on Sundays.",
             correctFeedbackRu: "Правильно! Используйте 'on Sundays' - банки традиционно закрыты по воскресеньям.",
             incorrectFeedback: "Incorrect. Banks are typically closed 'on Sundays' - it's their rest day.",
@@ -2034,7 +2034,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-gap-page4'] =
             questionRu: "Заполните пропуск правильной временной ссылкой:",
             sentence: "Soccer matches are often played ____.",
             correctAnswer: "on Saturdays",
-            options: ["on Saturdays", "in the morning", "at midnight", "in the evening"],
+            options: ["on Saturdays", "before sunrise", "at midnight", "during breakfast"],
             correctFeedback: "Excellent! 'On Saturdays' is correct - weekend sports events are very common.",
             correctFeedbackRu: "Отлично! 'On Saturdays' правильно - выходные спортивные события очень распространены.",
             incorrectFeedback: "Try again. Soccer matches are often played 'on Saturdays'.",
@@ -2045,7 +2045,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-gap-page4'] =
             questionRu: "Заполните предложение подходящим временным выражением:",
             sentence: "Hospital emergency rooms are busiest ____.",
             correctAnswer: "at night",
-            options: ["on Mondays", "at night", "at the weekend", "in the morning"],
+            options: ["on Mondays", "at night", "in the morning", "in the afternoon"],
             correctFeedback: "Perfect! 'At night' is right - emergency rooms typically see more cases at night.",
             correctFeedbackRu: "Идеально! 'At night' правильно - отделения неотложной помощи обычно принимают больше случаев ночью.",
             incorrectFeedback: "Incorrect. Hospital emergency rooms are busiest 'at night'.",
@@ -2302,119 +2302,119 @@ window.grammarExercises['tenses']['present-simple-time-expressions-gap-page6'] =
 };
 
 /* ============================================
-Page 7: Professional and Business Time Expressions
+Page 7: Everyday Life Time Expressions
 ============================================ */
 window.grammarExercises['tenses']['present-simple-time-expressions-gap-page7'] = {
-    title: "Present Simple - Professional and Business Time Expressions", fillGaps: [
+    title: "Present Simple - Everyday Life Time Expressions", fillGaps: [
         {
             question: "Complete the sentence with the correct expression:",
             questionRu: "Заполните предложение правильным выражением:",
-            sentence: "Tax accountants work extra hours ____.",
-            correctAnswer: "every April",
-            options: ["never", "every April", "at midnight", "rarely"],
-            correctFeedback: "Correct! Use 'every April' - tax season requires extra work from accountants.",
-            correctFeedbackRu: "Правильно! Используйте 'every April' - налоговый сезон требует дополнительной работы от бухгалтеров.",
-            incorrectFeedback: "Incorrect. Tax accountants work extra hours 'every April' during tax season.",
-            incorrectFeedbackRu: "Неправильно. Налоговые бухгалтеры работают сверхурочно 'every April' в налоговый сезон."
+            sentence: "Farmers work extra hours ____.",
+            correctAnswer: "every autumn",
+            options: ["never", "every autumn", "at midnight", "rarely"],
+            correctFeedback: "Correct! Use 'every autumn' - harvest season means extra work for farmers.",
+            correctFeedbackRu: "Правильно! Используйте 'every autumn' - сезон урожая означает дополнительную работу для фермеров.",
+            incorrectFeedback: "Incorrect. Farmers work extra hours 'every autumn' during the harvest.",
+            incorrectFeedbackRu: "Неправильно. Фермеры работают сверхурочно 'every autumn' во время урожая."
         },
         {
             question: "Fill in the blank with the appropriate word:",
             questionRu: "Заполните пропуск подходящим словом:",
-            sentence: "Investment bankers ____ sleep more than five hours during busy periods.",
+            sentence: "New parents ____ sleep more than five hours during the first month.",
             correctAnswer: "rarely",
             options: ["always", "rarely", "usually", "often"],
-            correctFeedback: "Excellent! 'Rarely' is correct - investment banking demands extremely long hours.",
-            correctFeedbackRu: "Отлично! 'Rarely' правильно - инвестиционный банкинг требует чрезвычайно долгих часов.",
-            incorrectFeedback: "Try again. Investment bankers 'rarely' sleep more than five hours during busy periods.",
-            incorrectFeedbackRu: "Попробуйте снова. Инвестиционные банкиры 'rarely' спят больше пяти часов в напряженные периоды."
+            correctFeedback: "Excellent! 'Rarely' is correct - a new baby means very little sleep at first.",
+            correctFeedbackRu: "Отлично! 'Rarely' правильно - с новым малышом сна очень мало поначалу.",
+            incorrectFeedback: "Try again. New parents 'rarely' sleep more than five hours during the first month.",
+            incorrectFeedbackRu: "Попробуйте снова. Новые родители 'rarely' спят больше пяти часов в первый месяц."
         },
         {
             question: "Complete the sentence with the correct expression:",
             questionRu: "Заполните предложение правильным выражением:",
-            sentence: "Corporate executives attend board meetings ____.",
-            correctAnswer: "every quarter",
-            options: ["never", "at midnight", "every quarter", "every hour"],
-            correctFeedback: "Perfect! 'Every quarter' is right - board meetings typically occur quarterly.",
-            correctFeedbackRu: "Идеально! 'Every quarter' правильно - заседания совета директоров обычно проходят ежеквартально.",
-            incorrectFeedback: "Incorrect. Corporate executives attend board meetings 'every quarter'.",
-            incorrectFeedbackRu: "Неправильно. Корпоративные руководители посещают заседания совета директоров 'every quarter'."
+            sentence: "Our school holds a fire drill ____.",
+            correctAnswer: "every month",
+            options: ["never", "at midnight", "every month", "every hour"],
+            correctFeedback: "Perfect! 'Every month' is right - fire drills happen regularly at school.",
+            correctFeedbackRu: "Идеально! 'Every month' правильно - учебные тревоги проходят в школе регулярно.",
+            incorrectFeedback: "Incorrect. Our school holds a fire drill 'every month'.",
+            incorrectFeedbackRu: "Неправильно. Наша школа проводит учебную тревогу 'every month'."
         },
         {
             question: "Fill in the blank with the correct word:",
             questionRu: "Заполните пропуск правильным словом:",
-            sentence: "Quality control inspectors ____ approve products without thorough testing.",
+            sentence: "Good teachers ____ ignore students who need help.",
             correctAnswer: "never",
             options: ["often", "never", "usually", "always"],
-            correctFeedback: "Great! 'Never' fits - quality control requires complete testing protocols.",
-            correctFeedbackRu: "Отлично! 'Never' подходит - контроль качества требует полных протоколов тестирования.",
-            incorrectFeedback: "Try again. Quality control inspectors 'never' approve products without thorough testing.",
-            incorrectFeedbackRu: "Попробуйте снова. Инспекторы контроля качества 'never' одобряют продукты без тщательного тестирования."
+            correctFeedback: "Great! 'Never' fits - good teachers always help students in need.",
+            correctFeedbackRu: "Отлично! 'Never' подходит - хорошие учителя всегда помогают нуждающимся ученикам.",
+            incorrectFeedback: "Try again. Good teachers 'never' ignore students who need help.",
+            incorrectFeedbackRu: "Попробуйте снова. Хорошие учителя 'never' игнорируют учеников, которым нужна помощь."
         },
         {
             question: "Complete the sentence with the appropriate expression:",
             questionRu: "Заполните предложение подходящим выражением:",
-            sentence: "Software developers release major updates ____.",
+            sentence: "My favorite shop has a big sale ____.",
             correctAnswer: "every six months",
             options: ["every hour", "never", "every six months", "rarely"],
-            correctFeedback: "Excellent! 'Every six months' is correct - software follows regular update cycles.",
-            correctFeedbackRu: "Отлично! 'Every six months' правильно - программное обеспечение следует регулярным циклам обновления.",
-            incorrectFeedback: "Incorrect. Software developers release major updates 'every six months'.",
-            incorrectFeedbackRu: "Неправильно. Разработчики программного обеспечения выпускают крупные обновления 'every six months'."
+            correctFeedback: "Excellent! 'Every six months' is correct - the shop has regular sale cycles.",
+            correctFeedbackRu: "Отлично! 'Every six months' правильно - в магазине регулярные распродажи.",
+            incorrectFeedback: "Incorrect. My favorite shop has a big sale 'every six months'.",
+            incorrectFeedbackRu: "Неправильно. В моём любимом магазине распродажа 'every six months'."
         },
         {
             question: "Fill in the blank with the correct word:",
             questionRu: "Заполните пропуск правильным словом:",
-            sentence: "Successful entrepreneurs ____ give up when facing initial setbacks.",
+            sentence: "Good students ____ give up when homework is difficult.",
             correctAnswer: "rarely",
             options: ["always", "usually", "rarely", "often"],
-            correctFeedback: "Perfect! 'Rarely' is right - persistence is key to entrepreneurial success.",
-            correctFeedbackRu: "Идеально! 'Rarely' правильно - настойчивость ключ к предпринимательскому успеху.",
-            incorrectFeedback: "Try again. Successful entrepreneurs 'rarely' give up when facing initial setbacks.",
-            incorrectFeedbackRu: "Попробуйте снова. Успешные предприниматели 'rarely' сдаются при первых неудачах."
+            correctFeedback: "Perfect! 'Rarely' is right - good students keep trying when work is hard.",
+            correctFeedbackRu: "Идеально! 'Rarely' правильно - хорошие ученики продолжают стараться, когда трудно.",
+            incorrectFeedback: "Try again. Good students 'rarely' give up when homework is difficult.",
+            incorrectFeedbackRu: "Попробуйте снова. Хорошие ученики 'rarely' сдаются, когда домашняя работа трудная."
         },
         {
             question: "Complete the sentence with the correct expression:",
             questionRu: "Заполните предложение правильным выражением:",
-            sentence: "Human resources departments conduct employee reviews ____.",
+            sentence: "Our doctor checks our health ____.",
             correctAnswer: "every year",
             options: ["never", "every hour", "every year", "at midnight"],
-            correctFeedback: "Great! 'Every year' fits - annual performance reviews are standard practice.",
-            correctFeedbackRu: "Отлично! 'Every year' подходит - годовые оценки производительности стандартная практика.",
-            incorrectFeedback: "Incorrect. Human resources departments conduct employee reviews 'every year'.",
-            incorrectFeedbackRu: "Неправильно. Отделы кадров проводят оценки сотрудников 'every year'."
+            correctFeedback: "Great! 'Every year' fits - a yearly check-up is a healthy habit.",
+            correctFeedbackRu: "Отлично! 'Every year' подходит - ежегодный осмотр это полезная привычка.",
+            incorrectFeedback: "Incorrect. Our doctor checks our health 'every year'.",
+            incorrectFeedbackRu: "Неправильно. Наш врач проверяет наше здоровье 'every year'."
         },
         {
             question: "Fill in the blank with the appropriate word:",
             questionRu: "Заполните пропуск подходящим словом:",
-            sentence: "Professional consultants ____ charge reasonable fees for specialized expertise.",
+            sentence: "Good hairdressers ____ charge fair prices for haircuts.",
             correctAnswer: "usually",
             options: ["never", "usually", "rarely", "sometimes"],
-            correctFeedback: "Excellent! 'Usually' is correct - consultants typically price their expertise appropriately.",
-            correctFeedbackRu: "Отлично! 'Usually' правильно - консультанты обычно оценивают свой опыт соответственно.",
-            incorrectFeedback: "Try again. Professional consultants 'usually' charge reasonable fees for specialized expertise.",
-            incorrectFeedbackRu: "Попробуйте снова. Профессиональные консультанты 'usually' берут разумную плату за специализированный опыт."
+            correctFeedback: "Excellent! 'Usually' is correct - good hairdressers keep their prices fair.",
+            correctFeedbackRu: "Отлично! 'Usually' правильно - хорошие парикмахеры держат честные цены.",
+            incorrectFeedback: "Try again. Good hairdressers 'usually' charge fair prices for haircuts.",
+            incorrectFeedbackRu: "Попробуйте снова. Хорошие парикмахеры 'usually' берут честную цену за стрижку."
         },
         {
             question: "Complete the sentence with the correct expression:",
             questionRu: "Заполните предложение правильным выражением:",
-            sentence: "Financial markets close for trading ____.",
+            sentence: "Shops in our town close ____.",
             correctAnswer: "on holidays",
             options: ["every hour", "on holidays", "never", "rarely"],
-            correctFeedback: "Perfect! 'On holidays' is right - markets observe national holidays.",
-            correctFeedbackRu: "Идеально! 'On holidays' правильно - рынки соблюдают национальные праздники.",
-            incorrectFeedback: "Incorrect. Financial markets close for trading 'on holidays'.",
-            incorrectFeedbackRu: "Неправильно. Финансовые рынки закрываются для торговли 'on holidays'."
+            correctFeedback: "Perfect! 'On holidays' is right - shops close for public holidays.",
+            correctFeedbackRu: "Идеально! 'On holidays' правильно - магазины закрываются на праздники.",
+            incorrectFeedback: "Incorrect. Shops in our town close 'on holidays'.",
+            incorrectFeedbackRu: "Неправильно. Магазины в нашем городе закрываются 'on holidays'."
         },
         {
             question: "Fill in the blank with the correct word:",
             questionRu: "Заполните пропуск правильным словом:",
-            sentence: "Project managers ____ track progress and adjust timelines as needed.",
+            sentence: "Good coaches ____ watch the team's progress and change training plans.",
             correctAnswer: "often",
             options: ["never", "rarely", "often", "sometimes"],
-            correctFeedback: "Great! 'Often' fits - project management requires frequent monitoring and adjustments.",
-            correctFeedbackRu: "Отлично! 'Often' подходит - управление проектами требует частого мониторинга и корректировок.",
-            incorrectFeedback: "Try again. Project managers 'often' track progress and adjust timelines as needed.",
-            incorrectFeedbackRu: "Попробуйте снова. Менеджеры проектов 'often' отслеживают прогресс и корректируют сроки по необходимости."
+            correctFeedback: "Great! 'Often' fits - good coaches pay close attention to their team.",
+            correctFeedbackRu: "Отлично! 'Often' подходит - хорошие тренеры внимательно следят за своей командой.",
+            incorrectFeedback: "Try again. Good coaches 'often' watch the team's progress and change training plans.",
+            incorrectFeedbackRu: "Попробуйте снова. Хорошие тренеры 'often' следят за прогрессом команды и меняют план тренировок."
         }
     ]
 };

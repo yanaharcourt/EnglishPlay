@@ -2170,7 +2170,6 @@ window.grammarExercises['reported']['reporting-questions-gap-page9'] = {
         {
             question: "Complete the reported question:",
             questionRu: "Заполните косвенный вопрос:",
-            questionRu: "Заполните косвенный вопрос:",
             sentence: "Direct: 'Which train goes to Manchester?' → She asked which train ____ to Manchester.",
             correctAnswer: "went",
             options: ["went", "goes", "does go", "has gone"],
@@ -2678,7 +2677,6 @@ window.grammarExercises['reported']['reporting-questions-sentence-page3'] = {
         },
         {
             question: "Form a correct reported question using these words:",
-            questionRu: "Составьте правильный косвенный вопрос, используя эти слова:",
             questionRu: "Составьте правильный косвенный вопрос, используя эти слова:",
             words: ["She", "asked", "me", "what", "my", "main", "responsibilities", "were."],
             correctAnswer: "She asked me what my main responsibilities were.",
@@ -3194,7 +3192,6 @@ window.grammarExercises['reported']['reporting-questions-sentence-page8'] = {
         },
         {
             question: "Form a correct reported question using these words:",
-            questionRu: "Составьте правильный косвенный вопрос, используя эти слова:",
             questionRu: "Составьте правильный косвенный вопрос, используя эти слова:",
             words: ["He", "asked", "whether", "he", "had", "to", "resubmit", "the", "application."],
             correctAnswer: "He asked whether he had to resubmit the application.",

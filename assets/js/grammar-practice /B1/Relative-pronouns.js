@@ -1362,7 +1362,7 @@ window.grammarExercises['relative']['relative-pronouns-page10'] = {
 // ============================================================
 // PAGE 1 — who & which: People and Things (Defining)
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page1'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page1'] = {
     title: "Relative Pronouns – Who & Which: People and Things",
     fillGaps: [
         {
@@ -1423,46 +1423,46 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page1'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The contract ____ they signed last month comes into effect next week.",
+            sentence: "The photo ____ they took last summer is still on the wall in the kitchen.",
             correctAnswer: "which",
             options: ["which", "who", "whose", "when"],
-            correctFeedback: "Correct! 'Which' is used for a contract — a thing (a document). The clause identifies which contract comes into effect.",
-            correctFeedbackRu: "Правильно! 'Which' используется для контракта — предмета (документа). Придаточное указывает, какой контракт вступает в силу.",
-            incorrectFeedback: "Try again. Use 'which' for documents and objects. A contract is a thing, not a person.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which' для документов и объектов. Контракт — это предмет, а не человек."
+            correctFeedback: "Correct! 'Which' is used for a photo — a thing. The clause identifies which photo is on the wall.",
+            correctFeedbackRu: "Правильно! 'Which' используется для фотографии — предмета. Придаточное указывает, какая фотография висит на стене.",
+            incorrectFeedback: "Try again. Use 'which' for things like photos and objects. A photo is a thing, not a person.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'which' для предметов, таких как фотографии и вещи. Фотография — это предмет, а не человек."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The lecturer ____ teaches Advanced Statistics is also a published researcher.",
+            sentence: "The teacher ____ teaches our English class also writes children's books.",
             correctAnswer: "who",
             options: ["who", "which", "where", "whom"],
-            correctFeedback: "Correct! 'Who' is used for the lecturer — a person. This is a defining clause identifying which lecturer is also a researcher.",
-            correctFeedbackRu: "Правильно! 'Who' используется для преподавателя — человека. Это ограничительное придаточное, указывающее, какой преподаватель также является исследователем.",
-            incorrectFeedback: "Try again. A lecturer is a person. Use 'who' for people in defining relative clauses.",
-            incorrectFeedbackRu: "Попробуйте снова. Преподаватель — это человек. Используйте 'who' для людей в ограничительных придаточных."
+            correctFeedback: "Correct! 'Who' is used for the teacher — a person. This is a defining clause identifying which teacher also writes books.",
+            correctFeedbackRu: "Правильно! 'Who' используется для учителя — человека. Это ограничительное придаточное, указывающее, какой учитель также пишет книги.",
+            incorrectFeedback: "Try again. A teacher is a person. Use 'who' for people in defining relative clauses.",
+            incorrectFeedbackRu: "Попробуйте снова. Учитель — это человек. Используйте 'who' для людей в ограничительных придаточных."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The proposal ____ the team presented was rejected by the board of directors.",
+            sentence: "The idea ____ the students suggested was rejected by the head teacher.",
             correctAnswer: "which",
             options: ["which", "who", "whose", "where"],
-            correctFeedback: "Correct! 'Which' is used for a proposal — a thing. The clause 'which the team presented' identifies which proposal was rejected.",
-            correctFeedbackRu: "Правильно! 'Which' используется для предложения — предмета. Придаточное 'which the team presented' указывает, какое предложение было отклонено.",
-            incorrectFeedback: "Try again. A proposal is a thing — use 'which'. 'Who' is reserved for people only.",
-            incorrectFeedbackRu: "Попробуйте снова. Предложение — это предмет — используйте 'which'. 'Who' используется только для людей."
+            correctFeedback: "Correct! 'Which' is used for an idea — a thing. The clause 'which the students suggested' identifies which idea was rejected.",
+            correctFeedbackRu: "Правильно! 'Which' используется для идеи — предмета. Придаточное 'which the students suggested' указывает, какая идея была отклонена.",
+            incorrectFeedback: "Try again. An idea is a thing — use 'which'. 'Who' is reserved for people only.",
+            incorrectFeedbackRu: "Попробуйте снова. Идея — это предмет — используйте 'which'. 'Who' используется только для людей."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The architect ____ won the competition last year has been commissioned for a new project.",
+            sentence: "The artist ____ won the competition last year has been asked to paint a new mural.",
             correctAnswer: "who",
             options: ["who", "which", "whose", "when"],
-            correctFeedback: "Correct! An architect is a person, so 'who' is used. The defining clause identifies which architect has been commissioned.",
-            correctFeedbackRu: "Правильно! Архитектор — это человек, поэтому используется 'who'. Ограничительное придаточное указывает, какой архитектор получил заказ.",
-            incorrectFeedback: "Try again. An architect is a person. Always use 'who' for people, never 'which'.",
-            incorrectFeedbackRu: "Попробуйте снова. Архитектор — это человек. Всегда используйте 'who' для людей, никогда 'which'."
+            correctFeedback: "Correct! An artist is a person, so 'who' is used. The defining clause identifies which artist has been asked to paint the mural.",
+            correctFeedbackRu: "Правильно! Художник — это человек, поэтому используется 'who'. Ограничительное придаточное указывает, какого художника попросили нарисовать мурал.",
+            incorrectFeedback: "Try again. An artist is a person. Always use 'who' for people, never 'which'.",
+            incorrectFeedbackRu: "Попробуйте снова. Художник — это человек. Всегда используйте 'who' для людей, никогда 'which'."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
@@ -1481,7 +1481,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page1'] = {
 // ============================================================
 // PAGE 2 — 'that' in Defining Relative Clauses
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page2'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page2'] = {
     title: "Relative Pronouns – 'That' in Defining Clauses",
     fillGaps: [
         {
@@ -1531,7 +1531,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page2'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The only solution ____ makes sense in this situation is to renegotiate the terms.",
+            sentence: "The only plan ____ makes sense in this situation is to leave earlier tomorrow.",
             correctAnswer: "that",
             options: ["that", "which", "who", "whom"],
             correctFeedback: "Correct! After 'the only', we strongly prefer 'that' in defining relative clauses. It is the standard grammar choice.",
@@ -1564,7 +1564,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page2'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "Nothing ____ she said at the press conference convinced the journalists.",
+            sentence: "Nothing ____ she said during the interview convinced her boss.",
             correctAnswer: "that",
             options: ["that", "which", "who", "whose"],
             correctFeedback: "Correct! After 'nothing', use 'that'. This rule applies to all indefinite pronouns: nothing, something, everything, anything.",
@@ -1600,7 +1600,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page2'] = {
 // ============================================================
 // PAGE 3 — 'whose' (Possession)
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page3'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page3'] = {
     title: "Relative Pronouns – 'Whose': Possession",
     fillGaps: [
         {
@@ -1639,13 +1639,13 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page3'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "He works for a multinational corporation ____ headquarters are based in Frankfurt.",
+            sentence: "He works for a company ____ main office is based in Manchester.",
             correctAnswer: "whose",
             options: ["whose", "which", "who", "that"],
-            correctFeedback: "Correct! 'Whose' is used for organisations as well as people. The headquarters belong to the corporation.",
-            correctFeedbackRu: "Правильно! 'Whose' используется для организаций, а также для людей. Штаб-квартира принадлежит корпорации.",
-            incorrectFeedback: "Try again. 'Whose' can be used for organisations and companies. The headquarters belong to the corporation.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Whose' можно использовать для организаций и компаний. Штаб-квартира принадлежит корпорации."
+            correctFeedback: "Correct! 'Whose' is used for organisations as well as people. The main office belongs to the company.",
+            correctFeedbackRu: "Правильно! 'Whose' используется для организаций, а также для людей. Главный офис принадлежит компании.",
+            incorrectFeedback: "Try again. 'Whose' can be used for organisations and companies. The main office belongs to the company.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Whose' можно использовать для организаций и компаний. Главный офис принадлежит компании."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
@@ -1661,7 +1661,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page3'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The investigative journalist ____ article exposed the corruption won a major award.",
+            sentence: "The journalist ____ article about the school won a local award.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
             correctFeedback: "Correct! 'Whose article' means the article belongs to the journalist. This is a defining relative clause using 'whose' for possession.",
@@ -1694,13 +1694,13 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page3'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The politician ____ integrity has never been questioned is running for president.",
+            sentence: "The shop assistant ____ kindness we all remember is retiring next month.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whose integrity' means the integrity belongs to the politician. This is a defining clause using possessive 'whose'.",
-            correctFeedbackRu: "Правильно! 'Whose integrity' означает, что честность принадлежит политику (является его качеством). Это ограничительное придаточное с притяжательным 'whose'.",
-            incorrectFeedback: "Try again. Use 'whose' + noun to show that a quality or possession belongs to the person. 'Whose integrity' = the politician's integrity.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'whose' + существительное, чтобы показать, что качество или предмет принадлежат человеку. 'Whose integrity' = честность политика."
+            correctFeedback: "Correct! 'Whose kindness' means the kindness belongs to the shop assistant. This is a defining clause using possessive 'whose'.",
+            correctFeedbackRu: "Правильно! 'Whose kindness' означает, что доброта принадлежит продавцу (является его качеством). Это ограничительное придаточное с притяжательным 'whose'.",
+            incorrectFeedback: "Try again. Use 'whose' + noun to show that a quality or possession belongs to the person. 'Whose kindness' = the shop assistant's kindness.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'whose' + существительное, чтобы показать, что качество или предмет принадлежат человеку. 'Whose kindness' = доброта продавца."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
@@ -1719,24 +1719,24 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page3'] = {
 // ============================================================
 // PAGE 4 — 'where' and 'when'
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page4'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page4'] = {
     title: "Relative Pronouns – 'Where' and 'When'",
     fillGaps: [
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "That is the laboratory ____ the researchers made their groundbreaking discovery.",
+            sentence: "That is the classroom ____ the students did their science project.",
             correctAnswer: "where",
             options: ["where", "which", "when", "who"],
-            correctFeedback: "Correct! 'Where' is used for places. A laboratory is a place, so 'where' is correct. 'Where' = 'in which'.",
-            correctFeedbackRu: "Правильно! 'Where' используется для мест. Лаборатория — это место, поэтому 'where' верно. 'Where' = 'in which'.",
-            incorrectFeedback: "Try again. A laboratory is a place — use 'where'. Remember: 'where' = 'in which' for places.",
-            incorrectFeedbackRu: "Попробуйте снова. Лаборатория — это место — используйте 'where'. Помните: 'where' = 'in which' для мест."
+            correctFeedback: "Correct! 'Where' is used for places. A classroom is a place, so 'where' is correct. 'Where' = 'in which'.",
+            correctFeedbackRu: "Правильно! 'Where' используется для мест. Класс — это место, поэтому 'where' верно. 'Where' = 'in which'.",
+            incorrectFeedback: "Try again. A classroom is a place — use 'where'. Remember: 'where' = 'in which' for places.",
+            incorrectFeedbackRu: "Попробуйте снова. Класс — это место — используйте 'where'. Помните: 'where' = 'in which' для мест."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "I clearly remember the afternoon ____ we received the news about the redundancies.",
+            sentence: "I clearly remember the afternoon ____ we heard the news about the school trip.",
             correctAnswer: "when",
             options: ["when", "where", "which", "that"],
             correctFeedback: "Correct! 'Afternoon' is a time expression, so 'when' is used. 'When' = 'at which' / 'on which' for time expressions.",
@@ -1758,13 +1758,13 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page4'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "There are certain periods ____ the demand for energy is significantly higher.",
+            sentence: "There are certain times ____ the shop is much busier than usual.",
             correctAnswer: "when",
             options: ["when", "where", "which", "who"],
-            correctFeedback: "Correct! 'Periods' are time expressions, so 'when' is correct. The clause describes what happens during those periods.",
-            correctFeedbackRu: "Правильно! 'Periods' — временные выражения, поэтому 'when' верно. Придаточное описывает, что происходит в эти периоды.",
-            incorrectFeedback: "Try again. 'Periods' refers to time — use 'when'. Common time nouns with 'when': period, moment, day, year, season.",
-            incorrectFeedbackRu: "Попробуйте снова. 'Periods' относится к времени — используйте 'when'. Распространённые временные существительные с 'when': period, moment, day, year, season."
+            correctFeedback: "Correct! 'Times' are time expressions, so 'when' is correct. The clause describes what happens during those times.",
+            correctFeedbackRu: "Правильно! 'Times' — временные выражения, поэтому 'when' верно. Придаточное описывает, что происходит в это время.",
+            incorrectFeedback: "Try again. 'Times' refers to time — use 'when'. Common time nouns with 'when': time, moment, day, year, season.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Times' относится к времени — используйте 'when'. Распространённые временные существительные с 'when': time, moment, day, year, season."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
@@ -1838,24 +1838,24 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page4'] = {
 // ============================================================
 // PAGE 5 — 'whom' (Formal Object Pronoun)
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page5'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page5'] = {
     title: "Relative Pronouns – 'Whom': Formal Object Form",
     fillGaps: [
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The consultant ____ we hired to restructure the department has extensive experience.",
+            sentence: "The friend ____ we invited to the party arrived an hour early.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whom' is used because the consultant is the object of 'hired'. We hired the consultant — so the consultant is the object of the verb.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что консультант является дополнением при 'hired'. Мы наняли консультанта — значит, консультант является дополнением глагола.",
-            incorrectFeedback: "Try again. Test: 'we hired him/her' — the person is the object, so use 'whom'. 'Whom' is the object form of 'who'.",
-            incorrectFeedbackRu: "Попробуйте снова. Проверьте: 'we hired him/her' — человек является дополнением, поэтому используйте 'whom'. 'Whom' — объектная форма 'who'."
+            correctFeedback: "Correct! 'Whom' is used because the friend is the object of 'invited'. We invited the friend — so the friend is the object of the verb.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что друг является дополнением при 'invited'. Мы пригласили друга — значит, друг является дополнением глагола.",
+            incorrectFeedback: "Try again. Test: 'we invited him/her' — the person is the object, so use 'whom'. 'Whom' is the object form of 'who'.",
+            incorrectFeedbackRu: "Попробуйте снова. Проверьте: 'we invited him/her' — человек является дополнением, поэтому используйте 'whom'. 'Whom' — объектная форма 'who'."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The ambassador to ____ the letter was addressed replied within two days.",
+            sentence: "The teacher to ____ the letter was addressed replied within two days.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
             correctFeedback: "Correct! After a preposition ('to'), we must use 'whom' for people. 'To whom' is the formal structure — 'to who' is incorrect.",
@@ -1866,18 +1866,18 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page5'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The witness ____ the police had interviewed three times changed her story completely.",
+            sentence: "The customer ____ the shop assistant had called three times finally answered the phone.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! 'Whom' is used because the witness is the object of 'interviewed'. The police interviewed her — she is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что свидетель является дополнением при 'interviewed'. Полиция допрашивала её — она является дополнением.",
-            incorrectFeedback: "Try again. The police interviewed the witness — she is the object. When the person is the object, use 'whom'.",
-            incorrectFeedbackRu: "Попробуйте снова. Полиция допрашивала свидетеля — она является дополнением. Когда человек является дополнением, используйте 'whom'."
+            correctFeedback: "Correct! 'Whom' is used because the customer is the object of 'called'. The shop assistant called her — she is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что покупательница является дополнением при 'called'. Продавец звонил ей — она является дополнением.",
+            incorrectFeedback: "Try again. The shop assistant called the customer — she is the object. When the person is the object, use 'whom'.",
+            incorrectFeedbackRu: "Попробуйте снова. Продавец звонил покупательнице — она является дополнением. Когда человек является дополнением, используйте 'whom'."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The mentor by ____ she was guided throughout her career passed away last year.",
+            sentence: "The coach by ____ she was trained throughout her childhood retired last year.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
             correctFeedback: "Correct! After the preposition 'by', we use 'whom' for people. 'By whom' is the formal preposition + relative pronoun structure.",
@@ -1888,40 +1888,40 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page5'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The keynote speaker, ____ I had greatly admired for years, was even more impressive in person.",
+            sentence: "My favourite singer, ____ I had admired for years, was even friendlier in person.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whom' is used in a non-defining clause (note the commas). I had admired the speaker — she/he is the object of 'admired'.",
-            correctFeedbackRu: "Правильно! 'Whom' используется в неограничительном придаточном (обратите внимание на запятые). Я восхищался докладчиком — он/она является дополнением при 'admired'.",
-            incorrectFeedback: "Try again. The speaker is the object of 'admired' (I admired him/her). Use 'whom'. Note: 'that' cannot be used here because of the commas.",
-            incorrectFeedbackRu: "Попробуйте снова. Докладчик является дополнением при 'admired' (I admired him/her). Используйте 'whom'. Примечание: 'that' нельзя использовать здесь из-за запятых."
+            correctFeedback: "Correct! 'Whom' is used in a non-defining clause (note the commas). I had admired the singer — she/he is the object of 'admired'.",
+            correctFeedbackRu: "Правильно! 'Whom' используется в неограничительном придаточном (обратите внимание на запятые). Я восхищался певцом — он/она является дополнением при 'admired'.",
+            incorrectFeedback: "Try again. The singer is the object of 'admired' (I admired him/her). Use 'whom'. Note: 'that' cannot be used here because of the commas.",
+            incorrectFeedbackRu: "Попробуйте снова. Певец является дополнением при 'admired' (I admired him/her). Используйте 'whom'. Примечание: 'that' нельзя использовать здесь из-за запятых."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The CEO, with ____ I had a lengthy discussion about the merger, seemed very open to compromise.",
+            sentence: "My neighbour, with ____ I had a long chat about the weather, seemed very friendly.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! After the preposition 'with', we use 'whom' for people. This is the formal preposition + whom structure used in professional writing.",
-            correctFeedbackRu: "Правильно! После предлога 'with' для людей используем 'whom'. Это формальная структура предлог + whom, используемая в деловой письменной речи.",
+            correctFeedback: "Correct! After the preposition 'with', we use 'whom' for people. This is the formal preposition + whom structure.",
+            correctFeedbackRu: "Правильно! После предлога 'with' для людей используем 'whom'. Это формальная структура предлог + whom.",
             incorrectFeedback: "Try again. After 'with' + person, use 'whom'. 'With whom I had a discussion' is the correct formal structure.",
             incorrectFeedbackRu: "Попробуйте снова. После 'with' + человек используйте 'whom'. 'With whom I had a discussion' — правильная формальная структура."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The therapist ____ my doctor referred me to has a very long waiting list.",
+            sentence: "The dentist ____ my doctor referred me to has a very long waiting list.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "where"],
-            correctFeedback: "Correct! 'Whom' is used because the therapist is the object of 'referred to'. My doctor referred me to the therapist — the therapist is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что терапевт является дополнением при 'referred to'. Мой доктор направил меня к терапевту — терапевт является дополнением.",
-            incorrectFeedback: "Try again. The doctor referred me to the therapist — the therapist is the object. Use 'whom' for the object form in formal English.",
-            incorrectFeedbackRu: "Попробуйте снова. Доктор направил меня к терапевту — терапевт является дополнением. Используйте 'whom' для объектной формы в формальном английском."
+            correctFeedback: "Correct! 'Whom' is used because the dentist is the object of 'referred to'. My doctor referred me to the dentist — the dentist is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что стоматолог является дополнением при 'referred to'. Мой доктор направил меня к стоматологу — стоматолог является дополнением.",
+            incorrectFeedback: "Try again. The doctor referred me to the dentist — the dentist is the object. Use 'whom' for the object form in formal English.",
+            incorrectFeedbackRu: "Попробуйте снова. Доктор направил меня к стоматологу — стоматолог является дополнением. Используйте 'whom' для объектной формы в формальном английском."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The author about ____ we had been reading in class agreed to give an interview.",
+            sentence: "The footballer about ____ we had been talking in class agreed to give an interview.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
             correctFeedback: "Correct! After the preposition 'about', we use 'whom' for people. 'About whom' is the correct formal structure.",
@@ -1932,18 +1932,18 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page5'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The delegates ____ the committee had invited came from over thirty different countries.",
+            sentence: "The guests ____ my parents had invited came from all over the country.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! 'Whom' is used because the delegates are the object of 'invited'. The committee invited them — they are the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что делегаты являются дополнением при 'invited'. Комитет пригласил их — они являются дополнением.",
-            incorrectFeedback: "Try again. The committee invited the delegates — they are the object. Use 'whom' when the person is the object of the verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Комитет пригласил делегатов — они являются дополнением. Используйте 'whom', когда человек является дополнением глагола."
+            correctFeedback: "Correct! 'Whom' is used because the guests are the object of 'invited'. My parents invited them — they are the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что гости являются дополнением при 'invited'. Мои родители пригласили их — они являются дополнением.",
+            incorrectFeedback: "Try again. My parents invited the guests — they are the object. Use 'whom' when the person is the object of the verb.",
+            incorrectFeedbackRu: "Попробуйте снова. Мои родители пригласили гостей — они являются дополнением. Используйте 'whom', когда человек является дополнением глагола."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "My supervisor, for ____ I have a great deal of respect, always gives constructive feedback.",
+            sentence: "My teacher, for ____ I have a great deal of respect, always gives helpful feedback.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
             correctFeedback: "Correct! After the preposition 'for', we use 'whom' for people. 'For whom I have respect' is the formal structure. Note: 'that' cannot be used after commas.",
@@ -1957,7 +1957,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page5'] = {
 // ============================================================
 // PAGE 6 — Defining vs Non-defining: Choosing the Right Pronoun
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page6'] = {
     title: "Relative Pronouns – Defining vs Non-defining Clauses",
     fillGaps: [
         {
@@ -1974,7 +1974,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "His new novel, ____ has already topped the bestseller lists, deals with political corruption.",
+            sentence: "His new novel, ____ has already topped the bestseller lists, is about a family's life in the countryside.",
             correctAnswer: "which",
             options: ["which", "that", "who", "whose"],
             correctFeedback: "Correct! This is a non-defining clause (note the commas). The novel is already identified, so 'which' is correct. 'That' cannot be used in non-defining clauses.",
@@ -1985,22 +1985,22 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The employees ____ refuse to comply with the new regulations will face disciplinary action.",
+            sentence: "The workers ____ refuse to follow the new safety rules will face a warning.",
             correctAnswer: "who",
             options: ["who", "which", "whose", "whom"],
-            correctFeedback: "Correct! This is a defining relative clause. 'Who' is used for people — it identifies which employees will face action.",
-            correctFeedbackRu: "Правильно! Это ограничительное придаточное. 'Who' используется для людей — оно указывает, какие сотрудники столкнутся с дисциплинарными мерами.",
-            incorrectFeedback: "Try again. Use 'who' for people in defining relative clauses. The clause identifies which employees will face action.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте 'who' для людей в ограничительных придаточных. Придаточное указывает, какие сотрудники столкнутся с мерами."
+            correctFeedback: "Correct! This is a defining relative clause. 'Who' is used for people — it identifies which workers will face a warning.",
+            correctFeedbackRu: "Правильно! Это ограничительное придаточное. 'Who' используется для людей — оно указывает, какие рабочие получат предупреждение.",
+            incorrectFeedback: "Try again. Use 'who' for people in defining relative clauses. The clause identifies which workers will face a warning.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте 'who' для людей в ограничительных придаточных. Придаточное указывает, какие рабочие получат предупреждение."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "Dr Yamamoto, ____ has spent thirty years studying marine biology, will deliver the opening lecture.",
+            sentence: "Mr Ahmed, ____ has spent thirty years teaching at our school, will give the first speech.",
             correctAnswer: "who",
             options: ["who", "which", "that", "whose"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). Dr Yamamoto is already identified by name, so 'who' adds extra information. 'That' cannot be used here.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Доктор Ямамото уже определён по имени, поэтому 'who' добавляет дополнительную информацию. 'That' нельзя использовать здесь.",
+            correctFeedback: "Correct! This is a non-defining clause (commas). Mr Ahmed is already identified by name, so 'who' adds extra information. 'That' cannot be used here.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Мистер Ахмед уже определён по имени, поэтому 'who' добавляет дополнительную информацию. 'That' нельзя использовать здесь.",
             incorrectFeedback: "Try again. The commas indicate a non-defining clause about a person — use 'who'. 'That' cannot be used after commas.",
             incorrectFeedbackRu: "Попробуйте снова. Запятые указывают на неограничительное придаточное о человеке — используйте 'who'. 'That' нельзя использовать после запятых."
         },
@@ -2018,11 +2018,11 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The new headquarters, ____ cost over fifty million pounds to build, opened to great fanfare.",
+            sentence: "The new sports centre, ____ cost a lot of money to build, opened with a big celebration.",
             correctAnswer: "which",
             options: ["which", "that", "who", "where"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). The headquarters are already identified, so 'which' is correct. 'That' is not allowed in non-defining clauses.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Штаб-квартира уже определена, поэтому 'which' верно. 'That' не разрешено в неограничительных придаточных.",
+            correctFeedback: "Correct! This is a non-defining clause (commas). The sports centre is already identified, so 'which' is correct. 'That' is not allowed in non-defining clauses.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Спортивный центр уже определён, поэтому 'which' верно. 'That' не разрешено в неограничительных придаточных.",
             incorrectFeedback: "Try again. The commas indicate a non-defining clause — use 'which' for things. 'That' is NEVER used in non-defining clauses.",
             incorrectFeedbackRu: "Попробуйте снова. Запятые указывают на неограничительное придаточное — для предметов используйте 'which'. 'That' НИКОГДА не используется в неограничительных придаточных."
         },
@@ -2040,18 +2040,18 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "Professor Chen, ____ research into artificial intelligence is internationally recognised, has joined our faculty.",
+            sentence: "Mrs Green, ____ cooking is famous in our neighbourhood, has joined our school as a helper.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). 'Whose research' shows the research belongs to Professor Chen. 'Whose' + noun = possession.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). 'Whose research' показывает, что исследование принадлежит профессору Чэну. 'Whose' + существительное = принадлежность.",
-            incorrectFeedback: "Try again. The research belongs to Professor Chen — use 'whose'. Note that 'that' cannot be used after commas.",
-            incorrectFeedbackRu: "Попробуйте снова. Исследование принадлежит профессору Чэну — используйте 'whose'. Обратите внимание, что 'that' нельзя использовать после запятых."
+            correctFeedback: "Correct! This is a non-defining clause (commas). 'Whose cooking' shows the cooking belongs to Mrs Green. 'Whose' + noun = possession.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). 'Whose cooking' показывает, что готовка принадлежит миссис Грин. 'Whose' + существительное = принадлежность.",
+            incorrectFeedback: "Try again. The cooking belongs to Mrs Green — use 'whose'. Note that 'that' cannot be used after commas.",
+            incorrectFeedbackRu: "Попробуйте снова. Готовка принадлежит миссис Грин — используйте 'whose'. Обратите внимание, что 'that' нельзя использовать после запятых."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The only argument ____ really convinced the board was the financial one.",
+            sentence: "The only reason ____ really convinced my parents was the price.",
             correctAnswer: "that",
             options: ["that", "which", "who", "whose"],
             correctFeedback: "Correct! After 'the only', we use 'that'. This is a defining clause and 'that' is the standard choice after 'the only'.",
@@ -2062,11 +2062,11 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The climate summit, ____ was attended by representatives from 150 nations, produced a landmark agreement.",
+            sentence: "The school concert, ____ was attended by parents from the whole town, raised money for new books.",
             correctAnswer: "which",
             options: ["which", "that", "who", "when"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). The summit is already identified, so 'which' is correct. 'That' is not used in non-defining clauses.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Саммит уже определён, поэтому 'which' верно. 'That' не используется в неограничительных придаточных.",
+            correctFeedback: "Correct! This is a non-defining clause (commas). The concert is already identified, so 'which' is correct. 'That' is not used in non-defining clauses.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Концерт уже определён, поэтому 'which' верно. 'That' не используется в неограничительных придаточных.",
             incorrectFeedback: "Try again. Commas = non-defining clause. Use 'which' for things in non-defining clauses. 'That' is not allowed with commas.",
             incorrectFeedbackRu: "Попробуйте снова. Запятые = неограничительное придаточное. В неограничительных придаточных для предметов используйте 'which'. 'That' не допускается с запятыми."
         }
@@ -2076,7 +2076,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page6'] = {
 // ============================================================
 // PAGE 7 — Mixed Relative Pronouns
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page7'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page7'] = {
     title: "Relative Pronouns – Mixed Practice",
     fillGaps: [
         {
@@ -2115,7 +2115,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The decade ____ globalisation accelerated most rapidly brought enormous economic changes.",
+            sentence: "The decade ____ mobile phones became popular brought big changes to everyday life.",
             correctAnswer: "when",
             options: ["when", "where", "which", "whose"],
             correctFeedback: "Correct! 'Decade' is a time expression, so 'when' is used. The clause describes what happened during that specific decade.",
@@ -2126,18 +2126,18 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "I work for a start-up ____ innovative approach to data storage has attracted major investors.",
+            sentence: "I work for a small bakery ____ friendly service has attracted many new customers.",
             correctAnswer: "whose",
             options: ["whose", "which", "who", "that"],
-            correctFeedback: "Correct! 'Whose innovative approach' shows the approach belongs to the start-up. 'Whose' is used for organisations as well as people.",
-            correctFeedbackRu: "Правильно! 'Whose innovative approach' показывает, что подход принадлежит стартапу. 'Whose' используется для организаций, а также для людей.",
-            incorrectFeedback: "Try again. The approach belongs to the start-up — use 'whose'. 'Whose' works for organisations and companies.",
-            incorrectFeedbackRu: "Попробуйте снова. Подход принадлежит стартапу — используйте 'whose'. 'Whose' работает для организаций и компаний."
+            correctFeedback: "Correct! 'Whose friendly service' shows the service belongs to the bakery. 'Whose' is used for organisations as well as people.",
+            correctFeedbackRu: "Правильно! 'Whose friendly service' показывает, что обслуживание принадлежит пекарне. 'Whose' используется для организаций, а также для людей.",
+            incorrectFeedback: "Try again. The service belongs to the bakery — use 'whose'. 'Whose' works for organisations and companies.",
+            incorrectFeedbackRu: "Попробуйте снова. Обслуживание принадлежит пекарне — используйте 'whose'. 'Whose' работает для организаций и компаний."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The charity he set up to help homeless veterans, ____ has raised over two million pounds, is now expanding.",
+            sentence: "The charity he set up to help stray animals, ____ has raised a lot of money, is now expanding.",
             correctAnswer: "which",
             options: ["which", "that", "who", "whose"],
             correctFeedback: "Correct! This is a non-defining clause (commas). The charity is already identified, so 'which' is used. 'That' cannot be used after commas.",
@@ -2159,7 +2159,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page7'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The volunteer ____ efforts contributed most to the project received a special commendation.",
+            sentence: "The volunteer ____ efforts helped the most at the school fair received a small prize.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
             correctFeedback: "Correct! 'Whose efforts' shows the efforts belong to the volunteer. 'Whose' + noun expresses possession for people.",
@@ -2195,57 +2195,57 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page7'] = {
 // ============================================================
 // PAGE 8 — Relative Clauses with Prepositions
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page8'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page8'] = {
     title: "Relative Pronouns – Clauses with Prepositions",
     fillGaps: [
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The institute at ____ she completed her postgraduate degree is ranked among the top ten worldwide.",
+            sentence: "The school at ____ she finished her studies is well known in our town.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "where"],
-            correctFeedback: "Correct! 'At which' is the formal preposition + relative pronoun structure for a place (institute). When the preposition comes before 'which', the sentence is more formal.",
-            correctFeedbackRu: "Правильно! 'At which' — формальная структура предлог + относительное местоимение для места (институт). Когда предлог стоит перед 'which', предложение более формально.",
+            correctFeedback: "Correct! 'At which' is the formal preposition + relative pronoun structure for a place (school). When the preposition comes before 'which', the sentence is more formal.",
+            correctFeedbackRu: "Правильно! 'At which' — формальная структура предлог + относительное местоимение для места (школа). Когда предлог стоит перед 'which', предложение более формально.",
             incorrectFeedback: "Try again. After 'at' + thing/place, use 'which'. 'At which' is the formal alternative to 'where'.",
             incorrectFeedbackRu: "Попробуйте снова. После 'at' + предмет/место используйте 'which'. 'At which' — формальная альтернатива 'where'."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The investor ____ she had pitched her business idea to decided to fund the entire project.",
+            sentence: "The friend ____ she had told her idea to decided to help her with the project.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whom' is used because the investor is the object of 'pitched to'. She pitched to the investor — the investor is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что инвестор является дополнением при 'pitched to'. Она представила идею инвестору — инвестор является дополнением.",
-            incorrectFeedback: "Try again. The investor is the object of 'pitched to' — use 'whom'. The preposition 'to' stays at the end in informal style.",
-            incorrectFeedbackRu: "Попробуйте снова. Инвестор является дополнением при 'pitched to' — используйте 'whom'. Предлог 'to' остаётся в конце в неформальном стиле."
+            correctFeedback: "Correct! 'Whom' is used because the friend is the object of 'told to'. She told her idea to the friend — the friend is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что друг является дополнением при 'told to'. Она рассказала идею другу — друг является дополнением.",
+            incorrectFeedback: "Try again. The friend is the object of 'told to' — use 'whom'. The preposition 'to' stays at the end in informal style.",
+            incorrectFeedbackRu: "Попробуйте снова. Друг является дополнением при 'told to' — используйте 'whom'. Предлог 'to' остаётся в конце в неформальном стиле."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The framework within ____ the negotiations are taking place was established in 1995.",
+            sentence: "The rules within ____ the game is played were written many years ago.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "that"],
-            correctFeedback: "Correct! 'Within which' is the formal preposition + relative pronoun structure for a thing (framework). After 'within', use 'which' for things.",
-            correctFeedbackRu: "Правильно! 'Within which' — формальная структура предлог + относительное местоимение для предмета (рамки). После 'within' для предметов используйте 'which'.",
+            correctFeedback: "Correct! 'Within which' is the formal preposition + relative pronoun structure for a thing (rules). After 'within', use 'which' for things.",
+            correctFeedbackRu: "Правильно! 'Within which' — формальная структура предлог + относительное местоимение для предмета (правила). После 'within' для предметов используйте 'which'.",
             incorrectFeedback: "Try again. 'Within' + thing = 'within which'. Preposition + 'which' is the formal structure for things.",
             incorrectFeedbackRu: "Попробуйте снова. 'Within' + предмет = 'within which'. Предлог + 'which' — формальная структура для предметов."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The project manager ____ I reported directly to was known for being extremely demanding.",
+            sentence: "The manager ____ I reported directly to was known for being very strict.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! 'Whom' is used because the project manager is the object of 'reported to'. I reported to the manager — the manager is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что менеджер проекта является дополнением при 'reported to'. Я отчитывался перед менеджером — менеджер является дополнением.",
+            correctFeedback: "Correct! 'Whom' is used because the manager is the object of 'reported to'. I reported to the manager — the manager is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что менеджер является дополнением при 'reported to'. Я отчитывался перед менеджером — менеджер является дополнением.",
             incorrectFeedback: "Try again. The manager is the object of 'reported to' — use 'whom'. Test: 'I reported to him/her' — yes, so 'whom' is correct.",
             incorrectFeedbackRu: "Попробуйте снова. Менеджер является дополнением при 'reported to' — используйте 'whom'. Проверьте: 'I reported to him/her' — да, значит 'whom' верно."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The subject on ____ she wrote her dissertation is becoming increasingly relevant.",
+            sentence: "The subject on ____ she wrote her school project is becoming more popular now.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "that"],
             correctFeedback: "Correct! 'On which' is the formal structure for a thing (subject). After 'on' + thing, use 'which'. 'That' cannot follow a preposition directly.",
@@ -2267,7 +2267,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page8'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The regulations under ____ the company operates are among the strictest in the industry.",
+            sentence: "The rules under ____ the club operates are among the strictest in the area.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "that"],
             correctFeedback: "Correct! 'Under which' is the formal preposition + relative pronoun structure. After 'under' + thing, use 'which'. 'That' cannot follow a preposition.",
@@ -2289,24 +2289,24 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page8'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The technology with ____ the surgeons performed the operation had only been approved six months earlier.",
+            sentence: "The tool with ____ the workers built the house had only been bought six months earlier.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "whose"],
-            correctFeedback: "Correct! 'With which' is the formal structure for a thing (technology). After 'with' + thing, use 'which'.",
-            correctFeedbackRu: "Правильно! 'With which' — формальная структура для предмета (технология). После 'with' + предмет используйте 'which'.",
-            incorrectFeedback: "Try again. After 'with' + thing, use 'which'. 'With whom' would be for people. Technology is a thing.",
-            incorrectFeedbackRu: "Попробуйте снова. После 'with' + предмет используйте 'which'. 'With whom' использовалось бы для людей. Технология — это предмет."
+            correctFeedback: "Correct! 'With which' is the formal structure for a thing (tool). After 'with' + thing, use 'which'.",
+            correctFeedbackRu: "Правильно! 'With which' — формальная структура для предмета (инструмент). После 'with' + предмет используйте 'which'.",
+            incorrectFeedback: "Try again. After 'with' + thing, use 'which'. 'With whom' would be for people. A tool is a thing.",
+            incorrectFeedbackRu: "Попробуйте снова. После 'with' + предмет используйте 'which'. 'With whom' использовалось бы для людей. Инструмент — это предмет."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The industry in ____ she had spent her entire career was suddenly disrupted by automation.",
+            sentence: "The shop in ____ she had worked for many years suddenly closed down.",
             correctAnswer: "which",
             options: ["which", "who", "whom", "where"],
-            correctFeedback: "Correct! 'In which' is the formal preposition + relative pronoun structure for a thing (industry). 'Where' is the informal alternative.",
-            correctFeedbackRu: "Правильно! 'In which' — формальная структура предлог + относительное местоимение для предмета (отрасль). 'Where' — неформальная альтернатива.",
-            incorrectFeedback: "Try again. After 'in' + thing, use 'which'. 'In which' is the formal way to say 'where' for industries, fields, and areas.",
-            incorrectFeedbackRu: "Попробуйте снова. После 'in' + предмет используйте 'which'. 'In which' — формальный способ сказать 'where' для отраслей, областей и сфер."
+            correctFeedback: "Correct! 'In which' is the formal preposition + relative pronoun structure for a place (shop). 'Where' is the informal alternative.",
+            correctFeedbackRu: "Правильно! 'In which' — формальная структура предлог + относительное местоимение для места (магазин). 'Where' — неформальная альтернатива.",
+            incorrectFeedback: "Try again. After 'in' + place, use 'which'. 'In which' is the formal way to say 'where' for shops, buildings, and areas.",
+            incorrectFeedbackRu: "Попробуйте снова. После 'in' + место используйте 'which'. 'In which' — формальный способ сказать 'where' для магазинов, зданий и мест."
         }
     ]
 };
@@ -2314,7 +2314,7 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page8'] = {
 // ============================================================
 // PAGE 9 — Common Errors & Confusing Cases
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page9'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page9'] = {
     title: "Relative Pronouns – Avoiding Common Errors",
     fillGaps: [
         {
@@ -2364,11 +2364,11 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page9'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The building ____ the negotiations were held has historical significance for both sides.",
+            sentence: "The building ____ the meeting was held is very old and beautiful.",
             correctAnswer: "where",
             options: ["where", "which", "when", "whose"],
-            correctFeedback: "Correct! A building is a place — use 'where'. 'Where the negotiations were held' = 'in which the negotiations were held'.",
-            correctFeedbackRu: "Правильно! Здание — это место — используйте 'where'. 'Where the negotiations were held' = 'in which the negotiations were held'.",
+            correctFeedback: "Correct! A building is a place — use 'where'. 'Where the meeting was held' = 'in which the meeting was held'.",
+            correctFeedbackRu: "Правильно! Здание — это место — используйте 'where'. 'Where the meeting was held' = 'in which the meeting was held'.",
             incorrectFeedback: "Try again. A building is a place — use 'where'. 'Which' would need 'in' before it: 'in which'.",
             incorrectFeedbackRu: "Попробуйте снова. Здание — это место — используйте 'where'. 'Which' потребовало бы 'in' перед ним: 'in which'."
         },
@@ -2386,35 +2386,35 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page9'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The intern ____ performance exceeded all expectations has been offered a permanent contract.",
+            sentence: "The new waiter ____ work was excellent has been offered a full-time job.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whose performance' shows the performance belongs to the intern. 'Whose' + noun = possession in relative clauses.",
-            correctFeedbackRu: "Правильно! 'Whose performance' показывает, что результаты принадлежат стажёру. 'Whose' + существительное = принадлежность в придаточных предложениях.",
-            incorrectFeedback: "Try again. The performance belongs to the intern — use 'whose'. Only 'whose' can express possession before a noun.",
-            incorrectFeedbackRu: "Попробуйте снова. Результаты принадлежат стажёру — используйте 'whose'. Только 'whose' может выражать принадлежность перед существительным."
+            correctFeedback: "Correct! 'Whose work' shows the work belongs to the waiter. 'Whose' + noun = possession in relative clauses.",
+            correctFeedbackRu: "Правильно! 'Whose work' показывает, что работа принадлежит официанту. 'Whose' + существительное = принадлежность в придаточных предложениях.",
+            incorrectFeedback: "Try again. The work belongs to the waiter — use 'whose'. Only 'whose' can express possession before a noun.",
+            incorrectFeedbackRu: "Попробуйте снова. Работа принадлежит официанту — используйте 'whose'. Только 'whose' может выражать принадлежность перед существительным."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The pension scheme ____ employees are enrolled in is due to be reformed next year.",
+            sentence: "The gym ____ my family are members of is going to change its opening hours next year.",
             correctAnswer: "which",
             options: ["which", "who", "whose", "when"],
-            correctFeedback: "Correct! A pension scheme is a thing — use 'which' (or 'that'). The pronoun is the object of 'enrolled in'.",
-            correctFeedbackRu: "Правильно! Пенсионная схема — это предмет — используйте 'which' (или 'that'). Местоимение является дополнением при 'enrolled in'.",
-            incorrectFeedback: "Try again. A pension scheme is a thing — use 'which' or 'that'. 'Who' is never used for things.",
-            incorrectFeedbackRu: "Попробуйте снова. Пенсионная схема — это предмет — используйте 'which' или 'that'. 'Who' никогда не используется для предметов."
+            correctFeedback: "Correct! A gym is a thing — use 'which' (or 'that'). The pronoun is the object of 'members of'.",
+            correctFeedbackRu: "Правильно! Спортзал — это предмет — используйте 'which' (или 'that'). Местоимение является дополнением при 'members of'.",
+            incorrectFeedback: "Try again. A gym is a thing — use 'which' or 'that'. 'Who' is never used for things.",
+            incorrectFeedbackRu: "Попробуйте снова. Спортзал — это предмет — используйте 'which' или 'that'. 'Who' никогда не используется для предметов."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "She finally met the entrepreneur ____ she had been reading about in the business press for years.",
+            sentence: "She finally met the writer ____ she had been reading about in magazines for years.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! 'Whom' is used because the entrepreneur is the object of 'reading about'. She had been reading about him/her — the entrepreneur is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что предприниматель является дополнением при 'reading about'. Она читала о нём/ней — предприниматель является дополнением.",
-            incorrectFeedback: "Try again. The entrepreneur is the object of 'reading about' — use 'whom'. Test: 'she had been reading about him/her' — yes, so 'whom' is correct.",
-            incorrectFeedbackRu: "Попробуйте снова. Предприниматель является дополнением при 'reading about' — используйте 'whom'. Проверьте: 'she had been reading about him/her' — да, значит 'whom' верно."
+            correctFeedback: "Correct! 'Whom' is used because the writer is the object of 'reading about'. She had been reading about him/her — the writer is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что писатель является дополнением при 'reading about'. Она читала о нём/ней — писатель является дополнением.",
+            incorrectFeedback: "Try again. The writer is the object of 'reading about' — use 'whom'. Test: 'she had been reading about him/her' — yes, so 'whom' is correct.",
+            incorrectFeedbackRu: "Попробуйте снова. Писатель является дополнением при 'reading about' — используйте 'whom'. Проверьте: 'she had been reading about him/her' — да, значит 'whom' верно."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
@@ -2433,39 +2433,39 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page9'] = {
 // ============================================================
 // PAGE 10 — Mixed Practice: All Relative Pronouns
 // ============================================================
-window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page10'] = {
+window.grammarExercises['relative']['relative-pronouns-gap-page10'] = {
     title: "Relative Pronouns – Final Mixed Practice",
     fillGaps: [
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The whistleblower ____ leaked the documents to the press has not yet been identified.",
+            sentence: "The neighbour ____ told the police about the broken window has not yet been named.",
             correctAnswer: "who",
             options: ["who", "which", "whose", "whom"],
-            correctFeedback: "Correct! A whistleblower is a person — use 'who'. The defining clause identifies which whistleblower we are talking about.",
-            correctFeedbackRu: "Правильно! Информатор — это человек — используйте 'who'. Ограничительное придаточное указывает, о каком информаторе мы говорим.",
-            incorrectFeedback: "Try again. A whistleblower is a person — use 'who' for the subject position. 'Whom' would be used if the person were the object.",
-            incorrectFeedbackRu: "Попробуйте снова. Информатор — это человек — используйте 'who' для позиции подлежащего. 'Whom' использовалось бы, если бы человек был дополнением."
+            correctFeedback: "Correct! A neighbour is a person — use 'who'. The defining clause identifies which neighbour we are talking about.",
+            correctFeedbackRu: "Правильно! Сосед — это человек — используйте 'who'. Ограничительное придаточное указывает, о каком соседе мы говорим.",
+            incorrectFeedback: "Try again. A neighbour is a person — use 'who' for the subject position. 'Whom' would be used if the person were the object.",
+            incorrectFeedbackRu: "Попробуйте снова. Сосед — это человек — используйте 'who' для позиции подлежащего. 'Whom' использовалось бы, если бы человек был дополнением."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The coastal town ____ the annual literature festival is held attracts thousands of visitors.",
+            sentence: "The seaside town ____ the summer music festival is held attracts thousands of visitors.",
             correctAnswer: "where",
             options: ["where", "which", "when", "whose"],
-            correctFeedback: "Correct! A coastal town is a place — use 'where'. The clause tells us more about what happens in that specific town.",
-            correctFeedbackRu: "Правильно! Прибрежный городок — это место — используйте 'where'. Придаточное рассказывает нам больше о том, что происходит в этом конкретном городке.",
+            correctFeedback: "Correct! A seaside town is a place — use 'where'. The clause tells us more about what happens in that specific town.",
+            correctFeedbackRu: "Правильно! Приморский городок — это место — используйте 'where'. Придаточное рассказывает нам больше о том, что происходит в этом конкретном городке.",
             incorrectFeedback: "Try again. A coastal town is a place — use 'where'. 'In which' would also be correct but less natural.",
             incorrectFeedbackRu: "Попробуйте снова. Прибрежный городок — это место — используйте 'where'. 'In which' тоже было бы верно, но менее естественно."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The financial crisis, ____ began in 2008, had severe consequences for millions of people worldwide.",
+            sentence: "The heavy snowstorm, ____ began early in the morning, caused problems for millions of people across the country.",
             correctAnswer: "which",
             options: ["which", "that", "who", "when"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). The financial crisis is already identified, so 'which' is correct. 'That' cannot be used in non-defining clauses.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Финансовый кризис уже определён, поэтому 'which' верно. 'That' нельзя использовать в неограничительных придаточных.",
+            correctFeedback: "Correct! This is a non-defining clause (commas). The snowstorm is already identified, so 'which' is correct. 'That' cannot be used in non-defining clauses.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Сильная метель уже определена, поэтому 'which' верно. 'That' нельзя использовать в неограничительных придаточных.",
             incorrectFeedback: "Try again. Commas = non-defining clause. Use 'which' — 'that' is never used in non-defining clauses.",
             incorrectFeedbackRu: "Попробуйте снова. Запятые = неограничительное придаточное. Используйте 'which' — 'that' никогда не используется в неограничительных придаточных."
         },
@@ -2483,44 +2483,44 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page10'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The engineer ____ innovative design won the international award has been headhunted by several firms.",
+            sentence: "The student ____ project won the school competition has been asked to present it to the whole school.",
             correctAnswer: "whose",
             options: ["whose", "who", "which", "that"],
-            correctFeedback: "Correct! 'Whose innovative design' shows the design belongs to the engineer. 'Whose' + noun expresses possession in relative clauses.",
-            correctFeedbackRu: "Правильно! 'Whose innovative design' показывает, что дизайн принадлежит инженеру. 'Whose' + существительное выражает принадлежность в придаточных предложениях.",
-            incorrectFeedback: "Try again. The design belongs to the engineer — use 'whose'. 'Whose' + noun is the only way to show possession in a relative clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Дизайн принадлежит инженеру — используйте 'whose'. 'Whose' + существительное — единственный способ выразить принадлежность в придаточном предложении."
+            correctFeedback: "Correct! 'Whose project' shows the project belongs to the student. 'Whose' + noun expresses possession in relative clauses.",
+            correctFeedbackRu: "Правильно! 'Whose project' показывает, что проект принадлежит ученику. 'Whose' + существительное выражает принадлежность в придаточных предложениях.",
+            incorrectFeedback: "Try again. The project belongs to the student — use 'whose'. 'Whose' + noun is the only way to show possession in a relative clause.",
+            incorrectFeedbackRu: "Попробуйте снова. Проект принадлежит ученику — используйте 'whose'. 'Whose' + существительное — единственный способ выразить принадлежность в придаточном предложении."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The diplomat ____ the minister spoke to at the summit later became a key ally.",
+            sentence: "The classmate ____ the new student spoke to at lunch later became her best friend.",
             correctAnswer: "whom",
             options: ["whom", "who", "which", "whose"],
-            correctFeedback: "Correct! 'Whom' is used because the diplomat is the object of 'spoke to'. The minister spoke to the diplomat — the diplomat is the object.",
-            correctFeedbackRu: "Правильно! 'Whom' используется, потому что дипломат является дополнением при 'spoke to'. Министр говорил с дипломатом — дипломат является дополнением.",
-            incorrectFeedback: "Try again. The diplomat is the object of 'spoke to' (the minister spoke to him/her). Use 'whom' for the object form.",
-            incorrectFeedbackRu: "Попробуйте снова. Дипломат является дополнением при 'spoke to' (the minister spoke to him/her). Используйте 'whom' для объектной формы."
+            correctFeedback: "Correct! 'Whom' is used because the classmate is the object of 'spoke to'. The new student spoke to the classmate — the classmate is the object.",
+            correctFeedbackRu: "Правильно! 'Whom' используется, потому что одноклассница является дополнением при 'spoke to'. Новая ученица говорила с одноклассницей — одноклассница является дополнением.",
+            incorrectFeedback: "Try again. The classmate is the object of 'spoke to' (the new student spoke to him/her). Use 'whom' for the object form.",
+            incorrectFeedbackRu: "Попробуйте снова. Одноклассница является дополнением при 'spoke to' (the new student spoke to him/her). Используйте 'whom' для объектной формы."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The legislation ____ parliament passed last month takes effect from the beginning of next year.",
+            sentence: "The new rule ____ the school introduced last month takes effect from the beginning of next term.",
             correctAnswer: "which",
             options: ["which", "who", "whose", "when"],
-            correctFeedback: "Correct! Legislation is a thing — use 'which' (or 'that') in defining relative clauses. The clause identifies which legislation takes effect.",
-            correctFeedbackRu: "Правильно! Законодательство — это предмет — в ограничительных придаточных используйте 'which' (или 'that'). Придаточное указывает, какое законодательство вступает в силу.",
-            incorrectFeedback: "Try again. Legislation is a thing — use 'which' or 'that'. The pronoun is the object of 'passed' and can also be omitted.",
-            incorrectFeedbackRu: "Попробуйте снова. Законодательство — это предмет — используйте 'which' или 'that'. Местоимение является дополнением при 'passed' и может быть опущено."
+            correctFeedback: "Correct! A rule is a thing — use 'which' (or 'that') in defining relative clauses. The clause identifies which rule takes effect.",
+            correctFeedbackRu: "Правильно! Правило — это предмет — в ограничительных придаточных используйте 'which' (или 'that'). Придаточное указывает, какое правило вступает в силу.",
+            incorrectFeedback: "Try again. A rule is a thing — use 'which' or 'that'. The pronoun is the object of 'introduced' and can also be omitted.",
+            incorrectFeedbackRu: "Попробуйте снова. Правило — это предмет — используйте 'which' или 'that'. Местоимение является дополнением при 'introduced' и может быть опущено."
         },
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The university campus, ____ was built in the 1960s, is undergoing a major redevelopment.",
+            sentence: "The school building, ____ was built in the 1960s, is being repainted this summer.",
             correctAnswer: "which",
             options: ["which", "that", "where", "whose"],
-            correctFeedback: "Correct! This is a non-defining clause (commas). The campus is already identified — 'which' is correct. 'That' cannot be used in non-defining clauses.",
-            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Кампус уже определён — 'which' верно. 'That' нельзя использовать в неограничительных придаточных.",
+            correctFeedback: "Correct! This is a non-defining clause (commas). The building is already identified — 'which' is correct. 'That' cannot be used in non-defining clauses.",
+            correctFeedbackRu: "Правильно! Это неограничительное придаточное (запятые). Здание уже определено — 'which' верно. 'That' нельзя использовать в неограничительных придаточных.",
             incorrectFeedback: "Try again. Commas = non-defining clause. 'Which' is correct for things in non-defining clauses. 'That' is never allowed after commas.",
             incorrectFeedbackRu: "Попробуйте снова. Запятые = неограничительное придаточное. 'Which' верно для предметов в неограничительных придаточных. 'That' никогда не допускается после запятых."
         },
@@ -2538,10 +2538,10 @@ window.grammarExercises['relative-pronouns']['relative-pronouns-gap-page10'] = {
         {
             question: "Complete the sentence with the correct relative pronoun:",
             questionRu: "Заполните предложение правильным относительным местоимением:",
-            sentence: "The staff ____ were made redundant last spring have since found employment elsewhere.",
+            sentence: "The staff ____ lost their jobs last spring have since found work elsewhere.",
             correctAnswer: "who",
             options: ["who", "which", "whose", "that"],
-            correctFeedback: "Correct! Staff (people) use 'who'. This defining clause identifies which staff members found employment. 'That' is also possible but 'who' is preferred for people.",
+            correctFeedback: "Correct! Staff (people) use 'who'. This defining clause identifies which staff members found work. 'That' is also possible but 'who' is preferred for people.",
             correctFeedbackRu: "Правильно! Для сотрудников (людей) используется 'who'. Это ограничительное придаточное указывает, какие сотрудники нашли работу. 'That' тоже возможно, но 'who' предпочтительнее для людей.",
             incorrectFeedback: "Try again. Staff refers to people — use 'who'. 'Which' is only for things, never for people.",
             incorrectFeedbackRu: "Попробуйте снова. Staff относится к людям — используйте 'who'. 'Which' — только для предметов, никогда для людей."
@@ -3065,7 +3065,7 @@ window.grammarExercises['relative']['relative-pronouns-sentence-page5'] = {
         },
         {
             question: "Form a correct sentence using these words:",
-            questionRu: "Составьте правильное предложение, используя binary words:",
+            questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["I", "love", "mornings", "when", "the", "air", "is", "fresh", "and", "cool."],
             correctAnswer: "I love mornings when the air is fresh and cool.",
             correctFeedback: "Correct! 'When' describes the state of the mornings.",
