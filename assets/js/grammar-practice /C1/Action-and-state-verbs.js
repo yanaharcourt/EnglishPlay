@@ -160,18 +160,18 @@ window.grammarExercises['tenses']['action-and-state-verbs-page1'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "Do you mind if we turn down the air conditioning? I _____ absolutely freezing in this lecture hall.",
+            sentence: "The physiotherapist _____ the patient's knee joint right now to determine the exact source of the swelling.",
             options: [
-                "am feeling",
-                "feel",
-                "have felt",
-                "am felt"
+                "is feeling",
+                "feels",
+                "has felt",
+                "is felt"
             ],
             correctAnswer: 0,
-            correctFeedback: "Perfect! Glandular/physical reaction verbs like 'feel' can often use both Simple and Continuous to express current bodily sensations, but 'am feeling' emphasizes the temporary, intense nature of the reaction at this moment.",
-            correctFeedbackRu: "Отлично! Глаголы физического ощущения, такие как 'feel', могут использовать как Simple, так и Continuous для выражения текущего состояния, но 'am feeling' подчеркивает временный и острый характер ощущения в данную секунду.",
-            incorrectFeedback: "Not quite. While 'feel' in Present Simple is also grammatically acceptable for states, 'am feeling' is preferred here to highlight an active, immediate physical discomfort rather than a permanent trait.",
-            incorrectFeedbackRu: "Не совсем так. Хотя 'feel' в Present Simple тоже грамматически допустим, 'am feeling' здесь предпочтительнее, чтобы подчеркнуть острое физическое неудобство в текущий момент, а не постоянное свойство."
+            correctFeedback: "Perfect! Here, 'feel' is an action verb meaning 'to touch something deliberately in order to examine it'. The real-time physical examination requires the Present Continuous.",
+            correctFeedbackRu: "Великолепно! Здесь глагол 'feel' — динамический, означающий 'ощупывать что-то с целью обследования'. Физическое обследование, происходящее прямо сейчас, требует Present Continuous.",
+            incorrectFeedback: "Not quite. 'Feel' is only a state verb when describing an inherent quality of an object (e.g., 'the fabric feels rough'). Here, the physiotherapist is performing a deliberate physical action.",
+            incorrectFeedbackRu: "Не совсем так. Глагол 'feel' стативен, только когда описывает свойство предмета (например, 'ткань шершавая на ощупь'). Здесь же физиотерапевт совершает намеренное физическое действие."
         }
     ]
 };
@@ -273,13 +273,13 @@ window.grammarExercises['tenses']['action-and-state-verbs-page2'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "The suspect _____ to cooperate with the authorities, which severely complicates the investigation.",
+            sentence: "As a matter of principle, the suspect always _____ to cooperate with any law enforcement agency, regardless of the charges brought against him.",
             options: ["refuses", "is refusing", "has been refusing", "refuse"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Refuse' typically expresses a firm, static stance or decision, making the Present Simple the standard choice for this state of mind.",
-            correctFeedbackRu: "Правильно! Глагол 'refuse' обычно выражает твердую, статичную позицию или решение, что делает Present Simple стандартным выбором для этого состояния ума.",
-            incorrectFeedback: "Incorrect. While 'is refusing' can occasionally emphasize a dramatic, current action, 'refuses' is preferred for a declarative C1 statement about a static stance.",
-            incorrectFeedbackRu: "Неверно. Хотя 'is refusing' может изредка подчеркивать драматизм действия, 'refuses' предпочтительнее для констатации устойчивой позиции на уровне C1."
+            correctFeedback: "Correct! The adverb 'always' combined with 'as a matter of principle' signals a fixed, general policy rather than a single ongoing event, which requires the Present Simple 'refuses'.",
+            correctFeedbackRu: "Правильно! Наречие 'always' в сочетании с 'as a matter of principle' указывает на постоянную, общую позицию, а не на единичное текущее событие, что требует Present Simple 'refuses'.",
+            incorrectFeedback: "Incorrect. 'Is refusing' would describe one specific, ongoing act of defiance, but the marker 'always' here signals an unchanging general policy, which requires the Present Simple.",
+            incorrectFeedbackRu: "Неверно. 'Is refusing' описывал бы одно конкретное текущее действие неповиновения, но маркер 'always' здесь указывает на неизменную общую позицию, что требует Present Simple."
         },
         {
             question: "Choose the correct form:",
@@ -547,8 +547,8 @@ window.grammarExercises['tenses']['action-and-state-verbs-page5'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Lack' is a stative verb of deficiency. It establishes an objective truth about a state, requiring Present Simple.",
             correctFeedbackRu: "Правильно! Глагол 'lack' — это стативный глагол нехватки. Он устанавливает объективную истину о состоянии, требуя Present Simple.",
-            incorrectFeedback: "Incorrect. Continuous forms of 'lack' are colloquially used to show dynamic progression, but C1 academic grammar demands Present Simple for objective status.",
-            incorrectFeedbackRu: "Неверно. Длительные формы 'lack' разговорно используются для демонстрации динамики, но академическая грамматика C1 требует Present Simple для объективного статуса."
+            incorrectFeedback: "Incorrect. 'Lack' is a pure stative verb of deficiency, like 'belong' or 'possess'. A system cannot progressively or dynamically lack a capacity; the deficiency is a fixed, objective fact.",
+            incorrectFeedbackRu: "Неверно. Глагол 'lack' — чистый стативный глагол нехватки, как 'belong' или 'possess'. Система не может динамически испытывать нехватку; это фиксированный, объективный факт."
         },
         {
             question: "Choose the correct form:",
@@ -1073,13 +1073,13 @@ window.grammarExercises['tenses']['action-and-state-verbs-page9'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "The investigative journalist _____ the financial transactions of the shell corporation for months.",
+            sentence: "The investigative journalist _____ the financial transactions of the shell corporation for months, and the inquiry is still far from over.",
             options: ["has been tracking", "tracks", "is tracked", "has tracked"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Track' is a dynamic procedural action verb. The Present Perfect Continuous emphasizes the long, uninterrupted duration of the activity up to now.",
-            correctFeedbackRu: "Правильно! Глагол 'track' — это динамический процедурный глагол действия. Present Perfect Continuous подчеркивает долгую, непрерывную длительность деятельности до настоящего момента.",
-            incorrectFeedback: "Incorrect. While Present Perfect Simple 'has tracked' is close, the continuous form is highly preferred to emphasize the exhausting, ongoing investigation process.",
-            incorrectFeedbackRu: "Неверно. Хотя Present Perfect Simple 'has tracked' близок, длительная форма предпочтительнее для того, чтобы подчеркнуть изнурительный, продолжающийся процесс расследования."
+            correctFeedback: "Correct! 'Track' is a dynamic procedural action verb. The clause 'still far from over' confirms the activity is unfinished, which requires the Present Perfect Continuous.",
+            correctFeedbackRu: "Правильно! Глагол 'track' — это динамический процедурный глагол действия. Оборот 'still far from over' подтверждает, что деятельность не завершена, что требует Present Perfect Continuous.",
+            incorrectFeedback: "Incorrect. 'Has tracked' would frame the investigation as a completed, closed matter, but 'still far from over' explicitly signals an unfinished, ongoing process.",
+            incorrectFeedbackRu: "Неверно. 'Has tracked' представил бы расследование как завершенное дело, но оборот 'still far from over' явно указывает на незаконченный, продолжающийся процесс."
         },
         {
             question: "Choose the correct form:",
@@ -1214,13 +1214,13 @@ window.grammarExercises['tenses']['action-and-state-verbs-page10'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "The regional manager _____ with local vendors all week to ensure the supply lines remain operational during the strike.",
+            sentence: "The regional manager _____ with local vendors non-stop this week, and the negotiations show no sign of concluding before the strike ends.",
             options: ["has been conferring", "confers", "is conferred", "has conferred"],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Confer' is a dynamic action verb meaning to hold discussions. The Present Perfect Continuous emphasizes the prolonged, intense duration all week.",
-            correctFeedbackRu: "Правильно! Глагол 'confer' — это динамический глагол действия, означающий ведение дискуссий. Present Perfect Continuous подчеркивает длительную, интенсивную продолжительность в течение всей недели.",
-            incorrectFeedback: "Incorrect. While Present Perfect Simple 'has conferred' is grammatically possible, the continuous aspect is strictly preferred to show the exhausting, uninterrupted process.",
-            incorrectFeedbackRu: "Неверно. Хотя Present Perfect Simple 'has conferred' грамматически возможен, длительный аспект строго предпочтителен для демонстрации изнурительного, непрерывного процесса."
+            correctFeedback: "Correct! 'Confer' is a dynamic action verb meaning to hold discussions. The clause 'show no sign of concluding' confirms the activity is unfinished, requiring Present Perfect Continuous.",
+            correctFeedbackRu: "Правильно! Глагол 'confer' — динамический, означающий ведение дискуссий. Оборот 'show no sign of concluding' подтверждает незавершенность действия, что требует Present Perfect Continuous.",
+            incorrectFeedback: "Incorrect. 'Has conferred' would frame the discussions as a completed, closed matter, but 'show no sign of concluding' explicitly signals an unfinished, ongoing process.",
+            incorrectFeedbackRu: "Неверно. 'Has conferred' представил бы переговоры как завершенное дело, но оборот 'show no sign of concluding' явно указывает на незаконченный процесс."
         },
         {
             question: "Choose the correct form:",
@@ -1358,13 +1358,13 @@ window.grammarExercises['tenses']['action-and-state-verbs-gap-page1'] = {
         {
             question: "Complete the sentence with the correct form of the verb:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "Do you mind if we deactivate the air conditioning? I ____ absolutely freezing in this lecture hall.",
-            correctAnswer: "am feeling",
-            options: ["am feeling", "feel", "have felt", "am felt"],
-            correctFeedback: "Excellent! Verbs of physical sensation like 'feel' can utilize both aspects, but 'am feeling' highlights the acute, temporary discomfort at this precise moment.",
-            correctFeedbackRu: "Отлично! Глаголы физического ощущения, такие как 'feel', могут использовать оба аспекта, но 'am feeling' выделяет острое, временное неудобство в данный момент.",
-            incorrectFeedback: "Try again. While 'feel' is acceptable for general states, Present Continuous is much better suited to emphasize immediate physical reaction to the current room temperature.",
-            incorrectFeedbackRu: "Попробуйте снова. Хотя 'feel' допустим для общих состояний, Present Continuous гораздо лучше подходит для подчеркивания немедленной физической реакции на температуру."
+            sentence: "The physiotherapist ____ the patient's knee joint carefully to assess the extent of the swelling.",
+            correctAnswer: "is feeling",
+            options: ["is feeling", "feels", "has felt", "is felt"],
+            correctFeedback: "Excellent! 'Feel' functions as an action verb here because it denotes the deliberate physical act of touching something in order to examine it, which requires Present Continuous.",
+            correctFeedbackRu: "Отлично! Глагол 'feel' здесь динамический, так как обозначает намеренное физическое ощупывание с целью обследования, что требует Present Continuous.",
+            incorrectFeedback: "Try again. 'Feel' is stative only when it expresses an inherent sensory quality (e.g., 'the surface feels rough'). Here, the physiotherapist is actively examining the joint by hand.",
+            incorrectFeedbackRu: "Попробуйте снова. Глагол 'feel' стативен, только когда выражает неотъемлемое свойство предмета. Здесь же физиотерапевт активно обследует сустав руками."
         }
     ]
 };
@@ -1444,13 +1444,13 @@ window.grammarExercises['tenses']['action-and-state-verbs-gap-page2'] = {
         {
             question: "Complete the sentence with the correct form of the verb:",
             questionRu: "Заполните пропуск правильной формой глагола:",
-            sentence: "The suspect ____ to cooperate with the federal authorities, which severely complicates the judicial investigation.",
+            sentence: "As a matter of principle, the suspect always ____ to cooperate with the federal authorities, regardless of the charges brought against him.",
             correctAnswer: "refuses",
             options: ["refuses", "is refusing", "has been refusing", "refuse"],
-            correctFeedback: "Excellent! 'Refuse' typically expresses a firm, static mental stance or final decision, making Present Simple the correct choice for this state of mind.",
-            correctFeedbackRu: "Отлично! Глагол 'refuse' обычно выражает твердую, статичную позицию ума или окончательное решение, делая Present Simple правильным выбором.",
-            incorrectFeedback: "Try again. While 'is refusing' can be found in dramatic journalism, formal C1 grammar prefers Present Simple for a declarative statement about a firm stance.",
-            incorrectFeedbackRu: "Попробуйте снова. Хотя 'is refusing' встречается в журналистике, формальная грамматика C1 предпочитает Present Simple для констатации твердой позиции."
+            correctFeedback: "Excellent! The marker 'always' combined with 'as a matter of principle' signals a fixed, general policy rather than one specific ongoing event, requiring Present Simple.",
+            correctFeedbackRu: "Отлично! Маркер 'always' в сочетании с 'as a matter of principle' указывает на постоянную, общую позицию, а не на единичное текущее событие, что требует Present Simple.",
+            incorrectFeedback: "Try again. 'Is refusing' would describe one specific, ongoing act of defiance, but 'always' here signals an unchanging general policy, which strictly requires Present Simple.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Is refusing' описывал бы одно конкретное текущее действие, но 'always' здесь указывает на неизменную общую позицию, что строго требует Present Simple."
         },
         {
             question: "Complete the sentence with the correct form of the verb:",

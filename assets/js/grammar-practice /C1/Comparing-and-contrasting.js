@@ -1064,13 +1064,13 @@ window.grammarExercises['comparison']['comparing-and-contrasting-page10'] = {
         {
             question: "Choose the option that correctly completes the sentence:",
             questionRu: "Выберите вариант, который правильно дополняет предложение:",
-            sentence: "The renovated kitchen is ____ bigger than the old one - it went from six square metres to twelve.",
+            sentence: "The renovated kitchen is ____ big as the old one - it went from six square metres to twelve.",
             options: ["twice as", "two times as much", "twice more", "two as"],
             correctAnswer: 0,
-            correctFeedback: "Correct! Going from six to twelve square metres is exactly a doubling, expressed by the multiplicative equative 'twice as + adjective + as'. 'Two times as much' wrongly uses 'much' with the adjective 'bigger', and 'twice more'/'two as' are not correctly formed multiplicative structures.",
-            correctFeedbackRu: "Правильно! Увеличение с шести до двенадцати квадратных метров - это ровно удвоение, выражаемое мультипликативной конструкцией равенства 'twice as + прилагательное + as'. 'Two times as much' ошибочно использует 'much' с прилагательным 'bigger', а 'twice more'/'two as' - неправильно построенные мультипликативные конструкции.",
-            incorrectFeedback: "Incorrect. Six square metres becoming twelve is a doubling, expressed as 'twice as big...as'. 'Two times as much' wrongly uses 'much' rather than fitting the comparative adjective, and 'twice more'/'two as' are not valid structures here.",
-            incorrectFeedbackRu: "Неправильно. Увеличение с шести до двенадцати квадратных метров - это удвоение, что выражается как 'twice as big...as'. 'Two times as much' ошибочно использует 'much' вместо согласования со сравнительным прилагательным, а 'twice more'/'two as' здесь недопустимые конструкции."
+            correctFeedback: "Correct! Going from six to twelve square metres is exactly a doubling, expressed by the multiplicative equative 'twice as + adjective + as'. 'Two times as much' wrongly uses 'much' with the adjective 'big', and 'twice more'/'two as' are not correctly formed multiplicative structures.",
+            correctFeedbackRu: "Правильно! Увеличение с шести до двенадцати квадратных метров - это ровно удвоение, выражаемое мультипликативной конструкцией равенства 'twice as + прилагательное + as'. 'Two times as much' ошибочно использует 'much' с прилагательным 'big', а 'twice more'/'two as' - неправильно построенные мультипликативные конструкции.",
+            incorrectFeedback: "Incorrect. Six square metres becoming twelve is a doubling, expressed as 'twice as big...as'. 'Two times as much' wrongly uses 'much' rather than fitting the plain adjective 'big', and 'twice more'/'two as' are not valid structures here.",
+            incorrectFeedbackRu: "Неправильно. Увеличение с шести до двенадцати квадратных метров - это удвоение, что выражается как 'twice as big...as'. 'Two times as much' ошибочно использует 'much' вместо согласования с прилагательным 'big', а 'twice more'/'two as' здесь недопустимые конструкции."
         },
         {
             question: "Choose the option that correctly completes the sentence:",
@@ -2237,13 +2237,13 @@ window.grammarExercises['comparison']['comparing-and-contrasting-gap-page10'] = 
         {
             question: "Fill in the gap with the correct comparison structure:",
             questionRu: "Заполните пропуск правильной конструкцией сравнения:",
-            sentence: "The renovated kitchen is ____ bigger than the old one - it went from six square metres to twelve.",
+            sentence: "The renovated kitchen is ____ big as the old one - it went from six square metres to twelve.",
             correctAnswer: "twice as",
             options: ["twice as", "two times as much", "twice more", "two as"],
-            correctFeedback: "Correct! Going from six to twelve square metres is exactly a doubling, expressed by the multiplicative equative 'twice as + adjective + as'. 'Two times as much' wrongly uses 'much' with the adjective 'bigger', and 'twice more'/'two as' are not correctly formed multiplicative structures.",
-            correctFeedbackRu: "Правильно! Увеличение с шести до двенадцати квадратных метров - это ровно удвоение, выражаемое мультипликативной конструкцией равенства 'twice as + прилагательное + as'. 'Two times as much' ошибочно использует 'much' с прилагательным 'bigger', а 'twice more'/'two as' - неправильно построенные мультипликативные конструкции.",
-            incorrectFeedback: "Incorrect. Six square metres becoming twelve is a doubling, expressed as 'twice as big...as'. 'Two times as much' wrongly uses 'much' rather than fitting the comparative adjective, and 'twice more'/'two as' are not valid structures here.",
-            incorrectFeedbackRu: "Неправильно. Увеличение с шести до двенадцати квадратных метров - это удвоение, что выражается как 'twice as big...as'. 'Two times as much' ошибочно использует 'much' вместо согласования со сравнительным прилагательным, а 'twice more'/'two as' здесь недопустимые конструкции."
+            correctFeedback: "Correct! Going from six to twelve square metres is exactly a doubling, expressed by the multiplicative equative 'twice as + adjective + as'. 'Two times as much' wrongly uses 'much' with the adjective 'big', and 'twice more'/'two as' are not correctly formed multiplicative structures.",
+            correctFeedbackRu: "Правильно! Увеличение с шести до двенадцати квадратных метров - это ровно удвоение, выражаемое мультипликативной конструкцией равенства 'twice as + прилагательное + as'. 'Two times as much' ошибочно использует 'much' с прилагательным 'big', а 'twice more'/'two as' - неправильно построенные мультипликативные конструкции.",
+            incorrectFeedback: "Incorrect. Six square metres becoming twelve is a doubling, expressed as 'twice as big...as'. 'Two times as much' wrongly uses 'much' rather than fitting the plain adjective 'big', and 'twice more'/'two as' are not valid structures here.",
+            incorrectFeedbackRu: "Неправильно. Увеличение с шести до двенадцати квадратных метров - это удвоение, что выражается как 'twice as big...as'. 'Two times as much' ошибочно использует 'much' вместо согласования с прилагательным 'big', а 'twice more'/'two as' здесь недопустимые конструкции."
         },
         {
             question: "Fill in the gap with the correct comparison structure:",
@@ -2526,8 +2526,8 @@ window.grammarExercises['comparison']['comparing-and-contrasting-sentence-page2'
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["Nothing", "in", "the", "sequel", "was", "as", "shocking", "as", "the", "plot", "twist", "at", "the", "end", "of", "the", "original", "film."],
             correctAnswer: "Nothing in the sequel was as shocking as the plot twist at the end of the original film.",
-            correctFeedback: "Correct! After 'Nothing...",
-            correctFeedbackRu: "Правильно! После 'Nothing...",
+            correctFeedback: "Correct! After 'Nothing... was', the standard equative frame 'as + adjective + as' gives 'as shocking as', matching the negative comparison with the plot twist.",
+            correctFeedbackRu: "Правильно! После 'Nothing... was' стандартная рамка равенства 'as + прилагательное + as' даёт 'as shocking as', что соответствует отрицательному сравнению с сюжетным поворотом.",
             incorrectFeedback: "Not quite. 'Nothing in the sequel was as shocking as the' comes first, then 'plot twist at the end of the original film.'",
             incorrectFeedbackRu: "Не совсем. Сначала идёт 'Nothing in the sequel was as shocking as the', затем 'plot twist at the end of the original film.'"
         },
@@ -2720,8 +2720,8 @@ window.grammarExercises['comparison']['comparing-and-contrasting-sentence-page4'
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["Of", "all", "the", "interns", "this", "summer,", "she", "made", "the", "fewest", "mistakes", "-", "only", "one,", "in", "fact,", "compared", "to", "dozens", "from", "the", "others."],
             correctAnswer: "Of all the interns this summer, she made the fewest mistakes - only one, in fact, compared to dozens from the others.",
-            correctFeedback: "Correct! 'Mistakes' is countable, and comparing her against all the other interns requires the superlative 'the fewest', matching 'only one...",
-            correctFeedbackRu: "Правильно! 'Mistakes' - исчисляемое существительное, и сравнение её со всеми остальными стажёрами требует превосходной степени 'the fewest', что соответствует 'only one...",
+            correctFeedback: "Correct! 'Mistakes' is countable, and comparing her against all the other interns requires the superlative 'the fewest', matching 'only one... compared to dozens'.",
+            correctFeedbackRu: "Правильно! 'Mistakes' - исчисляемое существительное, и сравнение её со всеми остальными стажёрами требует превосходной степени 'the fewest', что соответствует 'only one... compared to dozens'.",
             incorrectFeedback: "Not quite. 'Of all the interns this summer, she made the fewest mistakes - only one,' comes first, then 'in fact, compared to dozens from the others.'",
             incorrectFeedbackRu: "Не совсем. Сначала идёт 'Of all the interns this summer, she made the fewest mistakes - only one,', затем 'in fact, compared to dozens from the others.'"
         },
@@ -3320,12 +3320,12 @@ window.grammarExercises['comparison']['comparing-and-contrasting-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "renovated", "kitchen", "is", "twice", "as", "bigger", "than", "the", "old", "one", "-", "it", "went", "from", "six", "square", "metres", "to", "twelve."],
-            correctAnswer: "The renovated kitchen is twice as bigger than the old one - it went from six square metres to twelve.",
+            words: ["The", "renovated", "kitchen", "is", "twice", "as", "big", "as", "the", "old", "one", "-", "it", "went", "from", "six", "square", "metres", "to", "twelve."],
+            correctAnswer: "The renovated kitchen is twice as big as the old one - it went from six square metres to twelve.",
             correctFeedback: "Correct! Going from six to twelve square metres is exactly a doubling, expressed by the multiplicative equative 'twice as + adjective + as'.",
             correctFeedbackRu: "Правильно! Увеличение с шести до двенадцати квадратных метров - это ровно удвоение, выражаемое мультипликативной конструкцией равенства 'twice as + прилагательное + as'.",
-            incorrectFeedback: "Not quite. 'The renovated kitchen is twice as bigger than the old' comes first, then 'one - it went from six square metres to twelve.'",
-            incorrectFeedbackRu: "Не совсем. Сначала идёт 'The renovated kitchen is twice as bigger than the old', затем 'one - it went from six square metres to twelve.'"
+            incorrectFeedback: "Not quite. 'The renovated kitchen is twice as big as the old' comes first, then 'one - it went from six square metres to twelve.'",
+            incorrectFeedbackRu: "Не совсем. Сначала идёт 'The renovated kitchen is twice as big as the old', затем 'one - it went from six square metres to twelve.'"
         },
         {
             question: "Form a correct sentence using these words:",

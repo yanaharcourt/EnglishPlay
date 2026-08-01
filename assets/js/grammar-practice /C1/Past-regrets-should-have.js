@@ -1269,7 +1269,7 @@ window.grammarExercises['modals']['past-regrets-should-have-page8'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Should have agreed' — the politicians failed to reach a compromise (past inaction), escalating the political conflict unnecessarily.",
-            correctFeedbackRu: "Правильно! 'Should have agreed' — политики не смогли достичь компромисса (бездействие в прошлом), unnecessarily обострив политический конфликт.",
+            correctFeedbackRu: "Правильно! 'Should have agreed' — политики не смогли достичь компромисса (бездействие в прошлом), излишне обострив политический конфликт.",
             incorrectFeedback: "Incorrect. 'Should had agreed' is ungrammatical. Only 'should have + past participle' is correct for past regrets.",
             incorrectFeedbackRu: "Неправильно. 'Should had agreed' грамматически неверно. Только 'should have + причастие прошедшего времени' является правильным для выражения сожаления о прошлом."
         },
@@ -1884,7 +1884,7 @@ window.grammarExercises['modals']['past-regrets-should-have-gap-page2'] = {
             correctAnswer: "shouldn't have leaked",
             options: ["shouldn't have leaked", "should have leaked", "shouldn't leaked", "shouldn't have leaking"],
             correctFeedback: "Correct! 'Shouldn't have leaked' — she did leak the findings (past fact), causing a governance scandal before official review.",
-            correctFeedbackRu: "Правильно! 'Shouldn't have leaked' — она действительно утечку информации (факт прошлого), вызвав скандал в области управления до официального рассмотрения.",
+            correctFeedbackRu: "Правильно! 'Shouldn't have leaked' — она действительно допустила утечку информации (факт прошлого), вызвав скандал в области управления до официального рассмотрения.",
             incorrectFeedback: "Incorrect. 'Shouldn't leaked' is missing 'have'. The full negative form is: shouldn't have + past participle.",
             incorrectFeedbackRu: "Неправильно. В 'shouldn't leaked' пропущено 'have'. Полная отрицательная форма: shouldn't have + причастие прошедшего времени."
         },
@@ -2252,7 +2252,7 @@ window.grammarExercises['modals']['past-regrets-should-have-gap-page5'] = {
             correctAnswer: "should have taken",
             options: ["should have taken", "should have took", "should took", "should have taking"],
             correctFeedback: "Correct! 'Should have taken' — 'take' is irregular: take/took/taken. Delayed intervention allowed the housing crisis to escalate unnecessarily.",
-            correctFeedbackRu: "Правильно! 'Should have taken' — 'take' является неправильным глаголом: take/took/taken. Запоздалое вмешательство позволило жилищному кризису unnecessarily обострить ситуацию.",
+            correctFeedbackRu: "Правильно! 'Should have taken' — 'take' является неправильным глаголом: take/took/taken. Запоздалое вмешательство позволило жилищному кризису излишне обостриться.",
             incorrectFeedback: "Incorrect. 'Should have took' uses the simple past. After 'should have', always use the past participle: 'taken'.",
             incorrectFeedbackRu: "Неправильно. 'Should have took' использует простое прошедшее время. После 'should have' всегда используется причастие прошедшего времени: 'taken'."
         },
@@ -2749,7 +2749,7 @@ window.grammarExercises['modals']['past-regrets-should-have-gap-page9'] = {
             sentence: "I ____ my co-founder's misgivings about the partnership agreement more seriously.",
             correctAnswer: "should have taken",
             options: ["should have taken", "should have took", "should take", "should had taken"],
-            correctFeedback: "Correct! 'Should have taken' — 'take' is irregular: take/took/taken. Dismissing the concerns led to a acrimonious business dispute later.",
+            correctFeedback: "Correct! 'Should have taken' — 'take' is irregular: take/took/taken. Dismissing the concerns led to an acrimonious business dispute later.",
             correctFeedbackRu: "Правильно! 'Should have taken' — 'take' является неправильным глаголом: take/took/taken. Отклонение опасений привело к острому деловому спору впоследствии.",
             incorrectFeedback: "Incorrect. 'Should have took' uses the simple past. After 'should have', always use the past participle: 'taken'.",
             incorrectFeedbackRu: "Неправильно. 'Should have took' использует простое прошедшее время. После 'should have' всегда используется причастие прошедшего времени: 'taken'."
@@ -2983,8 +2983,6 @@ window.grammarExercises['modals']['past-regrets-should-have-sentence-page1'] = {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["You", "should", "have", "hedged", "against", "currency", "fluctuations."],
-            correctAnswer: "You should have hesitated against currency fluctuations.",
-            words: ["You", "should", "have", "hedged", "against", "currency", "fluctuations."],
             correctAnswer: "You should have hedged against currency fluctuations.",
             correctFeedback: "Correct! 'Should have hedged' uses financial terminology appropriate for C1, indicating an unexecuted risk management step.",
             correctFeedbackRu: "Правильно! 'Should have hedged' использует финансовую терминологию, соответствующую уровню C1, указывая на невыполненный шаг по управлению рисками.",
@@ -3053,7 +3051,7 @@ window.grammarExercises['modals']['past-regrets-should-have-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "shouldn't", "have", "oversevered", "ties", "with", "the", "freelancers.", "They", "shouldn't", "have", "severed", "ties", "with", "the", "freelancers."],
+            words: ["They", "shouldn't", "have", "severed", "ties", "with", "the", "freelancers."],
             correctAnswer: "They shouldn't have severed ties with the freelancers.",
             correctFeedback: "Great job! 'Shouldn't have severed ties' employs high-level vocabulary to express regret over terminating professional relationships.",
             correctFeedbackRu: "Отличная работа! 'Shouldn't have severed ties' использует лексику высокого уровня для выражения сожаления о разрыве профессиональных отношений.",
@@ -3241,8 +3239,6 @@ window.grammarExercises['modals']['past-regrets-should-have-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "shouldn't", "have", "extrapolated", "conclusions", "from", "such", "a", "small", "sample."],
-            correctAnswer: "We shouldn't have extrapolated conclusions from such a sample.",
             words: ["We", "shouldn't", "have", "extrapolated", "conclusions", "from", "such", "a", "small", "sample."],
             correctAnswer: "We shouldn't have extrapolated conclusions from such a small sample.",
             correctFeedback: "Perfect. 'Shouldn't have extrapolated' evaluates faulty statistical methodology performed in earlier stages.",
@@ -3470,7 +3466,7 @@ window.grammarExercises['modals']['past-regrets-should-have-sentence-page6'] = {
         },
         {
             question: "Form a correct sentence using these words:",
-            questionRu: "Составьте правильное предложение, используя these words:",
+            questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["The", "ministry", "should", "have", "curbed", "inflationary", "pressures", "proactively."],
             correctAnswer: "The ministry should have curbed inflationary pressures proactively.",
             correctFeedback: "Excellent. Uses advanced fiscal terminology to define a missed preventive economic measure.",

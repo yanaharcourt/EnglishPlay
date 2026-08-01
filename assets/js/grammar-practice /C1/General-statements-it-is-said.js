@@ -37,7 +37,6 @@ window.grammarExercises['adjectives']['general-statements-page1'] = {
                 "It has widely",
                 "What is widely"
             ],
-            thought: "The structure 'It is + adverb + past participle + that-clause' is required.",
             correctAnswer: 0,
             correctFeedback: "Correct! 'It is widely accepted that...' is an impersonal passive structure used to state an undisputed consensus or general fact.",
             correctFeedbackRu: "Правильно! 'It is widely accepted that...' — безличная пассивная структура, используемая для констатации бесспорного консенсуса или общеизвестного факта.",
@@ -883,7 +882,6 @@ window.grammarExercises['adjectives']['general-statements-page6'] = {
                 "It has axiomatically",
                 "What is axiomatically"
             ],
-            thought: "Needs 'It is + adverb + past participle' template.",
             correctAnswer: 0,
             correctFeedback: "Correct! 'It is axiomatically accepted that...' is an advanced impersonal passive statement meaning something is taken as an undeniable self-evident law or axiom.",
             correctFeedbackRu: "Правильно! 'It is axiomatically accepted that...' — продвинутое безличное пассивное утверждение, означающее, что нечто принимается как неоспоримая аксиома.",
@@ -1165,13 +1163,6 @@ window.grammarExercises['adjectives']['general-statements-page7'] = {
                 "lying",
                 "to have been laid"
             ],
-            correctAnswer: 2, // Wait, rumored to lie vs rumored lying. Let's look at options: "to lie" is option 0. Let's make options[0] correct.
-            options: [
-                "to lie",
-                "to be lain",
-                "lying",
-                "to have been laid"
-            ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Is rumored + to-infinitive' is the correct personal reporting layout. The intransitive verb 'lie' is used for geographical location.",
             correctFeedbackRu: "Правильно! 'Is rumored + to-infinitive' — верная личная модель передачи информации. Непереходный глагол 'lie' используется для географического положения.",
@@ -1207,14 +1198,6 @@ window.grammarExercises['adjectives']['general-statements-page8'] = {
             question: "Select the precise adverb showing that an assumption is made with a high degree of probability:",
             questionRu: "Выберите точное наречие, показывающее, что предположение делается с высокой степенью вероятности:",
             sentence: "It is _ presumed that the fiscal deficit will necessitate an immediate contraction of public spending.",
-            options: [
-                "presumably",
-                "presumable",
-                "presumed",
-                "presuming"
-            ],
-            correctAnswer: 0,
-            correctFeedback: "Correct! 'It is presumably presumed...' is technically redundant, but in advanced C1 contexts, structures like 'It is reasonably/generally presumed' or using an adverbial modifier are key. Let's look at alternative adverbs. Let's use 'reasonably' or 'generally'. Let's check options: 'presumably' can modify a state. Let's re-verify the adverb slot. If sentence has 'presumed', let's use 'reasonably'. Let's adjust options for perfect clarity: options: ['reasonably', 'reason', 'reasonable', 'reasoning'].",
             options: [
                 "reasonably",
                 "reason",
@@ -2116,7 +2099,7 @@ window.grammarExercises['adjectives']['general-statements-gap-page4'] = {
             question: "Complete the sentence with the correct past continuous reporting participle:",
             questionRu: "Заполните предложение правильным причастием прошедшего времени для отчета о длительном процессе:",
             sentence: "The old data servers were ____ to have been leaking sensitive metadata for months before discovery.",
-            correctAnswer: "discovered", // Let's check matching passive verb context. 'servers were rumored/reported'. Let's use reported. Options: ["reported", "reporting", "report", "reports"]
+            correctAnswer: "reported",
             options: ["reported", "reporting", "report", "reports"],
             correctFeedback: "Correct! 'Were reported to have been leaking' employs a perfect continuous active infinitive to describe an ongoing past operation that preceded the discovery.",
             correctFeedbackRu: "Правильно! 'Were reported to have been leaking' использует перфектно-длительный активный инфинитив для описания процесса в прошлом, предшествовавшего обнаружению.",
@@ -3763,8 +3746,6 @@ window.grammarExercises['adjectives']['general-statements-sentence-page8'] = {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["It", "may", "be", "reasonably", "inferred", "from", "the", "metrics", "that", "the", "campaign", "failed."],
-            correctAnswer: "It may be reasonably inferred from the data that the campaign failed.", // user provided words: 'the metrics that the campaign failed' -> let's match the exact words: 'from the metrics that the campaign failed.'
-            words: ["It", "may", "be", "reasonably", "inferred", "from", "the", "metrics", "that", "the", "campaign", "failed."],
             correctAnswer: "It may be reasonably inferred from the metrics that the campaign failed.",
             correctFeedback: "Correct! The modal passive framework incorporates 'reasonably' to deliver a logical, well-supported data-driven deduction.",
             correctFeedbackRu: "Правильно! Модальная пассивная структура включает в себя наречие 'reasonably' для вынесения логичного, подкрепленного метриками умозаключения.",
@@ -3902,8 +3883,6 @@ window.grammarExercises['adjectives']['general-statements-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "empirically", "proven", "that", "chronic", "sleep", "fragmentation", "suppresses", "immune", "efficiency."],
-            correctAnswer: "It is empirically proven that chronic sleep fragmentation suppresses immune efficiency.", // user provided words: 'immune efficiency' -> matching exact sequence.
             words: ["It", "is", "empirically", "proven", "that", "chronic", "sleep", "fragmentation", "suppresses", "immune", "efficiency."],
             correctAnswer: "It is empirically proven that chronic sleep fragmentation suppresses immune efficiency.",
             correctFeedback: "Correct! 'It is empirically proven that...' integrates a scientific verification adverb with a present passive past participle to introduce an absolute medical axiom.",

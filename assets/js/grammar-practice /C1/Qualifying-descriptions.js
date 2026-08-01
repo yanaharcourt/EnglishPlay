@@ -109,14 +109,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page1'] = {
             questionRu: "Выберите правильную комбинацию модификатора и прилагательного:",
             sentence: "The laboratory's findings are _: they definitively prove the hypothesis beyond any scientific doubt.",
             options: [
-                "very accurate",
-                "totally accurate",
-                "somewhat accurate",
-                "fairly accurate"
+                "very irrefutable",
+                "totally irrefutable",
+                "somewhat irrefutable",
+                "fairly irrefutable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Totally accurate' properly combines the intensifier 'totally' with the non-gradable adjective 'accurate.' This emphasizes absolute correctness without qualification.",
-            correctFeedbackRu: "Правильно! 'Totally accurate' правильно сочетает интенсификатор 'totally' с абсолютным прилагательным 'accurate'. Это подчеркивает абсолютную правильность.",
+            correctFeedback: "Correct! 'Totally irrefutable' properly combines the intensifier 'totally' with the non-gradable adjective 'irrefutable.' Note: 'accurate' would NOT work well here as the target adjective, since 'accurate' is a normal gradable adjective in English ('very accurate,' 'fairly accurate' are both standard), unlike genuinely absolute words such as 'irrefutable,' which cannot logically come in degrees.",
+            correctFeedbackRu: "Правильно! 'Totally irrefutable' правильно сочетает интенсификатор 'totally' с абсолютным прилагательным 'irrefutable' (неопровержимый). Обратите внимание: 'accurate' не подошло бы для этого правила, так как это обычное градуируемое прилагательное ('very accurate', 'fairly accurate' — стандартные фразы), в отличие от подлинно абсолютных слов вроде 'irrefutable'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers such as 'totally,' 'completely,' or 'absolutely,' not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('totally', 'completely', 'absolutely'), не модификаторов степени."
         },
@@ -415,14 +415,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page3'] = {
             questionRu: "Определите правильное сочетание модификатора и прилагательного:",
             sentence: "The witness's statement proved _: it confirmed the defendant's account in every detail.",
             options: [
-                "very truthful",
-                "completely truthful",
-                "somewhat truthful",
-                "quite truthful"
+                "very unimpeachable",
+                "completely unimpeachable",
+                "somewhat unimpeachable",
+                "quite unimpeachable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Completely truthful' correctly pairs the intensifier 'completely' with the non-gradable adjective 'truthful.' This indicates absolute honesty and accuracy.",
-            correctFeedbackRu: "Правильно! 'Completely truthful' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'truthful'. Это указывает на абсолютную честность.",
+            correctFeedback: "Correct! 'Completely unimpeachable' correctly pairs the intensifier 'completely' with the non-gradable adjective 'unimpeachable.' Note: 'truthful' is actually a normal gradable adjective ('very truthful,' 'quite truthful' are standard), so it would not illustrate this rule the way 'unimpeachable' does.",
+            correctFeedbackRu: "Правильно! 'Completely unimpeachable' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'unimpeachable' (безупречный/не вызывающий сомнений). Обратите внимание: 'truthful' — обычное градуируемое прилагательное ('very truthful', 'quite truthful' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unimpeachable'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers such as 'completely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('completely'), не модификаторов степени."
         },
@@ -584,14 +584,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page4'] = {
             questionRu: "Определите правильное сочетание модификатора и прилагательного:",
             sentence: "The prohibition on toxic substances is _: no exceptions are permitted under any circumstances.",
             options: [
-                "very strict",
-                "absolutely strict",
-                "quite strict",
-                "somewhat strict"
+                "very inviolable",
+                "absolutely inviolable",
+                "quite inviolable",
+                "somewhat inviolable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely strict' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'strict.' This conveys complete inflexibility.",
-            correctFeedbackRu: "Правильно! 'Absolutely strict' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'strict'. Это передает полную неподвижность.",
+            correctFeedback: "Correct! 'Absolutely inviolable' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'inviolable.' Note: 'strict' is actually a normal gradable adjective ('very strict,' 'quite strict' are standard), so it would not illustrate this rule the way a genuinely absolute word like 'inviolable' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely inviolable' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'inviolable' (нерушимый). Обратите внимание: 'strict' — обычное градуируемое прилагательное ('very strict', 'quite strict' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как подлинно абсолютное слово 'inviolable'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers such as 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), не модификаторов степени."
         },
@@ -616,14 +616,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page4'] = {
             questionRu: "Выберите предложение, правильно использующее абсолютное прилагательное:",
             sentence: "The environmental crisis is _: it threatens the survival of multiple species.",
             options: [
-                "very critical",
-                "absolutely critical",
-                "rather critical",
-                "quite critical"
+                "very catastrophic",
+                "absolutely catastrophic",
+                "rather catastrophic",
+                "quite catastrophic"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely critical' properly uses the intensifier 'absolutely' with the non-gradable adjective 'critical.' This conveys supreme importance and urgency.",
-            correctFeedbackRu: "Правильно! 'Absolutely critical' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'critical'. Это передает высочайшую важность.",
+            correctFeedback: "Correct! 'Absolutely catastrophic' properly uses the intensifier 'absolutely' with the non-gradable adjective 'catastrophic.' Note: 'critical' (in the sense of 'important') is actually a normal gradable adjective ('very critical,' 'quite critical' are standard), so it would not illustrate this rule the way 'catastrophic' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely catastrophic' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'catastrophic'. Обратите внимание: 'critical' (в значении 'важный') — обычное градуируемое прилагательное ('very critical', 'quite critical' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'catastrophic'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers; 'rather' and 'quite' are inappropriate modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов; 'rather' и 'quite' неподходящи."
         },
@@ -664,14 +664,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page4'] = {
             questionRu: "Выберите правильную комбинацию модификатора и прилагательного:",
             sentence: "The experimental treatment proved _: all test subjects showed complete remission of symptoms.",
             options: [
-                "very successful",
-                "completely successful",
-                "somewhat successful",
-                "fairly successful"
+                "very faultless",
+                "completely faultless",
+                "somewhat faultless",
+                "fairly faultless"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Completely successful' correctly combines the intensifier 'completely' with the non-gradable adjective 'successful.' This indicates total achievement of objectives.",
-            correctFeedbackRu: "Правильно! 'Completely successful' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'successful'. Это указывает на полное достижение целей.",
+            correctFeedback: "Correct! 'Completely faultless' correctly combines the intensifier 'completely' with the non-gradable adjective 'faultless.' Note: 'successful' is actually a normal gradable adjective ('very successful,' 'fairly successful' are standard), so it would not illustrate this rule the way 'faultless' does.",
+            correctFeedbackRu: "Правильно! 'Completely faultless' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'faultless' (безупречный). Обратите внимание: 'successful' — обычное градуируемое прилагательное ('very successful', 'fairly successful' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'faultless'.",
             incorrectFeedback: "Incorrect. Use intensifiers like 'completely' for non-gradable adjectives, not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Используйте интенсификаторы ('completely') для абсолютных прилагательных, не модификаторы степени."
         }
@@ -689,14 +689,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Выберите правильное абсолютное прилагательное с подходящим модификатором:",
             sentence: "The medical diagnosis is _: the patient has stage four terminal cancer with no cure available.",
             options: [
-                "very grave",
-                "absolutely grave",
-                "quite grave",
-                "fairly grave"
+                "very irreversible",
+                "absolutely irreversible",
+                "quite irreversible",
+                "fairly irreversible"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely grave' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'grave.' This emphasizes extreme seriousness of a situation.",
-            correctFeedbackRu: "Правильно! 'Absolutely grave' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'grave'. Это подчеркивает крайнюю серьезность.",
+            correctFeedback: "Correct! 'Absolutely irreversible' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'irreversible.' Note: 'grave' is actually a normal gradable adjective ('very grave,' 'quite grave' are standard), so it would not illustrate this rule the way 'irreversible' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely irreversible' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'irreversible' (необратимый). Обратите внимание: 'grave' — обычное градуируемое прилагательное ('very grave', 'quite grave' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'irreversible'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers like 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), не модификаторов степени."
         },
@@ -769,14 +769,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Выберите правильную конструкцию с абсолютным прилагательным:",
             sentence: "The philosophical argument presented is _: it refutes all counterarguments without exception.",
             options: [
-                "very sound",
-                "absolutely sound",
-                "rather sound",
-                "fairly sound"
+                "very unassailable",
+                "absolutely unassailable",
+                "rather unassailable",
+                "fairly unassailable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely sound' properly combines the intensifier 'absolutely' with the non-gradable adjective 'sound.' This indicates logical consistency beyond challenge.",
-            correctFeedbackRu: "Правильно! 'Absolutely sound' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'sound'. Это указывает на логическую непоколебимость.",
+            correctFeedback: "Correct! 'Absolutely unassailable' properly combines the intensifier 'absolutely' with the non-gradable adjective 'unassailable.' Note: 'sound' is actually a normal gradable adjective ('very sound,' 'fairly sound' are standard, e.g. 'a very sound argument'), so it would not illustrate this rule the way 'unassailable' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely unassailable' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'unassailable' (неопровержимый). Обратите внимание: 'sound' — обычное градуируемое прилагательное ('very sound', 'fairly sound' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unassailable'.",
             incorrectFeedback: "Incorrect. Use intensifiers like 'absolutely' for non-gradable adjectives, not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Используйте интенсификаторы ('absolutely') для абсолютных прилагательных, не модификаторы степени."
         },
@@ -785,14 +785,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Выберите предложение, правильно использующее абсолютное прилагательное:",
             sentence: "The testimony of the eyewitness is _: it corroborates the victim's account in every particular.",
             options: [
-                "very credible",
-                "absolutely credible",
-                "rather credible",
-                "quite credible"
+                "very unimpeachable",
+                "absolutely unimpeachable",
+                "rather unimpeachable",
+                "quite unimpeachable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely credible' properly uses the intensifier 'absolutely' with the non-gradable adjective 'credible.' This conveys complete trustworthiness.",
-            correctFeedbackRu: "Правильно! 'Absolutely credible' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'credible'. Это передает полную достоверность.",
+            correctFeedback: "Correct! 'Absolutely unimpeachable' properly uses the intensifier 'absolutely' with the non-gradable adjective 'unimpeachable.' Note: 'credible' is actually a normal gradable adjective ('very credible,' 'quite credible' are standard), so it would not illustrate this rule the way 'unimpeachable' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely unimpeachable' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'unimpeachable'. Обратите внимание: 'credible' — обычное градуируемое прилагательное ('very credible', 'quite credible' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unimpeachable'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers; 'rather' and 'quite' are inappropriate modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов; 'rather' и 'quite' неподходящи."
         },
@@ -801,14 +801,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Определите правильную конструкцию с абсолютным прилагательным:",
             sentence: "The structural integrity of the building is _: it has been certified safe for occupancy.",
             options: [
-                "very sound",
-                "completely sound",
-                "fairly sound",
-                "somewhat sound"
+                "very unimpaired",
+                "completely unimpaired",
+                "fairly unimpaired",
+                "somewhat unimpaired"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Completely sound' correctly pairs the intensifier 'completely' with the non-gradable adjective 'sound.' This emphasizes structural stability without compromise.",
-            correctFeedbackRu: "Правильно! 'Completely sound' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'sound'. Это подчеркивает полную надежность.",
+            correctFeedback: "Correct! 'Completely unimpaired' correctly pairs the intensifier 'completely' with the non-gradable adjective 'unimpaired.' Note: 'sound' is actually a normal gradable adjective ('very sound,' 'fairly sound' are standard), so it would not illustrate this rule the way 'unimpaired' does.",
+            correctFeedbackRu: "Правильно! 'Completely unimpaired' правильно сочетает интенсификатор 'completely' с абсолютным прилагательным 'unimpaired' (неповрежденный). Обратите внимание: 'sound' — обычное градуируемое прилагательное ('very sound', 'fairly sound' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unimpaired'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives need intensifiers like 'completely,' not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные нуждаются в интенсификаторах ('completely'), не в модификаторах степени."
         },
@@ -817,14 +817,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Выберите предложение с правильным использованием абсолютного прилагательного:",
             sentence: "The legal precedent established is _: it governs all subsequent similar cases.",
             options: [
-                "very authoritative",
-                "absolutely authoritative",
-                "rather authoritative",
-                "quite authoritative"
+                "very binding",
+                "absolutely binding",
+                "rather binding",
+                "quite binding"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely authoritative' properly uses the intensifier 'absolutely' with the non-gradable adjective 'authoritative.' This indicates binding legal force.",
-            correctFeedbackRu: "Правильно! 'Absolutely authoritative' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'authoritative'. Это указывает на обязательную юридическую силу.",
+            correctFeedback: "Correct! 'Absolutely binding' properly uses the intensifier 'absolutely' with the non-gradable adjective 'binding.' Note: 'authoritative' is actually a normal gradable adjective ('very authoritative,' 'quite authoritative' are standard), so it would not illustrate this rule the way 'binding' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely binding' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'binding' (обязательный). Обратите внимание: 'authoritative' — обычное градуируемое прилагательное ('very authoritative', 'quite authoritative' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'binding'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers such as 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), не модификаторов степени."
         },
@@ -833,14 +833,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page5'] = {
             questionRu: "Выберите правильную комбинацию модификатора и прилагательного:",
             sentence: "The environmental impact assessment is _: it reveals irreversible damage to the ecosystem.",
             options: [
-                "very damaging",
-                "absolutely damaging",
-                "somewhat damaging",
-                "fairly damaging"
+                "very catastrophic",
+                "absolutely catastrophic",
+                "somewhat catastrophic",
+                "fairly catastrophic"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely damaging' correctly combines the intensifier 'absolutely' with the non-gradable adjective 'damaging.' This indicates severe and total harm.",
-            correctFeedbackRu: "Правильно! 'Absolutely damaging' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'damaging'. Это указывает на полный вред.",
+            correctFeedback: "Correct! 'Absolutely catastrophic' correctly combines the intensifier 'absolutely' with the non-gradable adjective 'catastrophic.' Note: 'damaging' is actually a normal gradable adjective ('very damaging,' 'fairly damaging' are standard), so it would not illustrate this rule the way 'catastrophic' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely catastrophic' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'catastrophic'. Обратите внимание: 'damaging' — обычное градуируемое прилагательное ('very damaging', 'fairly damaging' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'catastrophic'.",
             incorrectFeedback: "Incorrect. Use intensifiers like 'absolutely' for non-gradable adjectives, not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Используйте интенсификаторы ('absolutely') для абсолютных прилагательных, не модификаторы степени."
         }
@@ -858,14 +858,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page6'] = {
             questionRu: "Выберите правильное абсолютное прилагательное с подходящим модификатором:",
             sentence: "The renovation of the historical building is _: every room has been restored to original specifications.",
             options: [
-                "very thorough",
-                "absolutely thorough",
-                "quite thorough",
-                "somewhat thorough"
+                "very complete",
+                "absolutely complete",
+                "quite complete",
+                "somewhat complete"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely thorough' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'thorough.' This indicates comprehensive treatment of every detail.",
-            correctFeedbackRu: "Правильно! 'Absolutely thorough' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'thorough'. Это указывает на полную обработку каждой детали.",
+            correctFeedback: "Correct! 'Absolutely complete' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'complete.' Note: 'thorough' is actually a normal gradable adjective ('very thorough,' 'quite thorough' are standard), so it would not illustrate this rule the way 'complete' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely complete' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'complete'. Обратите внимание: 'thorough' — обычное градуируемое прилагательное ('very thorough', 'quite thorough' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'complete'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers like 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), не модификаторов степени."
         },
@@ -922,14 +922,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page6'] = {
             questionRu: "Определите правильное сочетание модификатора и прилагательного:",
             sentence: "The financial audit revealed the books were _: every transaction has been properly recorded.",
             options: [
-                "very accurate",
-                "absolutely accurate",
-                "quite accurate",
-                "somewhat accurate"
+                "very impeccable",
+                "absolutely impeccable",
+                "quite impeccable",
+                "somewhat impeccable"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely accurate' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'accurate.' This conveys perfect correspondence to reality.",
-            correctFeedbackRu: "Правильно! 'Absolutely accurate' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'accurate'. Это передает идеальное соответствие действительности.",
+            correctFeedback: "Correct! 'Absolutely impeccable' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'impeccable.' Note: 'accurate' is actually a normal gradable adjective in English ('very accurate' is standard), so it would not fit this rule the way a genuinely absolute word like 'impeccable' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely impeccable' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'impeccable' (безупречный). Обратите внимание: 'accurate' — обычное градуируемое прилагательное ('very accurate' — стандартная фраза), поэтому оно не подошло бы для этого правила, в отличие от подлинно абсолютного слова 'impeccable'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers such as 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), не модификаторов степени."
         },
@@ -970,14 +970,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page6'] = {
             questionRu: "Определите правильную конструкцию с абсолютным прилагательным:",
             sentence: "The philanthropic organization's impact has been _: it has transformed entire communities.",
             options: [
-                "very positive",
-                "absolutely positive",
-                "fairly positive",
-                "somewhat positive"
+                "very unprecedented",
+                "absolutely unprecedented",
+                "fairly unprecedented",
+                "somewhat unprecedented"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely positive' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'positive.' This emphasizes unambiguous beneficial change.",
-            correctFeedbackRu: "Правильно! 'Absolutely positive' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'positive'. Это подчеркивает явное позитивное изменение.",
+            correctFeedback: "Correct! 'Absolutely unprecedented' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'unprecedented.' Note: 'positive' is actually a normal gradable adjective ('very positive,' 'fairly positive' are standard), so it would not illustrate this rule the way 'unprecedented' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely unprecedented' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'unprecedented'. Обратите внимание: 'positive' — обычное градуируемое прилагательное ('very positive', 'fairly positive' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unprecedented'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives need intensifiers like 'absolutely,' not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные нуждаются в интенсификаторах ('absolutely'), не в модификаторах степени."
         },
@@ -1123,14 +1123,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page7'] = {
             questionRu: "Выберите предложение, правильно использующее абсолютное прилагательное:",
             sentence: "The defects in the product are _: it poses a serious health risk to consumers.",
             options: [
-                "very critical",
-                "absolutely critical",
-                "rather critical",
-                "quite critical"
+                "very catastrophic",
+                "absolutely catastrophic",
+                "rather catastrophic",
+                "quite catastrophic"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely critical' properly uses the intensifier 'absolutely' with the non-gradable adjective 'critical.' This conveys paramount importance.",
-            correctFeedbackRu: "Правильно! 'Absolutely critical' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'critical'. Это передает первостепенную важность.",
+            correctFeedback: "Correct! 'Absolutely catastrophic' properly uses the intensifier 'absolutely' with the non-gradable adjective 'catastrophic.' Note: 'critical' (in the sense of 'important') is actually a normal gradable adjective ('very critical,' 'quite critical' are standard), so it would not illustrate this rule the way 'catastrophic' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely catastrophic' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'catastrophic'. Обратите внимание: 'critical' (в значении 'важный') — обычное градуируемое прилагательное ('very critical', 'quite critical' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'catastrophic'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers; 'rather' and 'quite' are inappropriate modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов; 'rather' и 'quite' неподходящи."
         },
@@ -1292,14 +1292,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page8'] = {
             questionRu: "Выберите предложение, правильно использующее абсолютное прилагательное:",
             sentence: "The novel's portrayal of human nature is _: it captures the essence of existence.",
             options: [
-                "very profound",
-                "absolutely profound",
-                "rather profound",
-                "quite profound"
+                "very unparalleled",
+                "absolutely unparalleled",
+                "rather unparalleled",
+                "quite unparalleled"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely profound' properly uses the intensifier 'absolutely' with the non-gradable adjective 'profound.' This conveys deep philosophical insight.",
-            correctFeedbackRu: "Правильно! 'Absolutely profound' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'profound'. Это передает глубокое понимание.",
+            correctFeedback: "Correct! 'Absolutely unparalleled' properly uses the intensifier 'absolutely' with the non-gradable adjective 'unparalleled.' Note: 'profound' is actually a normal gradable adjective ('very profound,' 'quite profound' are standard), so it would not illustrate this rule the way 'unparalleled' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely unparalleled' правильно использует интенсификатор 'absolutely' с абсолютным прилагательным 'unparalleled' (не имеющий равных). Обратите внимание: 'profound' — обычное градуируемое прилагательное ('very profound', 'quite profound' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unparalleled'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers; 'rather' and 'quite' are inappropriate modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов; 'rather' и 'quite' неподходящи."
         },
@@ -1308,14 +1308,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page8'] = {
             questionRu: "Определите правильную конструкцию с абсолютным прилагательным:",
             sentence: "The historical moment captured in this photograph is _: it defines an entire epoch.",
             options: [
-                "very significant",
-                "absolutely significant",
-                "fairly significant",
-                "somewhat significant"
+                "very unparalleled",
+                "absolutely unparalleled",
+                "fairly unparalleled",
+                "somewhat unparalleled"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely significant' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'significant.' This emphasizes monumental importance.",
-            correctFeedbackRu: "Правильно! 'Absolutely significant' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'significant'. Это подчеркивает важность момента.",
+            correctFeedback: "Correct! 'Absolutely unparalleled' correctly pairs the intensifier 'absolutely' with the non-gradable adjective 'unparalleled.' Note: 'significant' is actually a normal gradable adjective ('very significant,' 'fairly significant' are standard), so it would not illustrate this rule the way 'unparalleled' does.",
+            correctFeedbackRu: "Правильно! 'Absolutely unparalleled' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'unparalleled'. Обратите внимание: 'significant' — обычное градуируемое прилагательное ('very significant', 'fairly significant' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unparalleled'.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives need intensifiers like 'absolutely,' not gradable modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные нуждаются в интенсификаторах ('absolutely'), не в модификаторах степени."
         },
@@ -1534,14 +1534,14 @@ window.grammarExercises['adjectives']['qualifying-descriptions-page10'] = {
             questionRu: "Выберите правильное абсолютное прилагательное с подходящим модификатором:",
             sentence: "The Nobel Prize committee's decision is _: it recognizes the most significant scientific achievement of the year.",
             options: [
-                "very authoritative",
-                "absolutely authoritative",
-                "quite authoritative",
-                "rather authoritative"
+                "very unanimous",
+                "absolutely unanimous",
+                "quite unanimous",
+                "rather unanimous"
             ],
             correctAnswer: 1,
-            correctFeedback: "Correct! 'Absolutely authoritative' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'authoritative.' This indicates binding official judgment.",
-            correctFeedbackRu: "Правильно! 'Absolutely authoritative' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'authoritative'. Это указывает на авторитетное и непререкаемое официальное решение.",
+            correctFeedback: "Correct! 'Absolutely unanimous' properly pairs the intensifier 'absolutely' with the non-gradable adjective 'unanimous.' Note: 'authoritative' is actually a normal gradable adjective ('very authoritative,' 'quite authoritative' are standard), so it would not illustrate this rule the way 'unanimous' does, since a vote either is or is not unanimous.",
+            correctFeedbackRu: "Правильно! 'Absolutely unanimous' правильно сочетает интенсификатор 'absolutely' с абсолютным прилагательным 'unanimous' (единогласный). Обратите внимание: 'authoritative' — обычное градуируемое прилагательное ('very authoritative', 'quite authoritative' — стандартные фразы), поэтому оно не иллюстрировало бы это правило так, как 'unanimous', ведь решение либо единогласно, либо нет.",
             incorrectFeedback: "Incorrect. Non-gradable adjectives require intensifiers like 'absolutely,' not degree modifiers.",
             incorrectFeedbackRu: "Неправильно. Абсолютные прилагательные требуют интенсификаторов ('absolutely'), а не модификаторов степени."
         },
@@ -2899,7 +2899,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page1'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["absolutely", "The", "was", "unprecedented.", "archival", "discovery", "perfectly"],
+            words: ["absolutely", "The", "was", "unprecedented.", "archival", "discovery"],
             correctAnswer: "The archival discovery was absolutely unprecedented.",
             correctFeedback: "Perfect! 'Unprecedented' is an ungradable absolute adjective meaning never done or known before. It is correctly preceded by the absolute intensifier 'absolutely' in a standard predicate structure.",
             correctFeedbackRu: "Отлично! 'Unprecedented' — это неколичественное абсолютное прилагательное. Перед ним в структуре сказуемого правильно используется абсолютный интенсификатор 'absolutely'.",
@@ -2909,7 +2909,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page1'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["rendered", "completely", "The", "obsolete.", "infrastructure", "updates", "legacy"],
+            words: ["rendered", "completely", "The", "obsolete.", "infrastructure", "updates", "legacy", "systems"],
             correctAnswer: "The infrastructure updates rendered legacy systems completely obsolete.",
             correctFeedback: "Excellent! 'Obsolete' functions here as an object complement following the causative verb 'rendered'. The absolute adverb 'completely' properly modifies the ungradable final state.",
             correctFeedbackRu: "Великолепно! 'Obsolete' функционирует здесь как дополнение объекта после каузативного глагола 'rendered'. Абсолютное наречие 'completely' правильно определяет конечное состояние.",
@@ -2939,7 +2939,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page1'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["remained", "The", "intact.", "vault", "completely", "underground", "historical"],
+            words: ["remained", "The", "intact.", "vault", "completely", "underground"],
             correctAnswer: "The underground vault remained completely intact.",
             correctFeedback: "Excellent! 'Intact' is a limit adjective representing zero structural degradation. It is correctly modified by 'completely' after the linking verb 'remained'.",
             correctFeedbackRu: "Великолепно! 'Intact' — лимитное прилагательное, представляющее нулевое разрушение структуры. Оно правильно определяется словом 'completely' после глагола-связки.",
@@ -3028,7 +3028,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page2'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["is", "Treaty", "binding", "document.", "The", "absolutely", "a"],
+            words: ["is", "Treaty", "binding", "document.", "The", "absolutely", "an"],
             correctAnswer: "The Treaty is an absolutely binding document.",
             correctFeedback: "Perfect! In legal prose, 'binding' functions as an ungradable descriptor of obligation. It is properly amplified by 'absolutely.'",
             correctFeedbackRu: "Отлично! В юридической прозе 'binding' функционирует как неколичественное описание обязательства. Оно правильно усиливается с помощью 'absolutely'.",
@@ -3117,7 +3117,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "omitted", "Absolutely", "details.", "certain", "investigator", "of", "the"],
+            words: ["the", "omitted", "Absolutely", "details,", "certain", "investigator", "of", "the", "notes.", "the"],
             correctAnswer: "Absolutely certain of the details, the investigator omitted the notes.",
             correctFeedback: "Perfect! This sentence features a fronted adjectival phrase where the absolute adjective 'certain' is modified by 'absolutely' at the very clause opening.",
             correctFeedbackRu: "Отлично! Это предложение содержит вынесенный вперед прилагательный оборот, где абсолютное прилагательное 'certain' модифицируется словом 'absolutely' в самом начале.",
@@ -3127,7 +3127,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "flawless", "team", "the", "completely", "match.", "won", "in", "execution,"],
+            words: ["the", "flawless", "team", "the", "Completely", "match.", "won", "in", "execution,"],
             correctAnswer: "Completely flawless in execution, the team won the match.",
             correctFeedback: "Excellent! 'Completely flawless' stands at the front as an emphatic modifying participial-like adjective structure characterizing 'the team.'",
             correctFeedbackRu: "Великолепно! 'Completely flawless' стоит в начале как эмфатическая определяющая структура прилагательного, характеризующая 'the team'.",
@@ -3157,7 +3157,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["remained", "the", "Empty", "untouched.", "entirely", "of", "cash,", "drawer"],
+            words: ["remained", "the", "empty", "untouched.", "Entirely", "of", "cash,", "drawer"],
             correctAnswer: "Entirely empty of cash, the drawer remained untouched.",
             correctFeedback: "Excellent! 'Entirely empty' leads the syntax. Absolute limit adjectives like 'empty' are frequently fronted in C1 literary style to highlight conditions.",
             correctFeedbackRu: "Великолепно! 'Entirely empty' возглавляет синтаксис. Абсолютные лимитные прилагательные часто выносятся вперед в литературном стиле C1 для выделения условий.",
@@ -3167,7 +3167,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "obsolete", "technology", "abandoned.", "was", "totally", "by", "industry,", "the"],
+            words: ["obsolete", "technology", "abandoned.", "was", "Totally", "by", "industry,", "the"],
             correctAnswer: "Totally obsolete by industry, the technology was abandoned.",
             correctFeedback: "Correct! 'Totally obsolete' provides an absolute fronted causal descriptor that explains why the main clause action occurred.",
             correctFeedbackRu: "Правильно! 'Totally obsolete' обеспечивает абсолютное вынесенное вперед каузальное определение, объясняющее, почему произошло действие в главной части.",
@@ -3177,7 +3177,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["identical", "The", "the", "blueprints", "confused", "architect.", "in", "design,", "Perfectly"],
+            words: ["identical", "the", "the", "blueprints", "confused", "architect.", "in", "design,", "Perfectly"],
             correctAnswer: "Perfectly identical in design, the blueprints confused the architect.",
             correctFeedback: "Perfect! 'Perfectly identical' establishes an ungradable balance at the clause head. Absolute words demand these exact intensifiers when fronted.",
             correctFeedbackRu: "Отлично! 'Perfectly identical' устанавливает неколичественный баланс во главе предложения. Абсолютные слова требуют именно таких интенсификаторов при вынесении вперед.",
@@ -3187,17 +3187,17 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "monument", "withstood", "the", "absolutely", "ruinous", "storm.", "structure,", "after", "the"],
-            correctAnswer: "Absolutely ruinous after the storm, the structure withstood the monument.",
-            correctFeedback: "Excellent! 'Absolutely ruinous' functions as a detached fronted modifier. 'Ruinous' represents a negative absolute state requiring absolute amplification.",
-            correctFeedbackRu: "Великолепно! 'Absolutely ruinous' функционирует как обособленное вынесенное определение. 'Ruinous' представляет собой негативное абсолютное состояние.",
-            incorrectFeedback: "Try again. Align the capital word 'Absolutely' to lead the descriptive phrase before specifying the subject 'the structure.'",
-            incorrectFeedbackRu: "Попробуйте снова. Выровняйте заглавное слово 'Absolutely', чтобы оно возглавляло описательный оборот перед указанием подлежащего."
+            words: ["Absolutely", "ruinous", "after", "the", "storm,", "the", "ancient", "monument", "finally", "crumbled."],
+            correctAnswer: "Absolutely ruinous after the storm, the ancient monument finally crumbled.",
+            correctFeedback: "Excellent! 'Absolutely ruinous' functions as a detached fronted modifier. 'Ruinous' represents a negative absolute state requiring absolute amplification, and the main clause logically follows with the monument's collapse.",
+            correctFeedbackRu: "Великолепно! 'Absolutely ruinous' функционирует как обособленное вынесенное определение. 'Ruinous' представляет собой негативное абсолютное состояние, и главная часть логично продолжает мыслью об обрушении памятника.",
+            incorrectFeedback: "Try again. Align the capital word 'Absolutely' to lead the descriptive phrase ('Absolutely ruinous after the storm,') before specifying the subject 'the ancient monument.'",
+            incorrectFeedbackRu: "Попробуйте снова. Выровняйте заглавное слово 'Absolutely', чтобы оно возглавляло описательный оборот ('Absolutely ruinous after the storm,') перед указанием подлежащего 'the ancient monument.'"
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "impossible", "task,", "completely", "workers", "overcame", "the", "barriers.", "to", "execute"],
+            words: ["the", "impossible", "task,", "Completely", "workers", "overcame", "the", "barriers.", "to", "execute"],
             correctAnswer: "Completely impossible to execute the task, the workers overcame barriers.",
             correctFeedback: "Correct! The absolute evaluative string 'Completely impossible' sets a clear tone of high restriction at the front of this advanced C1 sentence structure.",
             correctFeedbackRu: "Правильно! Абсолютная оценочная строка 'Completely impossible' задает четкий тон сильного ограничения в начале этой продвинутой структуры предложения C1.",
@@ -3207,7 +3207,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page3'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "unalterable", "firm", "by", "decree,", "the", "contracts.", "bound", "strictly", "Absolutely"],
+            words: ["the", "unalterable", "firm", "by", "decree,", "the", "contracts.", "bound", "strictly", "Absolutely"],
             correctAnswer: "Absolutely unalterable by decree, the firm strictly bound the contracts.",
             correctFeedback: "Perfect! 'Absolutely unalterable' works as a fronted predicate modifier. The adjective phrase establishes an absolute condition controlling the main nouns.",
             correctFeedbackRu: "Отлично! 'Absolutely unalterable' работает как вынесенный вперед предикативный модификатор. Группа прилагательного устанавливает абсолютное условие.",
@@ -3226,7 +3226,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page4'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["So", "absolutely", "the", "was", "unique", "that", "museum", "bought", "it.", "painting"],
+            words: ["So", "absolutely", "the", "was", "unique", "that", "the", "museum", "bought", "it.", "painting"],
             correctAnswer: "So absolutely unique was the painting that the museum bought it.",
             correctFeedback: "Perfect! This sentence uses an advanced C1 inversion structure ('So + adverb + adjective + copula + subject + that...'). 'Unique' takes the absolute modifier 'absolutely' to preserve grammatical integrity under intense focus.",
             correctFeedbackRu: "Отлично! Это предложение использует продвинутую структуру инверсии ('So + наречие + прилагательное + связка + подлежащее + that...'). 'Unique' принимает абсолютный модификатор 'absolutely'.",
@@ -3553,7 +3553,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "was,", "absolutely", "unique.", "manuscript", "unquestionably,", "an", "artifact"],
+            words: ["The", "was,", "absolutely", "unique", "manuscript", "unquestionably,", "an", "artifact."],
             correctAnswer: "The manuscript was, unquestionably, an absolutely unique artifact.",
             correctFeedback: "Correct! The absolute modifier 'absolutely' binds tightly to 'unique artifact,' while the disjunct adverb 'unquestionably' is isolated by commas to introduce speaker certainty.",
             correctFeedbackRu: "Правильно! Абсолютный модификатор 'absolutely' тесно связан с 'unique artifact', тогда как модальное наречие 'unquestionably' изолировано запятыми для выражения уверенности.",
@@ -3583,7 +3583,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "became,", "consequently,", "entirely", "obsolete", "technology."],
+            words: ["The", "became,", "consequently,", "entirely", "obsolete.", "technology"],
             correctAnswer: "The technology became, consequently, entirely obsolete.",
             correctFeedback: "Excellent! The conjunctive adverb 'consequently' marks logical transition inside commas, leaving the absolute completion 'entirely obsolete' to terminate the clause.",
             correctFeedbackRu: "Великолепно! Связующее наречие 'consequently' отмечает логический переход внутри запятых, оставляя абсолютное завершение 'entirely obsolete' в конце.",
@@ -3593,7 +3593,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "remained,", "unexpectedly,", "perfectly", "accurate", "calculations."],
+            words: ["The", "remained,", "unexpectedly,", "perfectly", "accurate.", "calculations"],
             correctAnswer: "The calculations remained, unexpectedly, perfectly accurate.",
             correctFeedback: "Correct! The parenthetical insertion 'unexpectedly' highlights surprise without disrupting the ungradable relation between the subject and 'perfectly accurate.'",
             correctFeedbackRu: "Правильно! Вводное слово 'unexpectedly' подчеркивает удивление, не нарушая неколичественную связь между подлежащим и группой 'perfectly accurate'.",
@@ -3603,7 +3603,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "was,", "legally,", "totally", "void", "transaction."],
+            words: ["The", "was,", "legally,", "totally", "void.", "transaction"],
             correctAnswer: "The transaction was, legally, totally void.",
             correctFeedback: "Perfect! The domain adverb 'legally' restricts the context, whereas 'totally void' provides the absolute legal status that rules out any partial interpretations.",
             correctFeedbackRu: "Отлично! Отраслевое наречие 'legally' ограничивает контекст, тогда как 'totally void' обеспечивает абсолютный правовой статус, исключающий частичные трактовки.",
@@ -3613,7 +3613,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "is,", "theoretically,", "absolutely", "binding", "agreement."],
+            words: ["The", "is,", "theoretically,", "absolutely", "binding.", "agreement"],
             correctAnswer: "The agreement is, theoretically, absolutely binding.",
             correctFeedback: "Excellent! 'Theoretically' frames the environment parenthetically, while 'absolutely binding' locks the non-gradable core necessity of the statement.",
             correctFeedbackRu: "Великолепно! 'Theoretically' обрамляет контекст как вводное слово, в то время как 'absolutely binding' закрепляет неколичественную суть высказывания.",
@@ -3623,7 +3623,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "became,", "gradually,", "entirely", "silent", "theater."],
+            words: ["The", "became,", "gradually,", "entirely", "silent.", "theater"],
             correctAnswer: "The theater became, gradually, entirely silent.",
             correctFeedback: "Correct! While the transition happened 'gradually' (parenthetical), the final state achieved is a non-gradable limit parameter denoted by 'entirely silent.'",
             correctFeedbackRu: "Правильно! Хотя переход происходил постепенно ('gradually' вводное), достигнутое конечное состояние — это абсолютный предел, выраженный 'entirely silent'.",
@@ -3633,7 +3633,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "remained,", "manifestly,", "perfectly", "straight", "tracks."],
+            words: ["The", "remained,", "manifestly,", "perfectly", "straight.", "tracks"],
             correctAnswer: "The tracks remained, manifestly, perfectly straight.",
             correctFeedback: "Perfect! 'Manifestly' operates as an evidential parenthetical adverb. 'Perfectly straight' asserts an ungradable geometric state with absolute precision.",
             correctFeedbackRu: "Отлично! 'Manifestly' работает как очевидное вводное наречие. 'Perfectly straight' утверждает неколичественное геометрическое состояние с абсолютной точностью.",
@@ -3643,7 +3643,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page7'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "was,", "undeniably,", "absolutely", "sterile", "equipment."],
+            words: ["The", "was,", "undeniably,", "absolutely", "sterile.", "equipment"],
             correctAnswer: "The equipment was, undeniably, absolutely sterile.",
             correctFeedback: "Perfect! 'Undeniably' acts as an assertive parenthetical modifier. It reinforces the speaker's stance alongside the absolute biological parameter 'absolutely sterile.'",
             correctFeedbackRu: "Отлично! 'Undeniably' выступает в роли утвердительного вводного наречия. Оно подкрепляет позицию говорящего наряду с биологическим параметром 'absolutely sterile'.",
@@ -3712,9 +3712,9 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page8'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "void.", "annuled", "the", "framework", "that", "remained", "totally"],
-            correctAnswer: "We annuled the framework that remained totally void.",
-            correctFeedback: "Perfect! 'Totally void' states an ungradable absolute reality inside the clause expansion, justifying the logical action of the main verb 'annuled.'",
+            words: ["We", "void.", "annulled", "the", "framework", "that", "remained", "totally"],
+            correctAnswer: "We annulled the framework that remained totally void.",
+            correctFeedback: "Perfect! 'Totally void' states an ungradable absolute reality inside the clause expansion, justifying the logical action of the main verb 'annulled.'",
             correctFeedbackRu: "Отлично! 'Totally void' констатирует неколичественную абсолютную реальность внутри расширения предложения, оправдывая логическое действие глагола 'annuled'.",
             incorrectFeedback: "Try again. Follow the relative pronoun sequence: Object noun ('framework') + relative marker ('that') + aspect verb ('remained') + absolute block.",
             incorrectFeedbackRu: "Попробуйте снова. Следуйте последовательности относительного местоимения: существительное + маркер ('that') + глагол состояния + абсолютный блок."
@@ -3722,7 +3722,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page8'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "signed", "a", "treaty", "which", "is", "absolutely", "binding."],
+            words: ["The", "nations", "signed", "a", "treaty", "which", "is", "absolutely", "binding."],
             correctAnswer: "The nations signed a treaty which is absolutely binding.",
             correctFeedback: "Excellent! Legal ungradable traits are mapped out here using a complex relative branch. 'Binding' strictly commands the choice of 'absolutely.'",
             correctFeedbackRu: "Великолепно! Юридические неколичественные признаки отображены здесь с помощью сложной относительной ветви. 'Binding' строго требует выбора 'absolutely'.",
@@ -3742,7 +3742,7 @@ window.grammarExercises['adjectives']['qualifying-descriptions-sentence-page8'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "built", "a", "track", "which", "proved", "perfectly", "straight."],
+            words: ["The", "engineers", "built", "a", "track", "which", "proved", "perfectly", "straight."],
             correctAnswer: "The engineers built a track which proved perfectly straight.",
             correctFeedback: "Perfect! This layout highlights structural geometric perfection. 'Perfectly straight' acts as an ungradable predicate complement following 'proved.'",
             correctFeedbackRu: "Отлично! Эта структура подчеркивает строительное геометрическое совершенство. 'Perfectly straight' выступает как дополнение сказуемого после 'proved'.",

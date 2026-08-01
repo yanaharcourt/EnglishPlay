@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* =========================Multiple Choice Exercises============================= */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['gerunds'] = window.grammarExercises['gerunds'] || {};
 
 /* =============================================================================== Page 1: Verb + Gerund (Enjoy, Avoid, Consider, Admit...) =============================================================================== */
 window.grammarExercises['gerunds']['complex-verb-patterns-page1'] = {

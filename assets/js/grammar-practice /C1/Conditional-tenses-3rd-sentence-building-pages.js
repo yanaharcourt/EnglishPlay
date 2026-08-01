@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* ===========================Sentence Building Exercises========================== */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['conditionals'] = window.grammarExercises['conditionals'] || {};
 
 /* =============================================================================== Page 1: 3rd Conditional Core Structure =============================================================================== */
 window.grammarExercises['conditionals']['conditional-tenses-3rd-sentence-page1'] = {

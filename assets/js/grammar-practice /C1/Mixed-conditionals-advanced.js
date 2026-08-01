@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* =========================Multiple Choice Exercises============================= */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['conditionals'] = window.grammarExercises['conditionals'] || {};
 
 /* ===============================================================================
 Page 1: Mixed Conditionals – Past Condition → Present Result

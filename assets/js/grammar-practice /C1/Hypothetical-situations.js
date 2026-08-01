@@ -1,7 +1,9 @@
 /* =============================================================================== */
 /* =========================Multiple Choice Exercises============================= */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['modals'] = window.grammarExercises['modals'] || {};
 
-/* =============================================================================== 
+/* ===============================================================================
 Page 1: Zero & First Conditionals - Real Situations & Future Possibilities (If / When / Unless)
 =============================================================================== */
 window.grammarExercises['modals']['hypothetical-situations-page1'] = {
@@ -252,8 +254,9 @@ window.grammarExercises['modals']['hypothetical-situations-page2'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' means 'to prevent the possibility that'. In formal structures, it frequently triggers the use of 'should' + infinitive.",
-            correctFeedbackRu: "Правильно! 'Lest' означает 'во избежание того, чтобы'. В формальных структурах этот союз часто вызывает использование 'should' + инфинитив."
-            // Допускается обрезка или продолжение аналогично
+            correctFeedbackRu: "Правильно! 'Lest' означает 'во избежание того, чтобы'. В формальных структурах этот союз часто вызывает использование 'should' + инфинитив.",
+            incorrectFeedback: "Try again. 'Lest' fits perfectly with 'should be recognized' to mean 'for fear that'. 'In case of' cannot be followed by a clause with a subject and verb, and 'supposing'/'what if' would turn this into a hypothetical question rather than a stated precaution.",
+            incorrectFeedbackRu: "Попробуйте еще раз. 'Lest' идеально сочетается с 'should be recognized' в значении 'из страха, что'. После 'in case of' нельзя использовать придаточное предложение с подлежащим и сказуемым, а 'supposing'/'what if' превратили бы это в гипотетический вопрос, а не констатацию меры предосторожности."
         },
         {
             question: "Choose the correct form:",
@@ -758,7 +761,9 @@ window.grammarExercises['modals']['hypothetical-situations-page5'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' perfectly introduces a negative purpose or contingency in formal writing, typically followed by 'should'.",
-            correctFeedbackRu: "Правильно! 'Lest' отлично вводит отрицательную цель или непредвиденное обстоятельство в официальном письме, и обычно за ним следует 'should'."
+            correctFeedbackRu: "Правильно! 'Lest' отлично вводит отрицательную цель или непредвиденное обстоятельство в официальном письме, и обычно за ним следует 'should'.",
+            incorrectFeedback: "Not quite. 'Lest' combines naturally with 'should catch' to mean 'for fear that'. 'In case of' requires a noun phrase, not a clause, while 'what if' and 'supposing' would reframe this as a question rather than a stated precaution.",
+            incorrectFeedbackRu: "Не совсем так. 'Lest' естественно сочетается с 'should catch' в значении 'из страха, что'. После 'in case of' требуется существительное, а не предложение, а 'what if' и 'supposing' превратили бы это в вопрос, а не констатацию меры предосторожности."
         },
         {
             question: "Choose the correct form:",
@@ -925,7 +930,9 @@ window.grammarExercises['modals']['hypothetical-situations-page6'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' is an elegant conjunction meaning 'to avoid the danger that', operating elegantly with 'should incriminate'.",
-            correctFeedbackRu: "Правильно! 'Lest' — изящный союз со значением 'во избежание опасности того, что', грациозно работающий в связке с 'should incriminate'."
+            correctFeedbackRu: "Правильно! 'Lest' — изящный союз со значением 'во избежание опасности того, что', грациозно работающий в связке с 'should incriminate'.",
+            incorrectFeedback: "Incorrect. 'Lest' pairs naturally with 'should incriminate' to mean 'for fear that'. 'In case of' must be followed by a noun, not a clause, and 'what if'/'supposing' would turn the sentence into a question instead of a stated motive.",
+            incorrectFeedbackRu: "Неверно. 'Lest' естественно сочетается с 'should incriminate' в значении 'из страха, что'. После 'in case of' должно идти существительное, а не предложение, а 'what if'/'supposing' превратили бы предложение в вопрос вместо констатации мотива."
         },
         {
             question: "Choose the correct form:",
@@ -1092,7 +1099,9 @@ window.grammarExercises['modals']['hypothetical-situations-page7'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' is a formal conjunction meaning 'for fear that', which structurally matches the subsequent 'should be looted'.",
-            correctFeedbackRu: "Правильно! 'Lest' — это официальный союз со значением 'из страха, что', который структурно сочетается со следующим за ним 'should be looted'."
+            correctFeedbackRu: "Правильно! 'Lest' — это официальный союз со значением 'из страха, что', который структурно сочетается со следующим за ним 'should be looted'.",
+            incorrectFeedback: "Try again. 'Lest' combines naturally with 'should be looted' to mean 'for fear that'. 'In case of' takes a noun, not a clause, and 'what if'/'supposing' would reframe the sentence as a question rather than a stated motive.",
+            incorrectFeedbackRu: "Попробуйте еще раз. 'Lest' естественно сочетается с 'should be looted' в значении 'из страха, что'. После 'in case of' идет существительное, а не предложение, а 'what if'/'supposing' превратили бы предложение в вопрос вместо констатации мотива."
         },
         {
             question: "Choose the correct form:",
@@ -1259,7 +1268,9 @@ window.grammarExercises['modals']['hypothetical-situations-page8'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' effectively translates to 'to avoid the threat that' in high-level geopolitical narrative registers, driving the use of 'should'.",
-            correctFeedbackRu: "Правильно! 'Lest' эффективно переводится как 'во избежание угрозы того, что' в геополитическом повествовании высокого уровня, управляя использованием 'should'."
+            correctFeedbackRu: "Правильно! 'Lest' эффективно переводится как 'во избежание угрозы того, что' в геополитическом повествовании высокого уровня, управляя использованием 'should'.",
+            incorrectFeedback: "Incorrect. 'Lest' fits naturally with 'should derail' to mean 'for fear that'. 'In case of' cannot introduce a clause with a subject and verb, and 'what if'/'supposing' would turn this into a question rather than a stated motive for caution.",
+            incorrectFeedbackRu: "Неверно. 'Lest' естественно сочетается с 'should derail' в значении 'из страха, что'. 'In case of' не может вводить предложение с подлежащим и сказуемым, а 'what if'/'supposing' превратили бы это в вопрос вместо констатации мотива осторожности."
         },
         {
             question: "Choose the correct form:",
@@ -1426,7 +1437,9 @@ window.grammarExercises['modals']['hypothetical-situations-page9'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' handles formal negative objectives flawlessly, meaning 'to minimize the risk that', and combines smoothly with 'should'.",
-            correctFeedbackRu: "Правильно! Союз 'Lest' безупречно справляется с официальным выражением отрицательной цели в значении 'чтобы минимизировать риск того, что', и плавно сочетается со 'should'."
+            correctFeedbackRu: "Правильно! Союз 'Lest' безупречно справляется с официальным выражением отрицательной цели в значении 'чтобы минимизировать риск того, что', и плавно сочетается со 'should'.",
+            incorrectFeedback: "Try again. 'Lest' pairs naturally with 'should overlook' to mean 'for fear that'. 'In case of' needs a noun phrase rather than a clause, and 'what if'/'supposing' would convert the sentence into a question instead of a stated precaution.",
+            incorrectFeedbackRu: "Попробуйте еще раз. 'Lest' естественно сочетается с 'should overlook' в значении 'из страха, что'. После 'in case of' нужна именная группа, а не предложение, а 'what if'/'supposing' превратили бы предложение в вопрос вместо констатации меры предосторожности."
         },
         {
             question: "Choose the correct form:",
@@ -1593,7 +1606,9 @@ window.grammarExercises['modals']['hypothetical-situations-page10'] = {
             ],
             correctAnswer: 0,
             correctFeedback: "Right! 'Lest' introduces a formal safeguard motive meaning 'for fear that', matching beautifully with the auxiliary 'should'.",
-            correctFeedbackRu: "Правильно! 'Lest' вводит официальный мотив защиты в значении 'из страха, что', прекрасно сочетаясь со вспомогательным глаголом 'should'."
+            correctFeedbackRu: "Правильно! 'Lest' вводит официальный мотив защиты в значении 'из страха, что', прекрасно сочетаясь со вспомогательным глаголом 'should'.",
+            incorrectFeedback: "Incorrect. 'Lest' combines naturally with 'should be accused' to mean 'for fear that'. 'In case of' requires a noun phrase, not a clause, and 'what if'/'supposing' would reframe the sentence as a question rather than a stated safeguard.",
+            incorrectFeedbackRu: "Неверно. 'Lest' естественно сочетается с 'should be accused' в значении 'из страха, что'. После 'in case of' требуется именная группа, а не предложение, а 'what if'/'supposing' превратили бы предложение в вопрос вместо констатации меры защиты."
         },
         {
             question: "Choose the correct form:",
@@ -3025,7 +3040,7 @@ window.grammarExercises['modals']['hypothetical-situations-sentence-page2'] = {
         {
             question: "Form a correct sentence using the provided conditional conjunction:",
             questionRu: "Составьте правильное предложение, используя предоставленный условный союз:",
-            words: ["You", "can", "access the", "server", "providing", "you", "use", "a", "secured", "VPN", "tunnel."],
+            words: ["You", "can", "access", "the", "server", "providing", "you", "use", "a", "secured", "VPN", "tunnel."],
             correctAnswer: "You can access the server providing you use a secured VPN tunnel.",
             correctFeedback: "Correct. 'Providing' (with or without 'that') functions identically to 'if' but carries a more professional tone.",
             correctFeedbackRu: "Правильно. 'Providing' (с 'that' или без) функционирует идентично союзу 'if', но несёт более профессиональный оттенок.",
@@ -3759,7 +3774,7 @@ window.grammarExercises['modals']['hypothetical-situations-sentence-page9'] = {
         {
             question: "Perform formal conditional inversion for the following C1 target sentence:",
             questionRu: "Выполните формальную инверсию условного предложения для следующей целевой структуры C1:",
-            words: ["Should", "the", "client", "decide", "to", "cancel,", "forward", "the", "ticket", "to the", "retention", "specialist."],
+            words: ["Should", "the", "client", "decide", "to", "cancel,", "forward", "the", "ticket", "to", "the", "retention", "specialist."],
             correctAnswer: "Should the client decide to cancel, forward the ticket to the retention specialist.",
             correctFeedback: "Correct. In formal inverted first conditionals, 'Should + subject + bare infinitive' completely replaces the standard 'if' marker.",
             correctFeedbackRu: "Правильно. В формальных инвертированных предложениях первого типа конструкция 'Should + подлежащее + голый инфинитив' полностью заменяет союз 'if'.",

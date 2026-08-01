@@ -2034,7 +2034,7 @@ window.grammarExercises['adjectives']['complex-descriptions-gap-page3'] = {
             question: "Complete the sentence with the correct derivative from 'contumely':",
             questionRu: "Заполните предложение правильным производным от 'contumely':",
             sentence: "The politician faced ____ criticism from the opposition party regarding his tax evasion scandal.",
-            correctAnswer: "contumeliouos",
+            correctAnswer: "contumelious",
             options: ["contumelious", "contumely", "contumeling", "contumelal"],
             correctFeedback: "Correct! 'Contumelious' is an advanced C1 literary adjective meaning insolent, scornful, or insulting in language and attitude.",
             correctFeedbackRu: "Правильно! 'Contumelious' — это продвинутое формальное слово, означающее оскорбительный, дерзкий, надменный или презрительный.",
@@ -2084,48 +2084,48 @@ window.grammarExercises['adjectives']['complex-descriptions-gap-page4'] = {
             incorrectFeedbackRu: "Неправильно. 'Adherent' и 'subject' требуют после себя предлог 'to'. С предлогом 'with' употребляется только 'compliant'."
         },
         {
-            question: "Complete the sentence with the adjective that takes the preposition 'of':",
-            questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'of':",
-            sentence: "The board was completely ____ of the technical complications until the lead engineer submitted his formal report.",
-            correctAnswer: "ignorant",
-            options: ["ignorant", "unaware", "blind", "oblivious"],
-            correctFeedback: "Correct! While both 'unaware' and 'ignorant' can take 'of', 'ignorant of' implies a complete lack of knowledge or information about a specific fact.",
-            correctFeedbackRu: "Правильно! Слово 'ignorant' в сочетании с предлогом 'of' означает полное неосведомленность или отсутствие информации о факте.",
-            incorrectFeedback: "Incorrect. Although 'unaware' also fits grammatically, 'ignorant of' is the advanced choice emphasizing a structurally deeper deficit of data.",
-            incorrectFeedbackRu: "Неправильно. Выражение 'ignorant of' более акцентированно подчеркивает полное отсутствие критически важных данных у руководства."
+            question: "Complete the sentence with the adjective that takes the preposition 'to':",
+            questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'to':",
+            sentence: "The dim lighting and soft background music created an atmosphere ____ to quiet, relaxed conversation.",
+            correctAnswer: "conducive",
+            options: ["conducive", "responsible", "capable", "keen"],
+            correctFeedback: "Correct! 'Conducive to' means making a particular outcome likely or helping to bring it about, and it always takes the preposition 'to'.",
+            correctFeedbackRu: "Правильно! 'Conducive to' означает способствующий чему-либо, создающий благоприятные условия, и всегда употребляется с предлогом 'to'.",
+            incorrectFeedback: "Incorrect. 'Responsible' takes 'for', 'capable' takes 'of', and 'keen' takes 'on'. Only 'conducive' pairs with 'to' here.",
+            incorrectFeedbackRu: "Неправильно. 'Responsible' требует предлога 'for', 'capable' — 'of', а 'keen' — 'on'. Только 'conducive' сочетается с предлогом 'to'."
         },
         {
             question: "Complete the sentence with the adjective that takes the preposition 'to':",
             questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'to':",
             sentence: "As an emergency room surgeon, she became completely ____ to high-stress situations and graphic injuries.",
-            correctAnswer: "immune",
-            options: ["immune", "indifferent", "impervious", "callous"],
-            correctFeedback: "Excellent! In a figurative C1 context, 'immune to' means unaffected or untouched by something that would normally cause a strong reaction.",
-            correctFeedbackRu: "Отлично! В переносном смысле выражение 'immune to' означает 'невосприимчивый к чему-либо' или 'не поддающийся влиянию'.",
-            incorrectFeedback: "Incorrect. While 'indifferent' also takes 'to', it implies a moral choice of not caring, whereas medical adaptation is framed as being 'immune' or 'impervious to'.",
-            incorrectFeedbackRu: "Неправильно. 'Indifferent' означает равнодушие, тогда как профессиональная психологическая адаптация кодируется как 'immune to'."
+            correctAnswer: "inured",
+            options: ["inured", "adept", "wary", "fond"],
+            correctFeedback: "Correct! 'Inured to' means having become accustomed to something unpleasant through repeated exposure, and it always takes the preposition 'to'.",
+            correctFeedbackRu: "Правильно! 'Inured to' означает привыкший к чему-то неприятному в результате многократного столкновения с этим, и всегда сочетается с предлогом 'to'.",
+            incorrectFeedback: "Incorrect. 'Adept' takes 'at', while 'wary' and 'fond' both take 'of'. Only 'inured' pairs with 'to' in this context.",
+            incorrectFeedbackRu: "Неправильно. 'Adept' требует предлога 'at', а 'wary' и 'fond' — предлога 'of'. Только 'inured' сочетается с 'to' в этом контексте."
         },
         {
             question: "Complete the sentence with the adjective that takes the preposition 'for':",
             questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'for':",
             sentence: "Any candidate applying for the senior research grant must be highly ____ for their contribution to biochemistry.",
             correctAnswer: "renowned",
-            options: ["renowned", "famous", "esteemed", "acclaimed"],
-            correctFeedback: "Correct! 'Renowned' is an advanced C1 adjective that pairs with 'for' to describe a person who is famous and highly respected for a specific skill.",
-            correctFeedbackRu: "Правильно! 'Renowned' — это продвинутое прилагательное уровня С1, которое сочетается с предлогом 'for' в значении 'знаменитый чем-либо'.",
-            incorrectFeedback: "Incorrect. While 'famous' works, 'renowned' elevates the register to C1 academic standard. 'Esteemed' does not typically take 'for' directly in this position.",
-            incorrectFeedbackRu: "Неправильно. 'Famous' слишком простое для уровня С1. 'Renowned' идеально поднимает регистр предложения до академического."
+            options: ["renowned", "proud", "adept", "anxious"],
+            correctFeedback: "Correct! 'Renowned for' describes someone famous and highly respected for a specific skill, and it is the only option here that takes the preposition 'for'.",
+            correctFeedbackRu: "Правильно! 'Renowned for' описывает человека, знаменитого и уважаемого за конкретное умение, и это единственный вариант, сочетающийся с предлогом 'for'.",
+            incorrectFeedback: "Incorrect. 'Proud' takes 'of', 'adept' takes 'at', and 'anxious' takes 'about'. Only 'renowned' pairs with 'for'.",
+            incorrectFeedbackRu: "Неправильно. 'Proud' требует предлога 'of', 'adept' — 'at', а 'anxious' — 'about'. Только 'renowned' сочетается с предлогом 'for'."
         },
         {
             question: "Complete the sentence with the adjective that takes the preposition 'to':",
             questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'to':",
             sentence: "The financial stability of the project is ____ to securing the second round of venture capital funding.",
             correctAnswer: "paramount",
-            options: ["paramount", "essential", "critical", "integral"],
-            correctFeedback: "Correct! The adjective 'paramount' (meaning more important than anything else) takes the preposition 'to' when linking its importance to an outcome.",
-            correctFeedbackRu: "Правильно! Прилагательное 'paramount' (первостепенный/важнейший) требует предлога 'to' для указания цели или исхода события.",
-            incorrectFeedback: "Incorrect. While 'essential' and 'critical' can use 'to', 'paramount' is the premier C1 adjective for defining absolute, apex importance.",
-            incorrectFeedbackRu: "Неправильно. Хотя 'essential' тоже возможен, именно 'paramount to' выражает высшую степень важности в деловом английском."
+            options: ["paramount", "synonymous", "devoid", "keen"],
+            correctFeedback: "Correct! The adjective 'paramount' (meaning more important than anything else) takes the preposition 'to', and it is the only option here that does.",
+            correctFeedbackRu: "Правильно! Прилагательное 'paramount' (первостепенный/важнейший) требует предлога 'to', и это единственный вариант, который его принимает.",
+            incorrectFeedback: "Incorrect. 'Synonymous' takes 'with', 'devoid' takes 'of', and 'keen' takes 'on'. Only 'paramount' pairs with 'to' here.",
+            incorrectFeedbackRu: "Неправильно. 'Synonymous' требует предлога 'with', 'devoid' — 'of', а 'keen' — 'on'. Только 'paramount' сочетается с предлогом 'to'."
         },
         {
             question: "Complete the sentence with the adjective that takes the preposition 'with':",
@@ -2143,11 +2143,11 @@ window.grammarExercises['adjectives']['complex-descriptions-gap-page4'] = {
             questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'of':",
             sentence: "The defense attorney argued that the leaked emails were not ____ of his client's true intentions.",
             correctAnswer: "indicative",
-            options: ["indicative", "representative", "illustrative", "expressive"],
-            correctFeedback: "Correct! 'Indicative of' is a standard academic and legal collocation that means serving as a sign or indication of something.",
-            correctFeedbackRu: "Правильно! 'Indicative of' — это устойчивое академическое и юридическое сочетание, означающее 'указывающий на что-либо'.",
-            incorrectFeedback: "Incorrect. While 'representative' also takes 'of', it means acting as a typical specimen, whereas evidence pointing to a mental state uses 'indicative'.",
-            incorrectFeedbackRu: "Неправильно. 'Representative' означает 'типичный представитель', а улика, указывающая на намерения, описывается как 'indicative'."
+            options: ["indicative", "consistent", "faithful", "loyal"],
+            correctFeedback: "Correct! 'Indicative of' is a standard academic and legal collocation meaning serving as a sign of something, and it is the only option here that takes 'of'.",
+            correctFeedbackRu: "Правильно! 'Indicative of' — устойчивое академическое и юридическое сочетание, означающее 'указывающий на что-либо', и это единственный вариант с предлогом 'of'.",
+            incorrectFeedback: "Incorrect. 'Consistent' takes 'with', while 'faithful' and 'loyal' take 'to'. Only 'indicative' pairs with 'of' here.",
+            incorrectFeedbackRu: "Неправильно. 'Consistent' требует предлога 'with', а 'faithful' и 'loyal' — предлога 'to'. Только 'indicative' сочетается с предлогом 'of'."
         },
         {
             question: "Complete the sentence with the adjective that takes the preposition 'to':",
@@ -2165,11 +2165,11 @@ window.grammarExercises['adjectives']['complex-descriptions-gap-page4'] = {
             questionRu: "Заполните предложение прилагательным, которое требует после себя предлог 'with':",
             sentence: "The investor became completely ____ with the management team after they failed to hit three consecutive quarterly targets.",
             correctAnswer: "disenchanted",
-            options: ["disenchanted", "dissatisfied", "disappointed", "displeased"],
-            correctFeedback: "Excellent! 'Disenchanted' means losing fond illusions about someone or something, and it specifically pairs with 'with'.",
-            correctFeedbackRu: "Отлично! 'Disenchanted' переводится как 'разочарованный' (с потерей былых иллюзий и доверия). Закреплено за предлогом 'with'.",
-            incorrectFeedback: "Incorrect. While 'dissatisfied' can also fit, 'disenchanted with' describes a profound structural loss of professional trust at C1 level.",
-            incorrectFeedbackRu: "Неправильно. Другие варианты слишком просты. 'Disenchanted with' подчеркивает глубокий кризис доверия инвестора к команде."
+            options: ["disenchanted", "wary", "convinced", "keen"],
+            correctFeedback: "Excellent! 'Disenchanted with' means having lost one's positive illusions about someone, and it is the only option here that takes 'with'.",
+            correctFeedbackRu: "Отлично! 'Disenchanted with' означает 'разочарованный' (с потерей былых иллюзий), и это единственный вариант, сочетающийся с предлогом 'with'.",
+            incorrectFeedback: "Incorrect. 'Wary' and 'convinced' take 'of', and 'keen' takes 'on'. Only 'disenchanted' pairs with 'with' here.",
+            incorrectFeedbackRu: "Неправильно. 'Wary' и 'convinced' требуют предлога 'of', а 'keen' — 'on'. Только 'disenchanted' сочетается с предлогом 'with'."
         }
     ]
 };
@@ -2902,7 +2902,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["pressure.", "under", "signed", "undue", "contract", "was", "The", "because"],
+            words: ["pressure.", "under", "signed", "undue", "contract", "was", "The"],
             correctAnswer: "The contract was signed under undue pressure.",
             correctFeedback: "Correct! 'Under undue pressure' is a fixed legal and formal collocation where the adjective precedes the noun inside the prepositional phrase.",
             correctFeedbackRu: "Правильно! 'Under undue pressure' — устойчивое официальное сочетание, где прилагательное строго предшествует существительному внутри предложной группы.",
@@ -2923,7 +2923,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["realities.", "financial", "candid", "The", "gave", "CEO", "account", "of"],
+            words: ["realities.", "financial", "candid", "The", "gave", "a", "CEO", "account", "of"],
             correctAnswer: "The CEO gave a candid account of financial realities.",
             correctFeedback: "Perfect! 'A candid account' functions as the direct object phrase, with adjectives correctly positioned right before their respective nouns.",
             correctFeedbackRu: "Прекрасно! 'A candid account' является прямым дополнением. Оба прилагательных занимают позицию строго перед своими существительными.",
@@ -2933,7 +2933,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["devastating", "small", "had", "crisis", "businesses.", "impact", "The", "on"],
+            words: ["devastating", "small", "had", "crisis", "businesses.", "impact", "The", "a", "on"],
             correctAnswer: "The crisis had a devastating impact on small businesses.",
             correctFeedback: "Correct! The adjective 'devastating' modifies 'impact', and 'small' modifies 'businesses' within the prepositional phrase introduced by 'on'.",
             correctFeedbackRu: "Верно! Прилагательное 'devastating' определяет 'impact', а 'small' относится к 'businesses' внутри предложной группы с 'on'.",
@@ -2993,8 +2993,8 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["had", "industry.", "regulations", "impact", "profound", "The", "tech", "on"],
-            correctAnswer: "The regulations had a profound impact on tech industry.",
+            words: ["had", "industry.", "regulations", "impact", "profound", "The", "a", "tech", "the", "on"],
+            correctAnswer: "The regulations had a profound impact on the tech industry.",
             correctFeedback: "Perfect! 'Tech' acts as a noun adjunct modifying 'industry', and 'profound' serves as the qualitative modifier for 'impact'.",
             correctFeedbackRu: "Отлично! Слово 'tech' выступает в роли существительного-определения к 'industry', а 'profound' — качественное определение для 'impact'.",
             incorrectFeedback: "Try again. Follow the pattern: Subject + Verb (had) + Adjective + Noun (profound impact) + Prepositional phrase.",
@@ -3022,7 +3022,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["force", "leader", "exiled", "politics.", "spent", "in", "a", "is"],
+            words: ["force", "leader", "exiled", "politics.", "spent", "in", "a", "is", "The"],
             correctAnswer: "The exiled leader is a spent force in politics.",
             correctFeedback: "Perfect! 'Spent force' is an idiomatic C2 noun phrase where 'spent' shifts from a verb participle to an adjective meaning exhausted.",
             correctFeedbackRu: "Великолепно! 'Spent force' — устойчивое сочетание уровня C2, где 'spent' полностью переходит в значение 'исчерпавший влияние'.",
@@ -3092,7 +3092,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["decided", "incentives", "The", "investment.", "policy", "provided", "advantage", "for"],
+            words: ["decided", "incentives", "The", "investment.", "policy", "provided", "for"],
             correctAnswer: "The policy provided decided incentives for investment.",
             correctFeedback: "Correct! 'Decided' is used here as an intensifying adjective meaning distinct/clear, strictly preceding the noun 'incentives'.",
             correctFeedbackRu: "Верно! 'Decided' используется здесь как усилительное прилагательное в значении 'явный/ощутимый', строго перед существительным 'incentives'.",
@@ -3210,7 +3210,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["extraneous", "details", "obscured", "main", "argument", "report.", "of", "the", "The"],
+            words: ["extraneous", "details", "obscured", "main", "argument", "report.", "of", "the", "the", "The"],
             correctAnswer: "The extraneous details obscured the main argument of the report.",
             correctFeedback: "Correct! 'Extraneous' acts as the primary modifier for 'details'. 'Of the report' is a genitive phrase modifying 'argument'.",
             correctFeedbackRu: "Верно! 'Extraneous' выступает основным определением к 'details'. 'Of the report' — генитивная предложная группа, определяющая 'argument'.",
@@ -3229,7 +3229,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["candidate", "unfazed", "by", "aggressive", "remained", "scrutiny.", "The", "the"],
+            words: ["candidate", "unfazed", "by", "aggressive", "remained", "completely", "scrutiny.", "The", "the"],
             correctAnswer: "The candidate remained completely unfazed by the aggressive scrutiny.",
             correctFeedback: "Correct! 'Remained' is a copular verb requiring a subject complement adjective ('unfazed'), which patterns with the preposition 'by'.",
             correctFeedbackRu: "Правильно! 'Remained' — глагол-связка, требующий именного дополнения-прилагательного ('unfazed'), которое управляет предлогом 'by'.",
@@ -3239,7 +3239,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["contribution", "was", "understated", "by", "team", "leader.", "Their", "the"],
+            words: ["contribution", "was", "understated", "by", "severely", "team", "leader.", "Their", "the"],
             correctAnswer: "Their contribution was severely understated by the team leader.",
             correctFeedback: "Excellent! The prefixed passive participle 'understated' is modified by the manner adverb 'severely' inside the standard agentive passive framework.",
             correctFeedbackRu: "Отлично! Пассивное причастие с префиксом 'understated' определяется наречием образа действия 'severely' внутри пассивного залога.",
@@ -3259,7 +3259,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["garrison", "was", "outmatched", "by", "enemy", "forces.", "The", "superior"],
+            words: ["garrison", "was", "outmatched", "by", "completely", "enemy", "forces.", "The", "superior"],
             correctAnswer: "The garrison was completely outmatched by superior enemy forces.",
             correctFeedback: "Correct! The prefix 'out-' indicates a relationship of superiority. 'Outmatched' is the head predicate adjective here.",
             correctFeedbackRu: "Верно! Префикс 'out-' указывает на отношение превосходства. 'Outmatched' является главным предикативным прилагательным в пассиве.",
@@ -3289,7 +3289,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["significance", "was", "overstated", "by", "historians.", "document's", "The", "political"],
+            words: ["significance", "was", "overstated", "by", "greatly", "historians.", "document's", "The", "political"],
             correctAnswer: "The document's political significance was greatly overstated by historians.",
             correctFeedback: "Correct! The complex noun head 'significance' is pre-modified by 'political' and determined by the possessive noun 'The document's'.",
             correctFeedbackRu: "Верно! Сложная вершина именной группы 'significance' пред-модифицирована словом 'political' и определяется формой 'The document's'.",
@@ -3319,7 +3319,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["behavior", "was", "unbecoming", "officer.", "of", "a", "professional", "Such"],
+            words: ["behavior", "was", "unbecoming", "officer.", "of", "a", "highly", "professional", "Such"],
             correctAnswer: "Such behavior was highly unbecoming of a professional officer.",
             correctFeedback: "Correct! The formal C2 negative adjective 'unbecoming' syntactically complements the subject and obligatorily takes the preposition 'of'.",
             correctFeedbackRu: "Верно! Официальное прилагательное уровня C2 'unbecoming' синтаксически восполняет подлежащее и строго требует после себя предлога 'of'.",
@@ -3497,7 +3497,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["evidence", "altered", "material", "course", "trial.", "The", "the", "of"],
+            words: ["evidence", "altered", "material", "course", "trial.", "The", "the", "the", "of"],
             correctAnswer: "The material evidence altered the course of the trial.",
             correctFeedback: "Perfect! In this legal framework, 'material' is an adjective meaning substantial/relevant to the case, modifying the head noun 'evidence'.",
             correctFeedbackRu: "Великолепно! В правовом контексте 'material' — это качественное прилагательное в значении 'существенный/относимый', определяющее 'evidence'.",
@@ -3606,7 +3606,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["painting", "is", "oil", "impressionist", "exquisite", "priceless.", "The", "and"],
+            words: ["painting", "is", "oil", "impressionist", "exquisite", "priceless.", "The"],
             correctAnswer: "The exquisite impressionist oil painting is priceless.",
             correctFeedback: "Perfect! Subject phrase stacking: Opinion (exquisite) + Style (impressionist) + Medium/Material (oil) + Noun. 'Priceless' serves as the final complement.",
             correctFeedbackRu: "Великолепно! Накопление в подлежащем: Мнение (exquisite) + Стиль (impressionist) + Материал/Носитель (oil) + Имя. 'Priceless' служит комплементом.",
@@ -3695,10 +3695,10 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["materials", "essential", "project", "delayed.", "were", "customs", "for", "the"],
-            correctAnswer: "The materials essential for the project were delayed customs.",
-            correctFeedback: "Correct! 'Essential for the project' acts as a complex post-modifier. 'Were delayed customs' forms the passive predicate with circumstantial integration.",
-            correctFeedbackRu: "Верно! Блок 'Essential for the project' выступает сложным пост-модификатором подлежащего. За ним следует пассивное сказуемое.",
+            words: ["materials", "essential", "project", "delayed.", "were", "customs", "for", "the", "by", "The"],
+            correctAnswer: "The materials essential for the project were delayed by customs.",
+            correctFeedback: "Correct! 'Essential for the project' acts as a complex post-modifier. 'Were delayed by customs' forms the passive predicate with the agent introduced by 'by'.",
+            correctFeedbackRu: "Верно! Блок 'Essential for the project' выступает сложным пост-модификатором подлежащего. За ним следует пассивное сказуемое с агентом 'by customs'.",
             incorrectFeedback: "Try again. Keep 'essential for the project' directly behind 'The materials' as a continuous modifying block.",
             incorrectFeedbackRu: "Попробуйте снова. Храните 'essential for the project' строго позади 'The materials' как непрерывный определительный блок."
         },
@@ -3715,7 +3715,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["actions", "contrary", "established", "regulations", "will", "be", "punished.", "All"],
+            words: ["actions", "contrary", "to", "established", "regulations", "will", "be", "punished.", "All"],
             correctAnswer: "All actions contrary to established regulations will be punished.",
             correctFeedback: "Perfect! 'Contrary to established regulations' is an adjectival phrase post-modifying 'actions'. 'Will be punished' is the modal passive predicate.",
             correctFeedbackRu: "Великолепно! 'Contrary to established regulations' — адъективный оборот, пост-модифицирующий 'actions'. 'Will be punished' — модальный пассивный сказуемый.",
@@ -3725,7 +3725,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["person", "immune", "prosecution", "under", "law.", "is", "diplomatic", "No"],
+            words: ["person", "immune", "to", "prosecution", "under", "law.", "is", "diplomatic", "No"],
             correctAnswer: "No person immune to prosecution is diplomatic under law.",
             correctFeedback: "Correct! 'Immune to prosecution' functions as a complex post-positive modifier. 'Under law' applies to the structural status qualification.",
             correctFeedbackRu: "Верно! 'Immune to prosecution' функционирует как сложный пост-позитивный определитель. 'Under law' относится к статусной квалификации.",
@@ -3755,7 +3755,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["witnesses", "present", "at", "scene", "refused", "testify.", "The", "to"],
+            words: ["witnesses", "present", "at", "the", "scene", "refused", "testify.", "The", "to"],
             correctAnswer: "The witnesses present at the scene refused to testify.",
             correctFeedback: "Correct! The adjective 'present' changes meaning based on position; post-positively ('witnesses present'), it means existing at a location.",
             correctFeedbackRu: "Верно! Прилагательное 'present' меняет значение в зависимости от позиции; в пост-позиции ('witnesses present') оно означает присутствующих в данном месте.",
@@ -3794,7 +3794,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["unprecedented", "were", "demands", "collapsed.", "system", "the", "that", "Such"],
+            words: ["unprecedented", "were", "demands", "collapsed.", "system", "the", "the", "that", "Such"],
             correctAnswer: "Such were the unprecedented demands that the system collapsed.",
             correctFeedback: "Perfect! Because the logical subject 'demands' is plural, the inverted linking verb 'were' matches it in number after the leading 'Such'.",
             correctFeedbackRu: "Прекрасно! Поскольку логическое подлежащее 'demands' стоит во множественном числе, инвертированный глагол-связка 'were' согласуется с ним после стартового 'Such'.",
@@ -3804,7 +3804,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["meticulous", "investigation", "was", "found.", "error", "no", "that", "So"],
+            words: ["meticulous", "investigation", "was", "the", "was", "found.", "error", "no", "that", "So"],
             correctAnswer: "So meticulous was the investigation that no error was found.",
             correctFeedback: "Correct! The sentence forefronts 'So meticulous' to maximize stylistic emphasis. The main clause triggers inversion prior to the 'that' conjunction.",
             correctFeedbackRu: "Верно! Предложение выносит 'So meticulous' на первый план для максимального стилистического выделения. Главное предложение инвертируется перед союзом 'that'.",
@@ -3814,7 +3814,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["volatile", "situation", "garrison", "retreated.", "became", "the", "that", "So"],
+            words: ["volatile", "situation", "garrison", "retreated.", "became", "the", "the", "that", "So"],
             correctAnswer: "So volatile became the situation that the garrison retreated.",
             correctFeedback: "Excellent! Inversion can occur with semi-copular verbs of becoming like 'became' when the intensive adjective phrase leads the syntactic train.",
             correctFeedbackRu: "Отлично! Инверсия может происходить и с полусвязочными глаголами изменения состояния типа 'became', когда интенсивный адъективный оборот возглавляет синтаксический ряд.",
@@ -3824,7 +3824,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["unwavering", "support", "team", "triumphed.", "was", "their", "that", "Such"],
+            words: ["unwavering", "support", "team", "triumphed.", "was", "their", "the", "that", "Such"],
             correctAnswer: "Such was their unwavering support that the team triumphed.",
             correctFeedback: "Perfect! 'Such' captures the absolute scale of the compound noun phrase 'their unwavering support'. Subject-verb inversion is executed flawlessly.",
             correctFeedbackRu: "Великолепно! 'Such' фиксирует абсолютный масштаб сложной именной группы 'their unwavering support'. Инверсия подлежащего и глагола выполнена безупречно.",
@@ -3834,7 +3834,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["compelling", "arguments", "were", "yielded.", "opponents", "that", "the", "So"],
+            words: ["compelling", "arguments", "were", "yielded.", "opponents", "that", "the", "the", "So"],
             correctAnswer: "So compelling were the arguments that the opponents yielded.",
             correctFeedback: "Correct! The plural copula 'were' shifts before 'the arguments'. The adjective 'compelling' carries the core emphatic focus of the utterance.",
             correctFeedbackRu: "Верно! Множественная связка 'were' смещается в позицию перед 'the arguments'. Прилагательное 'compelling' несёт на себе фокус эмфазы высказывания.",
@@ -3844,7 +3844,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["sweeping", "changes", "framework", "dissolved.", "were", "the", "that", "Such"],
+            words: ["sweeping", "changes", "framework", "dissolved.", "were", "the", "the", "that", "Such"],
             correctAnswer: "Such were the sweeping changes that the framework dissolved.",
             correctFeedback: "Excellent! The high-register quantifier 'Such' forces the plural verb 'were' to precede the complex subject containing the participle 'sweeping'.",
             correctFeedbackRu: "Отлично! Высокостилистический квантификатор 'Such' заставляет глагол множественного числа 'were' предшествовать подлежащему с причастием 'sweeping'.",
@@ -3854,7 +3854,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["inadmissible", "evidence", "prosecution", "collapsed.", "was", "the", "that", "So"],
+            words: ["inadmissible", "evidence", "prosecution", "collapsed.", "was", "the", "the", "that", "So"],
             correctAnswer: "So inadmissible was the evidence that the prosecution collapsed.",
             correctFeedback: "Perfect! Structural inversion centers the focus on the total invalidity of the evidence ('So inadmissible'), shifting the singular 'was' forward.",
             correctFeedbackRu: "Прекрасно! Структурная инверсия центрирует фокус на полной невалидности доказательств ('So inadmissible'), сдвигая единственное число 'was' вперед.",
@@ -3864,7 +3864,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["objectionable", "proposal", "board", "it.", "was", "the", "rejected", "Such"],
+            words: ["objectionable", "proposal", "board", "it.", "was", "the", "the", "that", "rejected", "Such"],
             correctAnswer: "Such was the objectionable proposal that the board rejected it.",
             correctFeedback: "Correct! The qualitative attribute 'objectionable' is embedded within the inverted predicate cluster introduced by the emphatic focus marker 'Such'.",
             correctFeedbackRu: "Верно! Качественный признак 'objectionable' заделан внутрь инвертированного предикативного комплекса, вводимого маркером эмфазы 'Such'.",
@@ -3883,102 +3883,102 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page10'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["more", "meticulous", "attention", "the", "profound", "results.", "became", "The"],
-            correctAnswer: "The more meticulous the attention became the more profound results.",
-            correctFeedback: "Correct! This represents the 'The + comparative adjective, the + comparative adjective' correlative structural framework used for proportional variation.",
-            correctFeedbackRu: "Правильно! Это репрезентация коррелятивной структуры 'The + сравнительное прилагательное, the + сравнительное прилагательное' для пропорциональной зависимости.",
-            incorrectFeedback: "Try again. Connect both proportional clauses using the definite article structure: The + comparative element + subject clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Свяжите оба пропорциональных предложения через структуру определенного артикля: The + компаратив + подлежащее."
+            words: ["The", "more", "meticulous", "the", "attention", "the", "more", "profound", "the", "results", "became."],
+            correctAnswer: "The more meticulous the attention the more profound the results became.",
+            correctFeedback: "Correct! This is the 'the + comparative..., the + comparative...' correlative structure: both halves need their own 'the' before the noun they describe.",
+            correctFeedbackRu: "Правильно! Это коррелятивная структура 'the + сравнительная степень..., the + сравнительная степень...': в обеих частях перед существительным нужен свой артикль 'the'.",
+            incorrectFeedback: "Try again. Both clauses follow 'the more + adjective + the + noun': 'the more meticulous the attention', 'the more profound the results became'.",
+            incorrectFeedbackRu: "Попробуйте снова. Обе части строятся по схеме 'the more + прилагательное + the + существительное': 'the more meticulous the attention', 'the more profound the results became'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["volatile", "market", "risky", "investment", "became", "the", "The", "more"],
-            correctAnswer: "The more volatile the market became the more risky investment.",
-            correctFeedback: "Excellent! The fronted comparative adjectives 'more volatile' and 'more risky' control the parallel progression of the entire C1 correlative clause.",
-            correctFeedbackRu: "Отлично! Вынесенные вперед сравнительные формы 'more volatile' и 'more risky' управляют параллельным развитием всего коррелятивного оборота уровня C1.",
-            incorrectFeedback: "Try again. Align the paired comparative clauses: The + more volatile + subject/verb + the + more risky + target object.",
-            incorrectFeedbackRu: "Попробуйте снова. Выровняйте спаренные компаративные блоки: The + more volatile + субъект/глагол + the + more risky + цель."
+            words: ["The", "more", "volatile", "the", "market", "the", "riskier", "the", "investment", "became."],
+            correctAnswer: "The more volatile the market the riskier the investment became.",
+            correctFeedback: "Excellent! 'Risky' is a two-syllable adjective ending in '-y', so its comparative is formed with '-ier' ('riskier'), not with 'more'.",
+            correctFeedbackRu: "Отлично! 'Risky' — двусложное прилагательное, оканчивающееся на -y, поэтому его сравнительная степень образуется через '-ier' ('riskier'), а не через 'more'.",
+            incorrectFeedback: "Try again. Since 'risky' takes '-ier', the second clause should read 'the riskier the investment became', matching 'the more volatile the market'.",
+            incorrectFeedbackRu: "Попробуйте снова. Поскольку 'risky' образует степень через '-ier', вторая часть должна звучать как 'the riskier the investment became'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["profound", "impact", "the", "sweeping", "reforms", "became", "The", "more"],
-            correctAnswer: "The more profound the impact the more sweeping reforms became.",
-            correctFeedback: "Perfect! Proportional adjectival syntax balances the qualitative abstract noun modifier ('profound') against the participial political classifier ('sweeping').",
-            correctFeedbackRu: "Прекрасно! Пропорциональный синтаксис балансирует качественное определение абстрактного имени ('profound') против причастного политического ('sweeping').",
-            incorrectFeedback: "Try again. Structure the dual-clause proportional progression ensuring both parts lead with the definite article and a comparative modifier.",
-            incorrectFeedbackRu: "Попробуйте снова. Структурируйте двухкомпонентную зависимость, обеспечив старт обеих частей с определенного артикля и компаратива."
+            words: ["The", "more", "profound", "the", "impact", "the", "more", "sweeping", "the", "reforms", "became."],
+            correctAnswer: "The more profound the impact the more sweeping the reforms became.",
+            correctFeedback: "Perfect! Both correlative clauses require their own definite article before the noun: 'the impact' and 'the reforms'.",
+            correctFeedbackRu: "Прекрасно! В обеих частях коррелятивной конструкции перед существительным нужен свой определенный артикль: 'the impact' и 'the reforms'.",
+            incorrectFeedback: "Try again. Structure both halves identically: 'the more + adjective + the + noun', ending with the shared verb 'became'.",
+            incorrectFeedbackRu: "Попробуйте снова. Постройте обе части одинаково: 'the more + прилагательное + the + существительное', завершив общим глаголом 'became'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["involved", "explanation", "confusing", "guidelines", "appeared", "the", "The", "more"],
-            correctAnswer: "The more involved the explanation the more confusing guidelines appeared.",
-            correctFeedback: "Correct! The morphological participles 'involved' and 'confusing' are treated as multisyllabic adjectives requiring analytical comparison with 'more'.",
-            correctFeedbackRu: "Верно! Морфологические причастия 'involved' и 'confusing' трактуются как многосложные прилагательные, требующие аналитического сравнения через 'more'.",
-            incorrectFeedback: "Try again. Match the paired comparatives: 'The more involved the explanation' must lead into 'the more confusing guidelines appeared'.",
-            incorrectFeedbackRu: "Попробуйте снова. Согласуйте компаративы: Блок 'The more involved the explanation' должен переходить в 'the more confusing guidelines appeared'."
+            words: ["The", "more", "involved", "the", "explanation", "the", "more", "confusing", "the", "guidelines", "appeared."],
+            correctAnswer: "The more involved the explanation the more confusing the guidelines appeared.",
+            correctFeedback: "Correct! 'Involved' and 'confusing' are multisyllabic adjectives compared with 'more', and each clause needs its own 'the' before the noun.",
+            correctFeedbackRu: "Верно! 'Involved' и 'confusing' — многосложные прилагательные, сравниваемые через 'more', и в каждой части нужен свой артикль 'the' перед существительным.",
+            incorrectFeedback: "Try again. Match the paired comparatives exactly: 'the more involved the explanation' and 'the more confusing the guidelines appeared'.",
+            incorrectFeedbackRu: "Попробуйте снова. Точно согласуйте компаративы: 'the more involved the explanation' и 'the more confusing the guidelines appeared'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["clear-cut", "instructions", "hard-to-fix", "bugs", "became", "the", "The", "less"],
-            correctAnswer: "The less clear-cut the instructions the more hard-to-fix bugs became.",
-            correctFeedback: "Excellent! Advanced correlatives can combine a downward comparison ('less clear-cut') with an upward phrasal comparison ('more hard-to-fix').",
-            correctFeedbackRu: "Отлично! Продвинутые корреляты могут сочетать нисходящее сравнение ('less clear-cut') с восходящим фразовым сравнением ('more hard-to-fix').",
-            incorrectFeedback: "Try again. Balance the clauses logically: The less + adjective + noun + the more + hyphenated modifier + noun + became.",
-            incorrectFeedbackRu: "Попробуйте снова. Сбалансируйте предложения логически: The less + прил + имя + the more + дефисное прил + имя + became."
+            words: ["The", "less", "clear-cut", "the", "instructions", "the", "more", "hard-to-fix", "the", "bugs", "became."],
+            correctAnswer: "The less clear-cut the instructions the more hard-to-fix the bugs became.",
+            correctFeedback: "Excellent! Correlatives can combine a downward comparison ('less clear-cut') with an upward one ('more hard-to-fix'); both nouns still need 'the'.",
+            correctFeedbackRu: "Отлично! Коррелятивные конструкции могут сочетать нисходящее сравнение ('less clear-cut') с восходящим ('more hard-to-fix'); перед обоими существительными нужен артикль 'the'.",
+            incorrectFeedback: "Try again. Balance the clauses: 'the less clear-cut the instructions' + 'the more hard-to-fix the bugs became'.",
+            incorrectFeedbackRu: "Попробуйте снова. Сбалансируйте части: 'the less clear-cut the instructions' + 'the more hard-to-fix the bugs became'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["compelling", "evidence", "binding", "agreement", "grew", "the", "The", "more"],
-            correctAnswer: "The more compelling the evidence the more binding agreement grew.",
-            correctFeedback: "Perfect! The adjectival structures 'more compelling' and 'more binding' are successfully extracted to the front of their respective structural environments.",
-            correctFeedbackRu: "Великолепно! Адъективные структуры 'more compelling' и 'more binding' успешно извлечены на передний край своих структурных окружений.",
-            incorrectFeedback: "Try again. Follow the structural stricture: The more + dynamic adjective + noun + the more + legal adjective + noun + verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Следуйте строгим правилам структуры: The more + причастие + имя + the more + юридическое прил + имя + глагол."
+            words: ["The", "more", "compelling", "the", "evidence", "the", "more", "binding", "the", "agreement", "grew."],
+            correctAnswer: "The more compelling the evidence the more binding the agreement grew.",
+            correctFeedback: "Perfect! Both comparative phrases 'more compelling' and 'more binding' precede their own noun, each introduced by 'the'.",
+            correctFeedbackRu: "Великолепно! Обе сравнительные конструкции 'more compelling' и 'more binding' стоят перед своим существительным, и перед каждым — артикль 'the'.",
+            incorrectFeedback: "Try again. Follow the pattern: 'the more + adjective + the + noun' for both clauses, ending in 'grew'.",
+            incorrectFeedbackRu: "Попробуйте снова. Следуйте схеме 'the more + прилагательное + the + существительное' в обеих частях, завершая глаголом 'grew'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["unbecoming", "behavior", "objectionable", "individual", "appeared", "the", "The", "more"],
-            correctAnswer: "The more unbecoming the behavior the more objectionable individual appeared.",
-            correctFeedback: "Correct! Stylistic integrity is maintained by balancing two highly formal negative prefix derivatives ('unbecoming' / 'objectionable') within parallel syntax.",
-            correctFeedbackRu: "Верно! Стилистическая целостность сохраняется за счет баланса двух официальных отрицательных производных в параллельном синтаксисе.",
-            incorrectFeedback: "Try again. Assemble the standard parallel pattern: The more + unbecoming + noun + the more + objectionable + noun + verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Соберите стандартный параллельный паттерн: The more + unbecoming + имя + the more + objectionable + имя + глагол."
+            words: ["The", "more", "unbecoming", "the", "behavior", "the", "more", "objectionable", "the", "individual", "appeared."],
+            correctAnswer: "The more unbecoming the behavior the more objectionable the individual appeared.",
+            correctFeedback: "Correct! The two formal negative-prefix adjectives 'unbecoming' and 'objectionable' each head a parallel clause with its own 'the'.",
+            correctFeedbackRu: "Верно! Оба официальных прилагательных с отрицательным префиксом ('unbecoming', 'objectionable') возглавляют параллельные части, и в каждой — свой артикль 'the'.",
+            incorrectFeedback: "Try again. Assemble the parallel pattern: 'the more unbecoming the behavior' + 'the more objectionable the individual appeared'.",
+            incorrectFeedbackRu: "Попробуйте снова. Соберите параллельную структуру: 'the more unbecoming the behavior' + 'the more objectionable the individual appeared'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["inherent", "flaws", "unreliable", "system", "proved", "the", "The", "more"],
-            correctAnswer: "The more inherent the flaws the more unreliable system proved.",
-            correctFeedback: "Excellent! The relative comparison targets the density of 'inherent flaws', yielding a proportional increase in how 'unreliable' the system proved.",
-            correctFeedbackRu: "Отлично! Относительное сравнение нацелено на плотность врожденных ошибок ('inherent flaws'), давая пропорциональный рост ненадежности системы.",
-            incorrectFeedback: "Try again. Syntactic chain: The + more + inherent + the flaws + the + more + unreliable + system + linking verb (proved).",
-            incorrectFeedbackRu: "Попробуйте снова. Синтаксическая цепь: The + more + inherent + the flaws + the + more + unreliable + system + глагол-связка (proved)."
+            words: ["The", "more", "inherent", "the", "flaws", "the", "more", "unreliable", "the", "system", "proved."],
+            correctAnswer: "The more inherent the flaws the more unreliable the system proved.",
+            correctFeedback: "Excellent! The density of 'inherent' flaws is matched proportionally to how 'unreliable' the system proved, each noun taking its own 'the'.",
+            correctFeedbackRu: "Отлично! Плотность врожденных изъянов ('inherent flaws') пропорционально связана с ненадежностью системы, и перед каждым существительным стоит свой артикль 'the'.",
+            incorrectFeedback: "Try again. Chain: 'the more inherent the flaws' + 'the more unreliable the system proved'.",
+            incorrectFeedbackRu: "Попробуйте снова. Цепочка: 'the more inherent the flaws' + 'the more unreliable the system proved'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["anecdotal", "evidence", "unverifiable", "findings", "remained", "the", "The", "more"],
-            correctAnswer: "The more anecdotal the evidence the more unverifiable findings remained.",
-            correctFeedback: "Perfect! Proportional correlation pairs academic qualifiers ('anecdotal' and 'unverifiable') to demonstrate methodological causation.",
-            correctFeedbackRu: "Прекрасно! Пропорциональная корреляция связывает академические дескрипторы ('anecdotal' и 'unverifiable') для демонстрации методологической причинности.",
-            incorrectFeedback: "Try again. Align the comparative elements correctly behind their initial 'The' tokens before specifying the nominal entities.",
-            incorrectFeedbackRu: "Попробуйте снова. Выровняйте компаративные элементы строго за своими стартовыми маркерами 'The' перед указанием имён."
+            words: ["The", "more", "anecdotal", "the", "evidence", "the", "more", "unverifiable", "the", "findings", "remained."],
+            correctAnswer: "The more anecdotal the evidence the more unverifiable the findings remained.",
+            correctFeedback: "Perfect! The academic qualifiers 'anecdotal' and 'unverifiable' each precede their own noun, both introduced by 'the'.",
+            correctFeedbackRu: "Прекрасно! Академические определения 'anecdotal' и 'unverifiable' стоят перед своим существительным, и перед каждым — артикль 'the'.",
+            incorrectFeedback: "Try again. Align both comparative elements behind their own 'the' before naming the noun: evidence, then findings.",
+            incorrectFeedbackRu: "Попробуйте снова. Разместите оба сравнительных элемента за своим 'the' перед соответствующим существительным: evidence, затем findings."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["mitigating", "circumstances", "lenient", "court", "became", "the", "The", "more"],
-            correctAnswer: "The more mitigating the circumstances the more lenient court became.",
-            correctFeedback: "Correct! The parallel structural line effectively matches the complex technical noun phrase 'mitigating circumstances' with the judicial evaluation attribute 'lenient'.",
-            correctFeedbackRu: "Верно! Параллельная линия структуры сопоставляет технический юридический оборот 'mitigating circumstances' с оценочным судебным признаком 'lenient'.",
-            incorrectFeedback: "Try again. Structure the proportional template completely: The more mitigating + the circumstances + the more lenient + court + became.",
-            incorrectFeedbackRu: "Попробуйте снова. Полностью структурируйте пропорциональный шаблон: The more mitigating + the circumstances + the more lenient + court + became."
+            words: ["The", "more", "mitigating", "the", "circumstances", "the", "more", "lenient", "the", "court", "became."],
+            correctAnswer: "The more mitigating the circumstances the more lenient the court became.",
+            correctFeedback: "Correct! The legal phrase 'mitigating circumstances' is matched with the judicial attribute 'lenient', each clause taking its own 'the'.",
+            correctFeedbackRu: "Верно! Юридический оборот 'mitigating circumstances' сопоставляется с судебным признаком 'lenient', и в каждой части — свой артикль 'the'.",
+            incorrectFeedback: "Try again. Structure the template fully: 'the more mitigating the circumstances' + 'the more lenient the court became'.",
+            incorrectFeedbackRu: "Попробуйте снова. Полностью выстройте шаблон: 'the more mitigating the circumstances' + 'the more lenient the court became'."
         }
     ]
 };

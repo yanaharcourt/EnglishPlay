@@ -710,7 +710,7 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page5'] = {
         {
             question: "Choose the correct causative verb:",
             questionRu: "Выберите правильный каузативный глагол:",
-            sentence: "The judge _ the witness repeat her statement for the record.",
+            sentence: "As part of routine courtroom procedure, the clerk _ the witness repeat her statement for the record.",
             options: [
                 "had",
                 "got",
@@ -718,10 +718,10 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page5'] = {
                 "made"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Have someone do something' (bare infinitive) means to arrange or instruct someone to perform an action, often in a formal context like a courtroom.",
-            correctFeedbackRu: "Правильно! 'Have someone do something' (инфинитив без 'to') означает поручить или проинструктировать кого-то выполнить действие, часто в официальной обстановке, как в суде.",
-            incorrectFeedback: "Incorrect. 'Got' would need a to-infinitive ('got her to repeat'), and 'let' means permission, not instruction. In a formal instruction context, 'had' + bare infinitive is standard.",
-            incorrectFeedbackRu: "Неправильно. 'Got' потребовало бы инфинитива с 'to' ('got her to repeat'), а 'let' означает разрешение, а не поручение. В официальном контексте поручения стандартно используется 'had' + инфинитив без 'to'."
+            correctFeedback: "Correct! 'Have someone do something' (bare infinitive) describes a routine, procedural instruction rather than overcoming resistance, which fits a clerk directing a witness as standard practice.",
+            correctFeedbackRu: "Правильно! 'Have someone do something' (инфинитив без 'to') описывает рутинное, процедурное поручение, а не преодоление сопротивления, что подходит клерку, направляющему свидетеля в рамках стандартной практики.",
+            incorrectFeedback: "Incorrect. 'Got' would need a to-infinitive ('got her to repeat'), 'let' means permission, and 'made' implies forcing someone against resistance. Since this is explicitly routine procedure, not compulsion, you need 'had' + bare infinitive.",
+            incorrectFeedbackRu: "Неправильно. 'Got' потребовало бы инфинитива с 'to' ('got her to repeat'), 'let' означает разрешение, а 'made' подразумевает принуждение вопреки сопротивлению. Поскольку это явно рутинная процедура, а не принуждение, нужно 'had' + инфинитив без 'to'."
         },
         {
             question: "Choose the correct causative verb:",
@@ -1144,14 +1144,14 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page7'] = {
             options: [
                 "Not",
                 "No",
-                "Never",
+                "None",
                 "Hardly"
             ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Not once' means 'never, not even a single time', and starting with it triggers inversion: 'did the CEO acknowledge'.",
             correctFeedbackRu: "Правильно! 'Not once' означает 'никогда, ни разу', и при использовании в начале предложения вызывает инверсию: 'did the CEO acknowledge'.",
-            incorrectFeedback: "Incorrect. 'No once' isn't a real phrase, and 'never once'/'hardly once' change the register or meaning slightly. The natural fixed phrase here is 'not once'.",
-            incorrectFeedbackRu: "Неправильно. 'No once' не является реальной фразой, а 'never once'/'hardly once' немного меняют регистр или смысл. Естественная устойчивая фраза здесь — 'not once'."
+            incorrectFeedback: "Incorrect. 'No once' and 'none once' aren't real English phrases, and 'hardly once' isn't a standard fixed expression either. The correct fixed phrase is 'not once'.",
+            incorrectFeedbackRu: "Неправильно. 'No once' и 'none once' не являются реальными английскими фразами, а 'hardly once' тоже не является устойчивым выражением. Правильная устойчивая фраза — 'not once'."
         },
         {
             question: "Choose the correct phrase:",
@@ -1414,14 +1414,14 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page9'] = {
             options: [
                 "stem",
                 "lead",
-                "result",
+                "cause",
                 "bring"
             ],
             correctAnswer: 0,
-            correctFeedback: "Correct! 'Stem from' means to originate or arise from a cause. Unlike 'lead to' and 'result in', it points backward, from effect to cause.",
-            correctFeedbackRu: "Правильно! 'Stem from' означает происходить или возникать из-за причины. В отличие от 'lead to' и 'result in', оно указывает назад, от следствия к причине.",
-            incorrectFeedback: "Incorrect. 'Lead' and 'result' typically point forward from cause to effect ('lead to', 'result in'), but here the sentence points backward to the cause, which needs 'stem from'.",
-            incorrectFeedbackRu: "Неправильно. 'Lead' и 'result' обычно указывают вперёд, от причины к следствию ('lead to', 'result in'), но здесь предложение указывает назад, к причине, что требует 'stem from'."
+            correctFeedback: "Correct! 'Stem from' means to originate or arise from a cause, pointing backward from effect to cause.",
+            correctFeedbackRu: "Правильно! 'Stem from' означает происходить или возникать из-за причины, указывая назад, от следствия к причине.",
+            incorrectFeedback: "Incorrect. 'Lead', 'cause', and 'bring' don't combine with the preposition 'from' in standard English ('lead to', 'caused by', 'bring about' are the correct forms). Only 'stem from' fits here.",
+            incorrectFeedbackRu: "Неправильно. 'Lead', 'cause' и 'bring' не сочетаются с предлогом 'from' в стандартном английском ('lead to', 'caused by', 'bring about' — правильные формы). Только 'stem from' подходит здесь."
         },
         {
             question: "Choose the correct verb:",
@@ -1429,15 +1429,15 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page9'] = {
             sentence: "The controversial remark _ a wave of public outrage across the country.",
             options: [
                 "triggered",
-                "triggered off",
+                "triggered onto",
                 "triggered up",
                 "triggered by"
             ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Trigger' is a transitive verb meaning to set off a sudden, often strong reaction. It's used directly with an object, no preposition needed.",
             correctFeedbackRu: "Правильно! 'Trigger' — переходный глагол, означающий вызвать внезапную, часто сильную реакцию. Используется напрямую с дополнением, без предлога.",
-            incorrectFeedback: "Incorrect. 'Trigger' doesn't need a preposition before its object. 'Triggered off/up/by' are not standard combinations; simply use 'triggered'.",
-            incorrectFeedbackRu: "Неправильно. 'Trigger' не требует предлога перед дополнением. 'Triggered off/up/by' — не стандартные сочетания; используйте просто 'triggered'."
+            incorrectFeedback: "Incorrect. 'Trigger' doesn't need a preposition before its object here. 'Triggered onto/up' are not standard combinations, and 'triggered by' only works in the passive voice ('was triggered by'). Simply use 'triggered'.",
+            incorrectFeedbackRu: "Неправильно. Здесь 'trigger' не требует предлога перед дополнением. 'Triggered onto/up' — не стандартные сочетания, а 'triggered by' работает только в пассивном залоге ('was triggered by'). Используйте просто 'triggered'."
         },
         {
             question: "Choose the correct verb phrase:",
@@ -1477,15 +1477,15 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-page9'] = {
             sentence: "The team's early success _ the way for a series of major investments.",
             options: [
                 "paved",
-                "cleared",
-                "opened",
+                "made",
+                "formed",
                 "built"
             ],
             correctAnswer: 0,
             correctFeedback: "Correct! 'Pave the way for' is a fixed idiom meaning to create favourable conditions that make a later event possible.",
             correctFeedbackRu: "Правильно! 'Pave the way for' — устойчивая идиома, означающая создать благоприятные условия, делающие возможным дальнейшее событие.",
-            incorrectFeedback: "Incorrect. 'Cleared the way', 'opened the way', and 'built the way' aren't the standard fixed idiom. The correct expression is 'paved the way for'.",
-            incorrectFeedbackRu: "Неправильно. 'Cleared the way', 'opened the way' и 'built the way' — не стандартная устойчивая идиома. Правильное выражение — 'paved the way for'."
+            incorrectFeedback: "Incorrect. 'Made the way', 'formed the way', and 'built the way' aren't standard English collocations. The correct fixed expression is 'paved the way for'.",
+            incorrectFeedbackRu: "Неправильно. 'Made the way', 'formed the way' и 'built the way' — не стандартные сочетания в английском языке. Правильное устойчивое выражение — 'paved the way for'."
         },
         {
             question: "Choose the correct verb:",
@@ -2434,14 +2434,14 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-gap-page5'] =
             correctAnswer: "had",
             options: [
                 "had",
-                "makes",
-                "lets",
-                "gets"
+                "made",
+                "let",
+                "got"
             ],
             correctFeedback: "Correct! 'Have someone do something' describes a routine arrangement or instruction, fitting a manager delegating tasks.",
             correctFeedbackRu: "Правильно! 'Have someone do something' описывает рутинное поручение или инструкцию, что подходит для делегирования задач.",
-            incorrectFeedback: "Incorrect. 'Gets' would need a to-infinitive, and 'makes'/'lets' don't capture a normal working arrangement as naturally as 'had'.",
-            incorrectFeedbackRu: "Неправильно. 'Gets' потребовало бы инфинитива с 'to', а 'makes'/'lets' не так естественно передают обычное рабочее поручение, как 'had'."
+            incorrectFeedback: "Incorrect. 'Got' would need a to-infinitive ('got her to reschedule'), and 'made'/'let' don't capture a normal working arrangement as naturally as 'had'.",
+            incorrectFeedbackRu: "Неправильно. 'Got' потребовало бы инфинитива с 'to' ('got her to reschedule'), а 'made'/'let' не так естественно передают обычное рабочее поручение, как 'had'."
         },
         {
             question: "Fill in the gap with the correct word:",
@@ -2817,13 +2817,13 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-gap-page7'] =
             options: [
                 "Not",
                 "No",
-                "Never",
+                "None",
                 "Hardly"
             ],
             correctFeedback: "Correct! 'Not once' means 'never, not even a single time', and starting with it triggers inversion: 'did the spokesperson mention'.",
             correctFeedbackRu: "Правильно! 'Not once' означает 'никогда, ни разу', и при использовании в начале предложения вызывает инверсию: 'did the spokesperson mention'.",
-            incorrectFeedback: "Incorrect. 'No once' isn't a real phrase, and 'never once'/'hardly once' change the register or meaning slightly. The natural fixed phrase here is 'not once'.",
-            incorrectFeedbackRu: "Неправильно. 'No once' не является реальной фразой, а 'never once'/'hardly once' немного меняют регистр или смысл. Естественная устойчивая фраза здесь — 'not once'."
+            incorrectFeedback: "Incorrect. 'No once' and 'none once' aren't real English phrases, and 'hardly once' isn't a standard fixed expression either. The correct fixed phrase is 'not once'.",
+            incorrectFeedbackRu: "Неправильно. 'No once' и 'none once' не являются реальными английскими фразами, а 'hardly once' тоже не является устойчивым выражением. Правильная устойчивая фраза — 'not once'."
         },
         {
             question: "Fill in the gap with the correct word:",
@@ -3087,13 +3087,13 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-gap-page9'] =
             options: [
                 "stem",
                 "lead",
-                "result",
+                "cause",
                 "bring"
             ],
             correctFeedback: "Correct! 'Stem from' means to originate or arise from a cause, pointing backward from effect to cause.",
             correctFeedbackRu: "Правильно! 'Stem from' означает происходить или возникать из-за причины, указывая назад, от следствия к причине.",
-            incorrectFeedback: "Incorrect. 'Lead' and 'result' typically point forward from cause to effect, but here the sentence points backward to the cause, which needs 'stem from'.",
-            incorrectFeedbackRu: "Неправильно. 'Lead' и 'result' обычно указывают вперёд, от причины к следствию, но здесь предложение указывает назад, к причине, что требует 'stem from'."
+            incorrectFeedback: "Incorrect. 'Lead', 'cause', and 'bring' don't combine with the preposition 'from' in standard English ('lead to', 'caused by', 'bring about' are correct). Only 'stem from' fits here.",
+            incorrectFeedbackRu: "Неправильно. 'Lead', 'cause' и 'bring' не сочетаются с предлогом 'from' в стандартном английском ('lead to', 'caused by', 'bring about' — правильные формы). Только 'stem from' подходит здесь."
         },
         {
             question: "Fill in the gap with the correct word:",
@@ -3102,14 +3102,14 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-gap-page9'] =
             correctAnswer: "triggered",
             options: [
                 "triggered",
-                "triggered off",
+                "triggered onto",
                 "triggered up",
                 "triggered by"
             ],
             correctFeedback: "Correct! 'Trigger' is a transitive verb meaning to set off a sudden, often strong reaction, used directly with an object.",
             correctFeedbackRu: "Правильно! 'Trigger' — переходный глагол, означающий вызвать внезапную реакцию, используется напрямую с дополнением.",
-            incorrectFeedback: "Incorrect. 'Trigger' doesn't need a preposition before its object. 'Triggered off/up/by' are not standard combinations; simply use 'triggered'.",
-            incorrectFeedbackRu: "Неправильно. 'Trigger' не требует предлога перед дополнением. 'Triggered off/up/by' — не стандартные сочетания; используйте просто 'triggered'."
+            incorrectFeedback: "Incorrect. 'Trigger' doesn't need a preposition before its object here. 'Triggered onto/up' are not standard combinations, and 'triggered by' only works in the passive voice. Simply use 'triggered'.",
+            incorrectFeedbackRu: "Неправильно. Здесь 'trigger' не требует предлога перед дополнением. 'Triggered onto/up' — не стандартные сочетания, а 'triggered by' работает только в пассивном залоге. Используйте просто 'triggered'."
         },
         {
             question: "Fill in the gap with the correct word:",
@@ -3150,14 +3150,14 @@ window.grammarExercises['verb-patterns']['actions-and-consequences-gap-page9'] =
             correctAnswer: "paved",
             options: [
                 "paved",
-                "cleared",
-                "opened",
+                "made",
+                "formed",
                 "built"
             ],
             correctFeedback: "Correct! 'Pave the way for' is a fixed idiom meaning to create favourable conditions that make a later event possible.",
             correctFeedbackRu: "Правильно! 'Pave the way for' — устойчивая идиома, означающая создать благоприятные условия для дальнейшего события.",
-            incorrectFeedback: "Incorrect. 'Cleared the way', 'opened the way', and 'built the way' aren't the standard fixed idiom. The correct expression is 'paved the way for'.",
-            incorrectFeedbackRu: "Неправильно. 'Cleared the way', 'opened the way' и 'built the way' — не стандартная устойчивая идиома. Правильное выражение — 'paved the way for'."
+            incorrectFeedback: "Incorrect. 'Made the way', 'formed the way', and 'built the way' aren't standard English collocations. The correct fixed expression is 'paved the way for'.",
+            incorrectFeedbackRu: "Неправильно. 'Made the way', 'formed the way' и 'built the way' — не стандартные сочетания в английском языке. Правильное устойчивое выражение — 'paved the way for'."
         },
         {
             question: "Fill in the gap with the correct word:",

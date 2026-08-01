@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* =========================Multiple Choice Exercises============================= */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['gerunds'] = window.grammarExercises['gerunds'] || {};
 
 /* =============================================================================== Page 1: In Order To / In Order Not To =============================================================================== */
 window.grammarExercises['gerunds']['expressing-purpose-page1'] = {

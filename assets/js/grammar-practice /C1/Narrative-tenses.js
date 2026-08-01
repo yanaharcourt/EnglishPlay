@@ -1383,15 +1383,15 @@ window.grammarExercises['past-tenses']['narrative-tenses-page9'] = {
             incorrectFeedbackRu: "Неверно. Обнаружение было завершённым действием, произошедшим до момента авторизации, что требует использования Past Perfect Simple."
         },
         {
-            question: "Complete the sentence with the correct auxiliary verb:",
-            questionRu: "Заполните предложение правильным вспомогательным глаголом:",
-            sentence: "No sooner ____ the regulatory board tightened the restrictions than several shell companies liquidated their assets.",
-            correctAnswer: "had",
+            question: "Choose the correct form to complete the narrative sentence:",
+            questionRu: "Выберите правильную форму для завершения повествовательного предложения:",
+            sentence: "No sooner _____ the regulatory board tightened the restrictions than several shell companies liquidated their assets.",
             options: ["had", "did", "was", "would"],
+            correctAnswer: 0,
             correctFeedback: "Excellent! 'Had' is correct. The negative inversion 'No sooner had... than' uses the past perfect auxiliary before the subject to describe immediate succession.",
             correctFeedbackRu: "Отлично! 'Had' верно. Отрицательная инверсия 'No sooner had... than' требует вспомогательного глагола Past Perfect перед подлежащим.",
-            incorrectFeedback: "Try again. The narrative inversion 'No sooner' must be completed with the auxiliary 'had' when followed by a past participle.",
-            incorrectFeedbackRu: "Попробуйте снова. Повествовательная инверсия 'No sooner' должна дополняться вспомогательным глаголом 'had', если далее следует причастие прошедшего времени."
+            incorrectFeedback: "Incorrect. The narrative inversion 'No sooner' must be completed with the auxiliary 'had' when followed by a past participle.",
+            incorrectFeedbackRu: "Неверно. Повествовательная инверсия 'No sooner' должна дополняться вспомогательным глаголом 'had', если далее следует причастие прошедшего времени."
         },
         {
             question: "Choose the correct form to complete the narrative sentence:",
@@ -2898,7 +2898,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "had", "No", "sooner", "minister", "prime", "civil", "decree", "signed", "unrest", "erupted", "than", "capital.", "the", "throughout"],
+            words: ["the", "had", "No", "sooner", "minister", "prime", "civil", "decree", "signed", "unrest", "erupted", "than", "capital.", "the", "the", "throughout"],
             correctAnswer: "No sooner had the prime minister signed the decree than civil unrest erupted throughout the capital.",
             correctFeedback: "Perfect! 'No sooner had... than' is a classic narrative inversion. The auxiliary 'had' must precede the subject, and the subsequent clause is introduced by 'than' in the Past Simple.",
             correctFeedbackRu: "Отлично! Конструкция 'No sooner had... than' — это классическая повествовательная инверсия. Вспомогательный глагол 'had' должен предшествовать подлежащему, а следующее придаточное предложение вводится союзом 'than' в Past Simple.",
@@ -2918,7 +2918,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Hardly", "the", "touch", "down", "when", "journalists", "flight", "had", "surrounded", "terminal.", "the"],
+            words: ["Hardly", "the", "touched", "down", "when", "journalists", "flight", "had", "surrounded", "terminal.", "the"],
             correctAnswer: "Hardly had the flight touched down when journalists surrounded the terminal.",
             correctFeedback: "Perfect! 'Hardly had... when' is an advanced structural sequence showing immediate succession. 'Hardly' triggers inversion, forcing 'had' before 'the flight'.",
             correctFeedbackRu: "Отлично! Конструкция 'Hardly had... when' — это продвинутая структура, показывающая немедленную последовательность событий. 'Hardly' запускает инверсию, ставя 'had' перед 'the flight'.",
@@ -2928,7 +2928,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["system", "By", "the", "time", "administrators", "intercepted", "exfiltrated", "the", "data.", "malware,", "sensitive", "it", "had"],
+            words: ["system", "By", "the", "time", "administrators", "intercepted", "exfiltrated", "the", "the", "data.", "malware,", "sensitive", "it", "had"],
             correctAnswer: "By the time the system administrators intercepted the malware, it had exfiltrated sensitive data.",
             correctFeedback: "Perfect! 'By the time' functions as a past temporal deadline, which mandates the use of the Past Perfect Simple ('had exfiltrated') in the main clause to indicate completion.",
             correctFeedbackRu: "Отлично! 'By the time' функционирует как временной рубеж в прошлом, что требует использования Past Perfect Simple ('had exfiltrated') в главном предложении для указания на завершённость.",
@@ -3225,7 +3225,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["investigation", "had", "the", "regulatory", "before", "The", "years", "concluded,", "body", "been", "for", "monitoring", "firm", "two"],
+            words: ["investigation", "had", "the", "regulatory", "before", "The", "years", "concluded.", "body", "been", "for", "monitoring", "firm", "two", "the"],
             correctAnswer: "The regulatory body had been monitoring the firm for two years before the investigation concluded.",
             correctFeedback: "Perfect! The Past Perfect Continuous ('had been monitoring') is required here because 'for two years' marks the exact duration of an ongoing process leading up to a specific completion point in the past.",
             correctFeedbackRu: "Отлично! Past Perfect Continuous ('had been monitoring') необходим здесь, так как маркер 'for two years' обозначает точную длительность процесса, предшествовавшего моменту завершения расследования в прошлом.",
@@ -3235,7 +3235,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "the", "had", "Hardly", "key", "witness", "oath", "taken", "prosecutor", "introduced", "when", "document.", "the", "new"],
+            words: ["the", "the", "had", "Hardly", "key", "witness", "oath", "taken", "prosecutor", "introduced", "when", "document.", "the", "new", "a"],
             correctAnswer: "Hardly had the witness taken the oath when the prosecutor introduced a new key document.",
             correctFeedback: "Perfect! 'Hardly had... when' triggers a mandatory narrative inversion where the auxiliary verb 'had' is placed before the subject to denote immediate chronological sequence.",
             correctFeedbackRu: "Отлично! Конструкция 'Hardly had... when' запускает обязательную инверсию, где вспомогательный глагол 'had' ставится перед подлежащим для обозначения немедленной последовательности событий.",
@@ -3245,7 +3245,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "the", "board", "By", "intervened,", "had", "liquidated", "assets.", "directors", "most", "time", "of", "their"],
+            words: ["the", "the", "the", "board", "By", "intervened,", "had", "liquidated", "assets.", "directors", "most", "time", "of", "of", "their", "managers"],
             correctAnswer: "By the time the board of directors intervened, the managers had liquidated most of their assets.",
             correctFeedback: "Perfect! 'By the time' defines a clear past temporal boundary, requiring the main clause to use Past Perfect Simple ('had liquidated') to show that the action was already complete.",
             correctFeedbackRu: "Отлично! Фраза 'By the time' задает четкую временную границу в прошлом, требуя от главного предложения формы Past Perfect Simple ('had liquidated') для фиксации завершенности действия.",

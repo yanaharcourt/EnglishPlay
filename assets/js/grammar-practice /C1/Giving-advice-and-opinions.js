@@ -2566,11 +2566,11 @@ window.grammarExercises['modals']['giving-advice-and-opinions-gap-page8'] = {
             questionRu: "Заполните идиому, предлагающую выгодное действие:",
             sentence: "It would be in your best ____ to accept the out-of-court settlement rather than risk a trial.",
             correctAnswer: "interests",
-            options: ["interests", "interest", "advantage", "benefit"],
+            options: ["interests", "interested", "advantage", "benefit"],
             correctFeedback: "Excellent! 'It would be in your best interests to...' is a formal, legalistic way of offering strong advice.",
             correctFeedbackRu: "Отлично! 'It would be in your best interests to...' — это официальный, юридический способ предложения настоятельного совета.",
-            incorrectFeedback: "Try again. The standard pluralized or singularized fixed corporate idiom uses 'interests' or 'interest' interchangeably, but 'best interests' is the predominant C1 formula.",
-            incorrectFeedbackRu: "Попробуйте снова. В стандартной идиоме используется 'interests' во множественном числе как преобладающая формула C1."
+            incorrectFeedback: "Try again. The fixed idiom is 'in your best interests', using the plural noun 'interests'. 'Interested' is an adjective and cannot follow 'best' in this noun slot; 'advantage' and 'benefit' simply do not fit this specific collocation.",
+            incorrectFeedbackRu: "Попробуйте снова. Устойчивая идиома — 'in your best interests', с существительным 'interests' во множественном числе. 'Interested' — это прилагательное и не может стоять после 'best' в этой позиции существительного; 'advantage' и 'benefit' не подходят к данному конкретному словосочетанию."
         },
         {
             question: "Complete the softened negative advisory framework:",

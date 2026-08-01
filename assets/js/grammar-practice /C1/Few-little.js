@@ -1792,7 +1792,7 @@ window.grammarExercises['comparison']['few-little-gap-page6'] = {
             question: "Fill in the gap with the correct word or phrase:",
             questionRu: "Заполните пропуск правильным словом или фразой:",
             sentence: "The final rehearsal was ____ short of a disaster, with two actors forgetting their lines completely.",
-            correctAnswer: "short of",
+            correctAnswer: "little",
             options: ["little", "a little", "few", "the little"],
             correctFeedback: "Correct! 'Little short of' means 'almost, practically', correctly matching a rehearsal that came very close to falling apart completely. 'A little' would need 'more than' rather than 'short of' to make sense, and 'few'/'the little' are not grammatical in this fixed pattern.",
             correctFeedbackRu: "Правильно! 'Little short of' означает 'почти, практически', правильно соответствуя репетиции, которая едва не превратилась в полный провал. 'A little' нуждалось бы в 'more than' вместо 'short of', чтобы иметь смысл, а 'few'/'the little' грамматически неверны в этой устойчивой конструкции.",

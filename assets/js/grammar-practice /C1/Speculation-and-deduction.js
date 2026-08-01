@@ -151,7 +151,7 @@ window.grammarExercises['modals']['speculation-and-deduction-page1'] = {
             correctAnswer: 0,
             correctFeedback: "Correct! 'Could have + past participle' expresses a weak, theoretical possibility in the past, similar to 'might have' or 'may have'.",
             correctFeedbackRu: "Правильно! 'Could have + причастие прошедшего времени' выражает слабую, теоретическую возможность события в прошлом, действуя аналогично 'might have' или 'may have'.",
-            incorrectFeedback: "Incorrect. 'Must have' implies total certainty ('я точно оставил'), but the word 'I suppose' indicates that the speaker is only guessing and is not certain.",
+            incorrectFeedback: "Incorrect. 'Must have' implies total certainty ('I definitely left it there'), but the phrase 'I suppose' indicates that the speaker is only guessing and is not certain.",
             incorrectFeedbackRu: "Неправильно. 'Must have' указывает на высокую уверенность, однако вводное выражение 'I suppose' (полагаю) подчеркивает, что это лишь неуверенное предположение."
         },
         {
@@ -3966,7 +3966,7 @@ window.grammarExercises['modals']['speculation-and-deduction-sentence-page10'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["There", "can't", "be", "any", "external", "contamination", "in", "these", "cultures", "given", "biometric", "sensors."],
+            words: ["There", "can't", "be", "any", "undetected", "contamination", "in", "these", "cultures", "given", "biometric", "sensors."],
             correctAnswer: "There can't be any undetected contamination in these cultures given biometric sensors.",
             correctFeedback: "Excellent! 'There can't be' relies on clean real-time biometric tracking feeds to execute firm modern negative deduction statements.",
             correctFeedbackRu: "Великолепно! Оборот 'There can't be' опирается на чистые показания биодатчиков, выполняя твердый текущий отрицательный вывод.",

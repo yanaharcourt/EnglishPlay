@@ -3080,15 +3080,14 @@ window.grammarExercises['tenses']['present-tenses-in-conversation-sentence-page2
             incorrectFeedbackRu: "Попробуйте снова. Следуйте типичному синтаксису анекдота: Подлежащее + walks + into + сущ. + and + orders + сложная фраза существительного."
         },
         {
-            question: "Complete the sentence with the correct form:",
-            questionRu: "Заполните предложение правильной формой:",
-            sentence: "\"The novel ends on an ambiguous note as the protagonist ____ into the digital wilderness.\"",
-            correctAnswer: "vanishes",
-            options: ["vanishes", "is vanishing", "has vanished", "has been vanishing"],
-            correctFeedback: "Excellent! Spoken literary analysis leverages Present Simple to recount textual conclusions.",
-            correctFeedbackRu: "Отлично! Разговорный литературный анализ задействует Present Simple для пересказа текстовых концовок.",
-            incorrectFeedback: "Incorrect. Simple aspect must be sustained when analyzing literature or media plotlines in academic conversations.",
-            incorrectFeedbackRu: "Неверно. Простой аспект должен поддерживаться при анализе литературы или сюжетов медиа в академических беседах."
+            question: "Form a correct sentence using these words:",
+            questionRu: "Составьте правильное предложение, используя эти слова:",
+            words: ["The", "novel", "ends", "on", "an", "ambiguous", "note", "as", "the", "protagonist", "vanishes", "into", "the", "digital", "wilderness."],
+            correctAnswer: "The novel ends on an ambiguous note as the protagonist vanishes into the digital wilderness.",
+            correctFeedback: "Excellent! Spoken literary analysis leverages Present Simple ('ends', 'vanishes') to recount textual conclusions as timeless facts.",
+            correctFeedbackRu: "Отлично! Разговорный литературный анализ задействует Present Simple ('ends', 'vanishes') для пересказа текстовых концовок как вневременных фактов.",
+            incorrectFeedback: "Try again. Keep both narrative verbs in Present Simple: Subject phrase + ends + on + object + as + subject + vanishes + prepositional phrase.",
+            incorrectFeedbackRu: "Попробуйте снова. Сохраните оба нарративных глагола в Present Simple: Подлежащее + ends + on + доп. + as + подлежащее + vanishes + предложный оборот."
         },
         {
             question: "Form a correct sentence using these words:",

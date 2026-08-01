@@ -1,5 +1,7 @@
 /* =============================================================================== */
 /* ========================= Multiple Choice Exercises =========================== */
+window.grammarExercises = window.grammarExercises || {};
+window.grammarExercises['past-tenses'] = window.grammarExercises['past-tenses'] || {};
 
 /* ============================================
 Page 1: Past Habits & States - Stative vs Dynamic Distinctions
@@ -2125,14 +2127,15 @@ window.grammarExercises['past-tenses']['past-habits-used-to-would-gap-page4'] = 
             incorrectFeedbackRu: "Неправильно. Синтаксис, устанавливаемый словом 'Whenever', требует 'would' для повторяющихся динамических действий, в то время как 'were used to' ошибочно потребовал бы форму герундия."
         },
         {
-            question: "Form a correct sentence using these words:",
-            questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "consist", "seven", "used", "board", "judicial", "members.", "to", "of"],
-            correctAnswer: "The judicial board used to consist of seven members.",
-            correctFeedback: "Correct! 'Consist' functions as a stative verb of physical or structural composition, which completely rules out the use of the dynamic marker 'would'.",
-            correctFeedbackRu: "Правильно! 'Consist' функционирует как стативный глагол физического или структурного состава, что полностью исключает использование динамического маркера 'would'.",
-            incorrectFeedback: "Incorrect. The composition of a board is an unyielding organizational state. Combine the subject with 'used to consist of' to form a valid syntax.",
-            incorrectFeedbackRu: "Неправильно. Состав правления — это фиксированное организационное состояние. Объедините подлежащее с 'used to consist of' для построения верного синтаксиса."
+            question: "Complete the sentence with the correct past habit or state marker:",
+            questionRu: "Заполните пропуск правильным маркером привычки или состояния в прошлом:",
+            sentence: "The judicial board ____ consist of only seven members before the reform doubled its size.",
+            correctAnswer: "used to",
+            options: ["used to", "would", "was used to", "had used to"],
+            correctFeedback: "Correct! 'Consist' functions as a stative verb of structural composition. Because organizational makeup is a continuous state rather than an iterative action, 'would' is completely ruled out.",
+            correctFeedbackRu: "Правильно! 'Consist' функционирует как стативный глагол структурного состава. Поскольку организационный состав — это непрерывное состояние, а не повторяющееся действие, 'would' полностью исключается.",
+            incorrectFeedback: "Incorrect. The composition of a board is an unyielding organizational state, not a recurring behavior. Use 'used to' before the stative verb 'consist'.",
+            incorrectFeedbackRu: "Неправильно. Состав правления — это неизменное организационное состояние, а не повторяющееся действие. Используйте 'used to' перед стативным глаголом 'consist'."
         },
         {
             question: "Complete the sentence with the correct past habit or state marker:",
@@ -3026,7 +3029,7 @@ window.grammarExercises['past-tenses']['past-habits-used-to-would-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "rudimentary", "to", "observatory", "belong", "used", "the", "university."],
+            words: ["The", "rudimentary", "to", "to", "observatory", "belong", "used", "the", "university."],
             correctAnswer: "The rudimentary observatory used to belong to the university.",
             correctFeedback: "Correct! 'Belong' is a restrictive stative verb of legal property possession. Ongoing asset ownership constitutes a long-term state and explicitly blocks 'would'.",
             correctFeedbackRu: "Правильно! 'Belong' — это ограничительный стативный глагол юридического владения имуществом. Длительное владение активами представляет собой состояние и исключает 'would'.",
@@ -3243,12 +3246,12 @@ window.grammarExercises['past-tenses']['past-habits-used-to-would-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "ancient", "smell", "heavily", "used", "vaults", "to", "of", "cedarwood."],
-            correctAnswer: "The ancient vaults used to smell heavily of cedarwood.",
-            correctFeedback: "Correct! 'Smell' functions as a sensory stative verb indicating a fixed atmospheric property here. Steady environmental conditions and physical traits require 'used to'.",
-            correctFeedbackRu: "Правильно! Глагол 'Smell' функционирует здесь как сенсорный стативный глагол, указывающий на фиксированное свойство атмосферы. Стабильные условия окружающей среды требуют 'used to'.",
-            incorrectFeedback: "Incorrect. The atmospheric or olfactory quality of a permanent space is a state, not an intermittent action. You must implement 'used to smell'.",
-            incorrectFeedbackRu: "Неправильно. Атмосферное или обонятельное качество постоянного пространства — это состояние, а не прерывистое действие. Необходимо использовать 'used to smell'."
+            words: ["The", "border", "garrison", "used", "to", "belong", "to", "the", "northern", "defense", "corps."],
+            correctAnswer: "The border garrison used to belong to the northern defense corps.",
+            correctFeedback: "Correct! 'Belong' is a stative verb of organizational allegiance and administrative allocation. Continuous chain-of-command structures represent institutional states, which blocks 'would'.",
+            correctFeedbackRu: "Правильно! 'Belong' — это стативный глагол организационной принадлежности и административного распределения. Непрерывная структура подчинения представляет собой институциональное состояние, что блокирует 'would'.",
+            incorrectFeedback: "Incorrect. Administrative or command allocation is a static institutional state, not a recurring action. Combine the subject with 'used to belong to'.",
+            incorrectFeedbackRu: "Неправильно. Административное распределение или подчинение — это статичное институциональное состояние, а не повторяющееся действие. Сочетайте подлежащее с 'used to belong to'."
         },
         {
             question: "Form a correct sentence using these words:",

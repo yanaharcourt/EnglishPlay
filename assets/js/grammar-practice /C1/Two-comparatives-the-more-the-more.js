@@ -1811,7 +1811,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page1'] = {
             correctAnswer: "The more thoroughly",
             options: ["The more thoroughly", "The most thoroughly", "More thoroughly", "The thorough"],
             correctFeedback: "Correct! 'The more thoroughly' is a comparative adverb phrase that correctly modifies the action of the verb 'runs'.",
-            correctFeedbackRu: "Правильно! 'The more thoroughly' — это сравнительный наречный оборот, который правильно определяет действие глагола 'runs'."
+            correctFeedbackRu: "Правильно! 'The more thoroughly' — это сравнительный наречный оборот, который правильно определяет действие глагола 'runs'.",
+            incorrectFeedback: "Incorrect. 'The most thoroughly' is a superlative form and cannot pair with the second clause's comparative 'the fewer'. Dropping the article ('More thoroughly') or the comparative suffix ('The thorough') also breaks the required 'the + comparative' pattern.",
+            incorrectFeedbackRu: "Неправильно. 'The most thoroughly' — превосходная степень, она не может сочетаться со сравнительной степенью 'the fewer' во второй части. Пропуск артикля ('More thoroughly') или сравнительного суффикса ('The thorough') также нарушает обязательную модель 'the + сравнительная степень'."
         }
     ]
 };
@@ -1928,7 +1930,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page2'] = {
             correctAnswer: "The faster",
             options: ["The faster", "The more fast", "Faster", "The fastest"],
             correctFeedback: "Correct! 'The faster' is the correct combination of a definitive article and a short adverb form in the comparative degree.",
-            correctFeedbackRu: "Правильно! 'The faster' — это правильное сочетание определенного артикля и короткой формы наречия в сравнительной степени."
+            correctFeedbackRu: "Правильно! 'The faster' — это правильное сочетание определенного артикля и короткой формы наречия в сравнительной степени.",
+            incorrectFeedback: "Incorrect. 'Fast' is a monosyllabic word, so its comparative is formed synthetically with '-er', not with 'more' ('The more fast' is ungrammatical). A bare 'Faster' or the superlative 'The fastest' also fails, since the correlative pattern requires 'the' plus a true comparative.",
+            incorrectFeedbackRu: "Неправильно. 'Fast' — односложное слово, поэтому его сравнительная степень образуется синтетически с помощью '-er', а не с 'more' ('The more fast' грамматически неверно). Форма без артикля 'Faster' или превосходная степень 'The fastest' также не подходят, так как соотносительная структура требует 'the' плюс настоящую сравнительную форму."
         }
     ]
 };
@@ -2045,7 +2049,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page3'] = {
             correctAnswer: "The less",
             options: ["The less", "Less", "The fewer", "The least"],
             correctFeedback: "Correct! 'Information' is uncountable, requiring 'The less' to show that decreasing the leak leads to a decrease in vulnerability.",
-            correctFeedbackRu: "Правильно! Слово 'Information' является неисчисляемым, требуя 'The less' для демонстрации того, что уменьшение утечки ведет к снижению уязвимости."
+            correctFeedbackRu: "Правильно! Слово 'Information' является неисчисляемым, требуя 'The less' для демонстрации того, что уменьшение утечки ведет к снижению уязвимости.",
+            incorrectFeedback: "Incorrect. Uncountable nouns like 'information' cannot take 'the fewer' (reserved for countable plurals). A bare 'Less' omits the required article, and 'The least' is a superlative, not a comparative, so it cannot open this correlative structure.",
+            incorrectFeedbackRu: "Неправильно. Неисчисляемые существительные, такие как 'information', не могут сочетаться с 'the fewer' (используется только с исчисляемыми существительными во множественном числе). Форма 'Less' без артикля неверна, а 'The least' — превосходная, а не сравнительная степень, поэтому не может открывать эту соотносительную конструкцию."
         }
     ]
 };
@@ -2400,7 +2406,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page6'] = {
             correctAnswer: "The more closely",
             options: ["The more closely", "The most closely", "Closely", "More closely"],
             correctFeedback: "Correct! 'The more closely' uses an analytical comparative adverb phrase with 'the' to modify the verb 'scrutinized'.",
-            correctFeedbackRu: "Правильно! 'The more closely' использует аналитический сравнительный наречный оборот с артиклем 'the' для определения глагола 'scrutнизed'."
+            correctFeedbackRu: "Правильно! 'The more closely' использует аналитический сравнительный наречный оборот с артиклем 'the' для определения глагола 'scrutinized'.",
+            incorrectFeedback: "Incorrect. 'The most closely' is a superlative, not a comparative, so it cannot form the correlative pair with 'the more ambiguous'. A bare adverb like 'Closely' or 'More closely' also fails because the definite article 'the' cannot be dropped in this structure.",
+            incorrectFeedbackRu: "Неправильно. 'The most closely' — превосходная, а не сравнительная степень, поэтому она не может образовать соотносительную пару с 'the more ambiguous'. Формы без артикля, такие как 'Closely' или 'More closely', тоже неверны, так как в этой конструкции нельзя опускать артикль 'the'."
         }
     ]
 };
@@ -2517,7 +2525,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page7'] = {
             correctAnswer: "The more",
             options: ["The more", "More", "The much", "The most"],
             correctFeedback: "Correct! 'The more' shows that an increase in investment influences the reduction of transit times within a modal framework.",
-            correctFeedbackRu: "Правильно! 'The more' показывает, что увеличение инвестиций влияет на сокращение времени в пути в рамках модальной структуры."
+            correctFeedbackRu: "Правильно! 'The more' показывает, что увеличение инвестиций влияет на сокращение времени в пути в рамках модальной структуры.",
+            incorrectFeedback: "Incorrect. Dropping the article ('More') or inserting 'much' ('The much') breaks the required 'the + comparative' pattern, and 'The most' is a superlative, which cannot pair with the comparative 'the shorter' in the second clause.",
+            incorrectFeedbackRu: "Неправильно. Пропуск артикля ('More') или вставка 'much' ('The much') нарушает обязательную модель 'the + сравнительная степень', а 'The most' — превосходная степень, которая не может сочетаться со сравнительной 'the shorter' во второй части."
         }
     ]
 };
@@ -2634,7 +2644,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page8'] = {
             correctAnswer: "The more actively",
             options: ["The more actively", "The most actively", "More actively", "The active"],
             correctFeedback: "Correct! 'The more actively' represents the perfect adverbial comparative phrase modifying the action of promoting inclusivity.",
-            correctFeedbackRu: "Правильно! 'The more actively' представляет собой точный наречный сравнительный оборот, определяющий действие по продвижению инклюзивности."
+            correctFeedbackRu: "Правильно! 'The more actively' представляет собой точный наречный сравнительный оборот, определяющий действие по продвижению инклюзивности.",
+            incorrectFeedback: "Incorrect. 'The most actively' is a superlative and cannot pair with the comparative 'the more valued' in the second clause. Dropping the article ('More actively') or the comparative suffix ('The active') also breaks the required 'the + comparative' pattern.",
+            incorrectFeedbackRu: "Неправильно. 'The most actively' — превосходная степень, она не может сочетаться со сравнительной степенью 'the more valued' во второй части. Пропуск артикля ('More actively') или сравнительного суффикса ('The active') также нарушает обязательную модель 'the + сравнительная степень'."
         }
     ]
 };
@@ -2751,7 +2763,9 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page9'] = {
             correctAnswer: "the more",
             options: ["the more", "the most", "more", "the much"],
             correctFeedback: "Correct! 'The more' modifies the multi-syllable adjective 'adaptable' to complete this final comparative sentence with perfect symmetry.",
-            correctFeedbackRu: "Правильно! 'The more' определяет многосложное прилагательное 'adaptable', завершая это последнее сравнительное предложение с идеальной симметрией."
+            correctFeedbackRu: "Правильно! 'The more' определяет многосложное прилагательное 'adaptable', завершая это последнее сравнительное предложение с идеальной симметрией.",
+            incorrectFeedback: "Incorrect. 'The most' is a superlative and cannot pair with the first clause's comparative 'the more profoundly'. A bare 'more' omits the required article, and 'the much' is not a valid comparative form at all.",
+            incorrectFeedbackRu: "Неправильно. 'The most' — превосходная степень, она не может сочетаться со сравнительной степенью 'the more profoundly' в первой части. Форма 'more' без артикля неверна, а 'the much' вообще не является допустимой сравнительной формой."
         }
     ]
 };
@@ -2880,1069 +2894,1091 @@ window.grammarExercises['adjectives']['two-comparatives-gap-page10'] = {
 /* =============================================================================== */
 
 /* =============================================================================== */
-/* PAGE 1: Inverted Conditionals & Advanced Modality                                */
+/* PAGE 1: Basic Parallel Comparatives                                              */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page1'] = {
-    title: "Two Comparatives Together - Inverted Conditionals & Advanced Modality",
+    title: "Two Comparatives Together - Basic Parallel Comparatives",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Should", "you", "require", "further", "clarification,", "do", "not", "hesitate", "to", "contact", "us."],
-            correctAnswer: "Should you require further clarification, do not hesitate to contact us.",
-            correctFeedback: "Perfect! Inverted first conditional uses 'Should + subject + base verb' to replace 'If you should require', shifting the register to highly formal.",
-            correctFeedbackRu: "Отлично! В инвертированном условном предложении первого типа используется 'Should + подлежащее + начальная форма глагола' вместо 'If you should require', что переводит предложение в официальный стиль.",
-            incorrectFeedback: "Try again. The formal inversion must start with the modal 'Should', followed by the subject 'you', the bare infinitive 'require', and the main clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Официальная инверсия должна начинаться с модального глагола 'Should', за которым следуют подлежащее 'you', инфинитив без частицы to 'require' и главное предложение."
+            words: ["The", "bigger", "the", "house,", "the", "higher", "the", "price."],
+            correctAnswer: "The bigger the house, the higher the price.",
+            correctFeedback: "Correct! This is the classic double comparative pattern: 'The + comparative..., the + comparative...' shows that two things increase together in parallel.",
+            correctFeedbackRu: "Правильно! Это классическая структура двойного сравнения: 'The + сравнительная степень..., the + сравнительная степень...' показывает, что два признака растут одновременно и пропорционально.",
+            incorrectFeedback: "Try again. Both halves of the sentence need 'the' before the comparative adjective: 'The bigger the house' and 'the higher the price'.",
+            incorrectFeedbackRu: "Попробуйте снова. В обеих частях предложения перед сравнительной степенью нужен артикль 'the': 'The bigger the house' и 'the higher the price'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Were", "the", "negotiations", "to", "collapse,", "the", "consequences", "would", "be", "catastrophic."],
-            correctAnswer: "Were the negotiations to collapse, the consequences would be catastrophic.",
-            correctFeedback: "Correct! 'Were + subject + to-infinitive' is a formal C1 structure used for hypothetical future scenarios in place of a standard Second Conditional.",
-            correctFeedbackRu: "Правильно! 'Were + подлежащее + инфинитив с to' — это формальная структура уровня C1, используемая для гипотетических сценариев будущего вместо стандартного условного предложения второго типа.",
-            incorrectFeedback: "Try again. Structure the inverted clause with 'Were' at the front, followed by the subject noun phrase and the 'to-collapse' infinitive.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте инвертированное предложение с 'Were' в начале, за которым следует существительное-подлежащее и инфинитив 'to-collapse'."
+            words: ["The", "harder", "you", "work,", "the", "more", "you", "achieve."],
+            correctAnswer: "The harder you work, the more you achieve.",
+            correctFeedback: "Correct! 'The harder... the more...' expresses a direct proportion between effort and result, the core meaning of this structure.",
+            correctFeedbackRu: "Правильно! Конструкция 'The harder... the more...' выражает прямую пропорцию между усилиями и результатом — основное значение этой структуры.",
+            incorrectFeedback: "Try again. Each clause opens with 'the' plus a comparative form: 'The harder you work' first, then 'the more you achieve'.",
+            incorrectFeedbackRu: "Попробуйте снова. Каждая часть начинается с 'the' и сравнительной формы: сначала 'The harder you work', затем 'the more you achieve'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Had", "we", "anticipated", "the", "market", "downturn,", "we", "would", "have", "hedged", "our", "investments."],
-            correctAnswer: "Had we anticipated the market downturn, we would have hedged our investments.",
-            correctFeedback: "Excellent! The inverted Third Conditional omits 'if' and places the auxiliary 'Had' before the subject, maintaining a strict formal academic register.",
-            correctFeedbackRu: "Великолепно! Инвертированное условное предложение третьего типа опускает 'if' и ставит вспомогательный глагол 'Had' перед подлежащим, сохраняя строгий академический стиль.",
-            incorrectFeedback: "Try again. Remember the past counterfactual structure: Had + subject + past participle, followed by the perfect conditional main clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните структуру нереального условия в прошлом: Had + подлежащее + причастие прошедшего времени, за которым следует главное предложение с perfect conditional."
+            words: ["The", "older", "the", "wine,", "the", "smoother", "the", "taste."],
+            correctAnswer: "The older the wine, the smoother the taste.",
+            correctFeedback: "Correct! Two noun phrases ('the wine' and 'the taste') each follow their own comparative adjective, keeping the two halves perfectly parallel.",
+            correctFeedbackRu: "Правильно! Два именных сочетания ('the wine' и 'the taste') следуют за своей сравнительной степенью, сохраняя обе части предложения параллельными.",
+            incorrectFeedback: "Try again. The pattern is: The + comparative + noun, the + comparative + noun — 'the older the wine' and 'the smoother the taste'.",
+            incorrectFeedbackRu: "Попробуйте снова. Модель такая: The + сравнительная степень + существительное, the + сравнительная степень + существительное — 'the older the wine' и 'the smoother the taste'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Under", "no", "circumstances", "are", "employees", "permitted", "to", "disclose", "proprietary", "data."],
-            correctAnswer: "Under no circumstances are employees permitted to disclose proprietary data.",
-            correctFeedback: "Correct! When a negative adverbial phrase like 'Under no circumstances' opens a sentence, subject-auxiliary inversion is grammatically mandatory.",
-            correctFeedbackRu: "Правильно! Когда отрицательный наречный оборот вроде 'Under no circumstances' открывает предложение, инверсия подлежащего и вспомогательного глагола является грамматически обязательной.",
-            incorrectFeedback: "Try again. Place the negative adverbial first, then apply inversion: auxiliary verb 'are' before the subject 'employees'.",
-            incorrectFeedbackRu: "Попробуйте снова. Поставьте отрицательное наречие на первое место, затем примените инверсию: вспомогательный глагол 'are' перед подлежащим 'employees'."
+            words: ["The", "busier", "the", "café", "gets,", "the", "longer", "the", "queue", "becomes."],
+            correctAnswer: "The busier the café gets, the longer the queue becomes.",
+            correctFeedback: "Correct! Both clauses use a full subject-plus-verb structure ('the café gets' / 'the queue becomes') after the comparative, which is very natural at C1 level.",
+            correctFeedbackRu: "Правильно! В обеих частях после сравнительной степени идет полное подлежащее и сказуемое ('the café gets' / 'the queue becomes'), что естественно для уровня C1.",
+            incorrectFeedback: "Try again. Build each clause as: the + comparative + subject + verb — 'the busier the café gets' and 'the longer the queue becomes'.",
+            incorrectFeedbackRu: "Попробуйте снова. Постройте каждую часть по схеме: the + сравнительная степень + подлежащее + глагол — 'the busier the café gets' и 'the longer the queue becomes'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Seldom", "has", "the", "scientific", "community", "witnessed", "such", "a", "groundbreaking", "discovery."],
-            correctAnswer: "Seldom has the scientific community witnessed such a groundbreaking discovery.",
-            correctFeedback: "Perfect! 'Seldom' is a restrictive adverb requiring structural inversion: 'has' precedes the complex noun subject 'the scientific community'.",
-            correctFeedbackRu: "Отлично! 'Seldom' — это ограничивающее наречие, требующее синтаксической инверсии: глагол 'has' предшествует сложному подлежащему 'the scientific community'.",
-            incorrectFeedback: "Try again. Ensure that the restrictive adverb 'Seldom' is immediately followed by the auxiliary 'has' before the subject phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что за ограничивающим наречием 'Seldom' сразу же следует вспомогательный глагол 'has' перед подлежащим."
+            words: ["The", "colder", "the", "weather,", "the", "thicker", "the", "coat", "you", "need."],
+            correctAnswer: "The colder the weather, the thicker the coat you need.",
+            correctFeedback: "Correct! The second clause adds 'you need' after the noun 'coat', showing the structure can carry an extra relative-style tail.",
+            correctFeedbackRu: "Правильно! Во второй части после существительного 'coat' добавляется 'you need', показывая, что структура может включать дополнительное определительное окончание.",
+            incorrectFeedback: "Try again. Keep 'the coat' together with 'you need' at the end: 'the thicker the coat you need'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'the coat' вместе с 'you need' в конце: 'the thicker the coat you need'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Little", "did", "the", "directors", "suspect", "that", "the", "firm", "was", "facing", "insolvency."],
-            correctAnswer: "Little did the directors suspect that the firm was facing insolvency.",
-            correctFeedback: "Correct! The negative quantifier 'Little' at the beginning requires inversion with 'did' and a base verb ('suspect') to express lack of awareness.",
-            correctFeedbackRu: "Правильно! Отрицательное квантифицирующее слово 'Little' в начале предложения требует инверсии с 'did' и начальной формой глагола ('suspect') для выражения неосведомленности.",
-            incorrectFeedback: "Try again. The structure must be: Little + did + subject + bare infinitive verb + object clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Структура должна быть следующей: Little + did + подлежащее + инфинитив без частицы to + изъяснительное придаточное."
+            words: ["The", "earlier", "you", "leave,", "the", "sooner", "you", "arrive."],
+            correctAnswer: "The earlier you leave, the sooner you arrive.",
+            correctFeedback: "Correct! 'Earlier' and 'sooner' are both comparatives of time-related adverbs, correlated across the two clauses.",
+            correctFeedbackRu: "Правильно! 'Earlier' и 'sooner' — сравнительные формы наречий времени, соотнесенные в двух частях предложения.",
+            incorrectFeedback: "Try again. Put the comma after 'leave' and start the second clause with 'the sooner': 'The earlier you leave, the sooner you arrive'.",
+            incorrectFeedbackRu: "Попробуйте снова. Поставьте запятую после 'leave' и начните вторую часть с 'the sooner': 'The earlier you leave, the sooner you arrive'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Not", "until", "the", "audit", "concluded", "did", "they", "realize", "the", "extent", "of", "the", "deficit."],
-            correctAnswer: "Not until the audit concluded did they realize the extent of the deficit.",
-            correctFeedback: "Excellent! With 'Not until...', inversion does not occur in the time clause itself, but is required in the main clause ('did they realize').",
-            correctFeedbackRu: "Великолепно! При использовании оборота 'Not until...' инверсия происходит не в придаточном предложении времени, а является обязательной в главном предложении ('did they realize').",
-            incorrectFeedback: "Try again. Keep the time clause intact after 'Not until', and place 'did' before 'they' to invert the primary independent clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Оставьте придаточное времени без изменений после 'Not until', и поставьте 'did' перед 'they' для инверсии главного независимого предложения."
+            words: ["The", "louder", "the", "music,", "the", "harder", "it", "is", "to", "concentrate."],
+            correctAnswer: "The louder the music, the harder it is to concentrate.",
+            correctFeedback: "Correct! The second clause uses the impersonal 'it is' plus a to-infinitive ('to concentrate'), a common way to finish this structure.",
+            correctFeedbackRu: "Правильно! Во второй части используется безличное 'it is' и инфинитив с to ('to concentrate') — распространенный способ завершения этой конструкции.",
+            incorrectFeedback: "Try again. The second clause needs 'it is' before the infinitive: 'the harder it is to concentrate'.",
+            incorrectFeedbackRu: "Попробуйте снова. Второй части нужно 'it is' перед инфинитивом: 'the harder it is to concentrate'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Scarcely", "had", "the", "system", "rebooted", "when", "the", "malware", "attack", "resumed."],
-            correctAnswer: "Scarcely had the system rebooted when the malware attack resumed.",
-            correctFeedback: "Correct! 'Scarcely... when' functions identically to 'Hardly... when', demanding past perfect inversion ('had the system rebooted') in the first clause.",
-            correctFeedbackRu: "Правильно! Конструкция 'Scarcely... when' функционирует точно так же, как 'Hardly... when', требуя инверсии в Past Perfect ('had the system rebooted') в первой части.",
-            incorrectFeedback: "Try again. Arrange the elements as: Scarcely + had + subject + past participle + when + past simple clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Расположите элементы в следующем порядке: Scarcely + had + подлежащее + причастие прошедшего времени + when + предложение в Past Simple."
+            words: ["The", "higher", "we", "climbed,", "the", "thinner", "the", "air", "became."],
+            correctAnswer: "The higher we climbed, the thinner the air became.",
+            correctFeedback: "Correct! Both verbs are in the past simple ('climbed' / 'became'), showing the correlation can describe a completed process just as easily as a general truth.",
+            correctFeedbackRu: "Правильно! Оба глагола стоят в Past Simple ('climbed' / 'became'), показывая, что соотношение можно описывать и в отношении завершенного процесса, а не только общей истины.",
+            incorrectFeedback: "Try again. Keep the subject 'we' with 'climbed' in the first clause, and 'the air' with 'became' in the second.",
+            incorrectFeedbackRu: "Попробуйте снова. Оставьте подлежащее 'we' вместе с 'climbed' в первой части, а 'the air' вместе с 'became' — во второй."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Only", "by", "implementing", "strict", "quotas", "can", "we", "hope", "to", "restore", "equilibrium."],
-            correctAnswer: "Only by implementing strict quotas can we hope to restore equilibrium.",
-            correctFeedback: "Perfect! An adverbial phrase introduced by 'Only by' requires inversion of the modal/auxiliary verb ('can') and subject ('we') in the main clause.",
-            correctFeedbackRu: "Отлично! Наречный оборот, вводимый сочетанием 'Only by', требует инверсии модального/вспомогательного глагола ('can') и подлежащего ('we') в главном предложении.",
-            incorrectFeedback: "Try again. The gerund phrase follows 'Only by', and the inversion 'can we' must precede the infinitive verb phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Герундиальный оборот следует за 'Only by', а инверсия 'can we' должна предшествовать глагольной группе инфинитива."
+            words: ["The", "simpler", "the", "recipe,", "the", "tastier", "the", "meal", "often", "is."],
+            correctAnswer: "The simpler the recipe, the tastier the meal often is.",
+            correctFeedback: "Correct! The adverb 'often' slots in before the final verb 'is', showing the structure can host adverbs of frequency without breaking the pattern.",
+            correctFeedbackRu: "Правильно! Наречие 'often' встраивается перед финальным глаголом 'is', показывая, что структура допускает наречия частотности, не нарушая модель.",
+            incorrectFeedback: "Try again. 'Often' goes right before the final verb: 'the meal often is', not after it.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Often' ставится непосредственно перед финальным глаголом: 'the meal often is', а не после него."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["So", "intense", "was", "the", "scrutiny", "that", "the", "committee", "retracted", "its", "initial", "statement."],
-            correctAnswer: "So intense was the scrutiny that the committee retracted its initial statement.",
-            correctFeedback: "Excellent! 'So + adjective + verb to be + subject' is an emphatic inversion layout used to stress degree before a result clause starting with 'that'.",
-            correctFeedbackRu: "Великолепно! Конструкция 'So + прилагательное + глагол to be + подлежащее' представляет собой эмфатическую инверсию для усиления степени перед придаточным следствия с 'that'.",
-            incorrectFeedback: "Try again. Start with 'So intense', invert the verb 'was' before the noun subject, and complete the sentence with the 'that' clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с 'So intense', инверсируйте глагол 'was' перед существительным-подлежащим и завершите предложение придаточным с 'that'."
+            words: ["The", "nicer", "you", "are", "to", "people,", "the", "nicer", "they", "are", "to", "you."],
+            correctAnswer: "The nicer you are to people, the nicer they are to you.",
+            correctFeedback: "Correct! The same comparative adjective 'nicer' is repeated in both clauses, with the subjects and objects reversed to show reciprocity.",
+            correctFeedbackRu: "Правильно! Одна и та же сравнительная степень 'nicer' повторяется в обеих частях, а подлежащее и дополнение меняются местами, показывая взаимность.",
+            incorrectFeedback: "Try again. Mirror the structure exactly: 'the nicer you are to people' then 'the nicer they are to you'.",
+            incorrectFeedbackRu: "Попробуйте снова. Точно повторите структуру: 'the nicer you are to people', затем 'the nicer they are to you'."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 2: Advanced Subjunctive & Formal Directives                               */
+/* PAGE 2: The More/Less + Noun                                                     */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page2'] = {
-    title: "Two Comparatives Together - Advanced Subjunctive & Formal Directives",
+    title: "Two Comparatives Together - The More/Less + Noun",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "board", "insists", "that", "the", "chief", "executive", "resign", "effective", "immediately."],
-            correctAnswer: "The board insists that the chief executive resign effective immediately.",
-            correctFeedback: "Correct! The demand verb 'insists' triggers a mandative subjunctive clause, requiring the bare root form 'resign' instead of third-person 'resigns'.",
-            correctFeedbackRu: "Правильно! Глагол требования 'insists' активирует сослагательное наклонение (mandative subjunctive), требуя чистой формы инфинитива 'resign' вместо формы 3-го лица 'resigns'.",
-            incorrectFeedback: "Try again. Ensure the subjunctive verb after 'that' remains in its base infinitive state ('resign') despite the singular subject.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что глагол в сослагательном наклонении после 'that' остается в форме голого инфинитива ('resign'), несмотря на единственное число подлежащего."
+            words: ["The", "more", "information", "we", "gather,", "the", "more", "informed", "our", "decision", "will", "be."],
+            correctAnswer: "The more information we gather, the more informed our decision will be.",
+            correctFeedback: "Correct! 'The more' combines with the uncountable noun 'information' in the first clause, while the second 'the more' modifies the adjective 'informed'.",
+            correctFeedbackRu: "Правильно! 'The more' сочетается с неисчисляемым существительным 'information' в первой части, а во второй части 'the more' определяет прилагательное 'informed'.",
+            incorrectFeedback: "Try again. Uncountable nouns like 'information' take 'the more', not 'the many': 'the more information we gather'.",
+            incorrectFeedbackRu: "Попробуйте снова. Неисчисляемые существительные вроде 'information' требуют 'the more', а не 'the many': 'the more information we gather'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "imperative", "that", "every", "analyst", "be", "notified", "of", "these", "amendments."],
-            correctAnswer: "It is imperative that every analyst be notified of these amendments.",
-            correctFeedback: "Perfect! The formulaic adjective 'imperative' triggers the subjunctive mood. The passive subjunctive requires 'be + past participle'.",
-            correctFeedbackRu: "Отлично! Прилагательное 'imperative' требует использования сослагательного наклонения. Пассивная форма сослагательного наклонения образуется через 'be + причастие прошедшего времени'.",
-            incorrectFeedback: "Try again. Do not use indicative forms like 'is' or 'should be' in the 'that' clause; use the base form 'be' for the passive voice.",
-            incorrectFeedbackRu: "Попробуйте снова. Не используйте формы изъявительного наклонения вроде 'is' или 'should be' в придаточном предложении с 'that'; используйте базовую форму 'be' для пассивного залога."
+            words: ["The", "less", "time", "we", "have,", "the", "more", "pressure", "we", "feel."],
+            correctAnswer: "The less time we have, the more pressure we feel.",
+            correctFeedback: "Correct! 'The less' pairs with the uncountable noun 'time', while 'the more' pairs with the uncountable noun 'pressure' — a negative-to-positive proportion.",
+            correctFeedbackRu: "Правильно! 'The less' сочетается с неисчисляемым существительным 'time', а 'the more' — с неисчисляемым существительным 'pressure', показывая обратную пропорцию.",
+            incorrectFeedback: "Try again. 'Time' and 'pressure' are uncountable, so use 'the less time' and 'the more pressure', never 'fewer'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Time' и 'pressure' — неисчисляемые существительные, поэтому используйте 'the less time' и 'the more pressure', а не 'fewer'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "committee", "recommended", "that", "he", "not", "undertake", "the", "expedition", "alone."],
-            correctAnswer: "The committee recommended that he not undertake the expedition alone.",
-            correctFeedback: "Excellent! Negative mandative subjunctive structures require putting the particle 'not' immediately before the bare verb phrase ('not undertake').",
-            correctFeedbackRu: "Великолепно! Отрицательные структуры сослагательного наклонения требуют постановки частицы 'not' непосредственно перед глаголом в начальной форме ('not undertake').",
-            incorrectFeedback: "Try again. Avoid using auxiliary markers like 'does not' or 'should not'. The correct subjunctive sequence is 'subject + not + bare verb'.",
-            incorrectFeedbackRu: "Попробуйте снова. Избегайте вспомогательных глаголов вроде 'does not' или 'should not'. Правильный порядок сослагательного наклонения: 'подлежащее + not + инфинитив без to'."
+            words: ["The", "more", "money", "he", "earns,", "the", "more", "he", "spends."],
+            correctAnswer: "The more money he earns, the more he spends.",
+            correctFeedback: "Correct! In the second clause, 'the more' stands alone as a comparative pronoun, referring back to the amount already mentioned.",
+            correctFeedbackRu: "Правильно! Во второй части 'the more' используется самостоятельно, как сравнительное местоимение, отсылающее к уже упомянутому количеству.",
+            incorrectFeedback: "Try again. The first clause needs the noun 'money' after 'the more': 'the more money he earns'.",
+            incorrectFeedbackRu: "Попробуйте снова. В первой части после 'the more' нужно существительное 'money': 'the more money he earns'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Lest", "the", "public", "misinterpret", "our", "objectives,", "we", "must", "publish", "a", "clarification."],
-            correctAnswer: "Lest the public misinterpret our objectives, we must publish a clarification.",
-            correctFeedback: "Correct! The archaic conjunction 'Lest' means 'for fear that' and structurally mandates a subjunctive base verb ('misinterpret') without third-person inflections.",
-            correctFeedbackRu: "Правильно! Устаревший союз 'Lest' означает 'во избежание того, чтобы' и структурно требует использования глагола в сослагательном наклонении ('misinterpret') без окончаний 3-го лица.",
-            incorrectFeedback: "Try again. Construct the subordinate clause with 'Lest' first, making sure 'misinterpret' does not take an '-s' ending.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте придаточное предложение с союзом 'Lest' на первом месте, следя за тем, чтобы глагол 'misinterpret' не принимал окончание '-s'."
+            words: ["The", "fewer", "distractions", "you", "have,", "the", "more", "productive", "you", "become."],
+            correctAnswer: "The fewer distractions you have, the more productive you become.",
+            correctFeedback: "Correct! 'Distractions' is a plural countable noun, so it takes 'the fewer', not 'the less'.",
+            correctFeedbackRu: "Правильно! 'Distractions' — исчисляемое существительное во множественном числе, поэтому используется 'the fewer', а не 'the less'.",
+            incorrectFeedback: "Try again. Countable plural nouns like 'distractions' need 'the fewer': 'the fewer distractions you have'.",
+            incorrectFeedbackRu: "Попробуйте снова. Исчисляемые существительные во множественном числе, такие как 'distractions', требуют 'the fewer': 'the fewer distractions you have'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "magistrate", "decreed", "that", "the", "disputed", "assets", "be", "frozen", "pending", "trial."],
-            correctAnswer: "The magistrate decreed that the disputed assets be frozen pending trial.",
-            correctFeedback: "Perfect! Legal verbs like 'decreed' require the mandative subjunctive. Here, 'be frozen' supplies the appropriate formal passive tone.",
-            correctFeedbackRu: "Отлично! Юридические глаголы вроде 'decreed' требуют сослагательного наклонения. Здесь форма 'be frozen' обеспечивает необходимый официальный пассивный залог.",
-            incorrectFeedback: "Try again. Maintain the subjunctive architecture by avoiding indicative options such as 'are frozen' or 'were frozen' inside the nominal clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Сохраняйте структуру сослагательного наклонения, избегая изъявительных форм вроде 'are frozen' или 'were frozen' внутри изъяснительного придаточного."
+            words: ["The", "more", "experience", "you", "gain,", "the", "more", "confident", "you", "become."],
+            correctAnswer: "The more experience you gain, the more confident you become.",
+            correctFeedback: "Correct! 'Experience' is uncountable here, so 'the more experience' is correct, and the second clause pairs 'the more' with the adjective 'confident'.",
+            correctFeedbackRu: "Правильно! Здесь 'experience' неисчисляемое, поэтому верно 'the more experience', а во второй части 'the more' сочетается с прилагательным 'confident'.",
+            incorrectFeedback: "Try again. Keep 'experience' right after 'the more' in the first clause: 'the more experience you gain'.",
+            incorrectFeedbackRu: "Попробуйте снова. Оставьте 'experience' сразу после 'the more' в первой части: 'the more experience you gain'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Come", "what", "may,", "the", "corporation", "will", "proceed", "with", "the", "planned", "restructuring."],
-            correctAnswer: "Come what may, the corporation will proceed with the planned restructuring.",
-            correctFeedback: "Correct! 'Come what may' is a formulaic subjunctive expression functioning as an adverbial concession clause meaning 'whatever happens'.",
-            correctFeedbackRu: "Правильно! Выражение 'Come what may' является устойчивым оборотом сослагательного наклонения, выполняющим функцию придаточного уступительного со значением 'будь что будет'.",
-            incorrectFeedback: "Try again. Begin the entire concession framework with the set fixed idiom 'Come what may', then append the subject and its future tense predicate.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните уступительную конструкцию с устойчивой идиомы 'Come what may', а затем присоедините подлежащее и сказуемое в будущем времени."
+            words: ["The", "more", "customers", "we", "attract,", "the", "more", "revenue", "the", "business", "generates."],
+            correctAnswer: "The more customers we attract, the more revenue the business generates.",
+            correctFeedback: "Correct! 'The more' modifies the plural countable noun 'customers' in one clause and the uncountable noun 'revenue' in the other — both are valid uses of 'the more'.",
+            correctFeedbackRu: "Правильно! 'The more' определяет исчисляемое существительное во множественном числе 'customers' в одной части и неисчисляемое существительное 'revenue' в другой — оба варианта верны.",
+            incorrectFeedback: "Try again. The subject of the second clause is 'the business', which comes right before the verb 'generates'.",
+            incorrectFeedbackRu: "Попробуйте снова. Подлежащее второй части — 'the business', оно стоит прямо перед глаголом 'generates'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "of", "the", "utmost", "importance", "that", "she", "adhere", "to", "the", "protocol."],
-            correctAnswer: "It is of the utmost importance that she adhere to the protocol.",
-            correctFeedback: "Excellent! Phrases emphasizing urgency ('of the utmost importance') take a subjunctive 'that' clause, hence the root verb 'adhere' without suffixation.",
-            correctFeedbackRu: "Великолепно! Фразы, подчеркивающие крайнюю важность ('of the utmost importance'), принимают придаточное с сослагательным наклонением, отсюда чистая форма глагола 'adhere' без окончаний.",
-            incorrectFeedback: "Try again. Remember that the singular subject 'she' must be paired with the bare uninflected root 'adhere' due to subjunctive syntactic constraints.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните, что подлежащее в единственном числе 'she' должно сочетаться с чистой неизменяемой формой глагола 'adhere' в силу синтаксических правил сослагательного наклонения."
+            words: ["The", "less", "sugar", "you", "eat,", "the", "healthier", "your", "teeth", "stay."],
+            correctAnswer: "The less sugar you eat, the healthier your teeth stay.",
+            correctFeedback: "Correct! 'Sugar' is uncountable, so it takes 'the less', while the second clause switches to a comparative adjective, 'the healthier'.",
+            correctFeedbackRu: "Правильно! 'Sugar' — неисчисляемое существительное, поэтому берет 'the less', а вторая часть переходит к сравнительному прилагательному 'the healthier'.",
+            incorrectFeedback: "Try again. 'Sugar' cannot take 'fewer'; use 'the less sugar you eat' for the first clause.",
+            incorrectFeedbackRu: "Попробуйте снова. С 'sugar' нельзя использовать 'fewer'; для первой части нужно 'the less sugar you eat'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Far", "be", "it", "from", "me", "to", "criticize", "your", "editorial", "discretion."],
-            correctAnswer: "Far be it from me to criticize your editorial discretion.",
-            correctFeedback: "Perfect! 'Far be it from me to...' represents an inverted formulaic subjunctive phrase used to politely preface a potential disagreement.",
-            correctFeedbackRu: "Отлично! Оборот 'Far be it from me to...' является инвертированным устойчивым выражением сослагательного наклонения, используемым для вежливого введения возможного несогласия.",
-            incorrectFeedback: "Try again. Assemble the fixed formulaic template exactly: 'Far be it from me to', followed by the infinitive action verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Соберите устойчивый шаблон в точности: 'Far be it from me to', с последующим глаголом в форме инфинитива."
+            words: ["The", "more", "support", "employees", "receive,", "the", "fewer", "mistakes", "they", "make."],
+            correctAnswer: "The more support employees receive, the fewer mistakes they make.",
+            correctFeedback: "Correct! 'Support' is uncountable ('the more support'), while 'mistakes' is a countable plural noun requiring 'the fewer'.",
+            correctFeedbackRu: "Правильно! 'Support' неисчисляемое ('the more support'), а 'mistakes' — исчисляемое существительное во множественном числе, требующее 'the fewer'.",
+            incorrectFeedback: "Try again. Countable 'mistakes' needs 'the fewer', not 'the less': 'the fewer mistakes they make'.",
+            incorrectFeedbackRu: "Попробуйте снова. Исчисляемое 'mistakes' требует 'the fewer', а не 'the less': 'the fewer mistakes they make'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "prosecutor", "demanded", "that", "the", "defendant", "provide", "a", "verifiable", "alibi."],
-            correctAnswer: "The prosecutor demanded that the defendant provide a verifiable alibi.",
-            correctFeedback: "Correct! The verb of demanding ('demanded') governs a mandative subjunctive structure. The verb 'provide' stays in its uninflected base format.",
-            correctFeedbackRu: "Правильно! Глагол требования ('demanded') управляет структурой сослагательного наклонения. Глагол 'provide' остается в своей неизменяемой базовой форме.",
-            incorrectFeedback: "Try again. Ensure the action word following the noun 'defendant' excludes past or singular indicators like 'provided' or 'provides'.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что смысловой глагол после существительного 'defendant' исключает показатели прошедшего времени или единственного числа вроде 'provided' или 'provides'."
+            words: ["The", "more", "questions", "students", "ask,", "the", "more", "they", "understand", "the", "topic."],
+            correctAnswer: "The more questions students ask, the more they understand the topic.",
+            correctFeedback: "Correct! In the second clause, 'the more' works adverbially before the verb 'understand', meaning 'to a greater extent'.",
+            correctFeedbackRu: "Правильно! Во второй части 'the more' используется как наречие перед глаголом 'understand', означая 'в большей степени'.",
+            incorrectFeedback: "Try again. The plural noun 'questions' follows 'the more' directly in the first clause: 'the more questions students ask'.",
+            incorrectFeedbackRu: "Попробуйте снова. Существительное во множественном числе 'questions' стоит сразу после 'the more' в первой части: 'the more questions students ask'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Suffice", "it", "to", "say", "that", "the", "experimental", "results", "validate", "our", "hypothesis."],
-            correctAnswer: "Suffice it to say that the experimental results validate our hypothesis.",
-            correctFeedback: "Excellent! 'Suffice it to say' is a standard formal formulaic subjunctive idiom used to condense information efficiently.",
-            correctFeedbackRu: "Великолепно! Выражение 'Suffice it to say' представляет собой стандартную официальную идиому сослагательного наклонения, используемую для лаконичного изложения информации.",
-            incorrectFeedback: "Try again. Group the introductory formulaic clause as 'Suffice it to say that' before constructing the main logical clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Сгруппируйте вводную устойчивую фразу как 'Suffice it to say that' перед построением главной логической части предложения."
+            words: ["The", "less", "traffic", "there", "is,", "the", "shorter", "the", "journey", "will", "be."],
+            correctAnswer: "The less traffic there is, the shorter the journey will be.",
+            correctFeedback: "Correct! 'Traffic' is an uncountable noun, so 'the less traffic' is correct, followed by the existential construction 'there is'.",
+            correctFeedbackRu: "Правильно! 'Traffic' — неисчисляемое существительное, поэтому верно 'the less traffic', за которым следует оборот 'there is'.",
+            incorrectFeedback: "Try again. Use the existential 'there is' after 'traffic': 'the less traffic there is'.",
+            incorrectFeedbackRu: "Попробуйте снова. После 'traffic' используйте оборот 'there is': 'the less traffic there is'."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 3: Cleft Sentences & Emphatic Fronting                                     */
+/* PAGE 3: Comparative Adverbs                                                      */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page3'] = {
-    title: "Two Comparatives Together - Cleft Sentences & Emphatic Fronting",
+    title: "Two Comparatives Together - Comparative Adverbs",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "was", "the", "subtle", "financial", "mismanagement", "that", "triggered", "the", "corporate", "collapse."],
-            correctAnswer: "It was the subtle financial mismanagement that triggered the corporate collapse.",
-            correctFeedback: "Correct! This is an It-cleft sentence. It focuses the reader's attention on the precise cause ('the subtle financial mismanagement') by fronting it.",
-            correctFeedbackRu: "Правильно! Это ИТ-расщепленное предложение (It-cleft). Оно акцентирует внимание читателя на точной причине ('the subtle financial mismanagement'), вынося её вперед.",
-            incorrectFeedback: "Try again. Arrange the formula as: It + was + emphasized element + that + remaining relative clause components.",
-            incorrectFeedbackRu: "Попробуйте снова. Расположите элементы по схеме: It + была/было + выделяемый элемент + that + оставшаяся часть определительного придаточного."
+            words: ["The", "harder", "she", "trained,", "the", "faster", "she", "ran."],
+            correctAnswer: "The harder she trained, the faster she ran.",
+            correctFeedback: "Correct! 'Harder' and 'faster' are comparative adverbs here, describing how she trained and how she ran.",
+            correctFeedbackRu: "Правильно! 'Harder' и 'faster' — сравнительные наречия, описывающие то, как она тренировалась и как она бежала.",
+            incorrectFeedback: "Try again. Keep the subject 'she' after each comparative adverb: 'the harder she trained' and 'the faster she ran'.",
+            incorrectFeedbackRu: "Попробуйте снова. Ставьте подлежащее 'she' после каждого сравнительного наречия: 'the harder she trained' и 'the faster she ran'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "the", "shareholders", "highly", "resented", "was", "the", "total", "lack", "of", "operational", "transparency."],
-            correctAnswer: "What the shareholders highly resented was the total lack of operational transparency.",
-            correctFeedback: "Perfect! A Wh-cleft sentence (pseudo-cleft) places the item under emphasis ('the total lack of operational transparency') at the absolute end for maximum rhetorical weight.",
-            correctFeedbackRu: "Отлично! Псевдо-расщепленное предложение (Wh-cleft) помещает элемент, на котором делается акцент, в самый конец предложения для придания ему максимального риторического веса.",
-            incorrectFeedback: "Try again. Structure the sentence by initiating with the 'What' clause, followed by the main linking verb 'was' and the noun complement phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте предложение, начав с придаточного с 'What', за которым следует глагол-связка 'was' и именная группа в роли дополнения."
+            words: ["The", "more", "carefully", "you", "read", "the", "contract,", "the", "fewer", "mistakes", "you'll", "make."],
+            correctAnswer: "The more carefully you read the contract, the fewer mistakes you'll make.",
+            correctFeedback: "Correct! Multi-syllable adverbs like 'carefully' form their comparative analytically with 'more', not with an '-er' ending.",
+            correctFeedbackRu: "Правильно! Многосложные наречия, такие как 'carefully', образуют сравнительную степень аналитически, с помощью 'more', а не окончания '-er'.",
+            incorrectFeedback: "Try again. 'Carefully' needs 'more' before it: 'the more carefully you read the contract'.",
+            incorrectFeedbackRu: "Попробуйте снова. Перед 'carefully' нужно 'more': 'the more carefully you read the contract'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["All", "the", "investigators", "discovered", "was", "a", "series", "of", "highly", "encrypted", "text", "files."],
-            correctAnswer: "All the investigators discovered was a series of highly encrypted text files.",
-            correctFeedback: "Excellent! 'All' can introduce a pseudo-cleft construction, restricting the scope of the discovery and emphasizing that nothing else was found.",
-            correctFeedbackRu: "Великолепно! Слово 'All' может вводить псевдо-расщепленную конструкцию, ограничивая объем находки и подчеркивая, что больше ничего не было обнаружено.",
-            incorrectFeedback: "Try again. Follow the configuration: All + subject + verb + was + the singular focused noun phrase object.",
-            incorrectFeedbackRu: "Попробуйте снова. Следуйте конфигурации: All + подлежащее + глагол + was + выделяемая именная группа."
+            words: ["The", "more", "slowly", "he", "spoke,", "the", "easier", "it", "was", "to", "understand", "him."],
+            correctAnswer: "The more slowly he spoke, the easier it was to understand him.",
+            correctFeedback: "Correct! 'More slowly' is the comparative of the adverb 'slowly', contrasted with the comparative adjective 'easier' in the second clause.",
+            correctFeedbackRu: "Правильно! 'More slowly' — сравнительная степень наречия 'slowly', сопоставленная со сравнительным прилагательным 'easier' во второй части.",
+            incorrectFeedback: "Try again. The second clause needs 'it was' before the infinitive: 'the easier it was to understand him'.",
+            incorrectFeedbackRu: "Попробуйте снова. Во второй части перед инфинитивом нужно 'it was': 'the easier it was to understand him'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Never", "before", "had", "the", "enterprise", "encountered", "such", "dense", "bureaucratic", "opposition."],
-            correctAnswer: "Never before had the enterprise encountered such dense bureaucratic opposition.",
-            correctFeedback: "Correct! Emphatic fronting of the negative time adverbial phrase 'Never before' induces classical subject-auxiliary inversion ('had the enterprise encountered').",
-            correctFeedbackRu: "Правильно! Эмфатическое вынесение вперед отрицательного временного наречного оборота 'Never before' вызывает классическую инверсию подлежащего и вспомогательного глагола.",
-            incorrectFeedback: "Try again. Ensure the negative time phrase 'Never before' is directly succeeded by 'had' and the noun subject phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что за отрицательным временным оборотом 'Never before' непосредственно следуют 'had' и группа существительного-подлежащего."
+            words: ["The", "more", "clearly", "you", "explain", "the", "plan,", "the", "more", "quickly", "the", "team", "will", "act."],
+            correctAnswer: "The more clearly you explain the plan, the more quickly the team will act.",
+            correctFeedback: "Correct! Both clauses use 'more' plus an '-ly' adverb ('clearly', 'quickly'), and the future 'will act' shows the result is still to come.",
+            correctFeedbackRu: "Правильно! В обеих частях используется 'more' с наречием на '-ly' ('clearly', 'quickly'), а будущее время 'will act' показывает, что результат еще впереди.",
+            incorrectFeedback: "Try again. 'The team' is the subject of the second clause, placed right before 'will act'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The team' — подлежащее второй части, оно стоит прямо перед 'will act'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "their", "unwavering", "dedication", "to", "excellence", "that", "distinguishes", "this", "laboratory."],
-            correctAnswer: "It is their unwavering dedication to excellence that distinguishes this laboratory.",
-            correctFeedback: "Perfect! An It-cleft structure highlights an abstract attribute ('their unwavering dedication to excellence') using a present-tense framework.",
-            correctFeedbackRu: "Отлично! Расщепленное предложение с It (It-cleft) выделяет абстрактное качество ('their unwavering dedication to excellence'), используя временную рамку настоящего времени.",
-            incorrectFeedback: "Try again. Assemble via the cleft formula: It + is + the focused quality + that + active verb + remaining items.",
-            incorrectFeedbackRu: "Попробуйте снова. Соберите конструкцию по формуле cleft: It + is + выделяемое качество + that + активный глагол + оставшиеся элементы."
+            words: ["The", "more", "often", "you", "practise,", "the", "more", "naturally", "it", "comes."],
+            correctAnswer: "The more often you practise, the more naturally it comes.",
+            correctFeedback: "Correct! 'More often' and 'more naturally' are both comparative adverb phrases correlated to show a skill improving with repetition.",
+            correctFeedbackRu: "Правильно! 'More often' и 'more naturally' — сравнительные наречные обороты, соотнесенные друг с другом и показывающие, как навык улучшается с повторением.",
+            incorrectFeedback: "Try again. The pronoun 'it' comes right before 'comes' in the second clause: 'the more naturally it comes'.",
+            incorrectFeedbackRu: "Попробуйте снова. Местоимение 'it' стоит прямо перед 'comes' во второй части: 'the more naturally it comes'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "person", "who", "authorized", "the", "transaction", "was", "the", "regional", "financial", "director."],
-            correctAnswer: "The person who authorized the transaction was the regional financial director.",
-            correctFeedback: "Correct! This is a person-focused cleft sentence ('The person who... was...'), establishing specific responsibility at the clause endpoint.",
-            correctFeedbackRu: "Правильно! Это расщепленное предложение с фокусом на лице ('The person who... was...'), устанавливающее конкретную ответственность в финальной точке высказывания.",
-            incorrectFeedback: "Try again. Start with the noun marker 'The person who', embed the relative action verb, and close with 'was + title'.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с именного маркера 'The person who', встройте относительный глагол действия и закройте конструкцию сочетанием 'was + должность'."
+            words: ["The", "more", "patiently", "you", "listen,", "the", "more", "openly", "people", "speak."],
+            correctAnswer: "The more patiently you listen, the more openly people speak.",
+            correctFeedback: "Correct! Two '-ly' adverbs, 'patiently' and 'openly', each take 'more' to form their comparative form.",
+            correctFeedbackRu: "Правильно! Два наречия на '-ly', 'patiently' и 'openly', каждое присоединяет 'more' для образования сравнительной степени.",
+            incorrectFeedback: "Try again. 'People' is the subject of the second clause, right before 'speak': 'the more openly people speak'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'People' — подлежащее второй части, стоит прямо перед 'speak': 'the more openly people speak'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "perplexed the", "team of", "biologists", "was", "the", "organism's", "rapid", "cellular", "mutation."],
-            correctAnswer: "What perplexed the team of biologists was the organism's rapid cellular mutation.",
-            correctFeedback: "Excellent! The pseudo-cleft construction maps the psychological effect ('What perplexed...') onto the factual cause using an explanatory format.",
-            correctFeedbackRu: "Великолепно! Псевдо-расщепленная конструкция проецирует психологический эффект ('What perplexed...') на фактическую причину в пояснительном формате.",
-            incorrectFeedback: "Try again. Group the initial wh-clause comprehensively before utilizing the singular linking verb 'was' to name the phenomenon.",
-            incorrectFeedbackRu: "Попробуйте снова. Сгруппируйте начальное придаточное с wh-словом полностью перед использованием глагола-связки 'was' для называния феномена."
+            words: ["The", "more", "efficiently", "the", "team", "works,", "the", "sooner", "the", "project", "finishes."],
+            correctAnswer: "The more efficiently the team works, the sooner the project finishes.",
+            correctFeedback: "Correct! 'More efficiently' modifies the verb 'works', while 'sooner' is a one-word comparative adverb of time in the second clause.",
+            correctFeedbackRu: "Правильно! 'More efficiently' определяет глагол 'works', а 'sooner' — однословное сравнительное наречие времени во второй части.",
+            incorrectFeedback: "Try again. 'The team' goes with 'works' in the first clause, and 'the project' goes with 'finishes' in the second.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The team' идет вместе с 'works' в первой части, а 'the project' — вместе с 'finishes' во второй."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Only", "after", "prolonged", "deliberation", "did", "the", "jurors", "arrive", "at", "a", "unanimous", "verdict."],
-            correctAnswer: "Only after prolonged deliberation did the jurors arrive at a unanimous verdict.",
-            correctFeedback: "Correct! The restrictive adverbial prepositional phrase 'Only after...' triggers mandatory inversion of the past auxiliary 'did' in the principal matrix clause.",
-            correctFeedbackRu: "Правильно! Ограничительный наречный предложный оборот 'Only after...' активирует обязательную инверсию прошедшего вспомогательного глагола 'did' в главном предложении.",
-            incorrectFeedback: "Try again. The time condition must fully follow 'Only after', then apply inversion by placing 'did' before the subject 'the jurors'.",
-            incorrectFeedbackRu: "Попробуйте снова. Временное условие должно полностью идти за 'Only after', затем примените инверсию, поставив 'did' перед подлежащим 'the jurors'."
+            words: ["The", "more", "smoothly", "the", "meeting", "goes,", "the", "more", "confident", "the", "client", "feels."],
+            correctAnswer: "The more smoothly the meeting goes, the more confident the client feels.",
+            correctFeedback: "Correct! The first clause uses the comparative adverb 'more smoothly'; the second switches to the comparative adjective 'more confident' after the linking verb 'feels'.",
+            correctFeedbackRu: "Правильно! В первой части используется сравнительное наречие 'more smoothly', а во второй — сравнительное прилагательное 'more confident' после глагола-связки 'feels'.",
+            incorrectFeedback: "Try again. 'The client' is the subject linked to 'feels' in the second clause: 'the more confident the client feels'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The client' — подлежащее, связанное с 'feels' во второй части: 'the more confident the client feels'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "was", "through", "rigorous", "peer", "review", "that", "the", "manuscript", "gained", "scientific", "credibility."],
-            correctAnswer: "It was through rigorous peer review that the manuscript gained scientific credibility.",
-            correctFeedback: "Perfect! This variation of the It-cleft fronts a prepositional instrument clause ('through rigorous peer review') to underscore methodology.",
-            correctFeedbackRu: "Отлично! Эта разновидность It-cleft выносит вперед инструментальный предложный оборот ('through rigorous peer review'), чтобы подчеркнуть методологию.",
-            incorrectFeedback: "Try again. Connect the introductory elements: It + was + the through-phrase + that + the underlying clause subject and verb.",
-            incorrectFeedbackRu: "Попробуйте снова. Соедините вводные элементы: It + was + оборот с through + то, что относится к подлежащему и глаголу придаточного."
+            words: ["The", "more", "calmly", "you", "react,", "the", "more", "quickly", "the", "situation", "settles."],
+            correctAnswer: "The more calmly you react, the more quickly the situation settles.",
+            correctFeedback: "Correct! Both adverbs, 'calmly' and 'quickly', need 'more' since they cannot take an '-er' ending.",
+            correctFeedbackRu: "Правильно! Оба наречия, 'calmly' и 'quickly', требуют 'more', так как не могут принимать окончание '-er'.",
+            incorrectFeedback: "Try again. 'The situation' is the subject of 'settles' in the second clause: 'the more quickly the situation settles'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The situation' — подлежащее для 'settles' во второй части: 'the more quickly the situation settles'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "place", "where", "the", "treaty", "was", "signed", "was", "the", "historic", "palace", "hall."],
-            correctAnswer: "The place where the treaty was signed was the historic palace hall.",
-            correctFeedback: "Excellent! A locative pseudo-cleft sentence ('The place where...') emphasizes the setting at the formal termination of the utterance.",
-            correctFeedbackRu: "Великолепно! Пространственное псевдо-расщепленное предложение ('The place where...') подчеркивает место действия в официальном завершении высказывания."
+            words: ["The", "more", "frequently", "you", "review", "your", "notes,", "the", "more", "easily", "you'll", "remember", "them."],
+            correctAnswer: "The more frequently you review your notes, the more easily you'll remember them.",
+            correctFeedback: "Correct! 'More frequently' and 'more easily' are both comparative adverbs, and the contracted future 'you'll' shows the natural spoken register of this structure.",
+            correctFeedbackRu: "Правильно! 'More frequently' и 'more easily' — сравнительные наречия, а сокращенная форма будущего времени 'you'll' показывает естественный разговорный стиль этой конструкции.",
+            incorrectFeedback: "Try again. 'Them' refers back to 'your notes' and belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Them' отсылает к 'your notes' и должно стоять в самом конце предложения."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 4: Advanced Passives & Impersonal Constructions                             */
+/* PAGE 4: Irregular Comparatives                                                   */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page4'] = {
-    title: "Two Comparatives Together - Advanced Passives & Impersonal Constructions",
+    title: "Two Comparatives Together - Irregular Comparatives",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "recessions", "are", "believed", "to", "have", "been", "triggered", "by", "reckless", "speculation."],
-            correctAnswer: "The recessions are believed to have been triggered by reckless speculation.",
-            correctFeedback: "Correct! This is an advanced personal passive structure. The perfect passive infinitive 'to have been triggered' correctly indicates an action prior to the matrix verb 'are believed'.",
-            correctFeedbackRu: "Правильно! Это продвинутая конструкция личного пассивного залога. Перфектный пассивный инфинитив 'to have been triggered' указывает на действие, предшествующее глаголу 'are believed'.",
-            incorrectFeedback: "Try again. Arrange the sentence using a personal passive framework: Subject + present passive of believe + perfect passive infinitive.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте предложение в личном пассивном залоге: Подлежащее + пассивный глагол believe в настоящем времени + перфектный пассивный инфинитив."
+            words: ["The", "worse", "the", "weather", "gets,", "the", "more", "likely", "the", "flight", "will", "be", "delayed."],
+            correctAnswer: "The worse the weather gets, the more likely the flight will be delayed.",
+            correctFeedback: "Correct! 'Worse' is the irregular comparative of 'bad', paired here with 'the more likely', an analytical comparative in the second clause.",
+            correctFeedbackRu: "Правильно! 'Worse' — неправильная сравнительная степень от 'bad', сочетающаяся здесь с аналитической сравнительной формой 'the more likely' во второй части.",
+            incorrectFeedback: "Try again. 'Bad' becomes 'worse', not 'more bad': 'the worse the weather gets'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Bad' превращается в 'worse', а не 'more bad': 'the worse the weather gets'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "widely", "assumed", "that", "the", "reforms", "will", "engender", "socioeconomic", "stability."],
-            correctAnswer: "It is widely assumed that the reforms will engender socioeconomic stability.",
-            correctFeedback: "Perfect! The impersonal passive construction 'It is + past participle + that-clause' allows the writer to present a consensus view without specifying an agent.",
-            correctFeedbackRu: "Отлично! Безличная пассивная конструкция 'It is + причастие прошедшего времени + придаточное с that' позволяет представить общепринятое мнение без указания субъекта действия.",
-            incorrectFeedback: "Try again. Initiate the statement with the dummy pronoun 'It', attach the passive verb phrase with 'widely', and follow with the 'that' complement clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с фиктивного местоимения 'It', добавьте пассивную глагольную группу со словом 'widely' и продолжите придаточным предложением с 'that'."
+            words: ["The", "further", "we", "hiked,", "the", "more", "remote", "it", "felt."],
+            correctAnswer: "The further we hiked, the more remote it felt.",
+            correctFeedback: "Correct! 'Further' is the irregular comparative of 'far' used for figurative or general distance, contrasted with 'the more remote' in the second clause.",
+            correctFeedbackRu: "Правильно! 'Further' — неправильная сравнительная степень от 'far', используемая для переносного или общего расстояния, в сочетании с 'the more remote' во второй части.",
+            incorrectFeedback: "Try again. 'Far' becomes 'further' (or 'farther'), never 'more far': 'the further we hiked'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Far' превращается в 'further' (или 'farther'), но никогда в 'more far': 'the further we hiked'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "artifact", "is", "reputed", "to", "date", "back", "to", "the", "early", "Bronze", "Age."],
-            correctAnswer: "The artifact is reputed to date back to the early Bronze Age.",
-            correctFeedback: "Excellent! 'Subject + is reputed + to-infinitive' is a sophisticated C1 reporting structure used to denote widespread belief regarding a state or historical fact.",
-            correctFeedbackRu: "Великолепно! Структура 'Подлежащее + is reputed + инфинитив' — это усложненный оборот сообщения, используемый для выражения общепринятого мнения о состоянии или историческом факте.",
-            incorrectFeedback: "Try again. The noun 'The artifact' functions as the primary subject, followed immediately by the reporting passive link 'is reputed' and the infinitive.",
-            incorrectFeedbackRu: "Попробуйте снова. Существительное 'The artifact' служит главным подлежащим, за ним сразу следует пассивная связка 'is reputed' и инфинитив."
+            words: ["The", "better", "you", "plan,", "the", "smoother", "the", "trip", "goes."],
+            correctAnswer: "The better you plan, the smoother the trip goes.",
+            correctFeedback: "Correct! 'Better' is the irregular comparative of 'well/good', used here as an adverb modifying 'plan'.",
+            correctFeedbackRu: "Правильно! 'Better' — неправильная сравнительная степень от 'well/good', используемая здесь как наречие, определяющее 'plan'.",
+            incorrectFeedback: "Try again. 'Good/well' becomes 'better', not 'more good': 'the better you plan'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Good/well' превращается в 'better', а не 'more good': 'the better you plan'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Underfunded", "schools", "are", "said", "to", "be", "disadvantaging", "gifted", "students", "from", "rural", "areas."],
-            correctAnswer: "Underfunded schools are said to be disadvantaging gifted students from rural areas.",
-            correctFeedback: "Correct! The continuous infinitive 'to be disadvantaging' combined with the passive 'are said' highlights an ongoing contemporary trend.",
-            correctFeedbackRu: "Правильно! Длительный инфинитив 'to be disadvantaging' в сочетании с пассивным залогом 'are said' подчеркивает развивающуюся в настоящее время тенденцию.",
-            incorrectFeedback: "Try again. Ensure the continuous aspect is preserved by placing 'be disadvantaging' after the formal reporting link 'are said'.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь в сохранении длительного аспекта, поместив 'be disadvantaging' после пассивного глагола сообщения 'are said'."
+            words: ["The", "worse", "his", "mood", "became,", "the", "less", "he", "spoke."],
+            correctAnswer: "The worse his mood became, the less he spoke.",
+            correctFeedback: "Correct! 'Worse' (from 'bad') is correlated with 'the less', the irregular comparative of 'little', used here adverbially to mean 'to a smaller extent'.",
+            correctFeedbackRu: "Правильно! 'Worse' (от 'bad') соотнесено с 'the less' — неправильной сравнительной степенью от 'little', используемой здесь как наречие в значении 'в меньшей степени'.",
+            incorrectFeedback: "Try again. 'Little' becomes 'less', not 'more little': 'the less he spoke'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Little' превращается в 'less', а не 'more little': 'the less he spoke'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "alleged", "conspirators", "are", "understood", "to", "be", "awaiting", "deportation", "orders."],
-            correctAnswer: "The alleged conspirators are understood to be awaiting deportation orders.",
-            correctFeedback: "Perfect! The complex passive structure here couples a plural reporting passive ('are understood') with a continuous active infinitive to signal concurrent action.",
-            correctFeedbackRu: "Отлично! Сложная пассивная структура здесь соединяет пассивный глагол сообщения во множественном числе ('are understood') с длительным инфинитивом для обозначения параллельного действия.",
-            incorrectFeedback: "Try again. Position the complex subject phrase at the front, then construct the predicate using 'are understood to be awaiting'.",
-            incorrectFeedbackRu: "Попробуйте снова. Поместите сложное подлежащее вперед, затем постройте сказуемое, используя 'are understood to be awaiting'."
+            words: ["The", "better", "the", "coffee,", "the", "higher", "the", "price", "tends", "to", "be."],
+            correctAnswer: "The better the coffee, the higher the price tends to be.",
+            correctFeedback: "Correct! 'Better' (irregular comparative of 'good') opens the sentence, and 'tends to be' shows the second clause can end in a verb phrase rather than a single verb.",
+            correctFeedbackRu: "Правильно! 'Better' (неправильная сравнительная степень от 'good') открывает предложение, а 'tends to be' показывает, что вторая часть может заканчиваться глагольной фразой, а не одним глаголом.",
+            incorrectFeedback: "Try again. End the sentence with the full verb phrase 'tends to be' after 'the price'.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите предложение полной глагольной фразой 'tends to be' после 'the price'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Heavy", "penalties", "will", "be", "imposed", "on", "any", "institution", "found", "violating", "the", "statute."],
-            correctAnswer: "Heavy penalties will be imposed on any institution found violating the statute.",
-            correctFeedback: "Correct! This sentence showcases a passive future predicate followed by a reduced relative clause ('found violating the statute') serving as a post-modification noun attribute.",
-            correctFeedbackRu: "Правильно! Это предложение содержит пассивное сказуемое в будущем времени, за которым следует сокращенное определительное придаточное предложение ('found violating the statute').",
-            incorrectFeedback: "Try again. Put the main future passive clause 'Heavy penalties will be imposed on' before attaching the post-modifying participial phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Сначала поставьте главное пассивное предложение в будущем времени, а затем присоедините причастный оборот."
+            words: ["The", "less", "sleep", "you", "get,", "the", "worse", "you", "perform", "the", "next", "day."],
+            correctAnswer: "The less sleep you get, the worse you perform the next day.",
+            correctFeedback: "Correct! 'Less' modifies the uncountable noun 'sleep', while 'worse' is the irregular comparative adverb from 'badly'.",
+            correctFeedbackRu: "Правильно! 'Less' определяет неисчисляемое существительное 'sleep', а 'worse' — неправильное сравнительное наречие от 'badly'.",
+            incorrectFeedback: "Try again. The time phrase 'the next day' belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Обстоятельство времени 'the next day' должно стоять в самом конце предложения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Considerable", "resistance", "is", "expected", "to", "be", "encountered", "during", "the", "merger", "process."],
-            correctAnswer: "Considerable resistance is expected to be encountered during the merger process.",
-            correctFeedback: "Excellent! The combination of a present passive reporting verb and a passive infinitive ('to be encountered') structures highly objective, academic prose.",
-            correctFeedbackRu: "Великолепно! Сочетание пассивного глагола сообщения в настоящем времени и пассивного инфинитива ('to be encountered') формирует объективный академический стиль.",
-            incorrectFeedback: "Try again. The target string should follow this sequence: Subject + is expected + passive infinitive + temporal prepositional phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Целевая строка должна иметь следующую последовательность: Подлежащее + is expected + пассивный инфинитив + временной предложный оборот."
+            words: ["The", "farther", "the", "store", "is", "from", "home,", "the", "less", "often", "we", "visit", "it."],
+            correctAnswer: "The farther the store is from home, the less often we visit it.",
+            correctFeedback: "Correct! 'Farther' (a variant of 'further' for physical distance) opens the sentence, and 'the less often' shows an irregular comparative modifying a frequency adverb.",
+            correctFeedbackRu: "Правильно! 'Farther' (вариант 'further' для физического расстояния) открывает предложение, а 'the less often' показывает неправильную сравнительную степень, определяющую наречие частотности.",
+            incorrectFeedback: "Try again. The prepositional phrase 'from home' completes the first clause: 'the farther the store is from home'.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'from home' завершает первую часть: 'the farther the store is from home'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "data", "was", "revealed", "to", "have", "been", "systematically", "falsified", "by", "researchers."],
-            correctAnswer: "The data was revealed to have been systematically falsified by researchers.",
-            correctFeedback: "Perfect! The perfect passive infinitive ('to have been... falsified') denotes that the fraudulent actions transpired prior to the objective revelation ('was revealed').",
-            correctFeedbackRu: "Отлично! Перфектный пассивный инфинитив ('to have been... falsified') указывает на то, что мошеннические действия произошли до момента обнаружения ('was revealed').",
-            incorrectFeedback: "Try again. Build the sequence with the past passive verb 'was revealed' followed by the perfect passive infinitive and the agentive 'by' phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте последовательность с пассивным глаголом прошедшего времени 'was revealed', за которым следуют перфектный пассивный инфинитив и оборот с 'by'."
+            words: ["The", "better", "your", "habits", "are,", "the", "healthier", "you", "become."],
+            correctAnswer: "The better your habits are, the healthier you become.",
+            correctFeedback: "Correct! 'Better' is the irregular comparative of 'good', modifying 'habits' after the linking verb 'are'.",
+            correctFeedbackRu: "Правильно! 'Better' — неправильная сравнительная степень от 'good', определяющая 'habits' после глагола-связки 'are'.",
+            incorrectFeedback: "Try again. 'Your habits' is the subject linked to 'are': 'the better your habits are'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Your habits' — подлежащее, связанное с 'are': 'the better your habits are'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "has", "been", "ascertained", "that", "the", "pathogen", "is", "transmitted", "via", "airborne", "particles."],
-            correctAnswer: "It has been ascertained that the pathogen is transmitted via airborne particles.",
-            correctFeedback: "Correct! The present perfect impersonal passive formulation 'It has been ascertained that' establishes a verified, factual background premise.",
-            correctFeedbackRu: "Правильно! Безличная пассивная форма Present Perfect 'It has been ascertained that' задает подтвержденную, фактическую фоновую предпосылку.",
-            incorrectFeedback: "Try again. Initiate with 'It has been ascertained that' and follow up with a standard subject-verb passive clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с 'It has been ascertained that' и продолжите стандартным пассивным предложением."
+            words: ["The", "worse", "the", "traffic", "gets,", "the", "later", "we", "arrive."],
+            correctAnswer: "The worse the traffic gets, the later we arrive.",
+            correctFeedback: "Correct! 'Worse' (from 'bad') opens the sentence, correlated with 'later', the regular comparative of the time adverb 'late'.",
+            correctFeedbackRu: "Правильно! 'Worse' (от 'bad') открывает предложение и соотносится с 'later' — сравнительной степенью наречия времени 'late'.",
+            incorrectFeedback: "Try again. 'The traffic' is the subject of 'gets': 'the worse the traffic gets'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The traffic' — подлежащее для 'gets': 'the worse the traffic gets'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "nominee", "is", "estimated", "to", "have", "secured", "a", "substantial", "majority", "of", "votes."],
-            correctAnswer: "The nominee is estimated to have secured a substantial majority of votes.",
-            correctFeedback: "Excellent! The formal architecture connects a present passive matrix verb ('is estimated') to a perfect active infinitive ('to have secured') to evaluate a past achievement.",
-            correctFeedbackRu: "Великолепно! Официальная структура связывает пассивный глагол настоящего времени ('is estimated') с перфектным активным инфинитивом ('to have secured') для оценки завершенного действия."
+            words: ["The", "less", "he", "practises,", "the", "worse", "his", "guitar", "playing", "sounds."],
+            correctAnswer: "The less he practises, the worse his guitar playing sounds.",
+            correctFeedback: "Correct! 'Less' functions adverbially here (irregular comparative of 'little'), and 'worse' is the irregular comparative of 'bad' describing how the playing sounds.",
+            correctFeedbackRu: "Правильно! 'Less' здесь выступает как наречие (неправильная сравнительная степень от 'little'), а 'worse' — неправильная сравнительная степень от 'bad', описывающая, как звучит игра.",
+            incorrectFeedback: "Try again. 'His guitar playing' is the subject of 'sounds' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'His guitar playing' — подлежащее для 'sounds' во второй части."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 5: Complex Gerunds, Infinitives & Participles                              */
+/* PAGE 5: Reduced & Elliptical Forms                                               */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page5'] = {
-    title: "Two Comparatives Together - Complex Gerunds, Infinitives & Participles",
+    title: "Two Comparatives Together - Reduced & Elliptical Forms",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "been", "passed", "over", "for", "promotion,", "the", "engineer", "tendered", "his", "resignation."],
-            correctAnswer: "Having been passed over for promotion, the engineer tendered his resignation.",
-            correctFeedback: "Correct! The perfect passive participial clause 'Having been passed over' succinctly signals that the negative event occurred prior to the main action.",
-            correctFeedbackRu: "Правильно! Перфектный пассивный причастный оборот 'Having been passed over' кратко указывает на то, что негативное событие произошло до совершения главного действия.",
-            incorrectFeedback: "Try again. Open with the perfect passive participle framework, place a comma, and append the independent past simple clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с перфектного пассивного причастного оборота, поставьте запятую и добавьте независимое предложение в Past Simple."
+            words: ["The", "sooner,", "the", "better."],
+            correctAnswer: "The sooner, the better.",
+            correctFeedback: "Correct! This is the fully reduced, everyday spoken form of the structure, with the repeated subject and verb ('it is/it happens') dropped entirely.",
+            correctFeedbackRu: "Правильно! Это полностью сокращенная, разговорная форма конструкции, где повторяющееся подлежащее и глагол ('it is/it happens') полностью опущены.",
+            incorrectFeedback: "Try again. In this elliptical form, only the two comparatives remain, separated by a comma: 'The sooner, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. В этой эллиптической форме остаются только два сравнения, разделенные запятой: 'The sooner, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "director", "objected", "to", "being", "interrupted", "during", "his", "keynote", "address."],
-            correctAnswer: "The director objected to being interrupted during his keynote address.",
-            correctFeedback: "Perfect! The prepositional verb 'objected to' requires a gerund complement. To convey a passive experience, the passive gerund 'being interrupted' must be utilized.",
-            correctFeedbackRu: "Отлично! Глагол с предлогом 'objected to' требует дополнения в форме герундия. Для выражения пассивного действия должен использоваться пассивный герундий 'being interrupted'.",
-            incorrectFeedback: "Try again. Remember that 'to' here is a preposition, which must be immediately succeeded by the passive gerund structure.",
-            incorrectFeedbackRu: "Попробуйте снова. Помните, что 'to' здесь является предлогом, за которым должна сразу следовать структура пассивного герундия."
+            words: ["The", "more,", "the", "merrier."],
+            correctAnswer: "The more, the merrier.",
+            correctFeedback: "Correct! This is a fixed idiomatic ellipsis meaning 'the more people/things there are, the happier everyone will be'.",
+            correctFeedbackRu: "Правильно! Это устойчивое идиоматическое выражение с эллипсисом, означающее 'чем больше людей/вещей, тем веселее'.",
+            incorrectFeedback: "Try again. Keep the fixed order: 'The more, the merrier', with a comma separating the two comparatives.",
+            incorrectFeedbackRu: "Попробуйте снова. Сохраните фиксированный порядок: 'The more, the merrier', с запятой между двумя сравнительными формами."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "was", "anxious", "to", "avoid", "being", "drawn", "into", "the", "factional", "dispute."],
-            correctAnswer: "She was anxious to avoid being drawn into the factional dispute.",
-            correctFeedback: "Excellent! The transitive verb 'avoid' requires a gerund object. The passive gerund 'being drawn' indicates the subject's desire not to be affected by external factors.",
-            correctFeedbackRu: "Великолепно! Переходный глагол 'avoid' требует дополнения в форме герундия. Пассивный герундий 'being drawn' указывает на нежелание подвергаться внешнему влиянию.",
-            incorrectFeedback: "Try again. Assemble the parts such that 'to avoid' handles the infinitive function and is immediately followed by the passive gerund block.",
-            incorrectFeedbackRu: "Попробуйте снова. Соберите элементы так, чтобы за инфинитивом 'to avoid' сразу следовал блок пассивного герундия."
+            words: ["The", "bigger,", "the", "better."],
+            correctAnswer: "The bigger, the better.",
+            correctFeedback: "Correct! When the missing clause is obvious from context (e.g. talking about a portion size), speakers routinely drop it, leaving just the two comparatives.",
+            correctFeedbackRu: "Правильно! Когда пропущенная часть очевидна из контекста (например, речь о размере порции), говорящие обычно опускают ее, оставляя только два сравнения.",
+            incorrectFeedback: "Try again. This elliptical structure keeps only the comparatives: 'The bigger, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Эта эллиптическая структура сохраняет только сравнительные формы: 'The bigger, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Not", "wishing", "to", "exacerbate", "the", "tension,", "the", "diplomat", "remained", "resolutely", "silent."],
-            correctAnswer: "Not wishing to exacerbate the tension, the diplomat remained resolutely silent.",
-            correctFeedback: "Correct! Negative participial clauses place the negative modifier 'Not' at the absolute beginning of the phrase before the active participle 'wishing'.",
-            correctFeedbackRu: "Правильно! Отрицательные причастные обороты помещают отрицательный модификатор 'Not' в самое начало фразы перед действительным причастием 'wishing'.",
-            incorrectFeedback: "Try again. Position the negative marker 'Not' directly in front of 'wishing', complete the clause with an infinitive, and attach the main clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Поместите отрицательный маркер 'Not' прямо перед 'wishing', завершите оборот инфинитивом и присоедините главное предложение."
+            words: ["The", "simpler,", "the", "better."],
+            correctAnswer: "The simpler, the better.",
+            correctFeedback: "Correct! 'The simpler, the better' is a common reduced comment used when the full subject and verb are understood from the previous sentence.",
+            correctFeedbackRu: "Правильно! 'The simpler, the better' — распространенное сокращенное замечание, используемое, когда полное подлежащее и глагол понятны из предыдущего предложения.",
+            incorrectFeedback: "Try again. Only the comparatives remain here, joined by a comma: 'The simpler, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Здесь остаются только сравнительные формы, соединенные запятой: 'The simpler, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "investors", "reproached", "the", "management", "for", "having", "misallocated", "the", "subsidies."],
-            correctAnswer: "The investors reproached the management for having misallocated the subsidies.",
-            correctFeedback: "Perfect! The preposition 'for' governs a perfect gerund 'having misallocated' to explicitly emphasize that the mismanagement occurred prior to the act of verbal reproach.",
-            correctFeedbackRu: "Отлично! Предлог 'for' управляет перфектным герундием 'having misallocated', чтобы явно подчеркнуть, что нецелевое использование произошло до упреков.",
-            incorrectFeedback: "Try again. Use the verb pattern: reproach + object + for + perfect gerund + noun phrase object.",
-            incorrectFeedbackRu: "Попробуйте снова. Используйте глагольную модель: reproach + дополнение + for + перфектный герундий + объектная группа существительного."
+            words: ["The", "fewer,", "the", "better."],
+            correctAnswer: "The fewer, the better.",
+            correctFeedback: "Correct! 'Fewer' shows this ellipsis works with countable-noun comparatives too, not just adjectives like 'bigger' or 'simpler'.",
+            correctFeedbackRu: "Правильно! 'Fewer' показывает, что этот эллипсис работает и со сравнительными формами исчисляемых существительных, а не только с прилагательными вроде 'bigger' или 'simpler'.",
+            incorrectFeedback: "Try again. Keep the comma between the two comparatives: 'The fewer, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Сохраните запятую между двумя сравнительными формами: 'The fewer, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Confronted", "with", "irrefutable", "evidence,", "the", "suspect", "admitted", "his", "direct", "complicity."],
-            correctAnswer: "Confronted with irrefutable evidence, the suspect admitted his direct complicity.",
-            correctFeedback: "Correct! The past participial clause 'Confronted with...' establishes a passive conditional or causal background state that explains the main action.",
-            correctFeedbackRu: "Правильно! Причастный оборот прошедшего времени 'Confronted with...' задает пассивное условное или причинное фоновое состояние, объясняющее главное действие.",
-            incorrectFeedback: "Try again. Open the statement with the past participle 'Confronted', complete its prepositional argument, and state the independent clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните высказывание с причастия прошедшего времени 'Confronted', завершите его предложный оборот и изложите независимое предложение."
+            words: ["The", "quicker,", "the", "easier."],
+            correctAnswer: "The quicker, the easier.",
+            correctFeedback: "Correct! Both comparatives stand alone here, with the shared clause ('you finish it', for example) omitted because it is understood.",
+            correctFeedbackRu: "Правильно! Обе сравнительные формы стоят самостоятельно, а общая часть (например, 'you finish it') опущена, так как она понятна из контекста.",
+            incorrectFeedback: "Try again. This is a two-word elliptical pair separated by a comma: 'The quicker, the easier'.",
+            incorrectFeedbackRu: "Попробуйте снова. Это пара из двух слов, разделенных запятой: 'The quicker, the easier'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "politician", "narrowly", "escaped", "being", "assassinated", "by", "an", "extremist", "group."],
-            correctAnswer: "The politician narrowly escaped being assassinated by an extremist group.",
-            correctFeedback: "Excellent! The verb 'escaped' requires a gerund complement. The passive gerund 'being assassinated' operates with the agent marker 'by' to build formal cohesion.",
-            correctFeedbackRu: "Великолепно! Глагол 'escaped' требует дополнения в форме герундия. Пассивный герундий 'being assassinated' взаимодействует с маркером деятеля 'by'."
+            words: ["We", "have", "a", "long", "day", "ahead,", "so", "the", "earlier", "we", "start,", "the", "better."],
+            correctAnswer: "We have a long day ahead, so the earlier we start, the better.",
+            correctFeedback: "Correct! Here the first clause is kept in full ('the earlier we start'), but the second is reduced to just 'the better', omitting 'it will be'.",
+            correctFeedbackRu: "Правильно! Здесь первая часть сохранена полностью ('the earlier we start'), а вторая сокращена до 'the better', с опущением 'it will be'.",
+            incorrectFeedback: "Try again. Add 'so' to introduce the result, then 'the earlier we start, the better' with the second clause reduced.",
+            incorrectFeedbackRu: "Попробуйте снова. Добавьте 'so' для введения следствия, затем 'the earlier we start, the better' с сокращенной второй частью."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "scholars", "resented", "their", "profound", "theoretical", "discoveries", "having", "been", "completely", "ignored."],
-            correctAnswer: "The scholars resented their profound theoretical discoveries having been completely ignored.",
-            correctFeedback: "Perfect! This C1 construction employs a perfect passive gerund possessed by a complex noun phrase subject embedded after the transitive matrix verb 'resented'.",
-            correctFeedbackRu: "Отлично! Эта конструкция уровня C1 использует перфектный пассивный герундий со сложным подлежащим, встроенным после переходного глагола 'resented'.",
-            incorrectFeedback: "Try again. Construct the sentence so that the noun clause acts as the direct object of 'resented', concluding with 'having been completely ignored'.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте предложение так, чтобы именная группа выступала в роли прямого дополнения к 'resented', завершаясь оборотом 'having been completely ignored'."
+            words: ["This", "project", "has", "a", "tight", "deadline,", "so", "the", "sooner", "we", "begin,", "the", "better."],
+            correctAnswer: "This project has a tight deadline, so the sooner we begin, the better.",
+            correctFeedback: "Correct! The second clause drops the repeated verb phrase 'it will be', leaving the bare comparative 'the better' to close the sentence.",
+            correctFeedbackRu: "Правильно! Во второй части опущена повторяющаяся глагольная фраза 'it will be', остается только сравнительная форма 'the better', завершающая предложение.",
+            incorrectFeedback: "Try again. The reason clause comes first, joined by 'so' to 'the sooner we begin, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Сначала идет причина, затем 'so' соединяет ее с 'the sooner we begin, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["To", "have", "been", "awarded", "the", "prestigious", "fellowship", "was", "a", "tremendous", "honor."],
-            correctAnswer: "To have been awarded the prestigious fellowship was a tremendous honor.",
-            correctFeedback: "Correct! A perfect passive infinitive clause ('To have been awarded...') can operate directly as the structural syntax subject of a main linking verb sentence.",
-            correctFeedbackRu: "Правильно! Инфинитивный оборот в перфектном пассивном залоге ('To have been awarded...') может выступать в роли структурного подлежащего предложения.",
-            incorrectFeedback: "Try again. Formulate the perfect passive infinitive phrase at the very front to fulfill its role as the sentence subject.",
-            incorrectFeedbackRu: "Попробуйте снова. Сформулируйте перфектный пассивный инфинитивный оборот в самом начале, чтобы он выполнял роль подлежащего."
+            words: ["It's", "a", "buffet", "dinner,", "so", "the", "hungrier", "you", "are,", "the", "better."],
+            correctAnswer: "It's a buffet dinner, so the hungrier you are, the better.",
+            correctFeedback: "Correct! 'The hungrier you are' keeps its full subject and verb, while 'the better' is the elliptical tail, omitting 'it will be for you'.",
+            correctFeedbackRu: "Правильно! 'The hungrier you are' сохраняет полное подлежащее и глагол, а 'the better' — эллиптическое окончание, опускающее 'it will be for you'.",
+            incorrectFeedback: "Try again. Start with the context 'It's a buffet dinner, so', then add the comparative pair 'the hungrier you are, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Начните с контекста 'It's a buffet dinner, so', затем добавьте пару сравнений 'the hungrier you are, the better'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "auditors", "discovered", "documents", "proving", "the", "assets", "to", "have", "been", "concealed."],
-            correctAnswer: "The auditors discovered documents proving the assets to have been concealed.",
-            correctFeedback: "Excellent! The present participle 'proving' introduces an object-plus-infinitive complement layout featuring a complex perfect passive infinitive chain.",
-            correctFeedbackRu: "Великолепно! Причастие настоящего времени 'proving' вводит объектно-инфинитивную структуру дополнения со сложной цепочкой перфектного пассивного инфинитива."
+            words: ["Parking", "is", "limited", "today,", "so", "the", "earlier", "you", "arrive,", "the", "better."],
+            correctAnswer: "Parking is limited today, so the earlier you arrive, the better.",
+            correctFeedback: "Correct! Even in a longer sentence, native speakers often finish with the bare comparative 'the better' instead of repeating the full idea.",
+            correctFeedbackRu: "Правильно! Даже в более длинном предложении носители языка часто заканчивают его сравнительной формой 'the better' вместо повторения всей мысли целиком.",
+            incorrectFeedback: "Try again. The reason ('Parking is limited today') comes before 'so', followed by 'the earlier you arrive, the better'.",
+            incorrectFeedbackRu: "Попробуйте снова. Причина ('Parking is limited today') стоит перед 'so', за которым следует 'the earlier you arrive, the better'."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 6: Advanced Relativization & Post-Modification                             */
+/* PAGE 6: Business & Work Life                                                     */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page6'] = {
-    title: "Two Comparatives Together - Advanced Relativization & Post-Modification",
+    title: "Two Comparatives Together - Business & Work Life",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "framework", "within", "which", "the", "economists", "operated", "was", "fundamentally", "flawed."],
-            correctAnswer: "The framework within which the economists operated was fundamentally flawed.",
-            correctFeedback: "Correct! Prepositional fronting in relative clauses ('within which') shifts the sentence to a formal register typical of academic discourse.",
-            correctFeedbackRu: "Правильно! Вынесение предлога вперед в определительных придаточных предложениях ('within which') переводит предложение в официальный регистр, характерный для академической речи.",
-            incorrectFeedback: "Try again. Position the complex relative marker 'within which' immediately after its antecedent noun 'The framework'.",
-            incorrectFeedbackRu: "Попробуйте снова. Поместите сложный относительный маркер 'within which' сразу после определяемого существительного 'The framework'."
+            words: ["The", "more", "efficiently", "a", "company", "operates,", "the", "higher", "its", "profits", "usually", "are."],
+            correctAnswer: "The more efficiently a company operates, the higher its profits usually are.",
+            correctFeedback: "Correct! 'More efficiently' modifies 'operates', while 'higher' pairs with the noun 'profits' in a typical business context.",
+            correctFeedbackRu: "Правильно! 'More efficiently' определяет 'operates', а 'higher' сочетается с существительным 'profits' в типичном деловом контексте.",
+            incorrectFeedback: "Try again. The adverb 'usually' goes right before the final verb 'are': 'its profits usually are'.",
+            incorrectFeedbackRu: "Попробуйте снова. Наречие 'usually' ставится непосредственно перед финальным глаголом 'are': 'its profits usually are'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "consulted", "an", "eminent", "barrister,", "from", "whom", "he", "obtained", "invaluable", "counsel."],
-            correctAnswer: "He consulted an eminent barrister, from whom he obtained invaluable counsel.",
-            correctFeedback: "Perfect! This is a non-defining relative clause featuring a fronted prepositional animate object structure ('from whom') to provide supplementary background details.",
-            correctFeedbackRu: "Отлично! Это нераспространяющее определительное придаточное предложение, содержащее вынесенную вперед предложную одушевленную структуру ('from whom') для предоставления дополнительных деталей.",
-            incorrectFeedback: "Try again. Append the non-defining relative clause with a comma, starting precisely with the formal phrase 'from whom'.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините нераспространяющее определительное придаточное через запятую, начав его точно с официального оборота 'from whom'."
+            words: ["The", "longer", "the", "meeting", "drags", "on,", "the", "less", "productive", "everyone", "becomes."],
+            correctAnswer: "The longer the meeting drags on, the less productive everyone becomes.",
+            correctFeedback: "Correct! The phrasal verb 'drags on' stays together after the subject, and 'the less' pairs with the adjective 'productive'.",
+            correctFeedbackRu: "Правильно! Фразовый глагол 'drags on' остается вместе после подлежащего, а 'the less' сочетается с прилагательным 'productive'.",
+            incorrectFeedback: "Try again. Keep 'drags on' together as a phrasal verb: 'the meeting drags on'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'drags on' вместе как фразовый глагол: 'the meeting drags on'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "corporation", "terminated", "three", "subsidiaries,", "all", "of", "which", "were", "unprofitable."],
-            correctAnswer: "The corporation terminated three subsidiaries, all of which were unprofitable.",
-            correctFeedback: "Excellent! The quantifying relative clause mechanism 'all of which' cleanly structures precise mathematical post-modification parameters for an inanimate plural antecedent.",
-            correctFeedbackRu: "Великолепно! Квантифицирующий относительный оборот 'all of which' четко структурирует точные параметры постмодификации для неодушевленного антецедента во множественном числе.",
-            incorrectFeedback: "Try again. Connect the final evaluating attribute using a comma followed by the partitive quantifier chunk 'all of which'.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините заключительный оценивающий признак с помощью запятой и последующего квантифицирующего блока 'all of which'."
+            words: ["The", "clearer", "the", "instructions", "are,", "the", "fewer", "questions", "employees", "ask."],
+            correctAnswer: "The clearer the instructions are, the fewer questions employees ask.",
+            correctFeedback: "Correct! 'Fewer' is used because 'questions' is a countable plural noun, correctly correlated with the adjective 'clearer'.",
+            correctFeedbackRu: "Правильно! 'Fewer' используется потому, что 'questions' — исчисляемое существительное во множественном числе, правильно соотнесенное с прилагательным 'clearer'.",
+            incorrectFeedback: "Try again. 'Questions' needs 'fewer', not 'less': 'the fewer questions employees ask'.",
+            incorrectFeedbackRu: "Попробуйте снова. Для 'questions' нужно 'fewer', а не 'less': 'the fewer questions employees ask'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "interviewed", "ten", "applicants,", "the", "youngest", "of", "whom", "possessed", "a", "doctorate."],
-            correctAnswer: "They interviewed ten applicants, the youngest of whom possessed a doctorate.",
-            correctFeedback: "Correct! Combining a superlative adjective with a partitive relative pronoun ('the youngest of whom') allows for targeted identification within an animate group.",
-            correctFeedbackRu: "Правильно! Сочетание прилагательного в превосходной степени с разделительным относительным местоимением ('the youngest of whom') позволяет проводить точную идентификацию внутри группы одушевленных лиц.",
-            incorrectFeedback: "Try again. The partitive relative phrase 'the youngest of whom' must immediately follow the noun cluster 'ten applicants'.",
-            incorrectFeedbackRu: "Попробуйте снова. Разделительный относительный оборот 'the youngest of whom' должен сразу следовать за группой существительного 'ten applicants'."
+            words: ["The", "more", "responsibility", "you", "take", "on,", "the", "faster", "you", "get", "promoted."],
+            correctAnswer: "The more responsibility you take on, the faster you get promoted.",
+            correctFeedback: "Correct! 'Take on' is a phrasal verb meaning 'accept', and 'responsibility' is uncountable, so it takes 'the more'.",
+            correctFeedbackRu: "Правильно! 'Take on' — фразовый глагол в значении 'принимать на себя', а 'responsibility' неисчисляемое, поэтому берет 'the more'.",
+            incorrectFeedback: "Try again. Keep the phrasal verb together at the end of the first clause: 'you take on'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите фразовый глагол вместе в конце первой части: 'you take on'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "hypotheses,", "the", "validity", "of", "which", "remains", "unproven,", "require", "further", "testing."],
-            correctAnswer: "The hypotheses, the validity of which remains unproven, require further testing.",
-            correctFeedback: "Perfect! The highly structured formal relative option 'the validity of which' acts as an alternative to 'whose validity' when modifying inanimate nouns.",
-            correctFeedbackRu: "Отлично! Структурированный официальный относительный оборот 'the validity of which' выступает в качестве альтернативы варианту 'whose validity' при определении неодушевленных существительных.",
-            incorrectFeedback: "Try again. Isolate the parenthetical description 'the validity of which remains unproven' with commas right after the main subject.",
-            incorrectFeedbackRu: "Попробуйте снова. Выделите вводное описание 'the validity of which remains unproven' запятыми сразу после главного подлежащего."
+            words: ["The", "bigger", "the", "team,", "the", "harder", "it", "is", "to", "reach", "a", "consensus."],
+            correctAnswer: "The bigger the team, the harder it is to reach a consensus.",
+            correctFeedback: "Correct! The second clause uses the impersonal 'it is' plus a to-infinitive phrase, a very common way to close this structure.",
+            correctFeedbackRu: "Правильно! Во второй части используется безличное 'it is' и инфинитивная фраза — очень распространенный способ завершения этой конструкции.",
+            incorrectFeedback: "Try again. Finish with the infinitive phrase 'to reach a consensus' after 'it is'.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите инфинитивной фразой 'to reach a consensus' после 'it is'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "summit", "concluded", "with", "a", "declaration,", "the", "tenets", "of", "which", "are", "binding."],
-            correctAnswer: "The summit concluded with a declaration, the tenets of which are binding.",
-            correctFeedback: "Correct! The formal post-modification structure 'the tenets of which' relates directly to 'a declaration', introducing a definitive, non-defining restriction.",
-            correctFeedbackRu: "Правильно! Официальная структура постмодификации 'the tenets of which' относится напрямую к 'a declaration', вводя окончательное нераспространяющее ограничение.",
-            incorrectFeedback: "Try again. Place the core clause first, follow with a comma, and append the formal descriptive attribute starting with 'the tenets of which'.",
-            incorrectFeedbackRu: "Попробуйте снова. Поставьте сначала главное предложение, затем запятую и присоедините официальное описательное определение, начинающееся с 'the tenets of which'."
+            words: ["The", "more", "competitive", "the", "market", "becomes,", "the", "lower", "the", "profit", "margins", "get."],
+            correctAnswer: "The more competitive the market becomes, the lower the profit margins get.",
+            correctFeedback: "Correct! 'More competitive' correlates with 'lower', while the compound noun 'profit margins' stays together as a unit.",
+            correctFeedbackRu: "Правильно! 'More competitive' соотносится с 'lower', а составное существительное 'profit margins' остается вместе как единое целое.",
+            incorrectFeedback: "Try again. Keep 'profit margins' together right after 'the lower': 'the lower the profit margins get'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'profit margins' вместе сразу после 'the lower': 'the lower the profit margins get'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "reporters", "vocalized", "several", "allegations,", "none", "of", "which", "could", "be", "verified."],
-            correctAnswer: "The reporters vocalized several allegations, none of which could be verified.",
-            correctFeedback: "Excellent! 'None of which' serves as a negative partitive relative connector, ensuring grammatical cohesion while combining evaluation and objective description.",
-            correctFeedbackRu: "Великолепно! Оборот 'None of which' служит отрицательным разделительным относительным коннектором, обеспечивая грамматическую связность при сочетании оценки и объективного описания.",
-            incorrectFeedback: "Try again. Connect the negative non-defining evaluation using the phrase 'none of which' after the baseline noun statement.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините отрицательное нераспространяющее суждение, используя фразу 'none of which' после базового утверждения с существительным."
+            words: ["The", "more", "transparent", "management", "is,", "the", "more", "employees", "trust", "the", "company."],
+            correctAnswer: "The more transparent management is, the more employees trust the company.",
+            correctFeedback: "Correct! 'The more' works as an adverb before the verb 'trust' in the second clause, meaning 'to a greater extent'.",
+            correctFeedbackRu: "Правильно! 'The more' выступает как наречие перед глаголом 'trust' во второй части, означая 'в большей степени'.",
+            incorrectFeedback: "Try again. 'Employees' is the subject of 'trust' in the second clause: 'the more employees trust the company'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Employees' — подлежащее для 'trust' во второй части: 'the more employees trust the company'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "conditions", "under", "which", "the", "miners", "labored", "were", "violating", "safety", "regulations."],
-            correctAnswer: "The conditions under which the miners labored were violating safety regulations.",
-            correctFeedback: "Perfect! The relative configuration 'under which' acts as an essential locative/circumstantial modifier defining the plural subject 'The conditions'.",
-            correctFeedbackRu: "Отлично! Относительная конфигурация 'under which' выступает в роли важного обстоятельственного модификатора, определяющего подлежащее во множественном числе 'The conditions'.",
-            incorrectFeedback: "Try again. Insert the prepositional relative clause 'under which the miners labored' between the main subject and the continuous predicate.",
-            incorrectFeedbackRu: "Попробуйте снова. Вставьте относительный предложный оборот 'under which the miners labored' между главным подлежащим и длительным сказуемым."
+            words: ["The", "sooner", "we", "submit", "the", "proposal,", "the", "sooner", "the", "client", "can", "respond."],
+            correctAnswer: "The sooner we submit the proposal, the sooner the client can respond.",
+            correctFeedback: "Correct! The same comparative adverb 'sooner' is repeated in both clauses with different subjects, 'we' and 'the client'.",
+            correctFeedbackRu: "Правильно! Одно и то же сравнительное наречие 'sooner' повторяется в обеих частях с разными подлежащими: 'we' и 'the client'.",
+            incorrectFeedback: "Try again. The modal 'can' comes before 'respond' in the second clause: 'the client can respond'.",
+            incorrectFeedbackRu: "Попробуйте снова. Модальный глагол 'can' стоит перед 'respond' во второй части: 'the client can respond'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "encountered", "numerous", "scholars,", "many", "of", "whom", "endorsed", "her", "paradigm."],
-            correctAnswer: "She encountered numerous scholars, many of whom endorsed her paradigm.",
-            correctFeedback: "Correct! The phrase 'many of whom' targets an animate antecedent, maintaining perfect analytical symmetry in formal post-modification syntax.",
-            correctFeedbackRu: "Правильно! Оборот 'many of whom' относится к одушевленному антецеденту, сохраняя аналитическую симметрию в синтаксисе официальной постмодификации.",
-            incorrectFeedback: "Try again. Ensure 'many of whom' is used immediately after the comma following the animate target word 'scholars'.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что оборот 'many of whom' используется сразу после запятой, следующей за одушевленным целевым словом 'scholars'."
+            words: ["The", "more", "flexible", "the", "schedule", "is,", "the", "happier", "the", "staff", "tend", "to", "be."],
+            correctAnswer: "The more flexible the schedule is, the happier the staff tend to be.",
+            correctFeedback: "Correct! 'Tend to be' shows the closing verb phrase can be more than a single word while the comparative logic stays intact.",
+            correctFeedbackRu: "Правильно! 'Tend to be' показывает, что завершающая глагольная фраза может состоять из нескольких слов, при этом сравнительная логика сохраняется.",
+            incorrectFeedback: "Try again. End with the full phrase 'tend to be' after 'the staff'.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите полной фразой 'tend to be' после 'the staff'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "treaty", "established", "a", "demilitarized", "zone,", "whereby", "border", "clashes", "were", "permanently", "averting."],
-            correctAnswer: "The treaty established a demilitarized zone, whereby border clashes were permanently averted.",
-            correctFeedback: "Excellent! The formal relative adverb 'whereby' means 'by means of which' and introduces a causal instrument clause that resolves a security dilemma.",
-            correctFeedbackRu: "Великолепно! Официальное относительное наречие 'whereby' означает 'посредством чего / при помощи чего' и вводит причинно-следственное предложение."
+            words: ["The", "higher", "the", "stakes,", "the", "more", "careful", "negotiators", "need", "to", "be."],
+            correctAnswer: "The higher the stakes, the more careful negotiators need to be.",
+            correctFeedback: "Correct! 'The more careful' modifies 'negotiators' through the linking phrase 'need to be', keeping the two comparatives parallel.",
+            correctFeedbackRu: "Правильно! 'The more careful' определяет 'negotiators' через связочную фразу 'need to be', сохраняя параллелизм двух сравнительных форм.",
+            incorrectFeedback: "Try again. 'Negotiators' comes right after 'more careful', followed by 'need to be': 'the more careful negotiators need to be'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Negotiators' стоит сразу после 'more careful', затем 'need to be': 'the more careful negotiators need to be'."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 7: Advanced Concession, Exception & Condition                              */
+/* PAGE 7: Relationships & Health                                                   */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page7'] = {
-    title: "Two Comparatives Together - Advanced Concession, Exception & Condition",
+    title: "Two Comparatives Together - Relationships & Health",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Notwithstanding", "the", "vehement", "objections,", "the", "municipality", "ratified", "the", "zoning", "law."],
-            correctAnswer: "Notwithstanding the vehement objections, the municipality ratified the zoning law.",
-            correctFeedback: "Correct! 'Notwithstanding' acts as a formal preposition introducing a concessive noun phrase, substituting for 'despite' in elevated registers.",
-            correctFeedbackRu: "Правильно! Слово 'Notwithstanding' выступает в роли официального предлога, вводящего уступительный оборот с именной группой, заменяя 'despite' в высоком стиле.",
-            incorrectFeedback: "Try again. Place the concessive preposition 'Notwithstanding' at the absolute front of the sentence argument.",
-            incorrectFeedbackRu: "Попробуйте снова. Поместите уступительный предлог 'Notwithstanding' в самое начало аргументации предложения."
+            words: ["The", "more", "openly", "couples", "communicate,", "the", "stronger", "their", "relationship", "grows."],
+            correctAnswer: "The more openly couples communicate, the stronger their relationship grows.",
+            correctFeedback: "Correct! 'More openly' is a comparative adverb modifying 'communicate', correlated with the comparative adjective 'stronger'.",
+            correctFeedbackRu: "Правильно! 'More openly' — сравнительное наречие, определяющее 'communicate', соотнесенное со сравнительным прилагательным 'stronger'.",
+            incorrectFeedback: "Try again. 'Their relationship' is the subject of 'grows' in the second clause: 'the stronger their relationship grows'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Their relationship' — подлежащее для 'grows' во второй части: 'the stronger their relationship grows'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Much", "as", "we", "deplore", "the", "tactics,", "we", "cannot", "invalidate", "the", "experimental", "outcomes."],
-            correctAnswer: "Much as we deplore the tactics, we cannot invalidate the experimental outcomes.",
-            correctFeedback: "Perfect! The fronted emphatic marker 'Much as' functions as a strong adverbial concession connector meaning 'although we deeply deplore'.",
-            correctFeedbackRu: "Отлично! Вынесенный вперед эмфатический маркер 'Much as' функционирует как сильный адвербиальный коннектор уступки со значением 'хотя мы глубоко осуждаем'.",
-            incorrectFeedback: "Try again. Structure the concession clause by starting precisely with 'Much as' followed by the subject and the transitive verb 'deplore'.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте уступительную часть, начав именно с 'Much as', за которым следуют подлежащее и переходный глагол 'deplore'."
+            words: ["The", "more", "you", "exercise,", "the", "fitter", "you", "become."],
+            correctAnswer: "The more you exercise, the fitter you become.",
+            correctFeedback: "Correct! 'The more' works alone as an adverb here (meaning 'to a greater extent'), correlated with the comparative adjective 'fitter'.",
+            correctFeedbackRu: "Правильно! 'The more' здесь используется самостоятельно как наречие (в значении 'в большей степени'), соотнесенное со сравнительным прилагательным 'fitter'.",
+            incorrectFeedback: "Try again. 'Fitter' is the comparative of 'fit', doubling the final consonant: 'the fitter you become'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Fitter' — сравнительная степень от 'fit', с удвоением конечной согласной: 'the fitter you become'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["But", "for", "your", "timely", "intervention,", "the", "project", "would", "have", "been", "liquidated."],
-            correctAnswer: "But for your timely intervention, the project would have been liquidated.",
-            correctFeedback: "Excellent! 'But for' is a conditional prepositional phrase meaning 'if it had not been for', requiring a third conditional perfect modal main clause.",
-            correctFeedbackRu: "Великолепно! 'But for' — это условный предложный оборот со значением 'если бы не', требующий главного предложения в форме Third Conditional.",
-            incorrectFeedback: "Try again. Open with the negative conditional condition 'But for', and match it with the past counterfactual passive phrase 'would have been liquidated'.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с отрицательного условного оборота 'But for' и соотнесите его с прошедшим нереальным пассивным выражением 'would have been liquidated'."
+            words: ["The", "less", "stressed", "you", "are,", "the", "better", "you", "sleep", "at", "night."],
+            correctAnswer: "The less stressed you are, the better you sleep at night.",
+            correctFeedback: "Correct! 'The less' pairs with the participle adjective 'stressed', and 'better' is the irregular comparative adverb from 'well'.",
+            correctFeedbackRu: "Правильно! 'The less' сочетается с прилагательным-причастием 'stressed', а 'better' — неправильное сравнительное наречие от 'well'.",
+            incorrectFeedback: "Try again. The time phrase 'at night' belongs at the very end: 'the better you sleep at night'.",
+            incorrectFeedbackRu: "Попробуйте снова. Обстоятельство времени 'at night' должно стоять в самом конце: 'the better you sleep at night'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["On", "the", "understanding", "that", "concessions", "are", "made,", "we", "shall", "sign", "the", "accord."],
-            correctAnswer: "On the understanding that concessions are made, we shall sign the accord.",
-            correctFeedback: "Correct! The complex fixed phrase 'On the understanding that' establishes a formal, highly specific conditional stipulation between parties.",
-            correctFeedbackRu: "Правильно! Сложное устойчивое выражение 'On the understanding that' устанавливает официальное, крайне конкретное условное соглашение между сторонами.",
-            incorrectFeedback: "Try again. Group the conditional restriction 'On the understanding that' first, follow with its internal clause, and append the main decision statement.",
-            incorrectFeedbackRu: "Попробуйте снова. Сгруппируйте сначала условное ограничение 'On the understanding that', затем встройте его внутреннюю часть и добавьте главное решение."
+            words: ["The", "more", "time", "friends", "spend", "together,", "the", "closer", "they", "usually", "feel."],
+            correctAnswer: "The more time friends spend together, the closer they usually feel.",
+            correctFeedback: "Correct! 'Time' is uncountable, so it takes 'the more', and the adverb 'usually' slots in right before the final verb 'feel'.",
+            correctFeedbackRu: "Правильно! 'Time' неисчисляемое, поэтому берет 'the more', а наречие 'usually' встраивается непосредственно перед финальным глаголом 'feel'.",
+            incorrectFeedback: "Try again. 'Usually' goes right before 'feel': 'they usually feel', not after it.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Usually' ставится непосредственно перед 'feel': 'they usually feel', а не после."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Providing", "that", "unanimity", "is", "achieved,", "the", "resolution", "will", "be", "implemented", "tomorrow."],
-            correctAnswer: "Providing that unanimity is achieved, the resolution will be implemented tomorrow.",
-            correctFeedback: "Perfect! 'Providing that' acts as an alternative conditional conjunction to 'if', emphasizing an absolute prerequisite condition in C1 prose.",
-            correctFeedbackRu: "Отлично! Оборот 'Providing that' выступает в роли альтернативного союза условия вместо 'if', подчеркивая обязательное предварительное условие.",
-            incorrectFeedback: "Try again. Initialize the prerequisite using the formula 'Providing that', present the present passive restriction, and state the future outcome.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с предварительного условия по формуле 'Providing that', изложите пассивное ограничение в настоящем времени и укажите на будущий результат."
+            words: ["The", "healthier", "your", "diet", "is,", "the", "more", "energy", "you", "have", "during", "the", "day."],
+            correctAnswer: "The healthier your diet is, the more energy you have during the day.",
+            correctFeedback: "Correct! 'Energy' is uncountable, so it correctly takes 'the more', not 'the many'.",
+            correctFeedbackRu: "Правильно! 'Energy' неисчисляемое, поэтому правильно берет 'the more', а не 'the many'.",
+            incorrectFeedback: "Try again. The time phrase 'during the day' goes at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Обстоятельство времени 'during the day' должно стоять в самом конце предложения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Hard", "as", "they", "strove", "to", "reconcile,", "their", "ideological", "differences", "proved", "insurmountable."],
-            correctAnswer: "Hard as they strove to reconcile, their ideological differences proved insurmountable.",
-            correctFeedback: "Correct! Fronting an adjective or adverb followed by 'as + subject + verb' creates an advanced concessive clause highlighting intensity.",
-            correctFeedbackRu: "Правильно! Вынесение прилагательного или наречия вперед с последующим 'as + подлежащее + глагол' создает усложненное уступительное придаточное предложение.",
-            incorrectFeedback: "Try again. Apply the inverted concession structure: Adverb 'Hard' + as + subject + verb + infinitive, followed by the secondary outcome statement.",
-            incorrectFeedbackRu: "Попробуйте снова. Примените инвертированную структуру уступки: Наречие 'Hard' + as + подлежащее + глагол + инфинитив, с последующим изложением результата."
+            words: ["The", "more", "patient", "parents", "are,", "the", "calmer", "their", "children", "tend", "to", "be."],
+            correctAnswer: "The more patient parents are, the calmer their children tend to be.",
+            correctFeedback: "Correct! Both comparatives, 'more patient' and 'calmer', link back to their subjects through the verb 'be'.",
+            correctFeedbackRu: "Правильно! Обе сравнительные формы, 'more patient' и 'calmer', связаны со своими подлежащими через глагол 'be'.",
+            incorrectFeedback: "Try again. 'Their children' is the subject of the second clause, before 'tend to be'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Their children' — подлежащее второй части, перед 'tend to be'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Barring", "any", "unforeseen", "complications,", "the", "spacecraft", "will", "launch", "at", "dawn."],
-            correctAnswer: "Barring any unforeseen complications, the spacecraft will launch at dawn.",
-            correctFeedback: "Excellent! The exclusionary preposition 'Barring' means 'except for the occurrence of', establishing a negative conditional constraint smoothly.",
-            correctFeedbackRu: "Великолепно! Исключающий предлог 'Barring' означает 'при отсутствии / если не произойдет', плавно устанавливая отрицательное условное ограничение.",
-            incorrectFeedback: "Try again. Open the sentence with the preposition 'Barring', attach its complement noun phrase, and conclude with the independent prediction clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните предложение с предлога 'Barring', присоедините к нему дочернюю именную группу и завершите независимым предсказанием."
+            words: ["The", "more", "grudges", "you", "hold,", "the", "heavier", "your", "heart", "feels."],
+            correctAnswer: "The more grudges you hold, the heavier your heart feels.",
+            correctFeedback: "Correct! 'Grudges' is a countable plural noun taking 'the more', while 'heavier' is the comparative of the one-syllable adjective 'heavy'.",
+            correctFeedbackRu: "Правильно! 'Grudges' — исчисляемое существительное во множественном числе, берущее 'the more', а 'heavier' — сравнительная степень односложного прилагательного 'heavy'.",
+            incorrectFeedback: "Try again. 'Your heart' is the subject of 'feels' in the second clause: 'the heavier your heart feels'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Your heart' — подлежащее для 'feels' во второй части: 'the heavier your heart feels'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Given", "the", "unprecedented", "circumstances,", "the", "magistrate", "granted", "a", "temporary", "injunction."],
-            correctAnswer: "Given the unprecedented circumstances, the magistrate granted a temporary injunction.",
-            correctFeedback: "Perfect! The past participle 'Given' serves as a complex causal or contextual preposition, establishing the rationale for the legal ruling.",
-            correctFeedbackRu: "Отлично! Причастие прошедшего времени 'Given' выступает в роли сложного причинного или контекстуального предлога, задавая обоснование для судебного решения.",
-            incorrectFeedback: "Try again. Frame the justification phrase using 'Given' at the start, separating it with a comma from the main active legal predicate.",
-            incorrectFeedbackRu: "Попробуйте снова. Сформулируйте фразу обоснования, используя 'Given' в начале, отделив её запятой от главного юридического сказуемого."
+            words: ["The", "earlier", "you", "go", "to", "bed,", "the", "more", "refreshed", "you", "feel", "in", "the", "morning."],
+            correctAnswer: "The earlier you go to bed, the more refreshed you feel in the morning.",
+            correctFeedback: "Correct! 'More refreshed' uses the analytical comparative because 'refreshed' is a past-participle adjective, not a short one-syllable word.",
+            correctFeedbackRu: "Правильно! 'More refreshed' использует аналитическую сравнительную степень, так как 'refreshed' — прилагательное-причастие, а не короткое односложное слово.",
+            incorrectFeedback: "Try again. The time phrase 'in the morning' belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Обстоятельство времени 'in the morning' должно стоять в самом конце предложения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Albeit", "with", "severe", "reservations,", "the", "board", "endorsed", "the", "risky", "acquisition."],
-            correctAnswer: "Albeit with severe reservations, the board endorsed the risky acquisition.",
-            correctFeedback: "Correct! The concessive conjunction 'Albeit' introduces a reduced adverbial or prepositional phrase, signaling concession without a full predicate structure.",
-            correctFeedbackRu: "Правильно! Уступительный союз 'Albeit' вводит усеченный наречный или предложный оборот, сигнализируя об уступке без использования полноценного сказуемого.",
-            incorrectFeedback: "Try again. Introduce the limiting factor with 'Albeit' at the beginning, insert the prepositional argument, and supply the main subject-verb layout.",
-            incorrectFeedbackRu: "Попробуйте снова. Введите ограничивающий фактор с помощью 'Albeit' в начале, вставьте предложный оборот и укажите главное подлежащее со сказуемым."
+            words: ["The", "more", "honestly", "partners", "talk,", "the", "fewer", "misunderstandings", "arise", "between", "them."],
+            correctAnswer: "The more honestly partners talk, the fewer misunderstandings arise between them.",
+            correctFeedback: "Correct! 'Misunderstandings' is a countable plural noun, correctly paired with 'the fewer' rather than 'the less'.",
+            correctFeedbackRu: "Правильно! 'Misunderstandings' — исчисляемое существительное во множественном числе, правильно сочетающееся с 'the fewer', а не 'the less'.",
+            incorrectFeedback: "Try again. The prepositional phrase 'between them' belongs at the very end: 'misunderstandings arise between them'.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'between them' должна стоять в самом конце: 'misunderstandings arise between them'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["In", "the", "event", "of", "a", "systemic", "failure,", "emergency", "generators", "will", "activate", "automatically."],
-            correctAnswer: "In the event of a systemic failure, emergency generators will activate automatically.",
-            correctFeedback: "Excellent! The complex conditional compound preposition 'In the event of' sets up a formal protective hypothesis governing a plural countable noun.",
-            correctFeedbackRu: "Великолепно! Сложный условный составной предлог 'In the event of' задает официальную защитную гипотезу, управляющую исчисляемым существительным."
+            words: ["The", "longer", "a", "habit", "continues,", "the", "harder", "it", "becomes", "to", "break."],
+            correctAnswer: "The longer a habit continues, the harder it becomes to break.",
+            correctFeedback: "Correct! The second clause uses 'it becomes' plus a to-infinitive ('to break'), showing the structure applies to abstract, ongoing processes too.",
+            correctFeedbackRu: "Правильно! Во второй части используется 'it becomes' и инфинитив с to ('to break'), показывая, что структура применима и к абстрактным, продолжающимся процессам.",
+            incorrectFeedback: "Try again. Finish with the infinitive 'to break' after 'it becomes harder': 'the harder it becomes to break'.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите инфинитивом 'to break' после 'it becomes harder': 'the harder it becomes to break'."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 8: Noun Clauses & Complex Complement Architecture                           */
+/* PAGE 8: Technology & Modern Life                                                 */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page8'] = {
-    title: "Two Comparatives Together - Noun Clauses & Complex Complement Architecture",
+    title: "Two Comparatives Together - Technology & Modern Life",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["That", "the", "experiment", "succeeded", "at", "all", "is", "nothing", "short", "of", "a", "miracle."],
-            correctAnswer: "That the experiment succeeded at all is nothing short of a miracle.",
-            correctFeedback: "Correct! A nominal 'that-clause' can act as the structural subject of a sentence, bringing the abstract proposition to the front for thematic focus.",
-            correctFeedbackRu: "Правильно! Именное придаточное предложение с 'that' может выступать в роли подлежащего, вынося абстрактное утверждение вперед для создания тематического фокуса.",
-            incorrectFeedback: "Try again. Initiate the sentence with the declarative complementizer 'That' to build a complete nominal subject clause before the main verb 'is'.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните предложение с декларативного союза 'That', чтобы построить полноценное именное придаточное подлежащее перед глаголом 'is'."
+            words: ["The", "faster", "the", "internet", "connection,", "the", "smoother", "the", "video", "call", "runs."],
+            correctAnswer: "The faster the internet connection, the smoother the video call runs.",
+            correctFeedback: "Correct! The compound noun 'internet connection' stays together as one unit after 'the faster'.",
+            correctFeedbackRu: "Правильно! Составное существительное 'internet connection' остается вместе как единое целое после 'the faster'.",
+            incorrectFeedback: "Try again. Keep 'video call' together as the subject of 'runs': 'the video call runs'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'video call' вместе как подлежащее для 'runs': 'the video call runs'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Whether", "the", "central", "bank", "will", "lower", "interest", "rates", "remains", "highly", "conjectural."],
-            correctAnswer: "Whether the central bank will lower interest rates remains highly conjectural.",
-            correctFeedback: "Perfect! An interrogative noun clause introduced by 'Whether' functions as a singular subject phrase, governed by the uninflected linking verb 'remains'.",
-            correctFeedbackRu: "Отлично! Вопросительное именное придаточное предложение, вводимое союзом 'Whether', функционирует как подлежащее в единственном числе, управляемое глаголом 'remains'.",
-            incorrectFeedback: "Try again. Start the alternative query statement with 'Whether', form the inner future active layout, and terminate with the evaluative verb predicate.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните альтернативное суждение со слова 'Whether', сформируйте внутреннюю глагольную группу и завершите оценочным сказуемым."
+            words: ["The", "more", "data", "an", "app", "collects,", "the", "more", "personalised", "its", "suggestions", "become."],
+            correctAnswer: "The more data an app collects, the more personalised its suggestions become.",
+            correctFeedback: "Correct! 'Data' is treated as uncountable here, taking 'the more', and 'more personalised' uses the analytical comparative for a longer adjective.",
+            correctFeedbackRu: "Правильно! 'Data' здесь трактуется как неисчисляемое, беря 'the more', а 'more personalised' использует аналитическую сравнительную степень для более длинного прилагательного.",
+            incorrectFeedback: "Try again. 'Its suggestions' is the subject of 'become' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Its suggestions' — подлежащее для 'become' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "committee", "expressed", "concern", "over", "how", "the", "subsidies", "were", "allocated."],
-            correctAnswer: "The committee expressed concern over how the subsidies were allocated.",
-            correctFeedback: "Excellent! The interrogative wh-noun clause 'how the subsidies were allocated' acts as a prepositional object complement governed by 'over'.",
-            correctFeedbackRu: "Великолепно! Вопросительное именное придаточное предложение 'how the subsidies were allocated' выступает в роли предложного дополнения, управляемого предлогом 'over'.",
-            incorrectFeedback: "Try again. Assemble the matrix subject and verb first, attach the preposition 'over', and close with the interrogative process clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Соберите сначала главное подлежащее и глагол, прикрепите предлог 'over' и закройте предложение вопросительным придаточным."
+            words: ["The", "older", "a", "smartphone", "gets,", "the", "slower", "it", "usually", "runs."],
+            correctAnswer: "The older a smartphone gets, the slower it usually runs.",
+            correctFeedback: "Correct! 'Older' and 'slower' are both one-syllable '-er' comparatives, and 'usually' sits right before the final verb.",
+            correctFeedbackRu: "Правильно! 'Older' и 'slower' — обе односложные сравнительные формы на '-er', а 'usually' стоит непосредственно перед финальным глаголом.",
+            incorrectFeedback: "Try again. 'Usually' goes right before 'runs': 'it usually runs'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Usually' ставится непосредственно перед 'runs': 'it usually runs'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "astounded", "the", "public", "was", "how", "callously", "the", "executive", "dismissed", "the", "allegations."],
-            correctAnswer: "What astounded the public was how callously the executive dismissed the allegations.",
-            correctFeedback: "Correct! This sentence maps a subjective Wh-cleft subject clause onto a secondary explanatory manner-noun complement clause using 'was'.",
-            correctFeedbackRu: "Правильно! Это предложение соотносит субъективное придаточное подлежащее с Wh-словом со вторичным пояснительным придаточным образа действия с помощью 'was'.",
-            incorrectFeedback: "Try again. Structure the front clause with 'What astounded the public', use the connector 'was', and append the complex phrase starting with 'how callously'.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте первую часть с 'What astounded the public', используйте связку 'was' и присоедините сложный оборот, начинающийся с 'how callously'."
+            words: ["The", "more", "complex", "the", "software,", "the", "more", "likely", "it", "is", "to", "contain", "bugs."],
+            correctAnswer: "The more complex the software, the more likely it is to contain bugs.",
+            correctFeedback: "Correct! 'The more likely' is followed by 'it is to' plus an infinitive, a fixed way of expressing probability in this structure.",
+            correctFeedbackRu: "Правильно! За 'the more likely' следует 'it is to' и инфинитив — фиксированный способ выражения вероятности в этой структуре.",
+            incorrectFeedback: "Try again. Use the pattern 'the more likely it is to contain bugs' for the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте модель 'the more likely it is to contain bugs' для второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "fact", "that", "the", "data", "was", "corrupted", "compromised", "the", "entire", "investigation."],
-            correctAnswer: "The fact that the data was corrupted compromised the entire investigation.",
-            correctFeedback: "Perfect! The appositive noun clause 'that the data was corrupted' directly post-modifies and explains the abstract head noun 'The fact'.",
-            correctFeedbackRu: "Отлично! Изъяснительное придаточное предложение 'that the data was corrupted' напрямую модифицирует и раскрывает абстрактное существительное 'The fact'.",
-            incorrectFeedback: "Try again. Embed the passive 'that' definition directly behind the noun 'The fact' before providing the past simple transitive predicate.",
-            incorrectFeedbackRu: "Попробуйте снова. Встройте пассивное определение с 'that' прямо за существительным 'The fact' перед тем, как указать сказуемое в Past Simple."
+            words: ["The", "more", "screens", "we", "stare", "at,", "the", "less", "we", "notice", "the", "world", "around", "us."],
+            correctAnswer: "The more screens we stare at, the less we notice the world around us.",
+            correctFeedback: "Correct! 'The less' functions adverbially before 'notice', meaning 'to a smaller extent', while 'screens' takes 'the more' as a countable plural noun.",
+            correctFeedbackRu: "Правильно! 'The less' выступает как наречие перед 'notice', означая 'в меньшей степени', а 'screens' берет 'the more' как исчисляемое существительное во множественном числе.",
+            incorrectFeedback: "Try again. The prepositional phrase 'around us' stays with 'the world' at the end: 'the world around us'.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'around us' остается вместе с 'the world' в конце: 'the world around us'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "witness", "maintained", "her", "assertion", "that", "the", "accused", "was", "not", "present."],
-            correctAnswer: "The witness maintained her assertion that the accused was not present.",
-            correctFeedback: "Correct! An appositive noun clause here completes the complex noun complement architecture of the abstract nominal object 'assertion'.",
-            correctFeedbackRu: "Правильно! Изъяснительное придаточное предложение завершает сложную структуру дополнения абстрактного отглагольного существительного 'assertion'.",
-            incorrectFeedback: "Try again. Follow the path: Subject + verb + direct object noun + appositive clause introduction 'that' + remaining state assertion.",
-            incorrectFeedbackRu: "Попробуйте снова. Следуйте по пути: Подлежащее + глагол + прямое дополнение + вводное слово изъяснительного придаточного 'that' + утверждение."
+            words: ["The", "stronger", "the", "password,", "the", "safer", "your", "account", "will", "be."],
+            correctAnswer: "The stronger the password, the safer your account will be.",
+            correctFeedback: "Correct! 'Stronger' and 'safer' are both one-syllable comparatives with '-er', linked by 'will be' in the future tense.",
+            correctFeedbackRu: "Правильно! 'Stronger' и 'safer' — обе односложные сравнительные формы на '-er', связанные глаголом 'will be' в будущем времени.",
+            incorrectFeedback: "Try again. 'Your account' is the subject of 'will be' in the second clause: 'the safer your account will be'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Your account' — подлежащее для 'will be' во второй части: 'the safer your account will be'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Why", "the", "negotiations", "abruptly", "broke", "down", "remains", "a", "highly", "guarded", "secret."],
-            correctAnswer: "Why the negotiations abruptly broke down remains a highly guarded secret.",
-            correctFeedback: "Excellent! The clausal wh-subject 'Why the negotiations abruptly broke down' represents an unresolvable problem governing a static evaluation adjective complement.",
-            correctFeedbackRu: "Великолепно! Придаточное подлежащее с wh-словом 'Why the negotiations abruptly broke down' представляет собой проблему, управляющую статичным оценочным дополнением.",
-            incorrectFeedback: "Try again. Put the question clause right at the beginning, making sure the phrasal verb split 'broke down' is placed correctly inside it.",
-            incorrectFeedbackRu: "Попробуйте снова. Поместите вопросительное придаточное в самое начало, следя за тем, чтобы фразовый глагол 'broke down' стоял внутри него правильно."
+            words: ["The", "more", "devices", "you", "connect,", "the", "more", "vulnerable", "the", "network", "becomes."],
+            correctAnswer: "The more devices you connect, the more vulnerable the network becomes.",
+            correctFeedback: "Correct! 'Devices' is countable plural, taking 'the more', and 'more vulnerable' uses the analytical form for a multi-syllable adjective.",
+            correctFeedbackRu: "Правильно! 'Devices' — исчисляемое существительное во множественном числе, берущее 'the more', а 'more vulnerable' использует аналитическую форму для многосложного прилагательного.",
+            incorrectFeedback: "Try again. 'The network' is the subject of 'becomes' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The network' — подлежащее для 'becomes' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "magistrate", "reiterated", "his", "demand", "that", "the", "documents", "be", "produced", "immediately."],
-            correctAnswer: "The magistrate reiterated his demand that the documents be produced immediately.",
-            correctFeedback: "Perfect! An appositive noun clause following a nominalized demand noun ('demand') inherits mandative subjunctive features, necessitating the base passive 'be produced'.",
-            correctFeedbackRu: "Отлично! Изъяснительное придаточное предложение, следующее за существительным требования ('demand'), наследует черты сослагательного наклонения, требуя пассивной формы 'be produced'.",
-            incorrectFeedback: "Try again. Do not convert the subjunctive 'be produced' into an indicative past format. Maintain the formal template rule.",
-            incorrectFeedbackRu: "Попробуйте снова. Не переводите сослагательное 'be produced' в форму прошедшего времени изъявительного наклонения. Сохраняйте правило официального шаблона."
+            words: ["The", "more", "frequently", "you", "update", "the", "app,", "the", "fewer", "glitches", "you'll", "encounter."],
+            correctAnswer: "The more frequently you update the app, the fewer glitches you'll encounter.",
+            correctFeedback: "Correct! 'Glitches' is countable plural, so it takes 'the fewer', paired with the comparative adverb 'more frequently'.",
+            correctFeedbackRu: "Правильно! 'Glitches' — исчисляемое существительное во множественном числе, поэтому берет 'the fewer', в паре со сравнительным наречием 'more frequently'.",
+            incorrectFeedback: "Try again. The contracted future 'you'll' comes right before 'encounter': 'you'll encounter'.",
+            incorrectFeedbackRu: "Попробуйте снова. Сокращенная форма будущего времени 'you'll' стоит непосредственно перед 'encounter': 'you'll encounter'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "prognosis", "depends", "on", "whoever", "assumes", "operational", "control", "of", "the", "unit."],
-            correctAnswer: "The prognosis depends on whoever assumes operational control of the unit.",
-            correctFeedback: "Correct! The free relative compound nominal clause 'whoever assumes...' acts as a highly dynamic prepositional object following the verb argument 'depends on'.",
-            correctFeedbackRu: "Правильно! Свободное относительное сложное именное придаточное предложение 'whoever assumes...' выступает в роли динамичного предложного дополнения после глагола 'depends on'.",
-            incorrectFeedback: "Try again. Attach the compound generalized relative pronoun 'whoever' right behind the preposition 'on' to anchor the active active sequence.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините сложное обобщающее относительное местоимение 'whoever' сразу за предлогом 'on' для закрепления активной последовательности."
+            words: ["The", "bigger", "the", "storage", "capacity,", "the", "more", "photos", "you", "can", "keep."],
+            correctAnswer: "The bigger the storage capacity, the more photos you can keep.",
+            correctFeedback: "Correct! The compound noun 'storage capacity' stays together, and 'photos' (countable plural) correctly takes 'the more'.",
+            correctFeedbackRu: "Правильно! Составное существительное 'storage capacity' остается вместе, а 'photos' (исчисляемое во множественном числе) правильно берет 'the more'.",
+            incorrectFeedback: "Try again. The modal 'can' comes before 'keep': 'you can keep'.",
+            incorrectFeedbackRu: "Попробуйте снова. Модальный глагол 'can' стоит перед 'keep': 'you can keep'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "firm's", "ultimate", "survival", "hinges", "on", "whether", "the", "loan", "is", "approved."],
-            correctAnswer: "The firm's ultimate survival hinges on whether the loan is approved.",
-            correctFeedback: "Excellent! The conditional/interrogative nominal noun option 'whether the loan is approved' matches the strict requirement of the prepositional dependency verb 'hinges on'."
+            words: ["The", "more", "we", "rely", "on", "automation,", "the", "rustier", "our", "own", "skills", "become."],
+            correctAnswer: "The more we rely on automation, the rustier our own skills become.",
+            correctFeedback: "Correct! 'Rely on' stays together as a phrasal verb, and 'rustier' is the comparative of 'rusty', used figuratively for skills that fade.",
+            correctFeedbackRu: "Правильно! 'Rely on' остается вместе как устойчивый глагольный оборот, а 'rustier' — сравнительная степень от 'rusty', употребленная в переносном смысле об угасающих навыках.",
+            incorrectFeedback: "Try again. 'Our own skills' is the subject of 'become' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Our own skills' — подлежащее для 'become' во второй части."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 9: Advanced Anaphora, Ellipsis & Substitution                             */
+/* PAGE 9: Travel & Education                                                       */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page9'] = {
-    title: "Two Comparatives Together - Advanced Anaphora, Ellipsis & Substitution",
+    title: "Two Comparatives Together - Travel & Education",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Some", "scholars", "advocate", "qualitative", "methodologies,", "whereas", "others", "do", "quantitative", "ones."],
-            correctAnswer: "Some scholars advocate qualitative methodologies, whereas others do quantitative ones.",
-            correctFeedback: "Correct! This C1 syntax coordinates clauses using the contrastive conjunction 'whereas', applying the auxiliary substitution 'do' and nominal substitution 'ones' to avoid repetition.",
-            correctFeedbackRu: "Правильно! Этот синтаксис уровня C1 координирует предложения с помощью союза контраста 'whereas', применяя вспомогательную подстановку 'do' и именную подстановку 'ones' во избежание повторений.",
-            incorrectFeedback: "Try again. Build the parallel contrastive structure using 'whereas', ensuring 'others' acts as the secondary subject and 'ones' substitutes for 'methodologies'.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте параллельную сопоставительную структуру с помощью 'whereas', следя за тем, чтобы 'others' выступало в роли подлежащего, а 'ones' заменяло 'methodologies'."
+            words: ["The", "earlier", "you", "book", "your", "flight,", "the", "cheaper", "the", "ticket", "usually", "is."],
+            correctAnswer: "The earlier you book your flight, the cheaper the ticket usually is.",
+            correctFeedback: "Correct! 'Earlier' and 'cheaper' are both regular '-er' comparatives, with 'usually' placed right before the final verb 'is'.",
+            correctFeedbackRu: "Правильно! 'Earlier' и 'cheaper' — обе правильные сравнительные формы на '-er', а 'usually' стоит непосредственно перед финальным глаголом 'is'.",
+            incorrectFeedback: "Try again. 'Usually' goes right before 'is': 'the ticket usually is'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Usually' ставится непосредственно перед 'is': 'the ticket usually is'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "first", "prototype", "failed", "miserably,", "as", "did", "the", "subsequent", "three", "iterations."],
-            correctAnswer: "The first prototype failed miserably, as did the subsequent three iterations.",
-            correctFeedback: "Perfect! Anaphoric clause substitution using 'as + auxiliary + subject' ('as did the subsequent three iterations') enforces clean cohesion by economically echoing the preceding predicate.",
-            correctFeedbackRu: "Отлично! Анафорическая подстановка предложения с использованием схемы 'as + вспомогательный глагол + подлежащее' обеспечивает чистую связность текста, лаконично повторяя предшествующее сказуемое.",
-            incorrectFeedback: "Try again. Connect the symmetrical comparative result after the comma using the structure: 'as' + past auxiliary 'did' + the plural noun subject phrase.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините симметричный результат сравнения после запятой, используя структуру: 'as' + вспомогательный глагол прошедшего времени 'did' + группа существительного-подлежащего."
+            words: ["The", "further", "you", "travel", "from", "the", "city,", "the", "quieter", "the", "villages", "become."],
+            correctAnswer: "The further you travel from the city, the quieter the villages become.",
+            correctFeedback: "Correct! 'Further' is the irregular comparative of 'far', and the prepositional phrase 'from the city' completes the first clause.",
+            correctFeedbackRu: "Правильно! 'Further' — неправильная сравнительная степень от 'far', а предложная фраза 'from the city' завершает первую часть.",
+            incorrectFeedback: "Try again. Keep 'from the city' together right after 'travel': 'you travel from the city'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'from the city' вместе сразу после 'travel': 'you travel from the city'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Should", "you", "decide", "to", "liquidate", "your", "assets,", "please", "do", "so", "discreetly."],
-            correctAnswer: "Should you decide to liquidate your assets, please do so discreetly.",
-            correctFeedback: "Excellent! The complex pro-form substitution 'do so' acts as a formal substitute for the entire preceding verb phrase action 'liquidate your assets'.",
-            correctFeedbackRu: "Великолепно! Сложная глагольная подстановка 'do so' выступает в роли официального эквивалента всего предшествующего глагольного оборота действия 'liquidate your assets'.",
-            incorrectFeedback: "Try again. Initiate with the inverted modal condition 'Should you', and ensure the polite imperative clause terminates with the cohesive token phrase 'do so discreetly'.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с инвертированного модального условия 'Should you' и убедитесь, что вежливое повелительное предложение завершается связующим оборотом 'do so discreetly'."
+            words: ["The", "more", "languages", "you", "learn,", "the", "easier", "the", "next", "one", "becomes."],
+            correctAnswer: "The more languages you learn, the easier the next one becomes.",
+            correctFeedback: "Correct! 'Languages' is a countable plural noun, correctly taking 'the more' rather than 'the many'.",
+            correctFeedbackRu: "Правильно! 'Languages' — исчисляемое существительное во множественном числе, правильно берущее 'the more', а не 'the many'.",
+            incorrectFeedback: "Try again. 'The next one' is the subject of 'becomes' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The next one' — подлежащее для 'becomes' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "gained", "access", "to", "the", "vault,", "but", "we", "are", "perplexed", "as", "to", "how."],
-            correctAnswer: "He gained access to the vault, but we are perplexed as to how.",
-            correctFeedback: "Correct! This sentence demonstrates sluicing, an advanced elliptical process where the entire complement clause following an interrogative wh-word ('how') is omitted because it is understood.",
-            correctFeedbackRu: "Правильно! Это предложение демонстрирует слуисинг (sluicing) — синтаксический эллипсис, при котором всё изъяснительное придаточное предложение после вопросительного слова ('how') опускается за ненадобностью.",
-            incorrectFeedback: "Try again. Construct the sentence so that it tapers off naturally into the complex prepositional interrogative head 'perplexed as to how'.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте предложение так, чтобы оно естественно завершалось сложным предложным вопросительным элементом 'perplexed as to how'."
+            words: ["The", "more", "you", "practise", "a", "language,", "the", "more", "fluent", "you", "become."],
+            correctAnswer: "The more you practise a language, the more fluent you become.",
+            correctFeedback: "Correct! The first 'the more' functions adverbially, while the second combines with the adjective 'fluent' to form 'the more fluent'.",
+            correctFeedbackRu: "Правильно! Первое 'the more' выступает как наречие, а второе сочетается с прилагательным 'fluent', образуя 'the more fluent'.",
+            incorrectFeedback: "Try again. 'A language' is the object of 'practise' in the first clause: 'you practise a language'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'A language' — дополнение к 'practise' в первой части: 'you practise a language'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["One", "department", "met", "the", "quota,", "but the", "other", "failed", "to", "do", "so."],
-            correctAnswer: "One department met the quota, but the other failed to do so.",
-            correctFeedback: "Perfect! Symmetrical corporate syntax contrasts two subjects. The predicate of the second clause is substituted via the uninflected infinitive pro-form phrase 'to do so'.",
-            correctFeedbackRu: "Отлично! Симметричный корпоративный синтаксис противопоставляет два подлежащих. Сказуемое второй части заменяется неизменяемой инфинитивной формой глагола 'to do so'.",
-            incorrectFeedback: "Try again. Contrast 'One department' with 'the other', and use the formal verbal substitution 'failed to do so' to truncate the sentence safely.",
-            incorrectFeedbackRu: "Попробуйте снова. Противопоставьте 'One department' словосочетанию 'the other' и используйте официальную глагольную подстановку 'failed to do so' для безопасного сокращения предложения."
+            words: ["The", "higher", "the", "mountain,", "the", "more", "breathtaking", "the", "view", "from", "the", "top."],
+            correctAnswer: "The higher the mountain, the more breathtaking the view from the top.",
+            correctFeedback: "Correct! This sentence uses the elliptical form: the verb 'is' is understood but omitted after 'the view from the top'.",
+            correctFeedbackRu: "Правильно! В этом предложении используется эллиптическая форма: глагол 'is' подразумевается, но опущен после 'the view from the top'.",
+            incorrectFeedback: "Try again. The prepositional phrase 'from the top' stays with 'the view' at the very end.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'from the top' остается вместе с 'the view' в самом конце."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "the", "metrics", "corroborate", "the", "trend,", "they", "will", "say", "so", "in", "the", "report."],
-            correctAnswer: "If the metrics corroborate the trend, they will say so in the report.",
-            correctFeedback: "Correct! The particle 'so' serves as a clausal substitute representing the nominalized objective proposition context ('that the metrics corroborate the trend') following the communication verb 'say'.",
-            correctFeedbackRu: "Правильно! Частица 'so' служит в качестве подстановки целого придаточного предложения, представляя контекст утверждения после глагола речи 'say'.",
-            incorrectFeedback: "Try again. Build the standard conditional structure first, and use 'say so' inside the main independent future clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Сначала постройте стандартную структуру условия, а внутри главного независимого предложения в будущем времени используйте сочетание 'say so'."
+            words: ["The", "more", "research", "students", "do,", "the", "deeper", "their", "understanding", "becomes."],
+            correctAnswer: "The more research students do, the deeper their understanding becomes.",
+            correctFeedback: "Correct! 'Research' is uncountable, so it takes 'the more', and 'deeper' is the comparative of the one-syllable adjective 'deep'.",
+            correctFeedbackRu: "Правильно! 'Research' неисчисляемое, поэтому берет 'the more', а 'deeper' — сравнительная степень односложного прилагательного 'deep'.",
+            incorrectFeedback: "Try again. 'Their understanding' is the subject of 'becomes' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Their understanding' — подлежащее для 'becomes' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Is", "inflation", "projected", "to", "subside?", "The", "economists", "believe", "not."],
-            correctAnswer: "Is inflation projected to subside? The economists believe not.",
-            correctFeedback: "Excellent! Negative clausal substitution using 'not' directly after cognitive verbs ('believe not') neatly avoids repeating an entire negative objective clause.",
-            correctFeedbackRu: "Великолепно! Отрицательная подстановка целого придаточного предложения с помощью 'not' сразу после когнитивных глаголов ('believe not' / 'думают, что нет') изящно избегает повторения всего отрицательного тезиса.",
-            incorrectFeedback: "Try again. Separate the query statement from the descriptive declaration, ensuring the final response uses the elliptical template 'believe not'.",
-            incorrectFeedbackRu: "Попробуйте снова. Отделите вопросительное предложение от повествовательного утверждения, следя за тем, чтобы в финальном ответе использовался эллиптический шаблон 'believe not'."
+            words: ["The", "longer", "you", "stay", "abroad,", "the", "more", "comfortable", "you", "feel", "with", "the", "culture."],
+            correctAnswer: "The longer you stay abroad, the more comfortable you feel with the culture.",
+            correctFeedback: "Correct! 'More comfortable' uses the analytical comparative because 'comfortable' has three syllables.",
+            correctFeedbackRu: "Правильно! 'More comfortable' использует аналитическую сравнительную степень, так как 'comfortable' — трехсложное прилагательное.",
+            incorrectFeedback: "Try again. The prepositional phrase 'with the culture' belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'with the culture' должна стоять в самом конце предложения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "analysts", "predicted", "a", "downturn,", "and", "a", "severe", "one", "at", "that."],
-            correctAnswer: "The analysts predicted a downturn, and a severe one at that.",
-            correctFeedback: "Perfect! The singular pronoun substitution 'one' replaces 'downturn', while the formulaic emphatic tag 'at that' introduces an additional intensifying characteristic.",
-            correctFeedbackRu: "Отлично! Местоименная подстановка единственного числа 'one' заменяет слово 'downturn', в то время как устойчивый эмфатический маркер 'at that' ('притом / к тому же') вводит дополнительную усиливающую характеристику.",
-            incorrectFeedback: "Try again. Construct the sentence so that the qualifying emphatic appendix ', and a severe one at that' hooks onto the main baseline statement tail.",
-            incorrectFeedbackRu: "Попробуйте снова. Постройте предложение так, чтобы квалифицирующее эмфатическое приложение ', and a severe one at that' цеплялось к концу главного базового утверждения."
+            words: ["The", "more", "remote", "the", "destination,", "the", "harder", "it", "is", "to", "reach."],
+            correctAnswer: "The more remote the destination, the harder it is to reach.",
+            correctFeedback: "Correct! 'The harder it is to reach' is the fixed pattern using an impersonal subject plus a to-infinitive.",
+            correctFeedbackRu: "Правильно! 'The harder it is to reach' — фиксированная модель с безличным подлежащим и инфинитивом.",
+            incorrectFeedback: "Try again. Finish with 'it is to reach' after 'the harder'.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите фразой 'it is to reach' после 'the harder'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "was", "requested", "to", "testify,", "but", "she", "adamantly", "refused", "to."],
-            correctAnswer: "She was requested to testify, but she adamantly refused to.",
-            correctFeedback: "Correct! This sentence features an example of absolute infinitive ellipsis (post-infinitive complement omission), where the bare particle 'to' is retained to represent the omitted verb 'testify'.",
-            correctFeedbackRu: "Правильно! Это предложение содержит пример абсолютного эллипсиса инфинитива, при котором оставляется голая частица 'to' для репрезентации опущенного глагола 'testify'.",
-            incorrectFeedback: "Try again. Place the adversative conjunction 'but', use the intensifying adverb 'adamantly', and truncate the syntax immediately on the infinitive particle 'to'.",
-            incorrectFeedbackRu: "Попробуйте снова. Поставьте противительный союз 'but', используйте усилительное наречие 'adamantly' и усеките синтаксическую структуру прямо на инфинитивной частице 'to'."
+            words: ["The", "better", "prepared", "students", "are,", "the", "calmer", "they", "feel", "during", "exams."],
+            correctAnswer: "The better prepared students are, the calmer they feel during exams.",
+            correctFeedback: "Correct! 'Better prepared' combines the irregular comparative 'better' with the participle adjective 'prepared'.",
+            correctFeedbackRu: "Правильно! 'Better prepared' сочетает неправильную сравнительную степень 'better' с прилагательным-причастием 'prepared'.",
+            incorrectFeedback: "Try again. The prepositional phrase 'during exams' belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Предложная фраза 'during exams' должна стоять в самом конце предложения."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "might", "have", "authorized", "the", "payout,", "but", "he", "denies", "having", "done", "so."],
-            correctAnswer: "He might have authorized the payout, but he denies having done so.",
-            correctFeedback: "Excellent! The perfect aspect pro-form verbal combination 'having done so' cleanly substitutes for the past target predicate action phrase, fulfilling C1 lexical demands."
+            words: ["The", "earlier", "students", "start", "revising,", "the", "less", "stressed", "they", "are", "before", "the", "test."],
+            correctAnswer: "The earlier students start revising, the less stressed they are before the test.",
+            correctFeedback: "Correct! 'The less' pairs with the participle adjective 'stressed', showing the negative-proportion pattern of the structure.",
+            correctFeedbackRu: "Правильно! 'The less' сочетается с прилагательным-причастием 'stressed', показывая модель обратной пропорции в этой конструкции.",
+            incorrectFeedback: "Try again. The time phrase 'before the test' belongs at the very end of the sentence.",
+            incorrectFeedbackRu: "Попробуйте снова. Обстоятельство времени 'before the test' должно стоять в самом конце предложения."
         }
     ]
 };
 
 /* =============================================================================== */
-/* PAGE 10: Advanced Structural Synthesis & Stylistic Blends                        */
+/* PAGE 10: Mixed Tenses, Modals & Nuance                                           */
 /* =============================================================================== */
 window.grammarExercises['adjectives']['two-comparatives-sentence-page10'] = {
-    title: "Two Comparatives Together - Advanced Structural Synthesis & Stylistic Blends",
+    title: "Two Comparatives Together - Mixed Tenses, Modals & Nuance",
     sentenceBuilding: [
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Had", "the", "regulators", "intervened", "sooner,", "the", "systemic", "liquidity", "crisis", "might", "have", "been", "averted."],
-            correctAnswer: "Had the regulators intervened sooner, the systemic liquidity crisis might have been averted.",
-            correctFeedback: "Correct! This advanced sentence synthesizes third conditional past counterfactual inversion ('Had the regulators...') with a passive modal perfect result predicate for maximum academic weight.",
-            correctFeedbackRu: "Правильно! Это усложненное предложение прочно синтезирует инверсию нереального условия в прошлом (Third Conditional: 'Had the regulators...') с пассивным модальным перфектным сказуемым результата.",
-            incorrectFeedback: "Try again. Initiate with the inverted condition component 'Had the regulators intervened sooner', then append the passive main clause context framework.",
-            incorrectFeedbackRu: "Попробуйте снова. Начните с компонента инвертированного условия 'Had the regulators intervened sooner', затем присоедините пассивную основу главного предложения."
+            words: ["The", "more", "thoroughly", "you", "had", "prepared,", "the", "more", "confident", "you", "would", "have", "felt", "during", "the", "interview."],
+            correctAnswer: "The more thoroughly you had prepared, the more confident you would have felt during the interview.",
+            correctFeedback: "Correct! The double comparative can combine with a past-unreal idea, using 'had prepared' and 'would have felt' to talk about a hypothetical past outcome.",
+            correctFeedbackRu: "Правильно! Двойное сравнение может сочетаться с нереальным прошлым, используя 'had prepared' и 'would have felt' для описания гипотетического результата в прошлом.",
+            incorrectFeedback: "Try again. Use the past perfect 'had prepared' in the first clause and the perfect conditional 'would have felt' in the second.",
+            incorrectFeedbackRu: "Попробуйте снова. Используйте Past Perfect 'had prepared' в первой части и Perfect Conditional 'would have felt' во второй."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "the", "archaeologists", "unearthed", "was", "a", "relic", "reputed", "to", "be", "priceless."],
-            correctAnswer: "What the archaeologists unearthed was a relic reputed to be priceless.",
-            correctFeedback: "Perfect! This blending incorporates a Wh-cleft subject structure focused on discovery, linked by 'was' to an objective reduced passive reporting participle phrase post-modifying 'relic'.",
-            correctFeedbackRu: "Отлично! Это смешение включает в себя структуру Wh-cleft подлежащего, сфокусированную на находке, связанную через 'was' с объективным сокращенным пассивным причастным оборотом сообщения, определяющим 'relic'.",
-            incorrectFeedback: "Try again. Group the pseudo-cleft front phrase together, provide the linking anchor 'was', and attach the post-modified phrase 'a relic reputed to be priceless'.",
-            incorrectFeedbackRu: "Попробуйте снова. Сгруппируйте первую часть псевдо-расщепленного предложения, укажите связующий элемент 'was' и присоедините модифицированный оборот 'a relic reputed to be priceless'."
+            words: ["The", "more", "carefully", "we", "plan", "now,", "the", "fewer", "problems", "we", "will", "face", "later."],
+            correctAnswer: "The more carefully we plan now, the fewer problems we will face later.",
+            correctFeedback: "Correct! A present-simple first clause ('we plan now') can correlate with a future second clause ('we will face later') in this structure.",
+            correctFeedbackRu: "Правильно! Первая часть в Present Simple ('we plan now') может соотноситься со второй частью в будущем времени ('we will face later') в этой конструкции.",
+            incorrectFeedback: "Try again. 'Now' ends the first clause, and 'later' ends the second: 'we plan now' / 'we will face later'.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Now' завершает первую часть, а 'later' — вторую: 'we plan now' / 'we will face later'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Under", "no", "circumstances", "should", "the", "encrypted", "servers", "be", "accessed", "without", "clearance."],
-            correctAnswer: "Under no circumstances should the encrypted servers be accessed without clearance.",
-            correctFeedback: "Excellent! The negative adverbial fronting phrase 'Under no circumstances' triggers mandatory subject-auxiliary inversion, placing the modal auxiliary 'should' before the compound passive target noun phrase.",
-            correctFeedbackRu: "Великолепно! Вынесение вперед отрицательного наречного оборота 'Under no circumstances' активирует обязательную инверсию подлежащего и вспомогательного глагола, помещая модальный глагол 'should' перед сложной пассивной группой существительного.",
-            incorrectFeedback: "Try again. Ensure the negative operator 'Under no circumstances' causes immediate structural inversion of the modal marker 'should' before the subject.",
-            incorrectFeedbackRu: "Попробуйте снова. Убедитесь, что отрицательный оператор 'Under no circumstances' вызывает немедленную структурную инверсию модального маркера 'should' перед подлежащим."
+            words: ["The", "sooner", "you", "can", "submit", "the", "report,", "the", "more", "time", "we", "will", "have", "to", "review", "it."],
+            correctAnswer: "The sooner you can submit the report, the more time we will have to review it.",
+            correctFeedback: "Correct! The modal 'can' appears in the first clause, while 'will have' in the future carries the second — the structure allows different modals and tenses in each half.",
+            correctFeedbackRu: "Правильно! Модальный глагол 'can' стоит в первой части, а 'will have' в будущем времени — во второй; структура допускает разные модальные глаголы и времена в каждой части.",
+            incorrectFeedback: "Try again. Keep the infinitive 'to review it' at the very end, following 'the more time we will have'.",
+            incorrectFeedbackRu: "Попробуйте снова. Оставьте инфинитив 'to review it' в самом конце, после 'the more time we will have'."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "board", "passed", "the", "motion,", "the", "implications", "of", "which", "are", "yet", "to", "be", "determined."],
-            correctAnswer: "The board passed the motion, the implications of which are yet to be determined.",
-            correctFeedback: "Correct! This formal blend attaches an inanimate partitive relative clause post-modifier ('the implications of which') to a main past tense statement, concluding with an aspectual infinitive.",
-            correctFeedbackRu: "Правильно! Это официальное смешение присоединяет к главному предложению в прошедшем времени неодушевленное разделительное определительное придаточное предложение ('the implications of which'), завершающееся видо-временным инфинитивом.",
-            incorrectFeedback: "Try again. Connect the parenthetical relative clause using a comma after 'the motion', introducing the evaluation with the rigid phrase 'the implications of which'.",
-            incorrectFeedbackRu: "Попробуйте снова. Присоедините пояснительное определительное придаточное с помощью запятой после 'the motion', вводя оценку устойчивым оборотом 'the implications of which'."
+            words: ["The", "more", "determined", "she", "became,", "the", "less", "anyone", "could", "stop", "her."],
+            correctAnswer: "The more determined she became, the less anyone could stop her.",
+            correctFeedback: "Correct! The modal 'could' appears in the second clause, showing the structure works naturally with past ability and possibility.",
+            correctFeedbackRu: "Правильно! Модальный глагол 'could' стоит во второй части, показывая, что структура естественно работает с выражением способности и возможности в прошлом.",
+            incorrectFeedback: "Try again. 'Anyone' is the subject of 'could stop her' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Anyone' — подлежащее для 'could stop her' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "was", "only", "by", "deploying", "capital", "that", "the", "firm", "avoided", "being", "declared", "bankrupt."],
-            correctAnswer: "It was only by deploying capital that the firm avoided being declared bankrupt.",
-            correctFeedback: "Perfect! This syntax cross-links an instrumental It-cleft framework ('It was only by...') with a past simple main active clause that requires a complex internal passive gerund complement ('being declared').",
-            correctFeedbackRu: "Отлично! Этот синтаксис перекрестно связывает инструментальную структуру It-cleft ('It was only by...') с главным предложением в Past Simple, требующим сложного внутреннего дополнения в форме пассивного герундия ('being declared').",
-            incorrectFeedback: "Try again. Follow the exact layout: It + was + only by deploying capital + that + subject + avoided + passive gerund structure.",
-            incorrectFeedbackRu: "Попробуйте снова. Следуйте точной схеме: It + was + only by deploying capital + that + подлежащее + avoided + структура пассивного герундия."
+            words: ["The", "longer", "the", "negotiations", "continued,", "the", "more", "unlikely", "a", "compromise", "seemed."],
+            correctAnswer: "The longer the negotiations continued, the more unlikely a compromise seemed.",
+            correctFeedback: "Correct! 'More unlikely' takes the analytical comparative because 'unlikely' is a multi-syllable adjective, linked by the past verb 'seemed'.",
+            correctFeedbackRu: "Правильно! 'More unlikely' использует аналитическую сравнительную степень, так как 'unlikely' — многосложное прилагательное, связанное глаголом 'seemed' в прошедшем времени.",
+            incorrectFeedback: "Try again. 'A compromise' is the subject of 'seemed' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'A compromise' — подлежащее для 'seemed' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "witness", "having", "refused", "to", "cooperate,", "the", "magistrate", "adjourned", "the", "proceedings", "indefinitely."],
-            correctAnswer: "The witness having refused to cooperate, the magistrate adjourned the proceedings indefinitely.",
-            correctFeedback: "Correct! This sentence uses an absolute clauses structure (nominative absolute). The participial phrase has its own separate internal subject noun ('The witness'), acting as an independent causal frame.",
-            correctFeedbackRu: "Правильно! Это предложение использует структуру независимого причастного оборота (nominative absolute). Причастный оборот имеет своё собственное отдельное подлежащее ('The witness'), выступая в роли независимой причинно-следственной рамки.",
-            incorrectFeedback: "Try again. Set up the absolute subject and its perfect participle 'having refused to cooperate' first, apply a comma, and append the main court action statement.",
-            incorrectFeedbackRu: "Попробуйте снова. Сначала установите обособленное подлежащее и его перфектное причастие 'having refused to cooperate', поставьте запятую и добавьте главное предложение судебного действия."
+            words: ["The", "more", "evidence", "investigators", "uncovered,", "the", "clearer", "the", "motive", "became."],
+            correctAnswer: "The more evidence investigators uncovered, the clearer the motive became.",
+            correctFeedback: "Correct! 'Evidence' is uncountable, correctly taking 'the more', and both verbs sit in the past simple to narrate a completed investigation.",
+            correctFeedbackRu: "Правильно! 'Evidence' неисчисляемое, правильно берущее 'the more', а оба глагола стоят в Past Simple, повествуя о завершенном расследовании.",
+            incorrectFeedback: "Try again. 'The motive' is the subject of 'became' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The motive' — подлежащее для 'became' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["So", "pervasive", "was", "the", "corruption", "that", "the", "entire", "administrative", "apparatus", "had", "to", "be", "overhauled."],
-            correctAnswer: "So pervasive was the corruption that the entire administrative apparatus had to be overhauled.",
-            correctFeedback: "Excellent! An emphatic 'So + adjective' fronting forces structural inversion of the linking past copula 'was', which introduces a long passive necessity results clause starting with 'that'.",
-            correctFeedbackRu: "Великолепно! Эмфатическое вынесение вперед сочетания 'So + прилагательное' вынуждает провести структурную инверсию глагола прошедшего времени 'was', который вводит развернутое придаточное следствия необходимости с 'that'."
+            words: ["The", "more", "support", "the", "community", "offers,", "the", "sooner", "the", "town", "will", "recover."],
+            correctAnswer: "The more support the community offers, the sooner the town will recover.",
+            correctFeedback: "Correct! 'Support' is uncountable, taking 'the more', while the future 'will recover' expresses a predicted outcome.",
+            correctFeedbackRu: "Правильно! 'Support' неисчисляемое, берет 'the more', а будущее время 'will recover' выражает прогнозируемый результат.",
+            incorrectFeedback: "Try again. 'The town' is the subject of 'will recover' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'The town' — подлежащее для 'will recover' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "arbitrator", "strongly", "recommended", "that", "the", "disputed", "territory", "be", "declared", "a", "neutral", "buffer."],
-            correctAnswer: "The arbitrator strongly recommended that the disputed territory be declared a neutral buffer.",
-            correctFeedback: "Perfect! The matrix verb of official advice ('recommended') triggers a formal mandative subjunctive nominal clause, which enforces the uninflected passive predicate root layout 'be declared'.",
-            correctFeedbackRu: "Отлично! Главный глагол официальной рекомендации ('recommended') запускает сослагательное наклонение (mandative subjunctive), которое предписывает неизменяемую пассивную форму сказуемого 'be declared'.",
-            incorrectFeedback: "Try again. Avoid utilizing past indicative conversions like 'was declared' or auxiliary substitutions like 'should be declared' inside the formal C1 subjunctive clause.",
-            incorrectFeedbackRu: "Попробуйте снова. Избегайте использования форм изъявительного наклонения прошедшего времени вроде 'was declared' или вспомогательных замен вроде 'should be declared' внутри официального придаточного предложения."
+            words: ["The", "more", "anxious", "he", "grew,", "the", "more", "mistakes", "he", "seemed", "to", "make."],
+            correctAnswer: "The more anxious he grew, the more mistakes he seemed to make.",
+            correctFeedback: "Correct! 'Seemed to make' shows the second clause can use a semi-modal verb pattern ('seem to') instead of a simple past verb.",
+            correctFeedbackRu: "Правильно! 'Seemed to make' показывает, что во второй части может использоваться полумодальная конструкция ('seem to') вместо простого глагола в прошедшем времени.",
+            incorrectFeedback: "Try again. Finish with 'seemed to make' after 'he', keeping the infinitive pattern intact.",
+            incorrectFeedbackRu: "Попробуйте снова. Завершите фразой 'seemed to make' после 'he', сохранив инфинитивную модель."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Not", "until", "the", "classified", "archives", "were", "opened", "did", "the", "historians", "comprehend", "the", "conspiracy."],
-            correctAnswer: "Not until the classified archives were opened did the historians comprehend the conspiracy.",
-            correctFeedback: "Correct! The restrictive negative temporal block 'Not until...' leaves its immediate background time passive clause intact but forces negative operator inversion ('did the historians comprehend') in the principal independent clause.",
-            correctFeedbackRu: "Правильно! Ограничительный отрицательный временной блок 'Not until...' оставляет сопутствующее пассивное придаточное времени нетронутым, но вызывает обязательную инверсию оператора прошедшего времени ('did the historians comprehend') в главном предложении.",
-            incorrectFeedback: "Try again. Keep the initial 'archives were opened' clause in its standard voice order, but invert the second half by placing the auxiliary 'did' before 'the historians'.",
-            incorrectFeedbackRu: "Попробуйте снова. Оставьте первую часть 'archives were opened' в стандартном порядке залога, но инверсируйте вторую половину, поставив вспомогательный глагол 'did' перед словосочетанием 'the historians'."
+            words: ["The", "higher", "inflation", "rises,", "the", "more", "cautious", "consumers", "are", "likely", "to", "become."],
+            correctAnswer: "The higher inflation rises, the more cautious consumers are likely to become.",
+            correctFeedback: "Correct! 'Are likely to become' is a modal-like phrase expressing probability, showing the structure's flexibility with complex predicates.",
+            correctFeedbackRu: "Правильно! 'Are likely to become' — модальноподобная фраза, выражающая вероятность, демонстрирующая гибкость структуры со сложными сказуемыми.",
+            incorrectFeedback: "Try again. 'Consumers' is the subject of 'are likely to become' in the second clause.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Consumers' — подлежащее для 'are likely to become' во второй части."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "contractors", "denied", "the", "allegations,", "but", "subsequent", "structural", "audits", "proved", "them", "to", "have", "been", "negligent."],
-            correctAnswer: "The contractors denied the allegations, but subsequent structural audits proved them to have been negligent.",
-            correctFeedback: "Excellent! The final closing sentence features a coordinate structure where the active verb 'proved' governs an object-plus-infinitive complement layout featuring a perfect active analytical infinitive chain ('to have been negligent').",
-            correctFeedbackRu: "Великолепно! Финальное замыкающее предложение имеет сложносочиненную структуру, где активный глагол 'proved' управляет объектно-инфинитивным дополнением, содержащим перфектную аналитическую цепочку инфинитива ('to have been negligent')."
+            words: ["The", "more", "we", "understand", "about", "the", "brain,", "the", "more", "mysterious", "it", "seems", "to", "become."],
+            correctAnswer: "The more we understand about the brain, the more mysterious it seems to become.",
+            correctFeedback: "Correct! This final sentence layers 'seems to become' after 'the more mysterious', combining a comparative adjective with a two-verb chain for a nuanced, C1-level effect.",
+            correctFeedbackRu: "Правильно! В этом заключительном предложении после 'the more mysterious' используется цепочка 'seems to become', сочетающая сравнительное прилагательное с двумя глаголами для тонкого эффекта уровня C1.",
+            incorrectFeedback: "Try again. Keep 'about the brain' together after 'understand', and finish with 'it seems to become'.",
+            incorrectFeedbackRu: "Попробуйте снова. Держите 'about the brain' вместе после 'understand' и завершите фразой 'it seems to become'."
         }
     ]
 };

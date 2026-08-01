@@ -16,13 +16,13 @@ window.grammarExercises['modals']['making-predictions-page1'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "Given the aggressive fiscal tightening, asset prices are _____ to experience a temporary correction next quarter.",
+            sentence: "The central bank has already locked in three consecutive rate hikes, so asset prices are _____ to experience a correction next quarter — the outcome is no longer in question.",
             options: ["bound", "likely", "due", "about"],
             correctAnswer: 0,
-            correctFeedback: "Perfect! 'Are bound to' indicates a strong prediction based on inevitable logical certainty or clear economic trends.",
-            correctFeedbackRu: "Отлично! Конструкция 'Are bound to' указывает на высокую степень уверенности в прогнозе на основе логической неизбежности.",
-            incorrectFeedback: "Try again. While 'likely' fits structurally, 'bound to' is stronger and specifically expresses inevitable logical certainty dictated by the aggressive policy mentioned.",
-            incorrectFeedbackRu: "Попробуйте еще раз. Хотя 'likely' подходит грамматически, 'bound to' выражает неизбежную логическую уверенность, продиктованную жесткой политикой."
+            correctFeedback: "Perfect! 'Are bound to' expresses near-certainty grounded in a cause that has already been fixed, matching the sentence's own claim that the outcome is 'no longer in question'.",
+            correctFeedbackRu: "Отлично! Конструкция 'Are bound to' выражает почти стопроцентную уверенность, основанную на уже зафиксированной причине, что соответствует словам 'the outcome is no longer in question'.",
+            incorrectFeedback: "Try again. The closing clause 'the outcome is no longer in question' rules out the hedged probability of 'likely'. 'Due' would require a fixed calendar date rather than the loose 'next quarter', and 'about' implies an event happening right now, not next quarter. Only 'bound' captures logical inevitability.",
+            incorrectFeedbackRu: "Попробуйте еще раз. Заключительная фраза 'the outcome is no longer in question' исключает менее уверенное 'likely'. 'Due' потребовало бы точной календарной даты, а не расплывчатого 'next quarter', а 'about' подразумевает событие прямо сейчас, а не в следующем квартале. Только 'bound' передает логическую неизбежность."
         },
         {
             question: "Choose the correct form:",
@@ -548,13 +548,13 @@ window.grammarExercises['modals']['making-predictions-page5'] = {
         {
             question: "Choose the correct form:",
             questionRu: "Выберите правильную форму:",
-            sentence: "Without substantial venture injections, the independent satellite venture _____ achieve orbital deployment.",
+            sentence: "Without substantial venture injections, the independent satellite venture _____ achieving orbital deployment.",
             options: ["stands little chance of", "is not bound to", "scarcely to", "will have"],
             correctAnswer: 0,
-            correctFeedback: "Excellent! The idiomatic C1 configuration 'stands little chance of' requires a gerund object ('achieving/deploying') or noun context.",
-            correctFeedbackRu: "Отлично! Идиоматическая конфигурация C1 'stands little chance of' требует после себя существительного или герундиального контекста.",
-            incorrectFeedback: "Try again. The syntax allows 'stands little chance of' when combined with the complex noun phrase context. Let's look closely at standard negative predictions.",
-            incorrectFeedbackRu: "Попробуйте еще раз. Контекст предложения и синтаксис поддерживают оборот 'stands little chance of' для выражения малых шансов."
+            correctFeedback: "Excellent! The idiomatic C1 phrase 'stands little chance of' is followed by a gerund ('achieving'), and it perfectly predicts failure when funding is absent.",
+            correctFeedbackRu: "Отлично! Идиоматическое выражение 'stands little chance of' требует после себя герундия ('achieving') и точно передает прогноз неудачи при отсутствии финансирования.",
+            incorrectFeedback: "Try again. 'Is not bound to' only cancels certainty rather than predicting outright failure; 'scarcely to' is not a valid grammatical pattern; 'will have' needs a past participle. Only 'stands little chance of' correctly precedes the gerund 'achieving'.",
+            incorrectFeedbackRu: "Попробуйте еще раз. 'Is not bound to' лишь снимает уверенность, но не прогнозирует прямую неудачу; 'scarcely to' — не существующая грамматическая модель; после 'will have' нужно причастие прошедшего времени. Только 'stands little chance of' грамматически верно сочетается с герундием 'achieving'."
         },
         {
             question: "Choose the correct form:",
@@ -877,7 +877,7 @@ window.grammarExercises['modals']['making-predictions-page8'] = {
             correctAnswer: 0,
             correctFeedback: "Excellent! The continuous time marker 'all week' combined with a future expectation demands the Future Continuous 'will be'.",
             correctFeedbackRu: "Отлично! Временной маркер длительности 'all week' в сочетании с будущим ожиданием требует формы Future Continuous 'will be'.",
-            incorrectFeedback: "Try again. 'Bound to be' lacks the vital auxiliary verb 'are'. 'Will be' forms a syntactчески perfect progressive future forecast.",
+            incorrectFeedback: "Try again. 'Bound to be' lacks the vital auxiliary verb 'are'. 'Will be' forms a syntactically perfect progressive future forecast.",
             incorrectFeedbackRu: "Попробуйте еще раз. Выражению 'Bound to be' не хватает вспомогательного глагола 'are'. 'Will be' образует синтаксически верную форму."
         },
         {
@@ -1067,7 +1067,7 @@ window.grammarExercises['modals']['making-predictions-page9'] = {
         },
         {
             question: "Choose the correct form:",
-            questionRu: "берите правильную форму:",
+            questionRu: "Выберите правильную форму:",
             sentence: "By the time you complete your advanced certification, you _____ mastered the complexities of macro-forecasting.",
             options: ["will have", "will be", "are to", "due to"],
             correctAnswer: 0,
@@ -1327,15 +1327,15 @@ window.grammarExercises['modals']['making-predictions-gap-page2'] = {
     title: "Making Predictions - Probability & Expectation",
     fillGaps: [
         {
-            question: "Complete the sentence predicting a logical outcome based on normal conditions:",
-            questionRu: "Заполните предложение, прогнозируя логический исход на основе нормальных условий:",
-            sentence: "If the logistical pipeline remains stable, the new product line ____ to hit shelves by late spring.",
+            question: "Complete the sentence predicting an officially fixed schedule:",
+            questionRu: "Заполните предложение, прогнозируя официально зафиксированное расписание:",
+            sentence: "According to the official launch calendar published this morning, the new product line ____ to hit shelves by late spring.",
             correctAnswer: "is",
             options: ["is", "should", "ought", "will"],
-            correctFeedback: "Correct! 'Is likely to' or 'is expected to' matches the structure, but here 'is' forms the passive/adjectival catenative structure with 'likely' understood or required by the infinitive pattern.",
-            correctFeedbackRu: "Правильно! В данном случае глагол 'is' формирует структуру предикативного прилагательного/пассива, указывая на ожидаемое состояние перед 'to'.",
-            incorrectFeedback: "Try again. Notice the following 'to' particle, which rules out bare modals like 'should' or 'will'.",
-            incorrectFeedbackRu: "Попробуйте снова. Обратите внимание на частицу 'to', которая исключает чистые модальные глаголы вроде 'should' или 'will'."
+            correctFeedback: "Correct! The formal 'be + to-infinitive' structure ('is to hit') is reserved for fixed, official schedules and plans, exactly matching the phrase 'according to the official launch calendar'.",
+            correctFeedbackRu: "Правильно! Формальная структура 'be + to-infinitive' ('is to hit') используется для фиксированных официальных расписаний и планов, что точно соответствует фразе 'according to the official launch calendar'.",
+            incorrectFeedback: "Try again. 'Should' and 'will' are bare modals and cannot be followed by 'to'. 'Ought to' is grammatically possible, but it expresses a general expectation, not a fixed plan drawn from an official calendar — only 'is' captures that specific formal schedule meaning.",
+            incorrectFeedbackRu: "Попробуйте снова. 'Should' и 'will' — голые модальные глаголы и не сочетаются с частицей 'to'. 'Ought to' грамматически возможно, но выражает общее ожидание, а не фиксированный план из официального календаря — только 'is' передает это конкретное значение официального расписания."
         },
         {
             question: "Complete the sentence to make a prediction based on standard expectations:",
