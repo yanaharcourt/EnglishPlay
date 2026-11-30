@@ -2898,7 +2898,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["reshape", "industry.", "the", "board", "would", "strategy", "that", "the", "Little", "did", "know", "approved"],
+            words: ["Little", "did", "the", "board", "know", "that", "the", "strategy", "approved", "would", "reshape", "the", "industry."],
             correctAnswer: "Little did the board know that the strategy approved would reshape the industry.",
             correctFeedback: "Perfect! 'Little did + subject + bare infinitive' is a formal negative inversion requiring 'would' in the subordinate clause to express a future destiny from a past viewpoint.",
             correctFeedbackRu: "Отлично! 'Little did + подлежащее + голый инфинитив' — это формальная инверсия, требующая глагола 'would' в придаточном предложении для выражения будущего предназначения с точки зрения прошлого.",
@@ -2919,7 +2919,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["intervened.", "deliver", "The", "was", "the", "keynote", "about", "crisis", "dean", "to", "before"],
+            words: ["The", "dean", "was", "about", "to", "deliver", "the", "keynote", "before", "the", "crisis", "intervened."],
             correctAnswer: "The dean was about to deliver the keynote before the crisis intervened.",
             correctFeedback: "Perfect! 'Was/were about to + infinitive' signifies an event that was on the absolute threshold of immediate execution right before an unpredicted past interruption.",
             correctFeedbackRu: "Отлично! 'Was/were about to + инфинитив' означает событие, находившееся на пороге немедленного выполнения прямо перед непредвиденным прерыванием в прошлом.",
@@ -2929,7 +2929,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["alter", "findings", "the", "findings.", "She", "her", "would", "assured", "that", "mentor"],
+            words: ["She", "assured", "her", "mentor", "that", "the", "findings", "would", "alter", "the", "industry."],
             correctAnswer: "She assured her mentor that the findings would alter the industry.",
             correctFeedback: "Perfect! 'Would' functions as the past future projection of 'will' within indirect reporting clauses following past-tense matrix verbs of assurance.",
             correctFeedbackRu: "Отлично! 'Would' функционирует как проекция будущего времени для 'will' в косвенной речи после главных глаголов заверения в прошедшем времени.",
@@ -2959,7 +2959,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["resigned.", "The", "to", "reorganize", "department", "was", "the", "chair", "before", "she"],
+            words: ["The", "department", "was", "to", "reorganize", "the", "files", "before", "the", "chair", "resigned."],
             correctAnswer: "The department was to reorganize the files before the chair resigned.",
             correctFeedback: "Perfect! 'Was to' accurately portrays an official administrative mandate or scheduled structural program operating within a past legal context.",
             correctFeedbackRu: "Отлично! 'Was to' точно описывает официальный административный мандат или запланированную структурную программу, действующую в контексте прошлого.",
@@ -2969,7 +2969,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["hostile", "takeover.", "The", "were", "to", "conglomerate", "about", "launch", "executives", "a"],
+            words: ["The", "executives", "were", "about", "to", "launch", "a", "hostile", "takeover."],
             correctAnswer: "The executives were about to launch a hostile takeover.",
             correctFeedback: "Perfect! 'Were about to' perfectly agrees with the plural subject 'executives', framing an business maneuver that was on the absolute verge of occurring.",
             correctFeedbackRu: "Отлично! 'Were about to' идеально согласуется со множественным числом подлежащего 'executives', оформляя бизнес-маневр, находившийся на грани реализации.",
@@ -2989,7 +2989,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page1'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "the", "compliance", "policy", "knew", "directors", "would", "auditors", "that", "enforce"],
+            words: ["The", "auditors", "knew", "that", "the", "directors", "would", "enforce", "the", "compliance", "policy."],
             correctAnswer: "The auditors knew that the directors would enforce the compliance policy.",
             correctFeedback: "Perfect! 'Would' indicates the certain future enforcement of a policy from the past perspective of the cognizing subject ('auditors').",
             correctFeedbackRu: "Отлично! 'Would' указывает на определенное будущее исполнение политики с точки зрения познающего субъекта в прошлом ('auditors').",
@@ -3008,7 +3008,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "CFO", "restructure", "recession.", "intended", "The", "assets", "would", "knew", "that"],
+            words: ["The", "CFO", "knew", "that", "the", "recession", "would", "restructure", "the", "assets."],
             correctAnswer: "The CFO knew that the recession would restructure the assets.",
             correctFeedback: "Perfect! 'Would' functions as the past-tense analog of 'will' to predict macroeconomic effects within reported mental states.",
             correctFeedbackRu: "Отлично! 'Would' функционирует как аналог 'will' в прошедшем времени для прогнозирования макроэкономических эффектов внутри придаточных предложений.",
@@ -3028,7 +3028,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "conglomerate", "bankruptcy.", "was", "about", "to", "declare", "The", "filing", "before"],
+            words: ["the", "conglomerate", "bankruptcy", "was", "about", "to", "declare", "The", "filing.", "before"],
             correctAnswer: "The conglomerate was about to declare bankruptcy before the filing.",
             correctFeedback: "Perfect! 'Was about to' outlines an imminent fiscal event that was conceptually interrupted or modified right at the deadline threshold.",
             correctFeedbackRu: "Отлично! 'Was about to' описывает неизбежное финансовое событие, которое было прервано или изменено прямо на пороге дедлайна.",
@@ -3038,7 +3038,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["firm", "predicted", "rebranding", "the", "that", "campaign", "Analysts", "would", "save"],
+            words: ["Analysts", "predicted", "that", "the", "rebranding", "campaign", "would", "save", "the", "firm."],
             correctAnswer: "Analysts predicted that the rebranding campaign would save the firm.",
             correctFeedback: "Perfect! Expert market predictions in narrative text require 'would' to convey the future-oriented expectations of those analysts in the past.",
             correctFeedbackRu: "Отлично! Экспертные прогнозы рынка в повествовательном тексте требуют глагола 'would' для передачи будущих ожиданий этих аналитиков в прошлом.",
@@ -3048,7 +3048,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["going", "to", "liquidate", "The", "was", "subsidiary", "holdings.", "its", "partners", "were"],
+            words: ["The", "partners", "were", "going", "to", "liquidate", "the", "subsidiary", "holdings."],
             correctAnswer: "The partners were going to liquidate the subsidiary holdings.",
             correctFeedback: "Perfect! 'Were going to' maintains agreement with the plural noun 'partners' and indicates a calculated commercial intention that was subsequently reviewed.",
             correctFeedbackRu: "Отлично! 'Were going to' сохраняет согласование с существительным во множественном числе 'partners' и указывает на осознанное коммерческое намерение, которое впоследствии было пересмотрено.",
@@ -3058,7 +3058,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "auditors", "verify", "the", "transactions", "were", "to", "accounts.", "before", "the", "closed"],
+            words: ["The", "auditors", "verify", "the", "transactions", "were", "to", "accounts", "before", "the", "closed."],
             correctAnswer: "The auditors were to verify the transactions before the accounts closed.",
             correctFeedback: "Perfect! 'Were to' denotes a strict professional obligation or systemic verification sequence scheduled for the auditors before the financial close.",
             correctFeedbackRu: "Отлично! 'Were to' обозначает строгое профессиональное обязательство или системную последовательность верификации, запланированную для аудиторов до закрытия счетов.",
@@ -3078,7 +3078,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page2'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["would", "the", "executives", "believed", "The", "tariffs", "protect", "revenue.", "that"],
+            words: ["The", "executives", "believed", "that", "the", "tariffs", "would", "protect", "the", "revenue."],
             correctAnswer: "The executives believed that the tariffs would protect the revenue.",
             correctFeedback: "Perfect! 'Would' functions as the past prospective modal expressing corporate expectations or economic safety beliefs following the main verb 'believed'.",
             correctFeedbackRu: "Отлично! 'Would' функционирует как модальный глагол проспективного будущего времени в прошлом, выражая корпоративные ожидания или убеждения после глагола 'believed'.",
@@ -3316,7 +3316,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page4'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["instruments", "were", "about", "to", "trigger", "shutdown", "override.", "before", "the", "manual", "The"],
+            words: ["The", "instruments", "were", "about", "to", "trigger", "the", "shutdown", "before", "the", "manual", "override."],
             correctAnswer: "The instruments were about to trigger the shutdown before the manual override.",
             correctFeedback: "Perfect! 'Were about to' maps the immediate proximal threat of automated mechanics right before a physical manual intervention halted the sequence.",
             correctFeedbackRu: "Отлично! 'Were about to' отображает непосредственную угрозу со стороны автоматики прямо перед тем, как ручное вмешательство остановило процесс.",
@@ -3484,7 +3484,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page6'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["this", "rejected", "manuscript", "would", "become", "a", "masterpiece.", "playwright", "know", "that", "Little", "did", "the", "young"],
+            words: ["Little", "did", "the", "young", "playwright", "know", "that", "his", "rejected", "manuscript", "would", "become", "a", "masterpiece."],
             correctAnswer: "Little did the young playwright know that his rejected manuscript would become a masterpiece.",
             correctFeedback: "Perfect! The stylized inversion setup works with the prospective narrative modal 'would' to track long-term artistic destiny following critical failure.",
             correctFeedbackRu: "Отлично! Стилизованная структура инверсии работает с проспективным повествовательным модальным глаголом 'would' для отслеживания долгосрочной художественной судьбы после критической неудачи.",
@@ -3633,7 +3633,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page7'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Commentators", "predicted", "that", "the", "platform", "would", "decimate", "bookstores.", "The"],
+            words: ["Commentators", "predicted", "that", "the", "platform", "would", "decimate", "bookstores."],
             correctAnswer: "Commentators predicted that the platform would decimate bookstores.",
             correctFeedback: "Perfect! Macroeconomic industry forecasts concerning technology disruption parameters require 'would' to express expert projections.",
             correctFeedbackRu: "Отлично! Макроэкономические прогнозы отрасли, касающиеся параметров технологического прорыва, требуют 'would' для выражения экспертных оценок.",
@@ -3732,7 +3732,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page8'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["forces", "were", "to", "cross", "the", "Rubicon", "solstice.", "before", "the", "imperial", "that", "forces", "decree", "royal", "by", "ordered", "was", "It"],
+            words: ["It", "was", "ordered", "by", "royal", "decree", "that", "the", "imperial", "forces", "were", "to", "cross", "the", "Rubicon", "before", "the", "solstice."],
             correctAnswer: "It was ordered by royal decree that the imperial forces were to cross the Rubicon before the solstice.",
             correctFeedback: "Perfect! 'Were to cross' establishes an absolute administrative sovereign obligation placed over plural active armies in classical narrative frameworks.",
             correctFeedbackRu: "Отлично! 'Were to cross' устанавливает абсолютное административное суверенное обязательство, возложенное на армии в рамках классического повествования.",
@@ -3851,7 +3851,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page9'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Nautical", "engineers", "predicted", "that", "the", "hull", "would", "increase", "speed.", "The"],
+            words: ["Nautical", "engineers", "predicted", "that", "the", "hull", "would", "increase", "speed."],
             correctAnswer: "Nautical engineers predicted that the hull would increase speed.",
             correctFeedback: "Perfect! Hydrodynamic calculations or physical performance predictions evaluated from past technical positions take the 'would + verb' prospective shape.",
             correctFeedbackRu: "Отлично! Гидродинамические расчеты или прогнозы физической производительности, оцениваемые из прошлых технических позиций, принимают форму 'would + глагол'.",
@@ -3880,7 +3880,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page10'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "the", "findings", "withdrew", "was", "publish", "going", "manuscript.", "to", "researcher", "before", "The"],
+            words: ["The", "researcher", "was", "going", "to", "publish", "the", "findings", "before", "she", "withdrew", "the", "manuscript."],
             correctAnswer: "The researcher was going to publish the findings before she withdrew the manuscript.",
             correctFeedback: "Perfect! 'Was going to' defines a single scholar's intended academic publication plan that was abandoned following a sudden conscious withdrawal step.",
             correctFeedbackRu: "Отлично! 'Was going to' определяет запланированное академическое намерение исследователя, от которого отказались после внезапного осознанного отзыва рукописи.",
@@ -3940,7 +3940,7 @@ window.grammarExercises['future-tenses']['future-in-the-past-sentence-page10'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "the", "directors", "were", "about", "to", "seal", "the", "laboratory", "contamination.", "before", "The"],
+            words: ["The", "directors", "were", "about", "to", "seal", "the", "laboratory", "before", "the", "contamination."],
             correctAnswer: "The directors were about to seal the laboratory before the contamination.",
             correctFeedback: "Perfect! 'Were about to' guarantees absolute morphosyntactic balance for multiple management agents working right at a bio-containment system edge.",
             correctFeedbackRu: "Отлично! 'Were about to' гарантирует абсолютное морфосинтаксическое соответствие для нескольких ответственных лиц, работавших прямо на пороге биологической изоляции.",

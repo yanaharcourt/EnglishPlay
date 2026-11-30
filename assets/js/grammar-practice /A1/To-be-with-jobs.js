@@ -2923,7 +2923,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "a", "student"],
+            words: ["I", "am", "a", "student."],
             correctAnswer: "I am a student.",
             correctFeedback: "Excellent! 'I am a student' is correct. Perfect student statement!",
             correctFeedbackRu: "Отлично! 'I am a student' верно. Идеальное утверждение о студенте!",
@@ -2933,7 +2933,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "a", "driver"],
+            words: ["he", "is", "a", "driver."],
             correctAnswer: "He is a driver.",
             correctFeedback: "Great! 'He is a driver' is correct. Perfect driving job statement!",
             correctFeedbackRu: "Отлично! 'He is a driver' верно. Идеальное утверждение о работе водителя!",
@@ -2943,7 +2943,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "farmers"],
+            words: ["they", "are", "farmers."],
             correctAnswer: "They are farmers.",
             correctFeedback: "Perfect! 'They are farmers' is correct. Excellent farming statement!",
             correctFeedbackRu: "Идеально! 'They are farmers' верно. Отличное утверждение о фермерстве!",
@@ -2953,7 +2953,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "cooks"],
+            words: ["we", "are", "cooks."],
             correctAnswer: "We are cooks.",
             correctFeedback: "Excellent! 'We are cooks' is correct. Great cooking job statement!",
             correctFeedbackRu: "Отлично! 'We are cooks' верно. Отличное утверждение о работе поваров!",
@@ -2963,7 +2963,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "a", "singer"],
+            words: ["you", "are", "a", "singer."],
             correctAnswer: "You are a singer.",
             correctFeedback: "Great job! 'You are a singer' is correct. Perfect music career statement!",
             correctFeedbackRu: "Отличная работа! 'You are a singer' верно. Идеальное утверждение о музыкальной карьере!",
@@ -2973,7 +2973,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "a", "cleaner"],
+            words: ["she", "is", "a", "cleaner."],
             correctAnswer: "She is a cleaner.",
             correctFeedback: "Perfect! 'She is a cleaner' is correct. Excellent cleaning job statement!",
             correctFeedbackRu: "Идеально! 'She is a cleaner' верно. Отличное утверждение о работе уборщицы!",
@@ -2993,7 +2993,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "a", "painter"],
+            words: ["he", "is", "a", "painter."],
             correctAnswer: "He is a painter.",
             correctFeedback: "Great! 'He is a painter' is correct. Perfect artistic job statement!",
             correctFeedbackRu: "Отлично! 'He is a painter' верно. Идеальное утверждение о художественной работе!",
@@ -3003,7 +3003,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "workers"],
+            words: ["they", "are", "workers."],
             correctAnswer: "They are workers.",
             correctFeedback: "Perfect! 'They are workers' is correct. Excellent worker statement!",
             correctFeedbackRu: "Идеально! 'They are workers' верно. Отличное утверждение о рабочих!",
@@ -3022,7 +3022,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "office", "is", "big"],
+            words: ["the", "office", "is", "big."],
             correctAnswer: "The office is big.",
             correctFeedback: "Perfect! 'The office is big' is correct. Great workplace description!",
             correctFeedbackRu: "Идеально! 'The office is big' верно. Отличное описание рабочего места!",
@@ -3032,7 +3032,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "busy", "today"],
+            words: ["I", "am", "busy", "today."],
             correctAnswer: "I am busy today.",
             correctFeedback: "Excellent! 'I am busy today' is correct. Perfect busy statement!",
             correctFeedbackRu: "Отлично! 'I am busy today' верно. Идеальное утверждение о занятости!",
@@ -3042,7 +3042,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "at", "work"],
+            words: ["she", "is", "at", "work."],
             correctAnswer: "She is at work.",
             correctFeedback: "Great! 'She is at work' is correct. Perfect location statement!",
             correctFeedbackRu: "Отлично! 'She is at work' верно. Идеальное утверждение о местонахождении!",
@@ -3052,7 +3052,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "happy", "here"],
+            words: ["we", "are", "happy", "here."],
             correctAnswer: "We are happy here.",
             correctFeedback: "Perfect! 'We are happy here' is correct. Excellent happiness statement!",
             correctFeedbackRu: "Идеально! 'We are happy here' верно. Отличное утверждение о счастье!",
@@ -3062,7 +3062,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "job", "is", "easy"],
+            words: ["the", "job", "is", "easy."],
             correctAnswer: "The job is easy.",
             correctFeedback: "Excellent! 'The job is easy' is correct. Great job description!",
             correctFeedbackRu: "Отлично! 'The job is easy' верно. Отличное описание работы!",
@@ -3072,7 +3072,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "late", "today"],
+            words: ["you", "are", "late", "today."],
             correctAnswer: "You are late today.",
             correctFeedback: "Great job! 'You are late today' is correct. Perfect timing statement!",
             correctFeedbackRu: "Отличная работа! 'You are late today' верно. Идеальное утверждение о времени!",
@@ -3082,7 +3082,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "tired", "now"],
+            words: ["he", "is", "tired", "now."],
             correctAnswer: "He is tired now.",
             correctFeedback: "Perfect! 'He is tired now' is correct. Excellent tiredness statement!",
             correctFeedbackRu: "Идеально! 'He is tired now' верно. Отличное утверждение об усталости!",
@@ -3092,7 +3092,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "free", "tomorrow"],
+            words: ["they", "are", "free", "tomorrow."],
             correctAnswer: "They are free tomorrow.",
             correctFeedback: "Excellent! 'They are free tomorrow' is correct. Great availability statement!",
             correctFeedbackRu: "Отлично! 'They are free tomorrow' верно. Отличное утверждение о доступности!",
@@ -3102,7 +3102,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "shop", "is", "open"],
+            words: ["the", "shop", "is", "open."],
             correctAnswer: "The shop is open.",
             correctFeedback: "Great! 'The shop is open' is correct. Perfect shop status statement!",
             correctFeedbackRu: "Отлично! 'The shop is open' верно. Идеальное утверждение о статусе магазина!",
@@ -3112,7 +3112,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "ready", "now"],
+            words: ["I", "am", "ready", "now."],
             correctAnswer: "I am ready now.",
             correctFeedback: "Perfect! 'I am ready now' is correct. Excellent readiness statement!",
             correctFeedbackRu: "Идеально! 'I am ready now' верно. Отличное утверждение о готовности!",
@@ -3141,7 +3141,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["are", "you", "a", "teacher", "?"],
+            words: ["are", "you", "a", "teacher?"],
             correctAnswer: "Are you a teacher?",
             correctFeedback: "Excellent! 'Are you a teacher?' is correct. Perfect teaching question!",
             correctFeedbackRu: "Отлично! 'Are you a teacher?' верно. Идеальный вопрос об учителе!",
@@ -3151,7 +3151,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["is", "he", "a", "doctor", "?"],
+            words: ["is", "he", "a", "doctor?"],
             correctAnswer: "Is he a doctor?",
             correctFeedback: "Great! 'Is he a doctor?' is correct. Perfect medical question!",
             correctFeedbackRu: "Отлично! 'Is he a doctor?' верно. Идеальный медицинский вопрос!",
@@ -3161,7 +3161,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["are", "they", "students", "?"],
+            words: ["are", "they", "students?"],
             correctAnswer: "Are they students?",
             correctFeedback: "Perfect! 'Are they students?' is correct. Excellent student question!",
             correctFeedbackRu: "Идеально! 'Are they students?' верно. Отличный вопрос о студентах!",
@@ -3171,7 +3171,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["are", "we", "workers", "?"],
+            words: ["are", "we", "workers?"],
             correctAnswer: "Are we workers?",
             correctFeedback: "Excellent! 'Are we workers?' is correct. Great worker question!",
             correctFeedbackRu: "Отлично! 'Are we workers?' верно. Отличный вопрос о рабочих!",
@@ -3181,7 +3181,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["is", "the", "manager", "busy", "?"],
+            words: ["is", "the", "manager", "busy?"],
             correctAnswer: "Is the manager busy?",
             correctFeedback: "Great job! 'Is the manager busy?' is correct. Perfect manager question!",
             correctFeedbackRu: "Отличная работа! 'Is the manager busy?' верно. Идеальный вопрос о менеджере!",
@@ -3191,7 +3191,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["are", "you", "ready", "?"],
+            words: ["are", "you", "ready?"],
             correctAnswer: "Are you ready?",
             correctFeedback: "Perfect! 'Are you ready?' is correct. Excellent readiness question!",
             correctFeedbackRu: "Идеально! 'Are you ready?' верно. Отличный вопрос о готовности!",
@@ -3201,7 +3201,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["is", "she", "at", "home", "?"],
+            words: ["is", "she", "at", "home?"],
             correctAnswer: "Is she at home?",
             correctFeedback: "Excellent! 'Is she at home?' is correct. Great location question!",
             correctFeedbackRu: "Отлично! 'Is she at home?' верно. Отличный вопрос о местонахождении!",
@@ -3211,7 +3211,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["are", "the", "shops", "open", "?"],
+            words: ["are", "the", "shops", "open?"],
             correctAnswer: "Are the shops open?",
             correctFeedback: "Great! 'Are the shops open?' is correct. Perfect shop question!",
             correctFeedbackRu: "Отлично! 'Are the shops open?' верно. Идеальный вопрос о магазинах!",
@@ -3221,7 +3221,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["is", "he", "happy", "?"],
+            words: ["is", "he", "happy?"],
             correctAnswer: "Is he happy?",
             correctFeedback: "Perfect! 'Is he happy?' is correct. Excellent happiness question!",
             correctFeedbackRu: "Идеально! 'Is he happy?' верно. Отличный вопрос о счастье!",
@@ -3240,7 +3240,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "not", "a", "pilot"],
+            words: ["I", "am", "not", "a", "pilot."],
             correctAnswer: "I am not a pilot.",
             correctFeedback: "Perfect! 'I am not a pilot' is correct. Great negative job statement!",
             correctFeedbackRu: "Идеально! 'I am not a pilot' верно. Отличное отрицательное утверждение о работе!",
@@ -3250,7 +3250,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "not", "a", "lawyer"],
+            words: ["she", "is", "not", "a", "lawyer."],
             correctAnswer: "She is not a lawyer.",
             correctFeedback: "Excellent! 'She is not a lawyer' is correct. Perfect negative profession statement!",
             correctFeedbackRu: "Отлично! 'She is not a lawyer' верно. Идеальное отрицательное утверждение о профессии!",
@@ -3260,7 +3260,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "not", "tired"],
+            words: ["he", "is", "not", "tired."],
             correctAnswer: "He is not tired.",
             correctFeedback: "Great! 'He is not tired' is correct. Perfect negative feeling statement!",
             correctFeedbackRu: "Отлично! 'He is not tired' верно. Идеальное отрицательное утверждение о чувствах!",
@@ -3270,7 +3270,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "not", "busy"],
+            words: ["we", "are", "not", "busy."],
             correctAnswer: "We are not busy.",
             correctFeedback: "Perfect! 'We are not busy' is correct. Excellent negative busy statement!",
             correctFeedbackRu: "Идеально! 'We are not busy' верно. Отличное отрицательное утверждение о занятости!",
@@ -3280,7 +3280,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "not", "late"],
+            words: ["you", "are", "not", "late."],
             correctAnswer: "You are not late.",
             correctFeedback: "Excellent! 'You are not late' is correct. Great negative timing statement!",
             correctFeedbackRu: "Отлично! 'You are not late' верно. Отличное отрицательное утверждение о времени!",
@@ -3290,7 +3290,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "not", "students"],
+            words: ["they", "are", "not", "students."],
             correctAnswer: "They are not students.",
             correctFeedback: "Great job! 'They are not students' is correct. Perfect negative student statement!",
             correctFeedbackRu: "Отличная работа! 'They are not students' верно. Идеальное отрицательное утверждение о студентах!",
@@ -3300,7 +3300,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "store", "is", "not", "open"],
+            words: ["the", "store", "is", "not", "open."],
             correctAnswer: "The store is not open.",
             correctFeedback: "Perfect! 'The store is not open' is correct. Excellent negative store statement!",
             correctFeedbackRu: "Идеально! 'The store is not open' верно. Отличное отрицательное утверждение о магазине!",
@@ -3310,7 +3310,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "not", "ready"],
+            words: ["I", "am", "not", "ready."],
             correctAnswer: "I am not ready.",
             correctFeedback: "Excellent! 'I am not ready' is correct. Great negative readiness statement!",
             correctFeedbackRu: "Отлично! 'I am not ready' верно. Отличное отрицательное утверждение о готовности!",
@@ -3320,7 +3320,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "not", "here"],
+            words: ["she", "is", "not", "here."],
             correctAnswer: "She is not here.",
             correctFeedback: "Great! 'She is not here' is correct. Perfect negative location statement!",
             correctFeedbackRu: "Отлично! 'She is not here' верно. Идеальное отрицательное утверждение о местонахождении!",
@@ -3330,7 +3330,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "not", "happy"],
+            words: ["he", "is", "not", "happy."],
             correctAnswer: "He is not happy.",
             correctFeedback: "Perfect! 'He is not happy' is correct. Excellent negative emotion statement!",
             correctFeedbackRu: "Идеально! 'He is not happy' верно. Отличное отрицательное утверждение об эмоциях!",
@@ -3349,7 +3349,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "in", "the", "kitchen"],
+            words: ["she", "is", "in", "the", "kitchen."],
             correctAnswer: "She is in the kitchen.",
             correctFeedback: "Perfect! 'She is in the kitchen' is correct. Great kitchen location statement!",
             correctFeedbackRu: "Идеально! 'She is in the kitchen' верно. Отличное утверждение о местонахождении на кухне!",
@@ -3359,7 +3359,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "at", "the", "hospital"],
+            words: ["I", "am", "at", "the", "hospital."],
             correctAnswer: "I am at the hospital.",
             correctFeedback: "Excellent! 'I am at the hospital' is correct. Perfect hospital location statement!",
             correctFeedbackRu: "Отлично! 'I am at the hospital' верно. Идеальное утверждение о местонахождении в больнице!",
@@ -3369,7 +3369,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "at", "the", "bank"],
+            words: ["he", "is", "at", "the", "bank."],
             correctAnswer: "He is at the bank.",
             correctFeedback: "Great! 'He is at the bank' is correct. Perfect bank location statement!",
             correctFeedbackRu: "Отлично! 'He is at the bank' верно. Идеальное утверждение о местонахождении в банке!",
@@ -3379,7 +3379,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "in", "the", "factory"],
+            words: ["they", "are", "in", "the", "factory."],
             correctAnswer: "They are in the factory.",
             correctFeedback: "Perfect! 'They are in the factory' is correct. Excellent factory location statement!",
             correctFeedbackRu: "Идеально! 'They are in the factory' верно. Отличное утверждение о местонахождении на фабрике!",
@@ -3389,7 +3389,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "at", "the", "school"],
+            words: ["we", "are", "at", "the", "school."],
             correctAnswer: "We are at the school.",
             correctFeedback: "Excellent! 'We are at the school' is correct. Great school location statement!",
             correctFeedbackRu: "Отлично! 'We are at the school' верно. Отличное утверждение о местонахождении в школе!",
@@ -3399,7 +3399,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "in", "the", "garden"],
+            words: ["you", "are", "in", "the", "garden."],
             correctAnswer: "You are in the garden.",
             correctFeedback: "Great job! 'You are in the garden' is correct. Perfect garden location statement!",
             correctFeedbackRu: "Отличная работа! 'You are in the garden' верно. Идеальное утверждение о местонахождении в саду!",
@@ -3409,7 +3409,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "at", "the", "shop"],
+            words: ["she", "is", "at", "the", "shop."],
             correctAnswer: "She is at the shop.",
             correctFeedback: "Perfect! 'She is at the shop' is correct. Excellent shop location statement!",
             correctFeedbackRu: "Идеально! 'She is at the shop' верно. Отличное утверждение о местонахождении в магазине!",
@@ -3419,7 +3419,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "in", "the", "library"],
+            words: ["I", "am", "in", "the", "library."],
             correctAnswer: "I am in the library.",
             correctFeedback: "Excellent! 'I am in the library' is correct. Great library location statement!",
             correctFeedbackRu: "Отлично! 'I am in the library' верно. Отличное утверждение о местонахождении в библиотеке!",
@@ -3429,7 +3429,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "at", "the", "station"],
+            words: ["he", "is", "at", "the", "station."],
             correctAnswer: "He is at the station.",
             correctFeedback: "Great! 'He is at the station' is correct. Perfect station location statement!",
             correctFeedbackRu: "Отлично! 'He is at the station' верно. Идеальное утверждение о местонахождении на станции!",
@@ -3439,7 +3439,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "in", "the", "office"],
+            words: ["they", "are", "in", "the", "office."],
             correctAnswer: "They are in the office.",
             correctFeedback: "Perfect! 'They are in the office' is correct. Excellent office location statement!",
             correctFeedbackRu: "Идеально! 'They are in the office' верно. Отличное утверждение о местонахождении в офисе!",
@@ -3458,7 +3458,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "early", "today"],
+            words: ["I", "am", "early", "today."],
             correctAnswer: "I am early today.",
             correctFeedback: "Perfect! 'I am early today' is correct. Great timing statement!",
             correctFeedbackRu: "Идеально! 'I am early today' верно. Отличное утверждение о времени!",
@@ -3468,7 +3468,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "on", "time"],
+            words: ["she", "is", "on", "time."],
             correctAnswer: "She is on time.",
             correctFeedback: "Excellent! 'She is on time' is correct. Perfect punctuality statement!",
             correctFeedbackRu: "Отлично! 'She is on time' верно. Идеальное утверждение о пунктуальности!",
@@ -3478,7 +3478,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "working", "now"],
+            words: ["we", "are", "working", "now."],
             correctAnswer: "We are working now.",
             correctFeedback: "Great! 'We are working now' is correct. Perfect current activity statement!",
             correctFeedbackRu: "Отлично! 'We are working now' верно. Идеальное утверждение о текущей деятельности!",
@@ -3488,7 +3488,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "leaving", "soon"],
+            words: ["he", "is", "leaving", "soon."],
             correctAnswer: "He is leaving soon.",
             correctFeedback: "Perfect! 'He is leaving soon' is correct. Excellent departure statement!",
             correctFeedbackRu: "Идеально! 'He is leaving soon' верно. Отличное утверждение об отъезде!",
@@ -3498,7 +3498,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "starting", "tomorrow"],
+            words: ["you", "are", "starting", "tomorrow."],
             correctAnswer: "You are starting tomorrow.",
             correctFeedback: "Excellent! 'You are starting tomorrow' is correct. Great future start statement!",
             correctFeedbackRu: "Отлично! 'You are starting tomorrow' верно. Отличное утверждение о будущем начале!",
@@ -3508,7 +3508,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "finishing", "today"],
+            words: ["they", "are", "finishing", "today."],
             correctAnswer: "They are finishing today.",
             correctFeedback: "Great job! 'They are finishing today' is correct. Perfect completion statement!",
             correctFeedbackRu: "Отличная работа! 'They are finishing today' верно. Идеальное утверждение о завершении!",
@@ -3518,7 +3518,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "meeting", "is", "starting"],
+            words: ["the", "meeting", "is", "starting."],
             correctAnswer: "The meeting is starting.",
             correctFeedback: "Perfect! 'The meeting is starting' is correct. Excellent meeting statement!",
             correctFeedbackRu: "Идеально! 'The meeting is starting' верно. Отличное утверждение о встрече!",
@@ -3528,7 +3528,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "going", "home"],
+            words: ["I", "am", "going", "home."],
             correctAnswer: "I am going home.",
             correctFeedback: "Excellent! 'I am going home' is correct. Great departure statement!",
             correctFeedbackRu: "Отлично! 'I am going home' верно. Отличное утверждение об уходе домой!",
@@ -3538,7 +3538,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "coming", "later"],
+            words: ["she", "is", "coming", "later."],
             correctAnswer: "She is coming later.",
             correctFeedback: "Great! 'She is coming later' is correct. Perfect arrival statement!",
             correctFeedbackRu: "Отлично! 'She is coming later' верно. Идеальное утверждение о прибытии!",
@@ -3548,7 +3548,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "taking", "a", "break"],
+            words: ["we", "are", "taking", "a", "break."],
             correctAnswer: "We are taking a break.",
             correctFeedback: "Perfect! 'We are taking a break' is correct. Excellent break statement!",
             correctFeedbackRu: "Идеально! 'We are taking a break' верно. Отличное утверждение о перерыве!",
@@ -3567,7 +3567,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "job", "is", "interesting"],
+            words: ["my", "job", "is", "interesting."],
             correctAnswer: "My job is interesting.",
             correctFeedback: "Perfect! 'My job is interesting' is correct. Great job description!",
             correctFeedbackRu: "Идеально! 'My job is interesting' верно. Отличное описание работы!",
@@ -3577,7 +3577,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "work", "is", "hard"],
+            words: ["the", "work", "is", "hard."],
             correctAnswer: "The work is hard.",
             correctFeedback: "Excellent! 'The work is hard' is correct. Perfect work difficulty statement!",
             correctFeedbackRu: "Отлично! 'The work is hard' верно. Идеальное утверждение о сложности работы!",
@@ -3587,7 +3587,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "very", "good"],
+            words: ["she", "is", "very", "good."],
             correctAnswer: "She is very good.",
             correctFeedback: "Great! 'She is very good' is correct. Perfect skill statement!",
             correctFeedbackRu: "Отлично! 'She is very good' верно. Идеальное утверждение о навыках!",
@@ -3597,7 +3597,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "very", "fast"],
+            words: ["he", "is", "very", "fast."],
             correctAnswer: "He is very fast.",
             correctFeedback: "Perfect! 'He is very fast' is correct. Excellent speed statement!",
             correctFeedbackRu: "Идеально! 'He is very fast' верно. Отличное утверждение о скорости!",
@@ -3607,7 +3607,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "very", "busy"],
+            words: ["we", "are", "very", "busy."],
             correctAnswer: "We are very busy.",
             correctFeedback: "Excellent! 'We are very busy' is correct. Great business statement!",
             correctFeedbackRu: "Отлично! 'We are very busy' верно. Отличное утверждение о занятости!",
@@ -3617,7 +3617,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "office", "is", "small"],
+            words: ["the", "office", "is", "small."],
             correctAnswer: "The office is small.",
             correctFeedback: "Great job! 'The office is small' is correct. Perfect size description!",
             correctFeedbackRu: "Отличная работа! 'The office is small' верно. Идеальное описание размера!",
@@ -3627,7 +3627,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "very", "happy"],
+            words: ["I", "am", "very", "happy."],
             correctAnswer: "I am very happy.",
             correctFeedback: "Perfect! 'I am very happy' is correct. Excellent happiness statement!",
             correctFeedbackRu: "Идеально! 'I am very happy' верно. Отличное утверждение о счастье!",
@@ -3637,7 +3637,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "very", "kind"],
+            words: ["you", "are", "very", "kind."],
             correctAnswer: "You are very kind.",
             correctFeedback: "Excellent! 'You are very kind' is correct. Great kindness statement!",
             correctFeedbackRu: "Отлично! 'You are very kind' верно. Отличное утверждение о доброте!",
@@ -3647,7 +3647,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "very", "smart"],
+            words: ["they", "are", "very", "smart."],
             correctAnswer: "They are very smart.",
             correctFeedback: "Great! 'They are very smart' is correct. Perfect intelligence statement!",
             correctFeedbackRu: "Отлично! 'They are very smart' верно. Идеальное утверждение об уме!",
@@ -3657,7 +3657,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "task", "is", "simple"],
+            words: ["the", "task", "is", "simple."],
             correctAnswer: "The task is simple.",
             correctFeedback: "Perfect! 'The task is simple' is correct. Excellent task description!",
             correctFeedbackRu: "Идеально! 'The task is simple' верно. Отличное описание задачи!",
@@ -3676,7 +3676,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "the", "boss", "?"],
+            words: ["who", "is", "the", "boss?"],
             correctAnswer: "Who is the boss?",
             correctFeedback: "Perfect! 'Who is the boss?' is correct. Great boss question!",
             correctFeedbackRu: "Идеально! 'Who is the boss?' верно. Отличный вопрос о начальнике!",
@@ -3686,7 +3686,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "the", "cook", "?"],
+            words: ["who", "is", "the", "cook?"],
             correctAnswer: "Who is the cook?",
             correctFeedback: "Excellent! 'Who is the cook?' is correct. Perfect cooking question!",
             correctFeedbackRu: "Отлично! 'Who is the cook?' верно. Идеальный вопрос о поваре!",
@@ -3696,7 +3696,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "coming", "today", "?"],
+            words: ["who", "is", "coming", "today?"],
             correctAnswer: "Who is coming today?",
             correctFeedback: "Great! 'Who is coming today?' is correct. Perfect arrival question!",
             correctFeedbackRu: "Отлично! 'Who is coming today?' верно. Идеальный вопрос о прибытии!",
@@ -3706,7 +3706,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "working", "now", "?"],
+            words: ["who", "is", "working", "now?"],
             correctAnswer: "Who is working now?",
             correctFeedback: "Perfect! 'Who is working now?' is correct. Excellent work question!",
             correctFeedbackRu: "Идеально! 'Who is working now?' верно. Отличный вопрос о работе!",
@@ -3716,7 +3716,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "the", "driver", "?"],
+            words: ["who", "is", "the", "driver?"],
             correctAnswer: "Who is the driver?",
             correctFeedback: "Excellent! 'Who is the driver?' is correct. Great driver question!",
             correctFeedbackRu: "Отлично! 'Who is the driver?' верно. Отличный вопрос о водителе!",
@@ -3726,7 +3726,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "helping", "you", "?"],
+            words: ["who", "is", "helping", "you?"],
             correctAnswer: "Who is helping you?",
             correctFeedback: "Great job! 'Who is helping you?' is correct. Perfect help question!",
             correctFeedbackRu: "Отличная работа! 'Who is helping you?' верно. Идеальный вопрос о помощи!",
@@ -3736,7 +3736,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "the", "manager", "?"],
+            words: ["who", "is", "the", "manager?"],
             correctAnswer: "Who is the manager?",
             correctFeedback: "Perfect! 'Who is the manager?' is correct. Excellent manager question!",
             correctFeedbackRu: "Идеально! 'Who is the manager?' верно. Отличный вопрос о менеджере!",
@@ -3746,7 +3746,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "calling", "me", "?"],
+            words: ["who", "is", "calling", "me?"],
             correctAnswer: "Who is calling me?",
             correctFeedback: "Excellent! 'Who is calling me?' is correct. Great phone question!",
             correctFeedbackRu: "Отлично! 'Who is calling me?' верно. Отличный телефонный вопрос!",
@@ -3756,7 +3756,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "the", "owner", "?"],
+            words: ["who", "is", "the", "owner?"],
             correctAnswer: "Who is the owner?",
             correctFeedback: "Great! 'Who is the owner?' is correct. Perfect ownership question!",
             correctFeedbackRu: "Отлично! 'Who is the owner?' верно. Идеальный вопрос о владельце!",
@@ -3766,7 +3766,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["who", "is", "missing", "today", "?"],
+            words: ["who", "is", "missing", "today?"],
             correctAnswer: "Who is missing today?",
             correctFeedback: "Perfect! 'Who is missing today?' is correct. Excellent absence question!",
             correctFeedbackRu: "Идеально! 'Who is missing today?' верно. Отличный вопрос об отсутствии!",
@@ -3785,7 +3785,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "your", "office", "?"],
+            words: ["where", "is", "your", "office?"],
             correctAnswer: "Where is your office?",
             correctFeedback: "Perfect! 'Where is your office?' is correct. Great office location question!",
             correctFeedbackRu: "Идеально! 'Where is your office?' верно. Отличный вопрос о местонахождении офиса!",
@@ -3795,7 +3795,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "the", "meeting", "?"],
+            words: ["where", "is", "the", "meeting?"],
             correctAnswer: "Where is the meeting?",
             correctFeedback: "Excellent! 'Where is the meeting?' is correct. Perfect meeting location question!",
             correctFeedbackRu: "Отлично! 'Where is the meeting?' верно. Идеальный вопрос о месте встречи!",
@@ -3805,7 +3805,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "she", "working", "?"],
+            words: ["where", "is", "she", "working?"],
             correctAnswer: "Where is she working?",
             correctFeedback: "Great! 'Where is she working?' is correct. Perfect work location question!",
             correctFeedbackRu: "Отлично! 'Where is she working?' верно. Идеальный вопрос о месте работы!",
@@ -3815,7 +3815,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "are", "you", "going", "?"],
+            words: ["where", "are", "you", "going?"],
             correctAnswer: "Where are you going?",
             correctFeedback: "Perfect! 'Where are you going?' is correct. Excellent direction question!",
             correctFeedbackRu: "Идеально! 'Where are you going?' верно. Отличный вопрос о направлении!",
@@ -3825,7 +3825,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "the", "bank", "?"],
+            words: ["where", "is", "the", "bank?"],
             correctAnswer: "Where is the bank?",
             correctFeedback: "Excellent! 'Where is the bank?' is correct. Great bank location question!",
             correctFeedbackRu: "Отлично! 'Where is the bank?' верно. Отличный вопрос о местонахождении банка!",
@@ -3835,7 +3835,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "are", "they", "eating", "?"],
+            words: ["where", "are", "they", "eating?"],
             correctAnswer: "Where are they eating?",
             correctFeedback: "Great job! 'Where are they eating?' is correct. Perfect dining location question!",
             correctFeedbackRu: "Отличная работа! 'Where are they eating?' верно. Идеальный вопрос о месте еды!",
@@ -3845,7 +3845,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "the", "toilet", "?"],
+            words: ["where", "is", "the", "toilet?"],
             correctAnswer: "Where is the toilet?",
             correctFeedback: "Perfect! 'Where is the toilet?' is correct. Excellent facility question!",
             correctFeedbackRu: "Идеально! 'Where is the toilet?' верно. Отличный вопрос о туалете!",
@@ -3855,7 +3855,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "are", "we", "meeting", "?"],
+            words: ["where", "are", "we", "meeting?"],
             correctAnswer: "Where are we meeting?",
             correctFeedback: "Excellent! 'Where are we meeting?' is correct. Great meeting place question!",
             correctFeedbackRu: "Отлично! 'Where are we meeting?' верно. Отличный вопрос о месте встречи!",
@@ -3865,7 +3865,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "he", "living", "?"],
+            words: ["where", "is", "he", "living?"],
             correctAnswer: "Where is he living?",
             correctFeedback: "Great! 'Where is he living?' is correct. Perfect residence question!",
             correctFeedbackRu: "Отлично! 'Where is he living?' верно. Идеальный вопрос о месте жительства!",
@@ -3875,7 +3875,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["where", "is", "the", "exit", "?"],
+            words: ["where", "is", "the", "exit?"],
             correctAnswer: "Where is the exit?",
             correctFeedback: "Perfect! 'Where is the exit?' is correct. Excellent exit question!",
             correctFeedbackRu: "Идеально! 'Where is the exit?' верно. Отличный вопрос о выходе!",
@@ -3894,7 +3894,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["when", "is", "the", "meeting", "?"],
+            words: ["when", "is", "the", "meeting?"],
             correctAnswer: "When is the meeting?",
             correctFeedback: "Perfect! 'When is the meeting?' is correct. Great timing question!",
             correctFeedbackRu: "Идеально! 'When is the meeting?' верно. Отличный вопрос о времени!",
@@ -3904,7 +3904,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["what", "is", "your", "job", "?"],
+            words: ["what", "is", "your", "job?"],
             correctAnswer: "What is your job?",
             correctFeedback: "Excellent! 'What is your job?' is correct. Perfect job question!",
             correctFeedbackRu: "Отлично! 'What is your job?' верно. Идеальный вопрос о работе!",
@@ -3914,7 +3914,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["when", "are", "you", "free", "?"],
+            words: ["when", "are", "you", "free?"],
             correctAnswer: "When are you free?",
             correctFeedback: "Great! 'When are you free?' is correct. Perfect availability question!",
             correctFeedbackRu: "Отлично! 'When are you free?' верно. Идеальный вопрос о доступности!",
@@ -3924,7 +3924,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["what", "is", "his", "name", "?"],
+            words: ["what", "is", "his", "name?"],
             correctAnswer: "What is his name?",
             correctFeedback: "Perfect! 'What is his name?' is correct. Excellent name question!",
             correctFeedbackRu: "Идеально! 'What is his name?' верно. Отличный вопрос об имени!",
@@ -3934,7 +3934,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["when", "is", "lunch", "time", "?"],
+            words: ["when", "is", "lunch", "time?"],
             correctAnswer: "When is lunch time?",
             correctFeedback: "Excellent! 'When is lunch time?' is correct. Great lunch question!",
             correctFeedbackRu: "Отлично! 'When is lunch time?' верно. Отличный вопрос об обеде!",
@@ -3944,7 +3944,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["what", "is", "the", "problem", "?"],
+            words: ["what", "is", "the", "problem?"],
             correctAnswer: "What is the problem?",
             correctFeedback: "Great job! 'What is the problem?' is correct. Perfect problem question!",
             correctFeedbackRu: "Отличная работа! 'What is the problem?' верно. Идеальный вопрос о проблеме!",
@@ -3954,7 +3954,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["when", "are", "they", "coming", "?"],
+            words: ["when", "are", "they", "coming?"],
             correctAnswer: "When are they coming?",
             correctFeedback: "Perfect! 'When are they coming?' is correct. Excellent arrival question!",
             correctFeedbackRu: "Идеально! 'When are they coming?' верно. Отличный вопрос о прибытии!",
@@ -3964,7 +3964,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["what", "is", "the", "time", "?"],
+            words: ["what", "is", "the", "time?"],
             correctAnswer: "What is the time?",
             correctFeedback: "Excellent! 'What is the time?' is correct. Great time question!",
             correctFeedbackRu: "Отлично! 'What is the time?' верно. Отличный вопрос о времени!",
@@ -3974,7 +3974,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["when", "is", "your", "birthday", "?"],
+            words: ["when", "is", "your", "birthday?"],
             correctAnswer: "When is your birthday?",
             correctFeedback: "Great! 'When is your birthday?' is correct. Perfect birthday question!",
             correctFeedbackRu: "Отлично! 'When is your birthday?' верно. Идеальный вопрос о дне рождения!",
@@ -3984,7 +3984,7 @@ window.grammarExercises['to-be']['to-be-with-jobs-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["what", "is", "her", "job", "?"],
+            words: ["what", "is", "her", "job?"],
             correctAnswer: "What is her job?",
             correctFeedback: "Perfect! 'What is her job?' is correct. Excellent profession question!",
             correctFeedbackRu: "Идеально! 'What is her job?' верно. Отличный вопрос о профессии!",

@@ -2909,7 +2909,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Yesterday", "I", "brushed", "my", "teeth", "twice"],
+            words: ["Yesterday", "I", "brushed", "my", "teeth", "twice."],
             correctAnswer: "Yesterday I brushed my teeth twice.",
             correctFeedback: "Perfect! 'Yesterday I brushed my teeth twice' shows a completed daily routine in the past.",
             correctFeedbackRu: "Отлично! 'Yesterday I brushed my teeth twice' показывает завершенную ежедневную рутину в прошлом.",
@@ -2919,7 +2919,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "prepared", "breakfast", "at", "seven", "o'clock"],
+            words: ["She", "prepared", "breakfast", "at", "seven", "o'clock."],
             correctAnswer: "She prepared breakfast at seven o'clock.",
             correctFeedback: "Excellent! 'She prepared breakfast at seven o'clock' describes a specific past action.",
             correctFeedbackRu: "Отлично! 'She prepared breakfast at seven o'clock' описывает конкретное действие в прошлом.",
@@ -2929,7 +2929,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "walked", "to", "the", "grocery", "store", "together"],
+            words: ["We", "walked", "to", "the", "grocery", "store", "together."],
             correctAnswer: "We walked to the grocery store together.",
             correctFeedback: "Great! 'We walked to the grocery store together' shows a completed past activity.",
             correctFeedbackRu: "Отлично! 'We walked to the grocery store together' показывает завершенную деятельность в прошлом.",
@@ -2939,7 +2939,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "finished", "his", "homework", "before", "dinner"],
+            words: ["He", "finished", "his", "homework", "before", "dinner."],
             correctAnswer: "He finished his homework before dinner.",
             correctFeedback: "Perfect! 'He finished his homework before dinner' describes a completed past action with timing.",
             correctFeedbackRu: "Отлично! 'He finished his homework before dinner' описывает завершенное действие в прошлом с указанием времени.",
@@ -2949,7 +2949,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "cleaned", "the", "house", "last", "Saturday"],
+            words: ["They", "cleaned", "the", "house", "last", "Saturday."],
             correctAnswer: "They cleaned the house last Saturday.",
             correctFeedback: "Excellent! 'They cleaned the house last Saturday' shows a specific completed action.",
             correctFeedbackRu: "Отлично! 'They cleaned the house last Saturday' показывает конкретное завершенное действие.",
@@ -2959,7 +2959,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "watched", "television", "for", "two", "hours"],
+            words: ["I", "watched", "television", "for", "two", "hours."],
             correctAnswer: "I watched television for two hours.",
             correctFeedback: "Great! 'I watched television for two hours' describes a past activity with duration.",
             correctFeedbackRu: "Отлично! 'I watched television for two hours' описывает прошлую деятельность с указанием продолжительности.",
@@ -2969,7 +2969,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "cooked", "dinner", "for", "her", "family"],
+            words: ["She", "cooked", "dinner", "for", "her", "family."],
             correctAnswer: "She cooked dinner for her family.",
             correctFeedback: "Perfect! 'She cooked dinner for her family' shows a completed past action for others.",
             correctFeedbackRu: "Отлично! 'She cooked dinner for her family' показывает завершенное действие в прошлом для других.",
@@ -2979,7 +2979,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "listened", "to", "music", "all", "evening"],
+            words: ["We", "listened", "to", "music", "all", "evening."],
             correctAnswer: "We listened to music all evening.",
             correctFeedback: "Excellent! 'We listened to music all evening' describes a past activity over a period.",
             correctFeedbackRu: "Отлично! 'We listened to music all evening' описывает прошлую деятельность в течение периода времени.",
@@ -2989,7 +2989,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "called", "his", "mother", "yesterday", "evening"],
+            words: ["He", "called", "his", "mother", "yesterday", "evening."],
             correctAnswer: "He called his mother yesterday evening.",
             correctFeedback: "Great! 'He called his mother yesterday evening' shows a specific past communication.",
             correctFeedbackRu: "Отлично! 'He called his mother yesterday evening' показывает конкретное общение в прошлом.",
@@ -2999,7 +2999,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "played", "games", "in", "the", "backyard"],
+            words: ["They", "played", "games", "in", "the", "backyard."],
             correctAnswer: "They played games in the backyard.",
             correctFeedback: "Perfect! 'They played games in the backyard' describes a completed past activity with location.",
             correctFeedbackRu: "Отлично! 'They played games in the backyard' описывает завершенную деятельность в прошлом с указанием места.",
@@ -3018,7 +3018,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "teacher", "explained", "the", "lesson", "clearly"],
+            words: ["The", "teacher", "explained", "the", "lesson", "clearly."],
             correctAnswer: "The teacher explained the lesson clearly.",
             correctFeedback: "Perfect! 'The teacher explained the lesson clearly' shows how something was done in the past.",
             correctFeedbackRu: "Отлично! 'The teacher explained the lesson clearly' показывает, как что-то было сделано в прошлом.",
@@ -3028,7 +3028,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "submitted", "their", "projects", "on", "time"],
+            words: ["Students", "submitted", "their", "projects", "on", "time."],
             correctAnswer: "Students submitted their projects on time.",
             correctFeedback: "Excellent! 'Students submitted their projects on time' describes completed school work.",
             correctFeedbackRu: "Отлично! 'Students submitted their projects on time' описывает завершенную школьную работу.",
@@ -3038,7 +3038,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "attended", "an", "important", "meeting", "yesterday"],
+            words: ["I", "attended", "an", "important", "meeting", "yesterday."],
             correctAnswer: "I attended an important meeting yesterday.",
             correctFeedback: "Great! 'I attended an important meeting yesterday' shows professional activity in the past.",
             correctFeedbackRu: "Отлично! 'I attended an important meeting yesterday' показывает профессиональную деятельность в прошлом.",
@@ -3048,7 +3048,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "presented", "her", "research", "to", "colleagues"],
+            words: ["She", "presented", "her", "research", "to", "colleagues."],
             correctAnswer: "She presented her research to colleagues.",
             correctFeedback: "Perfect! 'She presented her research to colleagues' describes a completed professional task.",
             correctFeedbackRu: "Отлично! 'She presented her research to colleagues' описывает завершенную профессиональную задачу.",
@@ -3058,7 +3058,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "organized", "files", "in", "the", "office"],
+            words: ["We", "organized", "files", "in", "the", "office."],
             correctAnswer: "We organized files in the office.",
             correctFeedback: "Excellent! 'We organized files in the office' shows completed office work.",
             correctFeedbackRu: "Отлично! 'We organized files in the office' показывает завершенную офисную работу.",
@@ -3068,7 +3068,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "reviewed", "the", "budget", "carefully"],
+            words: ["He", "reviewed", "the", "budget", "carefully."],
             correctAnswer: "He reviewed the budget carefully.",
             correctFeedback: "Great! 'He reviewed the budget carefully' describes thorough past work.",
             correctFeedbackRu: "Отлично! 'He reviewed the budget carefully' описывает тщательную работу в прошлом.",
@@ -3078,7 +3078,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "completed", "the", "assignment", "early"],
+            words: ["They", "completed", "the", "assignment", "early."],
             correctAnswer: "They completed the assignment early.",
             correctFeedback: "Perfect! 'They completed the assignment early' shows when the work was finished.",
             correctFeedbackRu: "Отлично! 'They completed the assignment early' показывает, когда работа была завершена.",
@@ -3088,7 +3088,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "typed", "the", "report", "last", "night"],
+            words: ["I", "typed", "the", "report", "last", "night."],
             correctAnswer: "I typed the report last night.",
             correctFeedback: "Excellent! 'I typed the report last night' describes completed work with timing.",
             correctFeedbackRu: "Отлично! 'I typed the report last night' описывает завершенную работу с указанием времени.",
@@ -3098,7 +3098,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "scheduled", "appointments", "for", "next", "week"],
+            words: ["She", "scheduled", "appointments", "for", "next", "week."],
             correctAnswer: "She scheduled appointments for next week.",
             correctFeedback: "Great! 'She scheduled appointments for next week' shows completed planning work.",
             correctFeedbackRu: "Отлично! 'She scheduled appointments for next week' показывает завершенную работу по планированию.",
@@ -3108,7 +3108,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "trained", "new", "employees", "last", "month"],
+            words: ["We", "trained", "new", "employees", "last", "month."],
             correctAnswer: "We trained new employees last month.",
             correctFeedback: "Perfect! 'We trained new employees last month' describes completed professional development.",
             correctFeedbackRu: "Отлично! 'We trained new employees last month' описывает завершенное профессиональное развитие.",
@@ -3127,7 +3127,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "booked", "our", "flights", "three", "months", "ago"],
+            words: ["We", "booked", "our", "flights", "three", "months", "ago."],
             correctAnswer: "We booked our flights three months ago.",
             correctFeedback: "Perfect! 'We booked our flights three months ago' shows completed travel preparation.",
             correctFeedbackRu: "Отлично! 'We booked our flights three months ago' показывает завершенную подготовку к путешествию.",
@@ -3137,7 +3137,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "packed", "her", "suitcase", "the", "night", "before"],
+            words: ["She", "packed", "her", "suitcase", "the", "night", "before."],
             correctAnswer: "She packed her suitcase the night before.",
             correctFeedback: "Excellent! 'She packed her suitcase the night before' describes travel preparation timing.",
             correctFeedbackRu: "Отлично! 'She packed her suitcase the night before' описывает время подготовки к путешествию.",
@@ -3147,7 +3147,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "explored", "ancient", "ruins", "in", "Greece"],
+            words: ["They", "explored", "ancient", "ruins", "in", "Greece."],
             correctAnswer: "They explored ancient ruins in Greece.",
             correctFeedback: "Great! 'They explored ancient ruins in Greece' shows completed sightseeing activity.",
             correctFeedbackRu: "Отлично! 'They explored ancient ruins in Greece' показывает завершенную экскурсионную деятельность.",
@@ -3157,7 +3157,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "photographed", "beautiful", "landscapes", "during", "the", "trip"],
+            words: ["I", "photographed", "beautiful", "landscapes", "during", "the", "trip."],
             correctAnswer: "I photographed beautiful landscapes during the trip.",
             correctFeedback: "Perfect! 'I photographed beautiful landscapes during the trip' describes travel memories creation.",
             correctFeedbackRu: "Отлично! 'I photographed beautiful landscapes during the trip' описывает создание воспоминаний о путешествии.",
@@ -3167,7 +3167,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sampled", "local", "cuisine", "at", "street", "markets"],
+            words: ["He", "sampled", "local", "cuisine", "at", "street", "markets."],
             correctAnswer: "He sampled local cuisine at street markets.",
             correctFeedback: "Excellent! 'He sampled local cuisine at street markets' shows cultural exploration.",
             correctFeedbackRu: "Отлично! 'He sampled local cuisine at street markets' показывает культурное исследование.",
@@ -3177,7 +3177,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "hiked", "through", "mountain", "trails", "for", "hours"],
+            words: ["We", "hiked", "through", "mountain", "trails", "for", "hours."],
             correctAnswer: "We hiked through mountain trails for hours.",
             correctFeedback: "Great! 'We hiked through mountain trails for hours' describes adventure activity duration.",
             correctFeedbackRu: "Отлично! 'We hiked through mountain trails for hours' описывает продолжительность приключенческой деятельности.",
@@ -3187,7 +3187,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "mailed", "postcards", "to", "friends", "back", "home"],
+            words: ["She", "mailed", "postcards", "to", "friends", "back", "home."],
             correctAnswer: "She mailed postcards to friends back home.",
             correctFeedback: "Perfect! 'She mailed postcards to friends back home' shows travel communication.",
             correctFeedbackRu: "Отлично! 'She mailed postcards to friends back home' показывает общение во время путешествия.",
@@ -3197,7 +3197,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "camped", "under", "the", "stars", "last", "summer"],
+            words: ["They", "camped", "under", "the", "stars", "last", "summer."],
             correctAnswer: "They camped under the stars last summer.",
             correctFeedback: "Excellent! 'They camped under the stars last summer' describes outdoor adventure timing.",
             correctFeedbackRu: "Отлично! 'They camped under the stars last summer' описывает время приключения на природе.",
@@ -3207,7 +3207,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "collected", "seashells", "on", "the", "beach"],
+            words: ["I", "collected", "seashells", "on", "the", "beach."],
             correctAnswer: "I collected seashells on the beach.",
             correctFeedback: "Great! 'I collected seashells on the beach' shows vacation activity with location.",
             correctFeedbackRu: "Отлично! 'I collected seashells on the beach' показывает отпускную деятельность с указанием места.",
@@ -3217,7 +3217,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "admired", "the", "sunset", "from", "our", "hotel"],
+            words: ["We", "admired", "the", "sunset", "from", "our", "hotel."],
             correctAnswer: "We admired the sunset from our hotel.",
             correctFeedback: "Perfect! 'We admired the sunset from our hotel' describes a beautiful travel moment.",
             correctFeedbackRu: "Отлично! 'We admired the sunset from our hotel' описывает красивый момент путешествия.",
@@ -3236,7 +3236,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "danced", "all", "night", "at", "the", "party"],
+            words: ["We", "danced", "all", "night", "at", "the", "party."],
             correctAnswer: "We danced all night at the party.",
             correctFeedback: "Perfect! 'We danced all night at the party' shows entertainment activity duration.",
             correctFeedbackRu: "Отлично! 'We danced all night at the party' показывает продолжительность развлекательной деятельности.",
@@ -3246,7 +3246,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "painted", "a", "beautiful", "portrait", "yesterday"],
+            words: ["She", "painted", "a", "beautiful", "portrait", "yesterday."],
             correctAnswer: "She painted a beautiful portrait yesterday.",
             correctFeedback: "Excellent! 'She painted a beautiful portrait yesterday' describes completed creative work.",
             correctFeedbackRu: "Отлично! 'She painted a beautiful portrait yesterday' описывает завершенную творческую работу.",
@@ -3256,7 +3256,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "performed", "magic", "tricks", "for", "the", "children"],
+            words: ["He", "performed", "magic", "tricks", "for", "the", "children."],
             correctAnswer: "He performed magic tricks for the children.",
             correctFeedback: "Great! 'He performed magic tricks for the children' shows entertainment for others.",
             correctFeedbackRu: "Отлично! 'He performed magic tricks for the children' показывает развлечение для других.",
@@ -3266,7 +3266,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "played", "board", "games", "during", "the", "storm"],
+            words: ["They", "played", "board", "games", "during", "the", "storm."],
             correctAnswer: "They played board games during the storm.",
             correctFeedback: "Perfect! 'They played board games during the storm' describes indoor entertainment timing.",
             correctFeedbackRu: "Отлично! 'They played board games during the storm' описывает время домашних развлечений.",
@@ -3276,7 +3276,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "collected", "vintage", "coins", "as", "a", "hobby"],
+            words: ["I", "collected", "vintage", "coins", "as", "a", "hobby."],
             correctAnswer: "I collected vintage coins as a hobby.",
             correctFeedback: "Excellent! 'I collected vintage coins as a hobby' describes a past interest.",
             correctFeedbackRu: "Отлично! 'I collected vintage coins as a hobby' описывает прошлое увлечение.",
@@ -3286,7 +3286,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "knitted", "warm", "scarves", "for", "winter"],
+            words: ["She", "knitted", "warm", "scarves", "for", "winter."],
             correctAnswer: "She knitted warm scarves for winter.",
             correctFeedback: "Great! 'She knitted warm scarves for winter' shows creative hobby with purpose.",
             correctFeedbackRu: "Отлично! 'She knitted warm scarves for winter' показывает творческое хобби с целью.",
@@ -3296,7 +3296,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "watched", "comedy", "movies", "all", "weekend"],
+            words: ["We", "watched", "comedy", "movies", "all", "weekend."],
             correctAnswer: "We watched comedy movies all weekend.",
             correctFeedback: "Perfect! 'We watched comedy movies all weekend' describes entertainment over time.",
             correctFeedbackRu: "Отлично! 'We watched comedy movies all weekend' описывает развлечения в течение времени.",
@@ -3306,7 +3306,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sketched", "detailed", "drawings", "in", "his", "notebook"],
+            words: ["He", "sketched", "detailed", "drawings", "in", "his", "notebook."],
             correctAnswer: "He sketched detailed drawings in his notebook.",
             correctFeedback: "Excellent! 'He sketched detailed drawings in his notebook' shows artistic hobby activity.",
             correctFeedbackRu: "Отлично! 'He sketched detailed drawings in his notebook' показывает художественную деятельность.",
@@ -3316,7 +3316,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "organized", "a", "talent", "show", "last", "month"],
+            words: ["They", "organized", "a", "talent", "show", "last", "month."],
             correctAnswer: "They organized a talent show last month.",
             correctFeedback: "Great! 'They organized a talent show last month' describes completed event planning.",
             correctFeedbackRu: "Отлично! 'They organized a talent show last month' описывает завершенное планирование мероприятия.",
@@ -3326,7 +3326,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "practiced", "piano", "for", "one", "hour", "daily"],
+            words: ["I", "practiced", "piano", "for", "one", "hour", "daily."],
             correctAnswer: "I practiced piano for one hour daily.",
             correctFeedback: "Perfect! 'I practiced piano for one hour daily' shows regular past hobby routine.",
             correctFeedbackRu: "Отлично! 'I practiced piano for one hour daily' показывает регулярную прошлую рутину хобби.",
@@ -3345,7 +3345,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "compared", "prices", "at", "different", "stores"],
+            words: ["She", "compared", "prices", "at", "different", "stores."],
             correctAnswer: "She compared prices at different stores.",
             correctFeedback: "Perfect! 'She compared prices at different stores' shows smart shopping behavior.",
             correctFeedbackRu: "Отлично! 'She compared prices at different stores' показывает разумное поведение при покупках.",
@@ -3355,7 +3355,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "saved", "money", "for", "our", "dream", "vacation"],
+            words: ["We", "saved", "money", "for", "our", "dream", "vacation."],
             correctAnswer: "We saved money for our dream vacation.",
             correctFeedback: "Excellent! 'We saved money for our dream vacation' describes financial planning.",
             correctFeedbackRu: "Отлично! 'We saved money for our dream vacation' описывает финансовое планирование.",
@@ -3365,7 +3365,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "purchased", "a", "new", "laptop", "yesterday"],
+            words: ["He", "purchased", "a", "new", "laptop", "yesterday."],
             correctAnswer: "He purchased a new laptop yesterday.",
             correctFeedback: "Great! 'He purchased a new laptop yesterday' shows a completed purchase.",
             correctFeedbackRu: "Отлично! 'He purchased a new laptop yesterday' показывает завершенную покупку.",
@@ -3375,7 +3375,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "negotiated", "the", "price", "with", "the", "seller"],
+            words: ["They", "negotiated", "the", "price", "with", "the", "seller."],
             correctAnswer: "They negotiated the price with the seller.",
             correctFeedback: "Perfect! 'They negotiated the price with the seller' describes bargaining activity.",
             correctFeedbackRu: "Отлично! 'They negotiated the price with the seller' описывает деятельность по торговле.",
@@ -3385,7 +3385,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "counted", "my", "change", "carefully"],
+            words: ["I", "counted", "my", "change", "carefully."],
             correctAnswer: "I counted my change carefully.",
             correctFeedback: "Excellent! 'I counted my change carefully' shows attention to money details.",
             correctFeedbackRu: "Отлично! 'I counted my change carefully' показывает внимание к денежным деталям.",
@@ -3395,7 +3395,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "received", "a", "discount", "on", "bulk", "items"],
+            words: ["She", "received", "a", "discount", "on", "bulk", "items."],
             correctAnswer: "She received a discount on bulk items.",
             correctFeedback: "Great! 'She received a discount on bulk items' describes a shopping benefit.",
             correctFeedbackRu: "Отлично! 'She received a discount on bulk items' описывает выгоду при покупках.",
@@ -3405,7 +3405,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "budgeted", "our", "expenses", "for", "this", "month"],
+            words: ["We", "budgeted", "our", "expenses", "for", "this", "month."],
             correctAnswer: "We budgeted our expenses for this month.",
             correctFeedback: "Perfect! 'We budgeted our expenses for this month' shows financial responsibility.",
             correctFeedbackRu: "Отлично! 'We budgeted our expenses for this month' показывает финансовую ответственность.",
@@ -3415,7 +3415,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "invested", "his", "savings", "in", "stocks"],
+            words: ["He", "invested", "his", "savings", "in", "stocks."],
             correctAnswer: "He invested his savings in stocks.",
             correctFeedback: "Excellent! 'He invested his savings in stocks' describes financial decision-making.",
             correctFeedbackRu: "Отлично! 'He invested his savings in stocks' описывает принятие финансовых решений.",
@@ -3425,7 +3425,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "returned", "defective", "products", "to", "the", "store"],
+            words: ["They", "returned", "defective", "products", "to", "the", "store."],
             correctAnswer: "They returned defective products to the store.",
             correctFeedback: "Great! 'They returned defective products to the store' shows consumer rights action.",
             correctFeedbackRu: "Отлично! 'They returned defective products to the store' показывает действие в рамках прав потребителей.",
@@ -3435,7 +3435,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "tracked", "my", "spending", "with", "an", "app"],
+            words: ["I", "tracked", "my", "spending", "with", "an", "app."],
             correctAnswer: "I tracked my spending with an app.",
             correctFeedback: "Perfect! 'I tracked my spending with an app' shows modern financial management.",
             correctFeedbackRu: "Отлично! 'I tracked my spending with an app' показывает современное управление финансами.",
@@ -3454,7 +3454,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "exercised", "at", "the", "gym", "every", "morning"],
+            words: ["She", "exercised", "at", "the", "gym", "every", "morning."],
             correctAnswer: "She exercised at the gym every morning.",
             correctFeedback: "Perfect! 'She exercised at the gym every morning' shows regular fitness routine.",
             correctFeedbackRu: "Отлично! 'She exercised at the gym every morning' показывает регулярную фитнес-рутину.",
@@ -3464,7 +3464,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "jogged", "five", "kilometers", "in", "the", "park"],
+            words: ["We", "jogged", "five", "kilometers", "in", "the", "park."],
             correctAnswer: "We jogged five kilometers in the park.",
             correctFeedback: "Excellent! 'We jogged five kilometers in the park' describes specific exercise activity.",
             correctFeedbackRu: "Отлично! 'We jogged five kilometers in the park' описывает конкретную физическую активность.",
@@ -3474,7 +3474,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "trained", "for", "the", "marathon", "all", "year"],
+            words: ["He", "trained", "for", "the", "marathon", "all", "year."],
             correctAnswer: "He trained for the marathon all year.",
             correctFeedback: "Great! 'He trained for the marathon all year' shows long-term athletic preparation.",
             correctFeedbackRu: "Отлично! 'He trained for the marathon all year' показывает долгосрочную спортивную подготовку.",
@@ -3484,7 +3484,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "competed", "in", "a", "swimming", "championship"],
+            words: ["They", "competed", "in", "a", "swimming", "championship."],
             correctAnswer: "They competed in a swimming championship.",
             correctFeedback: "Perfect! 'They competed in a swimming championship' describes sports participation.",
             correctFeedbackRu: "Отлично! 'They competed in a swimming championship' описывает участие в спорте.",
@@ -3494,7 +3494,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "stretched", "my", "muscles", "after", "the", "workout"],
+            words: ["I", "stretched", "my", "muscles", "after", "the", "workout."],
             correctAnswer: "I stretched my muscles after the workout.",
             correctFeedback: "Excellent! 'I stretched my muscles after the workout' shows proper exercise recovery.",
             correctFeedbackRu: "Отлично! 'I stretched my muscles after the workout' показывает правильное восстановление после упражнений.",
@@ -3504,7 +3504,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "monitored", "her", "heart", "rate", "during", "cardio"],
+            words: ["She", "monitored", "her", "heart", "rate", "during", "cardio."],
             correctAnswer: "She monitored her heart rate during cardio.",
             correctFeedback: "Great! 'She monitored her heart rate during cardio' shows health-conscious exercise.",
             correctFeedbackRu: "Отлично! 'She monitored her heart rate during cardio' показывает сознательное отношение к здоровью при упражнениях.",
@@ -3514,7 +3514,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "lifted", "weights", "to", "build", "strength"],
+            words: ["We", "lifted", "weights", "to", "build", "strength."],
             correctAnswer: "We lifted weights to build strength.",
             correctFeedback: "Perfect! 'We lifted weights to build strength' describes strength training purpose.",
             correctFeedbackRu: "Отлично! 'We lifted weights to build strength' описывает цель силовых тренировок.",
@@ -3524,7 +3524,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "followed", "a", "strict", "diet", "plan"],
+            words: ["He", "followed", "a", "strict", "diet", "plan."],
             correctAnswer: "He followed a strict diet plan.",
             correctFeedback: "Excellent! 'He followed a strict diet plan' shows disciplined health approach.",
             correctFeedbackRu: "Отлично! 'He followed a strict diet plan' показывает дисциплинированный подход к здоровью.",
@@ -3534,7 +3534,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "achieved", "their", "fitness", "goals", "last", "year"],
+            words: ["They", "achieved", "their", "fitness", "goals", "last", "year."],
             correctAnswer: "They achieved their fitness goals last year.",
             correctFeedback: "Great! 'They achieved their fitness goals last year' shows successful health outcomes.",
             correctFeedbackRu: "Отлично! 'They achieved their fitness goals last year' показывает успешные результаты в здоровье.",
@@ -3544,7 +3544,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "recovered", "quickly", "from", "the", "injury"],
+            words: ["I", "recovered", "quickly", "from", "the", "injury."],
             correctAnswer: "I recovered quickly from the injury.",
             correctFeedback: "Perfect! 'I recovered quickly from the injury' describes positive health outcome.",
             correctFeedbackRu: "Отлично! 'I recovered quickly from the injury' описывает положительный результат для здоровья.",
@@ -3563,7 +3563,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "uploaded", "photos", "to", "social", "media"],
+            words: ["She", "uploaded", "photos", "to", "social", "media."],
             correctAnswer: "She uploaded photos to social media.",
             correctFeedback: "Perfect! 'She uploaded photos to social media' shows modern digital sharing.",
             correctFeedbackRu: "Отлично! 'She uploaded photos to social media' показывает современный цифровой обмен.",
@@ -3573,7 +3573,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "downloaded", "the", "latest", "software", "update"],
+            words: ["We", "downloaded", "the", "latest", "software", "update."],
             correctAnswer: "We downloaded the latest software update.",
             correctFeedback: "Excellent! 'We downloaded the latest software update' describes technology maintenance.",
             correctFeedbackRu: "Отлично! 'We downloaded the latest software update' описывает обслуживание технологий.",
@@ -3583,7 +3583,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "texted", "his", "friends", "about", "the", "party"],
+            words: ["He", "texted", "his", "friends", "about", "the", "party."],
             correctAnswer: "He texted his friends about the party.",
             correctFeedback: "Great! 'He texted his friends about the party' shows modern communication method.",
             correctFeedbackRu: "Отлично! 'He texted his friends about the party' показывает современный способ общения.",
@@ -3593,7 +3593,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "connected", "their", "devices", "to", "Wi-Fi"],
+            words: ["They", "connected", "their", "devices", "to", "Wi-Fi."],
             correctAnswer: "They connected their devices to Wi-Fi.",
             correctFeedback: "Perfect! 'They connected their devices to Wi-Fi' describes network setup.",
             correctFeedbackRu: "Отлично! 'They connected their devices to Wi-Fi' описывает настройку сети.",
@@ -3603,7 +3603,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "backed", "up", "important", "files", "yesterday"],
+            words: ["I", "backed", "up", "important", "files", "yesterday."],
             correctAnswer: "I backed up important files yesterday.",
             correctFeedback: "Excellent! 'I backed up important files yesterday' shows good data management.",
             correctFeedbackRu: "Отлично! 'I backed up important files yesterday' показывает хорошее управление данными.",
@@ -3613,7 +3613,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "configured", "her", "email", "settings"],
+            words: ["She", "configured", "her", "email", "settings."],
             correctAnswer: "She configured her email settings.",
             correctFeedback: "Great! 'She configured her email settings' describes technical setup.",
             correctFeedbackRu: "Отлично! 'She configured her email settings' описывает техническую настройку.",
@@ -3623,7 +3623,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "searched", "for", "information", "online"],
+            words: ["We", "searched", "for", "information", "online."],
             correctAnswer: "We searched for information online.",
             correctFeedback: "Perfect! 'We searched for information online' shows internet research activity.",
             correctFeedbackRu: "Отлично! 'We searched for information online' показывает исследовательскую деятельность в интернете.",
@@ -3633,7 +3633,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "programmed", "a", "simple", "mobile", "app"],
+            words: ["He", "programmed", "a", "simple", "mobile", "app."],
             correctAnswer: "He programmed a simple mobile app.",
             correctFeedback: "Excellent! 'He programmed a simple mobile app' describes software development.",
             correctFeedbackRu: "Отлично! 'He programmed a simple mobile app' описывает разработку программного обеспечения.",
@@ -3643,7 +3643,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "streamed", "movies", "all", "weekend"],
+            words: ["They", "streamed", "movies", "all", "weekend."],
             correctAnswer: "They streamed movies all weekend.",
             correctFeedback: "Great! 'They streamed movies all weekend' shows modern entertainment consumption.",
             correctFeedbackRu: "Отлично! 'They streamed movies all weekend' показывает современное потребление развлечений.",
@@ -3653,7 +3653,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "synced", "my", "data", "across", "all", "devices"],
+            words: ["I", "synced", "my", "data", "across", "all", "devices."],
             correctAnswer: "I synced my data across all devices.",
             correctFeedback: "Perfect! 'I synced my data across all devices' describes modern data management.",
             correctFeedbackRu: "Отлично! 'I synced my data across all devices' описывает современное управление данными.",
@@ -3672,7 +3672,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "decorated", "the", "house", "for", "Christmas"],
+            words: ["We", "decorated", "the", "house", "for", "Christmas."],
             correctAnswer: "We decorated the house for Christmas.",
             correctFeedback: "Perfect! 'We decorated the house for Christmas' shows family holiday preparation.",
             correctFeedbackRu: "Отлично! 'We decorated the house for Christmas' показывает семейную подготовку к празднику.",
@@ -3682,7 +3682,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "organized", "family", "photos", "in", "albums"],
+            words: ["She", "organized", "family", "photos", "in", "albums."],
             correctAnswer: "She organized family photos in albums.",
             correctFeedback: "Excellent! 'She organized family photos in albums' describes memory preservation.",
             correctFeedbackRu: "Отлично! 'She organized family photos in albums' описывает сохранение воспоминаний.",
@@ -3692,7 +3692,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "repaired", "the", "broken", "fence", "yesterday"],
+            words: ["He", "repaired", "the", "broken", "fence", "yesterday."],
             correctAnswer: "He repaired the broken fence yesterday.",
             correctFeedback: "Great! 'He repaired the broken fence yesterday' shows home maintenance work.",
             correctFeedbackRu: "Отлично! 'He repaired the broken fence yesterday' показывает работы по обслуживанию дома.",
@@ -3702,7 +3702,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "planted", "vegetables", "in", "the", "garden"],
+            words: ["They", "planted", "vegetables", "in", "the", "garden."],
             correctAnswer: "They planted vegetables in the garden.",
             correctFeedback: "Perfect! 'They planted vegetables in the garden' describes family gardening activity.",
             correctFeedbackRu: "Отлично! 'They planted vegetables in the garden' описывает семейную садоводческую деятельность.",
@@ -3712,7 +3712,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "vacuumed", "the", "carpets", "this", "morning"],
+            words: ["I", "vacuumed", "the", "carpets", "this", "morning."],
             correctAnswer: "I vacuumed the carpets this morning.",
             correctFeedback: "Excellent! 'I vacuumed the carpets this morning' shows household cleaning routine.",
             correctFeedbackRu: "Отлично! 'I vacuumed the carpets this morning' показывает домашнюю уборочную рутину.",
@@ -3722,7 +3722,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "baked", "cookies", "for", "her", "children"],
+            words: ["She", "baked", "cookies", "for", "her", "children."],
             correctAnswer: "She baked cookies for her children.",
             correctFeedback: "Great! 'She baked cookies for her children' shows caring family activity.",
             correctFeedbackRu: "Отлично! 'She baked cookies for her children' показывает заботливую семейную деятельность.",
@@ -3732,7 +3732,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "hosted", "a", "dinner", "party", "last", "night"],
+            words: ["We", "hosted", "a", "dinner", "party", "last", "night."],
             correctAnswer: "We hosted a dinner party last night.",
             correctFeedback: "Perfect! 'We hosted a dinner party last night' describes family entertaining.",
             correctFeedbackRu: "Отлично! 'We hosted a dinner party last night' описывает семейное гостеприимство.",
@@ -3742,7 +3742,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "assembled", "new", "furniture", "for", "the", "bedroom"],
+            words: ["He", "assembled", "new", "furniture", "for", "the", "bedroom."],
             correctAnswer: "He assembled new furniture for the bedroom.",
             correctFeedback: "Excellent! 'He assembled new furniture for the bedroom' shows home improvement work.",
             correctFeedbackRu: "Отлично! 'He assembled new furniture for the bedroom' показывает работы по улучшению дома.",
@@ -3752,7 +3752,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "celebrated", "their", "anniversary", "at", "home"],
+            words: ["They", "celebrated", "their", "anniversary", "at", "home."],
             correctAnswer: "They celebrated their anniversary at home.",
             correctFeedback: "Great! 'They celebrated their anniversary at home' shows intimate family celebration.",
             correctFeedbackRu: "Отлично! 'They celebrated their anniversary at home' показывает интимное семейное празднование.",
@@ -3762,7 +3762,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "ironed", "clothes", "for", "the", "whole", "family"],
+            words: ["I", "ironed", "clothes", "for", "the", "whole", "family."],
             correctAnswer: "I ironed clothes for the whole family.",
             correctFeedback: "Perfect! 'I ironed clothes for the whole family' shows household care responsibility.",
             correctFeedbackRu: "Отлично! 'I ironed clothes for the whole family' показывает ответственность за домашний уход.",
@@ -3781,7 +3781,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "researched", "topics", "for", "their", "assignments"],
+            words: ["Students", "researched", "topics", "for", "their", "assignments."],
             correctAnswer: "Students researched topics for their assignments.",
             correctFeedback: "Perfect! 'Students researched topics for their assignments' shows academic investigation.",
             correctFeedbackRu: "Отлично! 'Students researched topics for their assignments' показывает академическое исследование.",
@@ -3791,7 +3791,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "memorized", "important", "formulas", "before", "the", "exam"],
+            words: ["She", "memorized", "important", "formulas", "before", "the", "exam."],
             correctAnswer: "She memorized important formulas before the exam.",
             correctFeedback: "Excellent! 'She memorized important formulas before the exam' describes exam preparation.",
             correctFeedbackRu: "Отлично! 'She memorized important formulas before the exam' описывает подготовку к экзамену.",
@@ -3801,7 +3801,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "analyzed", "data", "from", "the", "science", "experiment"],
+            words: ["We", "analyzed", "data", "from", "the", "science", "experiment."],
             correctAnswer: "We analyzed data from the science experiment.",
             correctFeedback: "Great! 'We analyzed data from the science experiment' shows scientific method application.",
             correctFeedbackRu: "Отлично! 'We analyzed data from the science experiment' показывает применение научного метода.",
@@ -3811,7 +3811,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "graduated", "from", "university", "last", "spring"],
+            words: ["He", "graduated", "from", "university", "last", "spring."],
             correctAnswer: "He graduated from university last spring.",
             correctFeedback: "Perfect! 'He graduated from university last spring' describes educational achievement.",
             correctFeedbackRu: "Отлично! 'He graduated from university last spring' описывает образовательное достижение.",
@@ -3821,7 +3821,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "collaborated", "on", "a", "group", "project"],
+            words: ["They", "collaborated", "on", "a", "group", "project."],
             correctAnswer: "They collaborated on a group project.",
             correctFeedback: "Excellent! 'They collaborated on a group project' shows teamwork in education.",
             correctFeedbackRu: "Отлично! 'They collaborated on a group project' показывает командную работу в образовании.",
@@ -3831,7 +3831,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "enrolled", "in", "an", "advanced", "mathematics", "course"],
+            words: ["I", "enrolled", "in", "an", "advanced", "mathematics", "course."],
             correctAnswer: "I enrolled in an advanced mathematics course.",
             correctFeedback: "Great! 'I enrolled in an advanced mathematics course' shows educational commitment.",
             correctFeedbackRu: "Отлично! 'I enrolled in an advanced mathematics course' показывает образовательную приверженность.",
@@ -3841,7 +3841,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "tutored", "younger", "students", "after", "school"],
+            words: ["She", "tutored", "younger", "students", "after", "school."],
             correctAnswer: "She tutored younger students after school.",
             correctFeedback: "Perfect! 'She tutored younger students after school' shows helping others learn.",
             correctFeedbackRu: "Отлично! 'She tutored younger students after school' показывает помощь другим в обучении.",
@@ -3851,7 +3851,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "documented", "our", "learning", "progress", "weekly"],
+            words: ["We", "documented", "our", "learning", "progress", "weekly."],
             correctAnswer: "We documented our learning progress weekly.",
             correctFeedback: "Excellent! 'We documented our learning progress weekly' shows systematic study approach.",
             correctFeedbackRu: "Отлично! 'We documented our learning progress weekly' показывает систематический подход к обучению.",
@@ -3861,7 +3861,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "achieved", "excellent", "grades", "in", "all", "subjects"],
+            words: ["He", "achieved", "excellent", "grades", "in", "all", "subjects."],
             correctAnswer: "He achieved excellent grades in all subjects.",
             correctFeedback: "Great! 'He achieved excellent grades in all subjects' shows academic success.",
             correctFeedbackRu: "Отлично! 'He achieved excellent grades in all subjects' показывает академический успех.",
@@ -3871,7 +3871,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "participated", "in", "the", "spelling", "competition"],
+            words: ["They", "participated", "in", "the", "spelling", "competition."],
             correctAnswer: "They participated in the spelling competition.",
             correctFeedback: "Perfect! 'They participated in the spelling competition' shows academic engagement.",
             correctFeedbackRu: "Отлично! 'They participated in the spelling competition' показывает академическое участие.",
@@ -3890,7 +3890,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "recycled", "plastic", "bottles", "and", "paper"],
+            words: ["We", "recycled", "plastic", "bottles", "and", "paper."],
             correctAnswer: "We recycled plastic bottles and paper.",
             correctFeedback: "Perfect! 'We recycled plastic bottles and paper' shows environmental responsibility.",
             correctFeedbackRu: "Отлично! 'We recycled plastic bottles and paper' показывает экологическую ответственность.",
@@ -3900,7 +3900,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "observed", "wildlife", "in", "the", "national", "park"],
+            words: ["She", "observed", "wildlife", "in", "the", "national", "park."],
             correctAnswer: "She observed wildlife in the national park.",
             correctFeedback: "Excellent! 'She observed wildlife in the national park' describes nature appreciation.",
             correctFeedbackRu: "Отлично! 'She observed wildlife in the national park' описывает восхищение природой.",
@@ -3910,7 +3910,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "conserved", "water", "during", "the", "drought"],
+            words: ["They", "conserved", "water", "during", "the", "drought."],
             correctAnswer: "They conserved water during the drought.",
             correctFeedback: "Great! 'They conserved water during the drought' shows environmental awareness.",
             correctFeedbackRu: "Отлично! 'They conserved water during the drought' показывает экологическую осознанность.",
@@ -3920,7 +3920,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "volunteered", "for", "beach", "cleanup", "activities"],
+            words: ["He", "volunteered", "for", "beach", "cleanup", "activities."],
             correctAnswer: "He volunteered for beach cleanup activities.",
             correctFeedback: "Perfect! 'He volunteered for beach cleanup activities' shows environmental action.",
             correctFeedbackRu: "Отлично! 'He volunteered for beach cleanup activities' показывает экологическое действие.",
@@ -3930,7 +3930,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "composted", "organic", "waste", "in", "my", "backyard"],
+            words: ["I", "composted", "organic", "waste", "in", "my", "backyard."],
             correctAnswer: "I composted organic waste in my backyard.",
             correctFeedback: "Excellent! 'I composted organic waste in my backyard' shows sustainable practices.",
             correctFeedbackRu: "Отлично! 'I composted organic waste in my backyard' показывает устойчивые практики.",
@@ -3940,7 +3940,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "planted", "trees", "to", "restore", "the", "forest"],
+            words: ["We", "planted", "trees", "to", "restore", "the", "forest."],
             correctAnswer: "We planted trees to restore the forest.",
             correctFeedback: "Great! 'We planted trees to restore the forest' shows reforestation efforts.",
             correctFeedbackRu: "Отлично! 'We planted trees to restore the forest' показывает усилия по лесовосстановлению.",
@@ -3950,7 +3950,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "studied", "climate", "change", "effects", "extensively"],
+            words: ["She", "studied", "climate", "change", "effects", "extensively."],
             correctAnswer: "She studied climate change effects extensively.",
             correctFeedback: "Perfect! 'She studied climate change effects extensively' shows environmental research.",
             correctFeedbackRu: "Отлично! 'She studied climate change effects extensively' показывает экологические исследования.",
@@ -3960,7 +3960,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "reduced", "their", "carbon", "footprint", "significantly"],
+            words: ["They", "reduced", "their", "carbon", "footprint", "significantly."],
             correctAnswer: "They reduced their carbon footprint significantly.",
             correctFeedback: "Excellent! 'They reduced their carbon footprint significantly' shows environmental commitment.",
             correctFeedbackRu: "Отлично! 'They reduced their carbon footprint significantly' показывает экологическую приверженность.",
@@ -3970,7 +3970,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "monitored", "air", "quality", "in", "the", "city"],
+            words: ["He", "monitored", "air", "quality", "in", "the", "city."],
             correctAnswer: "He monitored air quality in the city.",
             correctFeedback: "Great! 'He monitored air quality in the city' shows environmental monitoring.",
             correctFeedbackRu: "Отлично! 'He monitored air quality in the city' показывает экологический мониторинг.",
@@ -3980,7 +3980,7 @@ window.grammarExercises['past-tenses']['past-simple-regular-verbs-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "campaigned", "for", "renewable", "energy", "solutions"],
+            words: ["I", "campaigned", "for", "renewable", "energy", "solutions."],
             correctAnswer: "I campaigned for renewable energy solutions.",
             correctFeedback: "Perfect! 'I campaigned for renewable energy solutions' shows environmental activism.",
             correctFeedbackRu: "Отлично! 'I campaigned for renewable energy solutions' показывает экологический активизм.",

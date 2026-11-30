@@ -2897,7 +2897,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "update", "your", "resume,", "you", "will", "attract", "better", "job", "offers"],
+            words: ["If", "you", "update", "your", "resume,", "you", "will", "attract", "better", "job", "offers."],
             correctAnswer: "If you update your resume, you will attract better job offers.",
             correctFeedback: "Excellent! 'If you update your resume, you will attract better job offers' - perfect career advice!",
             correctFeedbackRu: "Отлично! 'If you update your resume, you will attract better job offers' - идеальный карьерный совет!",
@@ -2907,7 +2907,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "completes", "the", "certification", "course,", "her", "salary", "will", "increase"],
+            words: ["If", "she", "completes", "the", "certification", "course,", "her", "salary", "will", "increase."],
             correctAnswer: "If she completes the certification course, her salary will increase.",
             correctFeedback: "Perfect! 'If she completes the certification course, her salary will increase' - education pays off!",
             correctFeedbackRu: "Идеально! 'If she completes the certification course, her salary will increase' - образование окупается!",
@@ -2917,7 +2917,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "network", "at", "conferences,", "they", "will", "find", "new", "business", "partners"],
+            words: ["If", "they", "network", "at", "conferences,", "they", "will", "find", "new", "business", "partners."],
             correctAnswer: "If they network at conferences, they will find new business partners.",
             correctFeedback: "Great! 'If they network at conferences, they will find new business partners' - networking strategy!",
             correctFeedbackRu: "Отлично! 'If they network at conferences, they will find new business partners' - стратегия нетворкинга!",
@@ -2927,7 +2927,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "present", "my", "ideas", "clearly,", "the", "team", "will", "support", "the", "project"],
+            words: ["If", "I", "present", "my", "ideas", "clearly,", "the", "team", "will", "support", "the", "project."],
             correctAnswer: "If I present my ideas clearly, the team will support the project.",
             correctFeedback: "Excellent! 'If I present my ideas clearly, the team will support the project' - presentation skills matter!",
             correctFeedbackRu: "Отлично! 'If I present my ideas clearly, the team will support the project' - навыки презентации важны!",
@@ -2937,7 +2937,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "launch", "the", "product", "next", "month,", "we", "will", "beat", "our", "competitors"],
+            words: ["If", "we", "launch", "the", "product", "next", "month,", "we", "will", "beat", "our", "competitors."],
             correctAnswer: "If we launch the product next month, we will beat our competitors.",
             correctFeedback: "Perfect! 'If we launch the product next month, we will beat our competitors' - timing is crucial!",
             correctFeedbackRu: "Идеально! 'If we launch the product next month, we will beat our competitors' - время решает все!",
@@ -2947,7 +2947,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "masters", "digital", "marketing", "skills,", "he", "will", "become", "more", "valuable"],
+            words: ["If", "he", "masters", "digital", "marketing", "skills,", "he", "will", "become", "more", "valuable."],
             correctAnswer: "If he masters digital marketing skills, he will become more valuable.",
             correctFeedback: "Great! 'If he masters digital marketing skills, he will become more valuable' - skill development strategy!",
             correctFeedbackRu: "Отлично! 'If he masters digital marketing skills, he will become more valuable' - стратегия развития навыков!",
@@ -2957,7 +2957,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "volunteer", "for", "leadership", "roles,", "you", "will", "develop", "management", "experience"],
+            words: ["If", "you", "volunteer", "for", "leadership", "roles,", "you", "will", "develop", "management", "experience."],
             correctAnswer: "If you volunteer for leadership roles, you will develop management experience.",
             correctFeedback: "Excellent! 'If you volunteer for leadership roles, you will develop management experience' - leadership development!",
             correctFeedbackRu: "Отлично! 'If you volunteer for leadership roles, you will develop management experience' - развитие лидерства!",
@@ -2967,7 +2967,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "builds", "a", "strong", "personal", "brand,", "clients", "will", "trust", "her", "more"],
+            words: ["If", "she", "builds", "a", "strong", "personal", "brand,", "clients", "will", "trust", "her", "more."],
             correctAnswer: "If she builds a strong personal brand, clients will trust her more.",
             correctFeedback: "Perfect! 'If she builds a strong personal brand, clients will trust her more' - branding power!",
             correctFeedbackRu: "Идеально! 'If she builds a strong personal brand, clients will trust her more' - сила брендинга!",
@@ -2977,7 +2977,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "invest", "in", "employee", "training,", "productivity", "will", "improve", "significantly"],
+            words: ["If", "they", "invest", "in", "employee", "training,", "productivity", "will", "improve", "significantly."],
             correctAnswer: "If they invest in employee training, productivity will improve significantly.",
             correctFeedback: "Great! 'If they invest in employee training, productivity will improve significantly' - HR wisdom!",
             correctFeedbackRu: "Отлично! 'If they invest in employee training, productivity will improve significantly' - мудрость HR!",
@@ -2987,7 +2987,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page1'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "negotiate", "my", "contract", "carefully,", "I", "will", "get", "better", "working", "conditions"],
+            words: ["If", "I", "negotiate", "my", "contract", "carefully,", "I", "will", "get", "better", "working", "conditions."],
             correctAnswer: "If I negotiate my contract carefully, I will get better working conditions.",
             correctFeedback: "Excellent! 'If I negotiate my contract carefully, I will get better working conditions' - negotiation skills matter!",
             correctFeedbackRu: "Отлично! 'If I negotiate my contract carefully, I will get better working conditions' - навыки переговоров важны!",
@@ -3005,7 +3005,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "students", "participate", "actively", "in", "discussions,", "they", "will", "understand", "concepts", "better"],
+            words: ["If", "students", "participate", "actively", "in", "discussions,", "they", "will", "understand", "concepts", "better."],
             correctAnswer: "If students participate actively in discussions, they will understand concepts better.",
             correctFeedback: "Excellent! 'If students participate actively in discussions, they will understand concepts better' - active learning works!",
             correctFeedbackRu: "Отлично! 'If students participate actively in discussions, they will understand concepts better' - активное обучение работает!",
@@ -3015,7 +3015,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "create", "mind", "maps", "for", "each", "chapter,", "you", "will", "remember", "information", "longer"],
+            words: ["If", "you", "create", "mind", "maps", "for", "each", "chapter,", "you", "will", "remember", "information", "longer."],
             correctAnswer: "If you create mind maps for each chapter, you will remember information longer.",
             correctFeedback: "Perfect! 'If you create mind maps for each chapter, you will remember information longer' - visual learning technique!",
             correctFeedbackRu: "Идеально! 'If you create mind maps for each chapter, you will remember information longer' - техника визуального обучения!",
@@ -3025,7 +3025,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "joins", "the", "study", "group,", "her", "grades", "will", "improve", "dramatically"],
+            words: ["If", "she", "joins", "the", "study", "group,", "her", "grades", "will", "improve", "dramatically."],
             correctAnswer: "If she joins the study group, her grades will improve dramatically.",
             correctFeedback: "Great! 'If she joins the study group, her grades will improve dramatically' - collaborative learning power!",
             correctFeedbackRu: "Отлично! 'If she joins the study group, her grades will improve dramatically' - сила совместного обучения!",
@@ -3035,7 +3035,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "use", "interactive", "learning", "apps,", "we", "will", "master", "languages", "faster"],
+            words: ["If", "we", "use", "interactive", "learning", "apps,", "we", "will", "master", "languages", "faster."],
             correctAnswer: "If we use interactive learning apps, we will master languages faster.",
             correctFeedback: "Excellent! 'If we use interactive learning apps, we will master languages faster' - technology in education!",
             correctFeedbackRu: "Отлично! 'If we use interactive learning apps, we will master languages faster' - технологии в образовании!",
@@ -3045,7 +3045,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "takes", "detailed", "notes", "during", "lectures,", "he", "will", "pass", "all", "exams"],
+            words: ["If", "he", "takes", "detailed", "notes", "during", "lectures,", "he", "will", "pass", "all", "exams."],
             correctAnswer: "If he takes detailed notes during lectures, he will pass all exams.",
             correctFeedback: "Perfect! 'If he takes detailed notes during lectures, he will pass all exams' - note-taking strategy!",
             correctFeedbackRu: "Идеально! 'If he takes detailed notes during lectures, he will pass all exams' - стратегия конспектирования!",
@@ -3055,7 +3055,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "practice", "presentation", "skills", "regularly,", "they", "will", "become", "confident", "speakers"],
+            words: ["If", "they", "practice", "presentation", "skills", "regularly,", "they", "will", "become", "confident", "speakers."],
             correctAnswer: "If they practice presentation skills regularly, they will become confident speakers.",
             correctFeedback: "Great! 'If they practice presentation skills regularly, they will become confident speakers' - public speaking development!",
             correctFeedbackRu: "Отлично! 'If they practice presentation skills regularly, they will become confident speakers' - развитие навыков публичных выступлений!",
@@ -3065,7 +3065,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "schedule", "regular", "review", "sessions,", "you", "will", "retain", "knowledge", "effectively"],
+            words: ["If", "you", "schedule", "regular", "review", "sessions,", "you", "will", "retain", "knowledge", "effectively."],
             correctAnswer: "If you schedule regular review sessions, you will retain knowledge effectively.",
             correctFeedback: "Excellent! 'If you schedule regular review sessions, you will retain knowledge effectively' - spaced repetition works!",
             correctFeedbackRu: "Отлично! 'If you schedule regular review sessions, you will retain knowledge effectively' - интервальное повторение работает!",
@@ -3075,7 +3075,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "applies", "for", "scholarships", "early,", "she", "will", "receive", "financial", "aid"],
+            words: ["If", "she", "applies", "for", "scholarships", "early,", "she", "will", "receive", "financial", "aid."],
             correctAnswer: "If she applies for scholarships early, she will receive financial aid.",
             correctFeedback: "Perfect! 'If she applies for scholarships early, she will receive financial aid' - scholarship strategy!",
             correctFeedbackRu: "Идеально! 'If she applies for scholarships early, she will receive financial aid' - стратегия получения стипендий!",
@@ -3085,7 +3085,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "connect", "theory", "with", "practical", "examples,", "I", "will", "understand", "subjects", "deeply"],
+            words: ["If", "I", "connect", "theory", "with", "practical", "examples,", "I", "will", "understand", "subjects", "deeply."],
             correctAnswer: "If I connect theory with practical examples, I will understand subjects deeply.",
             correctFeedback: "Great! 'If I connect theory with practical examples, I will understand subjects deeply' - applied learning approach!",
             correctFeedbackRu: "Отлично! 'If I connect theory with practical examples, I will understand subjects deeply' - подход прикладного обучения!",
@@ -3095,7 +3095,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page2'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "form", "international", "study", "partnerships,", "we", "will", "gain", "global", "perspectives"],
+            words: ["If", "we", "form", "international", "study", "partnerships,", "we", "will", "gain", "global", "perspectives."],
             correctAnswer: "If we form international study partnerships, we will gain global perspectives.",
             correctFeedback: "Excellent! 'If we form international study partnerships, we will gain global perspectives' - international education value!",
             correctFeedbackRu: "Отлично! 'If we form international study partnerships, we will gain global perspectives' - ценность международного образования!",
@@ -3113,7 +3113,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "drink", "eight", "glasses", "of", "water", "daily,", "your", "skin", "will", "look", "healthier"],
+            words: ["If", "you", "drink", "eight", "glasses", "of", "water", "daily,", "your", "skin", "will", "look", "healthier."],
             correctAnswer: "If you drink eight glasses of water daily, your skin will look healthier.",
             correctFeedback: "Excellent! 'If you drink eight glasses of water daily, your skin will look healthier' - hydration benefits!",
             correctFeedbackRu: "Отлично! 'If you drink eight glasses of water daily, your skin will look healthier' - польза гидратации!",
@@ -3123,7 +3123,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "practices", "meditation", "every", "morning,", "her", "stress", "levels", "will", "decrease"],
+            words: ["If", "she", "practices", "meditation", "every", "morning,", "her", "stress", "levels", "will", "decrease."],
             correctAnswer: "If she practices meditation every morning, her stress levels will decrease.",
             correctFeedback: "Perfect! 'If she practices meditation every morning, her stress levels will decrease' - mindfulness power!",
             correctFeedbackRu: "Идеально! 'If she practices meditation every morning, her stress levels will decrease' - сила осознанности!",
@@ -3133,7 +3133,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "follow", "a", "balanced", "diet", "plan,", "they", "will", "lose", "weight", "safely"],
+            words: ["If", "they", "follow", "a", "balanced", "diet", "plan,", "they", "will", "lose", "weight", "safely."],
             correctAnswer: "If they follow a balanced diet plan, they will lose weight safely.",
             correctFeedback: "Great! 'If they follow a balanced diet plan, they will lose weight safely' - sustainable weight loss!",
             correctFeedbackRu: "Отлично! 'If they follow a balanced diet plan, they will lose weight safely' - устойчивое похудение!",
@@ -3143,7 +3143,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "gets", "seven", "hours", "of", "sleep", "nightly,", "his", "concentration", "will", "improve"],
+            words: ["If", "he", "gets", "seven", "hours", "of", "sleep", "nightly,", "his", "concentration", "will", "improve."],
             correctAnswer: "If he gets seven hours of sleep nightly, his concentration will improve.",
             correctFeedback: "Excellent! 'If he gets seven hours of sleep nightly, his concentration will improve' - sleep importance!",
             correctFeedbackRu: "Отлично! 'If he gets seven hours of sleep nightly, his concentration will improve' - важность сна!",
@@ -3153,7 +3153,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "exercise", "together", "as", "a", "family,", "we", "will", "strengthen", "our", "bonds"],
+            words: ["If", "we", "exercise", "together", "as", "a", "family,", "we", "will", "strengthen", "our", "bonds."],
             correctAnswer: "If we exercise together as a family, we will strengthen our bonds.",
             correctFeedback: "Perfect! 'If we exercise together as a family, we will strengthen our bonds' - family fitness benefits!",
             correctFeedbackRu: "Идеально! 'If we exercise together as a family, we will strengthen our bonds' - польза семейного фитнеса!",
@@ -3163,7 +3163,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "limit", "screen", "time", "before", "bed,", "you", "will", "sleep", "more", "peacefully"],
+            words: ["If", "you", "limit", "screen", "time", "before", "bed,", "you", "will", "sleep", "more", "peacefully."],
             correctAnswer: "If you limit screen time before bed, you will sleep more peacefully.",
             correctFeedback: "Great! 'If you limit screen time before bed, you will sleep more peacefully' - digital wellness!",
             correctFeedbackRu: "Отлично! 'If you limit screen time before bed, you will sleep more peacefully' - цифровое благополучие!",
@@ -3173,7 +3173,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "tracks", "her", "daily", "steps", "with", "an", "app,", "she", "will", "stay", "motivated"],
+            words: ["If", "she", "tracks", "her", "daily", "steps", "with", "an", "app,", "she", "will", "stay", "motivated."],
             correctAnswer: "If she tracks her daily steps with an app, she will stay motivated.",
             correctFeedback: "Excellent! 'If she tracks her daily steps with an app, she will stay motivated' - fitness tracking motivation!",
             correctFeedbackRu: "Отлично! 'If she tracks her daily steps with an app, she will stay motivated' - мотивация отслеживания фитнеса!",
@@ -3183,7 +3183,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "prepare", "healthy", "meals", "in", "advance,", "I", "will", "avoid", "fast", "food", "temptations"],
+            words: ["If", "I", "prepare", "healthy", "meals", "in", "advance,", "I", "will", "avoid", "fast", "food", "temptations."],
             correctAnswer: "If I prepare healthy meals in advance, I will avoid fast food temptations.",
             correctFeedback: "Perfect! 'If I prepare healthy meals in advance, I will avoid fast food temptations' - meal prep wisdom!",
             correctFeedbackRu: "Идеально! 'If I prepare healthy meals in advance, I will avoid fast food temptations' - мудрость приготовления еды заранее!",
@@ -3193,7 +3193,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "join", "a", "local", "sports", "club,", "they", "will", "make", "new", "friends"],
+            words: ["If", "they", "join", "a", "local", "sports", "club,", "they", "will", "make", "new", "friends."],
             correctAnswer: "If they join a local sports club, they will make new friends.",
             correctFeedback: "Great! 'If they join a local sports club, they will make new friends' - social fitness benefits!",
             correctFeedbackRu: "Отлично! 'If they join a local sports club, they will make new friends' - социальные преимущества фитнеса!",
@@ -3203,7 +3203,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page3'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "schedule", "regular", "health", "checkups,", "we", "will", "prevent", "serious", "illnesses"],
+            words: ["If", "we", "schedule", "regular", "health", "checkups,", "we", "will", "prevent", "serious", "illnesses."],
             correctAnswer: "If we schedule regular health checkups, we will prevent serious illnesses.",
             correctFeedback: "Excellent! 'If we schedule regular health checkups, we will prevent serious illnesses' - preventive healthcare!",
             correctFeedbackRu: "Отлично! 'If we schedule regular health checkups, we will prevent serious illnesses' - профилактическое здравоохранение!",
@@ -3221,7 +3221,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "charge", "your", "phone", "tonight,", "it", "will", "last", "all", "day", "tomorrow"],
+            words: ["If", "you", "charge", "your", "phone", "tonight,", "it", "will", "last", "all", "day", "tomorrow."],
             correctAnswer: "If you charge your phone tonight, it will last all day tomorrow.",
             correctFeedback: "Excellent! 'If you charge your phone tonight, it will last all day tomorrow' - good habit!",
             correctFeedbackRu: "Отлично! 'If you charge your phone tonight, it will last all day tomorrow' - хорошая привычка!",
@@ -3231,7 +3231,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "connect", "to", "the", "wifi,", "your", "phone", "will", "download", "the", "app", "faster"],
+            words: ["If", "you", "connect", "to", "the", "wifi,", "your", "phone", "will", "download", "the", "app", "faster."],
             correctAnswer: "If you connect to the wifi, your phone will download the app faster.",
             correctFeedback: "Perfect! 'If you connect to the wifi, your phone will download the app faster' - good tip!",
             correctFeedbackRu: "Идеально! 'If you connect to the wifi, your phone will download the app faster' - хороший совет!",
@@ -3241,7 +3241,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "learns", "to", "use", "the", "new", "phone,", "she", "will", "find", "it", "very", "useful"],
+            words: ["If", "she", "learns", "to", "use", "the", "new", "phone,", "she", "will", "find", "it", "very", "useful."],
             correctAnswer: "If she learns to use the new phone, she will find it very useful.",
             correctFeedback: "Great! 'If she learns to use the new phone, she will find it very useful' - practice makes it easy!",
             correctFeedbackRu: "Отлично! 'If she learns to use the new phone, she will find it very useful' - практика делает это лёгким!",
@@ -3251,7 +3251,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "back", "up", "our", "photos", "online,", "we", "will", "not", "lose", "them"],
+            words: ["If", "we", "back", "up", "our", "photos", "online,", "we", "will", "not", "lose", "them."],
             correctAnswer: "If we back up our photos online, we will not lose them.",
             correctFeedback: "Excellent! 'If we back up our photos online, we will not lose them' - smart and safe!",
             correctFeedbackRu: "Отлично! 'If we back up our photos online, we will not lose them' - разумно и безопасно!",
@@ -3261,7 +3261,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "buy", "a", "new", "laptop,", "they", "will", "work", "from", "home", "more", "easily"],
+            words: ["If", "they", "buy", "a", "new", "laptop,", "they", "will", "work", "from", "home", "more", "easily."],
             correctAnswer: "If they buy a new laptop, they will work from home more easily.",
             correctFeedback: "Perfect! 'If they buy a new laptop, they will work from home more easily' - great upgrade!",
             correctFeedbackRu: "Идеально! 'If they buy a new laptop, they will work from home more easily' - отличное обновление!",
@@ -3271,7 +3271,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "makes", "a", "simple", "website,", "he", "will", "be", "able", "to", "sell", "his", "photos", "online"],
+            words: ["If", "he", "makes", "a", "simple", "website,", "he", "will", "be", "able", "to", "sell", "his", "photos", "online."],
             correctAnswer: "If he makes a simple website, he will be able to sell his photos online.",
             correctFeedback: "Great! 'If he makes a simple website, he will be able to sell his photos online' - nice idea!",
             correctFeedbackRu: "Отлично! 'If he makes a simple website, he will be able to sell his photos online' - хорошая идея!",
@@ -3281,7 +3281,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "save", "your", "documents", "in", "the", "cloud,", "you", "will", "open", "them", "on", "any", "computer"],
+            words: ["If", "you", "save", "your", "documents", "in", "the", "cloud,", "you", "will", "open", "them", "on", "any", "computer."],
             correctAnswer: "If you save your documents in the cloud, you will open them on any computer.",
             correctFeedback: "Excellent! 'If you save your documents in the cloud, you will open them on any computer' - handy habit!",
             correctFeedbackRu: "Отлично! 'If you save your documents in the cloud, you will open them on any computer' - полезная привычка!",
@@ -3291,7 +3291,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "uses", "a", "smart", "speaker", "at", "home,", "she", "will", "save", "time", "in", "the", "kitchen"],
+            words: ["If", "she", "uses", "a", "smart", "speaker", "at", "home,", "she", "will", "save", "time", "in", "the", "kitchen."],
             correctAnswer: "If she uses a smart speaker at home, she will save time in the kitchen.",
             correctFeedback: "Perfect! 'If she uses a smart speaker at home, she will save time in the kitchen' - smart home helper!",
             correctFeedbackRu: "Идеально! 'If she uses a smart speaker at home, she will save time in the kitchen' - помощник для умного дома!",
@@ -3301,7 +3301,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "update", "my", "computer,", "it", "will", "run", "much", "faster"],
+            words: ["If", "I", "update", "my", "computer,", "it", "will", "run", "much", "faster."],
             correctAnswer: "If I update my computer, it will run much faster.",
             correctFeedback: "Great! 'If I update my computer, it will run much faster' - worth doing!",
             correctFeedbackRu: "Отлично! 'If I update my computer, it will run much faster' - стоит сделать!",
@@ -3311,7 +3311,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page4'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "use", "energy-saving", "light", "bulbs,", "we", "will", "pay", "less", "for", "electricity"],
+            words: ["If", "we", "use", "energy-saving", "light", "bulbs,", "we", "will", "pay", "less", "for", "electricity."],
             correctAnswer: "If we use energy-saving light bulbs, we will pay less for electricity.",
             correctFeedback: "Excellent! 'If we use energy-saving light bulbs, we will pay less for electricity' - smart saving! You've completed Pages 1-4 of First Conditional Sentence Building exercises!",
             correctFeedbackRu: "Отлично! 'If we use energy-saving light bulbs, we will pay less for electricity' - разумная экономия! Вы завершили страницы 1-4 упражнений Sentence Building на First Conditional!",
@@ -3329,7 +3329,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "book", "flights", "three", "months", "ahead,", "we", "will", "pay", "lower", "prices"],
+            words: ["If", "we", "book", "flights", "three", "months", "ahead,", "we", "will", "pay", "lower", "prices."],
             correctAnswer: "If we book flights three months ahead, we will pay lower prices.",
             correctFeedback: "Excellent! 'If we book flights three months ahead, we will pay lower prices' - smart travel planning!",
             correctFeedbackRu: "Отлично! 'If we book flights three months ahead, we will pay lower prices' - умное планирование путешествий!",
@@ -3339,7 +3339,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "pack", "light", "for", "your", "trip,", "you", "will", "move", "around", "more", "easily"],
+            words: ["If", "you", "pack", "light", "for", "your", "trip,", "you", "will", "move", "around", "more", "easily."],
             correctAnswer: "If you pack light for your trip, you will move around more easily.",
             correctFeedback: "Perfect! 'If you pack light for your trip, you will move around more easily' - backpacker wisdom!",
             correctFeedbackRu: "Идеально! 'If you pack light for your trip, you will move around more easily' - мудрость бэкпекера!",
@@ -3349,7 +3349,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "explores", "local", "markets", "abroad,", "she", "will", "discover", "authentic", "cuisine"],
+            words: ["If", "she", "explores", "local", "markets", "abroad,", "she", "will", "discover", "authentic", "cuisine."],
             correctAnswer: "If she explores local markets abroad, she will discover authentic cuisine.",
             correctFeedback: "Great! 'If she explores local markets abroad, she will discover authentic cuisine' - cultural food exploration!",
             correctFeedbackRu: "Отлично! 'If she explores local markets abroad, she will discover authentic cuisine' - исследование культурной кухни!",
@@ -3359,7 +3359,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "choose", "eco-friendly", "accommodations,", "they", "will", "reduce", "their", "environmental", "impact"],
+            words: ["If", "they", "choose", "eco-friendly", "accommodations,", "they", "will", "reduce", "their", "environmental", "impact."],
             correctAnswer: "If they choose eco-friendly accommodations, they will reduce their environmental impact.",
             correctFeedback: "Excellent! 'If they choose eco-friendly accommodations, they will reduce their environmental impact' - sustainable tourism!",
             correctFeedbackRu: "Отлично! 'If they choose eco-friendly accommodations, they will reduce their environmental impact' - устойчивый туризм!",
@@ -3369,7 +3369,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "learn", "basic", "phrases", "in", "the", "local", "language,", "I", "will", "connect", "better", "with", "locals"],
+            words: ["If", "I", "learn", "basic", "phrases", "in", "the", "local", "language,", "I", "will", "connect", "better", "with", "locals."],
             correctAnswer: "If I learn basic phrases in the local language, I will connect better with locals.",
             correctFeedback: "Perfect! 'If I learn basic phrases in the local language, I will connect better with locals' - language bridge building!",
             correctFeedbackRu: "Идеально! 'If I learn basic phrases in the local language, I will connect better with locals' - построение языковых мостов!",
@@ -3379,7 +3379,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "documents", "his", "journey", "with", "photos,", "he", "will", "preserve", "precious", "memories"],
+            words: ["If", "he", "documents", "his", "journey", "with", "photos,", "he", "will", "preserve", "precious", "memories."],
             correctAnswer: "If he documents his journey with photos, he will preserve precious memories.",
             correctFeedback: "Great! 'If he documents his journey with photos, he will preserve precious memories' - travel photography value!",
             correctFeedbackRu: "Отлично! 'If he documents his journey with photos, he will preserve precious memories' - ценность фотографии в путешествиях!",
@@ -3389,7 +3389,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "travel", "during", "off-peak", "seasons,", "we", "will", "avoid", "crowded", "tourist", "attractions"],
+            words: ["If", "we", "travel", "during", "off-peak", "seasons,", "we", "will", "avoid", "crowded", "tourist", "attractions."],
             correctAnswer: "If we travel during off-peak seasons, we will avoid crowded tourist attractions.",
             correctFeedback: "Excellent! 'If we travel during off-peak seasons, we will avoid crowded tourist attractions' - timing strategy!",
             correctFeedbackRu: "Отлично! 'If we travel during off-peak seasons, we will avoid crowded tourist attractions' - стратегия времени!",
@@ -3399,7 +3399,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "research", "cultural", "customs", "beforehand,", "you", "will", "show", "respect", "to", "local", "traditions"],
+            words: ["If", "you", "research", "cultural", "customs", "beforehand,", "you", "will", "show", "respect", "to", "local", "traditions."],
             correctAnswer: "If you research cultural customs beforehand, you will show respect to local traditions.",
             correctFeedback: "Perfect! 'If you research cultural customs beforehand, you will show respect to local traditions' - cultural sensitivity!",
             correctFeedbackRu: "Идеально! 'If you research cultural customs beforehand, you will show respect to local traditions' - культурная чувствительность!",
@@ -3409,7 +3409,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "tries", "adventure", "sports", "while", "traveling,", "she", "will", "push", "her", "comfort", "zone"],
+            words: ["If", "she", "tries", "adventure", "sports", "while", "traveling,", "she", "will", "push", "her", "comfort", "zone."],
             correctAnswer: "If she tries adventure sports while traveling, she will push her comfort zone.",
             correctFeedback: "Great! 'If she tries adventure sports while traveling, she will push her comfort zone' - personal growth through adventure!",
             correctFeedbackRu: "Отлично! 'If she tries adventure sports while traveling, she will push her comfort zone' - личностный рост через приключения!",
@@ -3419,7 +3419,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page5'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "volunteer", "while", "abroad,", "they", "will", "give", "back", "to", "the", "communities", "they", "visit"],
+            words: ["If", "they", "volunteer", "while", "abroad,", "they", "will", "give", "back", "to", "the", "communities", "they", "visit."],
             correctAnswer: "If they volunteer while abroad, they will give back to the communities they visit.",
             correctFeedback: "Excellent! 'If they volunteer while abroad, they will give back to the communities they visit' - responsible tourism!",
             correctFeedbackRu: "Отлично! 'If they volunteer while abroad, they will give back to the communities they visit' - ответственный туризм!",
@@ -3437,7 +3437,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "cities", "plant", "more", "trees", "in", "urban", "areas,", "air", "quality", "will", "improve", "significantly"],
+            words: ["If", "cities", "plant", "more", "trees", "in", "urban", "areas,", "air", "quality", "will", "improve", "significantly."],
             correctAnswer: "If cities plant more trees in urban areas, air quality will improve significantly.",
             correctFeedback: "Excellent! 'If cities plant more trees in urban areas, air quality will improve significantly' - urban environmental action!",
             correctFeedbackRu: "Отлично! 'If cities plant more trees in urban areas, air quality will improve significantly' - городские экологические действия!",
@@ -3447,7 +3447,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "switch", "to", "renewable", "energy", "sources,", "you", "will", "decrease", "your", "carbon", "emissions"],
+            words: ["If", "you", "switch", "to", "renewable", "energy", "sources,", "you", "will", "decrease", "your", "carbon", "emissions."],
             correctAnswer: "If you switch to renewable energy sources, you will decrease your carbon emissions.",
             correctFeedback: "Perfect! 'If you switch to renewable energy sources, you will decrease your carbon emissions' - clean energy benefits!",
             correctFeedbackRu: "Идеально! 'If you switch to renewable energy sources, you will decrease your carbon emissions' - преимущества чистой энергии!",
@@ -3457,7 +3457,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "people", "reduce", "plastic", "consumption", "daily,", "ocean", "pollution", "will", "decline", "dramatically"],
+            words: ["If", "people", "reduce", "plastic", "consumption", "daily,", "ocean", "pollution", "will", "decline", "dramatically."],
             correctAnswer: "If people reduce plastic consumption daily, ocean pollution will decline dramatically.",
             correctFeedback: "Great! 'If people reduce plastic consumption daily, ocean pollution will decline dramatically' - marine conservation action!",
             correctFeedbackRu: "Отлично! 'If people reduce plastic consumption daily, ocean pollution will decline dramatically' - действия по сохранению морской среды!",
@@ -3467,7 +3467,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "puts", "her", "food", "waste", "in", "the", "compost", "bin,", "she", "will", "make", "good", "soil"],
+            words: ["If", "she", "puts", "her", "food", "waste", "in", "the", "compost", "bin,", "she", "will", "make", "good", "soil."],
             correctAnswer: "If she puts her food waste in the compost bin, she will make good soil.",
             correctFeedback: "Excellent! 'If she puts her food waste in the compost bin, she will make good soil' - a great habit for the garden!",
             correctFeedbackRu: "Отлично! 'If she puts her food waste in the compost bin, she will make good soil' - отличная привычка для сада!",
@@ -3477,7 +3477,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "shops", "use", "less", "plastic", "packaging,", "they", "will", "help", "protect", "the", "environment"],
+            words: ["If", "shops", "use", "less", "plastic", "packaging,", "they", "will", "help", "protect", "the", "environment."],
             correctAnswer: "If shops use less plastic packaging, they will help protect the environment.",
             correctFeedback: "Perfect! 'If shops use less plastic packaging, they will help protect the environment' - small change, big difference!",
             correctFeedbackRu: "Идеально! 'If shops use less plastic packaging, they will help protect the environment' - маленькое изменение, большая разница!",
@@ -3487,7 +3487,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "protect", "wild", "animals", "and", "their", "homes,", "we", "will", "help", "nature", "for", "the", "future"],
+            words: ["If", "we", "protect", "wild", "animals", "and", "their", "homes,", "we", "will", "help", "nature", "for", "the", "future."],
             correctAnswer: "If we protect wild animals and their homes, we will help nature for the future.",
             correctFeedback: "Great! 'If we protect wild animals and their homes, we will help nature for the future' - caring for our planet!",
             correctFeedbackRu: "Отлично! 'If we protect wild animals and their homes, we will help nature for the future' - забота о нашей планете!",
@@ -3497,7 +3497,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "cycles", "to", "work", "instead", "of", "driving,", "he", "will", "reduce", "air", "pollution"],
+            words: ["If", "he", "cycles", "to", "work", "instead", "of", "driving,", "he", "will", "reduce", "air", "pollution."],
             correctAnswer: "If he cycles to work instead of driving, he will reduce air pollution.",
             correctFeedback: "Excellent! 'If he cycles to work instead of driving, he will reduce air pollution' - sustainable commuting choice!",
             correctFeedbackRu: "Отлично! 'If he cycles to work instead of driving, he will reduce air pollution' - устойчивый выбор для поездок на работу!",
@@ -3507,7 +3507,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "buy", "products", "with", "minimal", "packaging,", "I", "will", "generate", "less", "waste"],
+            words: ["If", "I", "buy", "products", "with", "minimal", "packaging,", "I", "will", "generate", "less", "waste."],
             correctAnswer: "If I buy products with minimal packaging, I will generate less waste.",
             correctFeedback: "Perfect! 'If I buy products with minimal packaging, I will generate less waste' - conscious consumer choice!",
             correctFeedbackRu: "Идеально! 'If I buy products with minimal packaging, I will generate less waste' - осознанный выбор потребителя!",
@@ -3517,7 +3517,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "install", "solar", "panels", "on", "their", "roof,", "they", "will", "generate", "clean", "electricity"],
+            words: ["If", "they", "install", "solar", "panels", "on", "their", "roof,", "they", "will", "generate", "clean", "electricity."],
             correctAnswer: "If they install solar panels on their roof, they will generate clean electricity.",
             correctFeedback: "Great! 'If they install solar panels on their roof, they will generate clean electricity' - home renewable energy!",
             correctFeedbackRu: "Отлично! 'If they install solar panels on their roof, they will generate clean electricity' - домашняя возобновляемая энергия!",
@@ -3527,7 +3527,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page6'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "governments", "invest", "in", "public", "transportation", "systems,", "cities", "will", "have", "cleaner", "air"],
+            words: ["If", "governments", "invest", "in", "public", "transportation", "systems,", "cities", "will", "have", "cleaner", "air."],
             correctAnswer: "If governments invest in public transportation systems, cities will have cleaner air.",
             correctFeedback: "Excellent! 'If governments invest in public transportation systems, cities will have cleaner air' - policy for environmental health!",
             correctFeedbackRu: "Отлично! 'If governments invest in public transportation systems, cities will have cleaner air' - политика для экологического здоровья!",
@@ -3545,7 +3545,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "create", "a", "monthly", "budget", "plan,", "you", "will", "control", "your", "spending", "habits"],
+            words: ["If", "you", "create", "a", "monthly", "budget", "plan,", "you", "will", "control", "your", "spending", "habits."],
             correctAnswer: "If you create a monthly budget plan, you will control your spending habits.",
             correctFeedback: "Excellent! 'If you create a monthly budget plan, you will control your spending habits' - financial discipline foundation!",
             correctFeedbackRu: "Отлично! 'If you create a monthly budget plan, you will control your spending habits' - основа финансовой дисциплины!",
@@ -3555,7 +3555,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "saves", "a", "little", "money", "every", "month,", "she", "will", "have", "more", "money", "later"],
+            words: ["If", "she", "saves", "a", "little", "money", "every", "month,", "she", "will", "have", "more", "money", "later."],
             correctAnswer: "If she saves a little money every month, she will have more money later.",
             correctFeedback: "Perfect! 'If she saves a little money every month, she will have more money later' - smart saving habit!",
             correctFeedbackRu: "Идеально! 'If she saves a little money every month, she will have more money later' - умная привычка экономить!",
@@ -3565,7 +3565,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "pay", "back", "their", "biggest", "debt", "first,", "they", "will", "save", "money", "on", "extra", "charges"],
+            words: ["If", "they", "pay", "back", "their", "biggest", "debt", "first,", "they", "will", "save", "money", "on", "extra", "charges."],
             correctAnswer: "If they pay back their biggest debt first, they will save money on extra charges.",
             correctFeedback: "Great! 'If they pay back their biggest debt first, they will save money on extra charges' - smart money management!",
             correctFeedbackRu: "Отлично! 'If they pay back their biggest debt first, they will save money on extra charges' - разумное управление деньгами!",
@@ -3575,7 +3575,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "tracks", "his", "expenses", "with", "an", "app,", "he", "will", "identify", "unnecessary", "purchases"],
+            words: ["If", "he", "tracks", "his", "expenses", "with", "an", "app,", "he", "will", "identify", "unnecessary", "purchases."],
             correctAnswer: "If he tracks his expenses with an app, he will identify unnecessary purchases.",
             correctFeedback: "Excellent! 'If he tracks his expenses with an app, he will identify unnecessary purchases' - digital money management!",
             correctFeedbackRu: "Отлично! 'If he tracks his expenses with an app, he will identify unnecessary purchases' - цифровое управление деньгами!",
@@ -3585,7 +3585,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "ask", "the", "phone", "company", "for", "a", "better", "deal,", "we", "will", "pay", "less", "every", "month"],
+            words: ["If", "we", "ask", "the", "phone", "company", "for", "a", "better", "deal,", "we", "will", "pay", "less", "every", "month."],
             correctAnswer: "If we ask the phone company for a better deal, we will pay less every month.",
             correctFeedback: "Perfect! 'If we ask the phone company for a better deal, we will pay less every month' - good money-saving tip!",
             correctFeedbackRu: "Идеально! 'If we ask the phone company for a better deal, we will pay less every month' - хороший совет по экономии!",
@@ -3595,7 +3595,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "save", "a", "little", "money", "every", "week,", "you", "will", "have", "savings", "without", "trying", "hard"],
+            words: ["If", "you", "save", "a", "little", "money", "every", "week,", "you", "will", "have", "savings", "without", "trying", "hard."],
             correctAnswer: "If you save a little money every week, you will have savings without trying hard.",
             correctFeedback: "Great! 'If you save a little money every week, you will have savings without trying hard' - easy saving habit!",
             correctFeedbackRu: "Отлично! 'If you save a little money every week, you will have savings without trying hard' - лёгкая привычка экономить!",
@@ -3605,7 +3605,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "compares", "prices", "before", "making", "purchases,", "she", "will", "find", "the", "best", "deals"],
+            words: ["If", "she", "compares", "prices", "before", "making", "purchases,", "she", "will", "find", "the", "best", "deals."],
             correctAnswer: "If she compares prices before making purchases, she will find the best deals.",
             correctFeedback: "Excellent! 'If she compares prices before making purchases, she will find the best deals' - smart shopping habits!",
             correctFeedbackRu: "Отлично! 'If she compares prices before making purchases, she will find the best deals' - умные покупательские привычки!",
@@ -3615,7 +3615,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "keep", "my", "money", "in", "different", "places,", "I", "will", "feel", "safer", "with", "my", "savings"],
+            words: ["If", "I", "keep", "my", "money", "in", "different", "places,", "I", "will", "feel", "safer", "with", "my", "savings."],
             correctAnswer: "If I keep my money in different places, I will feel safer with my savings.",
             correctFeedback: "Perfect! 'If I keep my money in different places, I will feel safer with my savings' - a sensible plan!",
             correctFeedbackRu: "Идеально! 'If I keep my money in different places, I will feel safer with my savings' - разумный план!",
@@ -3625,7 +3625,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "sell", "things", "they", "don't", "need", "online,", "they", "will", "earn", "some", "extra", "money"],
+            words: ["If", "they", "sell", "things", "they", "don't", "need", "online,", "they", "will", "earn", "some", "extra", "money."],
             correctAnswer: "If they sell things they don't need online, they will earn some extra money.",
             correctFeedback: "Great! 'If they sell things they don't need online, they will earn some extra money' - simple way to earn more!",
             correctFeedbackRu: "Отлично! 'If they sell things they don't need online, they will earn some extra money' - простой способ заработать больше!",
@@ -3635,7 +3635,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page7'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "learn", "more", "about", "money,", "we", "will", "make", "better", "decisions", "with", "it"],
+            words: ["If", "we", "learn", "more", "about", "money,", "we", "will", "make", "better", "decisions", "with", "it."],
             correctAnswer: "If we learn more about money, we will make better decisions with it.",
             correctFeedback: "Excellent! 'If we learn more about money, we will make better decisions with it' - knowledge helps! You've completed Pages 5-7 of First Conditional Sentence Building exercises!",
             correctFeedbackRu: "Отлично! 'If we learn more about money, we will make better decisions with it' - знания помогают! Вы завершили страницы 5-7 упражнений Sentence Building на First Conditional!",
@@ -3653,7 +3653,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "post", "photos", "of", "your", "trip,", "your", "friends", "will", "enjoy", "seeing", "them"],
+            words: ["If", "you", "post", "photos", "of", "your", "trip,", "your", "friends", "will", "enjoy", "seeing", "them."],
             correctAnswer: "If you post photos of your trip, your friends will enjoy seeing them.",
             correctFeedback: "Excellent! 'If you post photos of your trip, your friends will enjoy seeing them' - sharing memories!",
             correctFeedbackRu: "Отлично! 'If you post photos of your trip, your friends will enjoy seeing them' - делимся воспоминаниями!",
@@ -3663,7 +3663,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "video", "calls", "her", "family", "every", "week,", "she", "will", "feel", "closer", "to", "them"],
+            words: ["If", "she", "video", "calls", "her", "family", "every", "week,", "she", "will", "feel", "closer", "to", "them."],
             correctAnswer: "If she video calls her family every week, she will feel closer to them.",
             correctFeedback: "Perfect! 'If she video calls her family every week, she will feel closer to them' - staying connected!",
             correctFeedbackRu: "Идеально! 'If she video calls her family every week, she will feel closer to them' - оставаться на связи!",
@@ -3673,7 +3673,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "share", "funny", "videos", "with", "their", "friends,", "they", "will", "make", "them", "laugh"],
+            words: ["If", "they", "share", "funny", "videos", "with", "their", "friends,", "they", "will", "make", "them", "laugh."],
             correctAnswer: "If they share funny videos with their friends, they will make them laugh.",
             correctFeedback: "Great! 'If they share funny videos with their friends, they will make them laugh' - simple fun!",
             correctFeedbackRu: "Отлично! 'If they share funny videos with their friends, they will make them laugh' - простое веселье!",
@@ -3683,7 +3683,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "makes", "a", "funny", "video", "about", "his", "dog,", "he", "will", "get", "a", "lot", "of", "views"],
+            words: ["If", "he", "makes", "a", "funny", "video", "about", "his", "dog,", "he", "will", "get", "a", "lot", "of", "views."],
             correctAnswer: "If he makes a funny video about his dog, he will get a lot of views.",
             correctFeedback: "Excellent! 'If he makes a funny video about his dog, he will get a lot of views' - people love cute pets!",
             correctFeedbackRu: "Отлично! 'If he makes a funny video about his dog, he will get a lot of views' - людям нравятся милые питомцы!",
@@ -3693,7 +3693,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "reply", "quickly", "to", "messages", "from", "friends,", "we", "will", "keep", "in", "touch", "better"],
+            words: ["If", "we", "reply", "quickly", "to", "messages", "from", "friends,", "we", "will", "keep", "in", "touch", "better."],
             correctAnswer: "If we reply quickly to messages from friends, we will keep in touch better.",
             correctFeedback: "Perfect! 'If we reply quickly to messages from friends, we will keep in touch better' - good communication habit!",
             correctFeedbackRu: "Идеально! 'If we reply quickly to messages from friends, we will keep in touch better' - хорошая привычка общения!",
@@ -3703,7 +3703,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "add", "the", "right", "hashtags", "to", "your", "post,", "more", "people", "will", "see", "your", "photo"],
+            words: ["If", "you", "add", "the", "right", "hashtags", "to", "your", "post,", "more", "people", "will", "see", "your", "photo."],
             correctAnswer: "If you add the right hashtags to your post, more people will see your photo.",
             correctFeedback: "Great! 'If you add the right hashtags to your post, more people will see your photo' - handy trick!",
             correctFeedbackRu: "Отлично! 'If you add the right hashtags to your post, more people will see your photo' - полезный приём!",
@@ -3713,7 +3713,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "checks", "how", "many", "people", "liked", "her", "post,", "she", "will", "know", "what", "to", "post", "next"],
+            words: ["If", "she", "checks", "how", "many", "people", "liked", "her", "post,", "she", "will", "know", "what", "to", "post", "next."],
             correctAnswer: "If she checks how many people liked her post, she will know what to post next.",
             correctFeedback: "Excellent! 'If she checks how many people liked her post, she will know what to post next' - learning from experience!",
             correctFeedbackRu: "Отлично! 'If she checks how many people liked her post, she will know what to post next' - учиться на опыте!",
@@ -3723,7 +3723,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "share", "photos", "from", "my", "day", "with", "my", "friends,", "they", "will", "feel", "closer", "to", "me"],
+            words: ["If", "I", "share", "photos", "from", "my", "day", "with", "my", "friends,", "they", "will", "feel", "closer", "to", "me."],
             correctAnswer: "If I share photos from my day with my friends, they will feel closer to me.",
             correctFeedback: "Perfect! 'If I share photos from my day with my friends, they will feel closer to me' - staying connected online!",
             correctFeedbackRu: "Идеально! 'If I share photos from my day with my friends, they will feel closer to me' - оставаться на связи онлайн!",
@@ -3733,7 +3733,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "put", "an", "advert", "for", "their", "shop", "online,", "more", "people", "will", "visit", "it"],
+            words: ["If", "they", "put", "an", "advert", "for", "their", "shop", "online,", "more", "people", "will", "visit", "it."],
             correctAnswer: "If they put an advert for their shop online, more people will visit it.",
             correctFeedback: "Great! 'If they put an advert for their shop online, more people will visit it' - simple advertising!",
             correctFeedbackRu: "Отлично! 'If they put an advert for their shop online, more people will visit it' - простая реклама!",
@@ -3743,7 +3743,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page8'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "read", "the", "comments", "on", "our", "posts,", "we", "will", "know", "what", "people", "think"],
+            words: ["If", "we", "read", "the", "comments", "on", "our", "posts,", "we", "will", "know", "what", "people", "think."],
             correctAnswer: "If we read the comments on our posts, we will know what people think.",
             correctFeedback: "Excellent! 'If we read the comments on our posts, we will know what people think' - useful feedback!",
             correctFeedbackRu: "Отлично! 'If we read the comments on our posts, we will know what people think' - полезная обратная связь!",
@@ -3761,7 +3761,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "practice", "drawing", "sketches", "daily,", "your", "artistic", "skills", "will", "develop", "rapidly"],
+            words: ["If", "you", "practice", "drawing", "sketches", "daily,", "your", "artistic", "skills", "will", "develop", "rapidly."],
             correctAnswer: "If you practice drawing sketches daily, your artistic skills will develop rapidly.",
             correctFeedback: "Excellent! 'If you practice drawing sketches daily, your artistic skills will develop rapidly' - consistent art practice benefits!",
             correctFeedbackRu: "Отлично! 'If you practice drawing sketches daily, your artistic skills will develop rapidly' - преимущества постоянной художественной практики!",
@@ -3771,7 +3771,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "experiments", "with", "different", "painting", "techniques,", "she", "will", "discover", "her", "unique", "artistic", "style"],
+            words: ["If", "she", "experiments", "with", "different", "painting", "techniques,", "she", "will", "discover", "her", "unique", "artistic", "style."],
             correctAnswer: "If she experiments with different painting techniques, she will discover her unique artistic style.",
             correctFeedback: "Perfect! 'If she experiments with different painting techniques, she will discover her unique artistic style' - artistic exploration journey!",
             correctFeedbackRu: "Идеально! 'If she experiments with different painting techniques, she will discover her unique artistic style' - путешествие художественных исследований!",
@@ -3781,7 +3781,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "join", "a", "local", "pottery", "workshop,", "they", "will", "learn", "traditional", "crafting", "methods"],
+            words: ["If", "they", "join", "a", "local", "pottery", "workshop,", "they", "will", "learn", "traditional", "crafting", "methods."],
             correctAnswer: "If they join a local pottery workshop, they will learn traditional crafting methods.",
             correctFeedback: "Great! 'If they join a local pottery workshop, they will learn traditional crafting methods' - hands-on creative learning!",
             correctFeedbackRu: "Отлично! 'If they join a local pottery workshop, they will learn traditional crafting methods' - практическое творческое обучение!",
@@ -3791,7 +3791,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "composes", "original", "music", "with", "digital", "software,", "he", "will", "express", "his", "creativity", "through", "sound"],
+            words: ["If", "he", "composes", "original", "music", "with", "digital", "software,", "he", "will", "express", "his", "creativity", "through", "sound."],
             correctAnswer: "If he composes original music with digital software, he will express his creativity through sound.",
             correctFeedback: "Excellent! 'If he composes original music with digital software, he will express his creativity through sound' - digital music creation!",
             correctFeedbackRu: "Отлично! 'If he composes original music with digital software, he will express his creativity through sound' - цифровое создание музыки!",
@@ -3801,7 +3801,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "write", "about", "our", "day", "in", "a", "journal,", "we", "will", "feel", "better"],
+            words: ["If", "we", "write", "about", "our", "day", "in", "a", "journal,", "we", "will", "feel", "better."],
             correctAnswer: "If we write about our day in a journal, we will feel better.",
             correctFeedback: "Perfect! 'If we write about our day in a journal, we will feel better' - a healthy habit!",
             correctFeedbackRu: "Идеально! 'If we write about our day in a journal, we will feel better' - полезная привычка!",
@@ -3811,7 +3811,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "go", "to", "the", "theatre", "often,", "you", "will", "enjoy", "plays", "much", "more"],
+            words: ["If", "you", "go", "to", "the", "theatre", "often,", "you", "will", "enjoy", "plays", "much", "more."],
             correctAnswer: "If you go to the theatre often, you will enjoy plays much more.",
             correctFeedback: "Great! 'If you go to the theatre often, you will enjoy plays much more' - a lovely hobby!",
             correctFeedbackRu: "Отлично! 'If you go to the theatre often, you will enjoy plays much more' - прекрасное хобби!",
@@ -3821,7 +3821,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "learns", "calligraphy", "with", "traditional", "brushes,", "she", "will", "develop", "patience", "and", "precision"],
+            words: ["If", "she", "learns", "calligraphy", "with", "traditional", "brushes,", "she", "will", "develop", "patience", "and", "precision."],
             correctAnswer: "If she learns calligraphy with traditional brushes, she will develop patience and precision.",
             correctFeedback: "Excellent! 'If she learns calligraphy with traditional brushes, she will develop patience and precision' - mindful artistic practice!",
             correctFeedbackRu: "Отлично! 'If she learns calligraphy with traditional brushes, she will develop patience and precision' - осознанная художественная практика!",
@@ -3831,7 +3831,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "take", "photos", "of", "the", "sunset,", "I", "will", "get", "some", "beautiful", "pictures"],
+            words: ["If", "I", "take", "photos", "of", "the", "sunset,", "I", "will", "get", "some", "beautiful", "pictures."],
             correctAnswer: "If I take photos of the sunset, I will get some beautiful pictures.",
             correctFeedback: "Perfect! 'If I take photos of the sunset, I will get some beautiful pictures' - great photography hobby!",
             correctFeedbackRu: "Идеально! 'If I take photos of the sunset, I will get some beautiful pictures' - отличное увлечение фотографией!",
@@ -3841,7 +3841,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "work", "on", "art", "projects", "with", "other", "students,", "they", "will", "learn", "new", "ideas"],
+            words: ["If", "they", "work", "on", "art", "projects", "with", "other", "students,", "they", "will", "learn", "new", "ideas."],
             correctAnswer: "If they work on art projects with other students, they will learn new ideas.",
             correctFeedback: "Great! 'If they work on art projects with other students, they will learn new ideas' - teamwork helps creativity!",
             correctFeedbackRu: "Отлично! 'If they work on art projects with other students, they will learn new ideas' - командная работа помогает творчеству!",
@@ -3851,7 +3851,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page9'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "show", "our", "paintings", "at", "the", "school", "fair,", "we", "will", "share", "our", "work", "with", "others"],
+            words: ["If", "we", "show", "our", "paintings", "at", "the", "school", "fair,", "we", "will", "share", "our", "work", "with", "others."],
             correctAnswer: "If we show our paintings at the school fair, we will share our work with others.",
             correctFeedback: "Excellent! 'If we show our paintings at the school fair, we will share our work with others' - proud moment!",
             correctFeedbackRu: "Отлично! 'If we show our paintings at the school fair, we will share our work with others' - момент, которым можно гордиться!",
@@ -3869,7 +3869,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "train", "for", "a", "marathon", "every", "week,", "you", "will", "get", "much", "fitter"],
+            words: ["If", "you", "train", "for", "a", "marathon", "every", "week,", "you", "will", "get", "much", "fitter."],
             correctAnswer: "If you train for a marathon every week, you will get much fitter.",
             correctFeedback: "Excellent! 'If you train for a marathon every week, you will get much fitter' - great fitness goal!",
             correctFeedbackRu: "Отлично! 'If you train for a marathon every week, you will get much fitter' - отличная цель для фитнеса!",
@@ -3879,7 +3879,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "does", "yoga", "every", "morning,", "she", "will", "feel", "calmer", "and", "more", "flexible"],
+            words: ["If", "she", "does", "yoga", "every", "morning,", "she", "will", "feel", "calmer", "and", "more", "flexible."],
             correctAnswer: "If she does yoga every morning, she will feel calmer and more flexible.",
             correctFeedback: "Perfect! 'If she does yoga every morning, she will feel calmer and more flexible' - a healthy morning routine!",
             correctFeedbackRu: "Идеально! 'If she does yoga every morning, she will feel calmer and more flexible' - полезная утренняя привычка!",
@@ -3889,7 +3889,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "play", "team", "sports", "every", "week,", "they", "will", "make", "new", "friends"],
+            words: ["If", "they", "play", "team", "sports", "every", "week,", "they", "will", "make", "new", "friends."],
             correctAnswer: "If they play team sports every week, they will make new friends.",
             correctFeedback: "Great! 'If they play team sports every week, they will make new friends' - teamwork and friendship!",
             correctFeedbackRu: "Отлично! 'If they play team sports every week, they will make new friends' - командная игра и дружба!",
@@ -3899,7 +3899,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "he", "learns", "to", "climb", "safely,", "he", "will", "enjoy", "climbing", "mountains"],
+            words: ["If", "he", "learns", "to", "climb", "safely,", "he", "will", "enjoy", "climbing", "mountains."],
             correctAnswer: "If he learns to climb safely, he will enjoy climbing mountains.",
             correctFeedback: "Excellent! 'If he learns to climb safely, he will enjoy climbing mountains' - exciting new hobby!",
             correctFeedbackRu: "Отлично! 'If he learns to climb safely, he will enjoy climbing mountains' - увлекательное новое хобби!",
@@ -3909,7 +3909,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "take", "swimming", "lessons", "at", "the", "local", "pool,", "we", "will", "become", "much", "fitter"],
+            words: ["If", "we", "take", "swimming", "lessons", "at", "the", "local", "pool,", "we", "will", "become", "much", "fitter."],
             correctAnswer: "If we take swimming lessons at the local pool, we will become much fitter.",
             correctFeedback: "Perfect! 'If we take swimming lessons at the local pool, we will become much fitter' - a healthy activity!",
             correctFeedbackRu: "Идеально! 'If we take swimming lessons at the local pool, we will become much fitter' - полезная активность!",
@@ -3919,7 +3919,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "you", "ride", "your", "bike", "in", "the", "mountains,", "you", "will", "enjoy", "the", "fresh", "air", "and", "views"],
+            words: ["If", "you", "ride", "your", "bike", "in", "the", "mountains,", "you", "will", "enjoy", "the", "fresh", "air", "and", "views."],
             correctAnswer: "If you ride your bike in the mountains, you will enjoy the fresh air and views.",
             correctFeedback: "Great! 'If you ride your bike in the mountains, you will enjoy the fresh air and views' - a lovely way to exercise!",
             correctFeedbackRu: "Отлично! 'If you ride your bike in the mountains, you will enjoy the fresh air and views' - прекрасный способ заниматься спортом!",
@@ -3929,7 +3929,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "she", "practises", "karate", "patiently,", "she", "will", "feel", "more", "confident"],
+            words: ["If", "she", "practises", "karate", "patiently,", "she", "will", "feel", "more", "confident."],
             correctAnswer: "If she practises karate patiently, she will feel more confident.",
             correctFeedback: "Excellent! 'If she practises karate patiently, she will feel more confident' - great personal growth!",
             correctFeedbackRu: "Отлично! 'If she practises karate patiently, she will feel more confident' - отличный личностный рост!",
@@ -3939,7 +3939,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "I", "take", "part", "in", "dance", "classes", "every", "week,", "I", "will", "become", "a", "better", "dancer"],
+            words: ["If", "I", "take", "part", "in", "dance", "classes", "every", "week,", "I", "will", "become", "a", "better", "dancer."],
             correctAnswer: "If I take part in dance classes every week, I will become a better dancer.",
             correctFeedback: "Perfect! 'If I take part in dance classes every week, I will become a better dancer' - practice makes perfect!",
             correctFeedbackRu: "Идеально! 'If I take part in dance classes every week, I will become a better dancer' - практика приводит к совершенству!",
@@ -3949,7 +3949,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "they", "go", "hiking", "with", "friends", "at", "the", "weekend,", "they", "will", "have", "a", "great", "time"],
+            words: ["If", "they", "go", "hiking", "with", "friends", "at", "the", "weekend,", "they", "will", "have", "a", "great", "time."],
             correctAnswer: "If they go hiking with friends at the weekend, they will have a great time.",
             correctFeedback: "Great! 'If they go hiking with friends at the weekend, they will have a great time' - fun outdoor plans!",
             correctFeedbackRu: "Отлично! 'If they go hiking with friends at the weekend, they will have a great time' - весёлые планы на природе!",
@@ -3959,7 +3959,7 @@ window.grammarExercises['conditionals']['first-conditional-sentence-page10'] = {
         {
             question: "Form a correct First Conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение первого типа, используя эти слова:",
-            words: ["If", "we", "try", "new", "sports", "together,", "we", "will", "feel", "braver", "and", "stronger"],
+            words: ["If", "we", "try", "new", "sports", "together,", "we", "will", "feel", "braver", "and", "stronger."],
             correctAnswer: "If we try new sports together, we will feel braver and stronger.",
             correctFeedback: "Excellent! 'If we try new sports together, we will feel braver and stronger' - great personal growth! You've completed all Pages 1-10 of First Conditional Sentence Building exercises!",
             correctFeedbackRu: "Отлично! 'If we try new sports together, we will feel braver and stronger' - отличный личностный рост! Вы завершили все страницы 1-10 упражнений Sentence Building на First Conditional!",

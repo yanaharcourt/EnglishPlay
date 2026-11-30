@@ -2530,7 +2530,7 @@ window.grammarExercises['passive']['past-passive-sentence-page1'] = {
         {
             question: "Form a correct sentence:",
             questionRu: "Составьте правильное предложение:",
-            words: ["The", "letters", "were", "posted", "this", "morning"],
+            words: ["The", "letters", "were", "posted", "this", "morning."],
             correctAnswer: "The letters were posted this morning.",
             correctFeedback: "Good! 'Letters' (plural) + 'were' + 'posted'.",
             correctFeedbackRu: "Хорошо! 'Letters' (мн.ч.) + 'were' + 'posted'.",

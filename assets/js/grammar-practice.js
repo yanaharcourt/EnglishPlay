@@ -3747,8 +3747,9 @@ function showSentenceBuildingFullPageExercise(topic, subtitle, exercise, index, 
                     }
 
                     // Remove word from selected words array
-                    const wordToRemove = this.dataset.word;
-                    const wordIndex = state.selectedWords.indexOf(wordToRemove);
+                    // Remove by position, not by text: duplicate words (e.g. two "your")
+                    // would otherwise remove the wrong entry and scramble the order.
+                    const wordIndex = Array.prototype.indexOf.call(answerContainer.children, this);
                     if (wordIndex !== -1) {
                         state.selectedWords.splice(wordIndex, 1);
                     }

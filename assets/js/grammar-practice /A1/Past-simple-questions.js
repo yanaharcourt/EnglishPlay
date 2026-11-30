@@ -2898,7 +2898,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Form a correct question using these words:",
             questionRu: "Составьте правильный вопрос, используя эти слова:",
-            words: ["Did", "you", "complete", "the", "homework", "assignment", "yesterday"],
+            words: ["Did", "you", "complete", "the", "homework", "assignment", "yesterday?"],
             correctAnswer: "Did you complete the homework assignment yesterday?",
             correctFeedback: "Perfect! 'Did you complete the homework assignment yesterday?' is correct.",
             correctFeedbackRu: "Отлично! 'Did you complete the homework assignment yesterday?' правильно.",
@@ -2908,7 +2908,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["she", "Did", "attend", "the", "business", "conference", "last", "week"],
+            words: ["she", "Did", "attend", "the", "business", "conference", "last", "week?"],
             correctAnswer: "Did she attend the business conference last week?",
             correctFeedback: "Excellent! 'Did she attend the business conference last week?' is the right order.",
             correctFeedbackRu: "Отлично! 'Did she attend the business conference last week?' - правильный порядок.",
@@ -2918,7 +2918,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Arrange these words into a proper question:",
             questionRu: "Расположите эти слова в правильный вопрос:",
-            words: ["they", "visit", "Did", "the", "art", "gallery", "on", "Sunday"],
+            words: ["they", "visit", "Did", "the", "art", "gallery", "on", "Sunday?"],
             correctAnswer: "Did they visit the art gallery on Sunday?",
             correctFeedback: "Great! 'Did they visit the art gallery on Sunday?' follows perfect question structure.",
             correctFeedbackRu: "Отлично! 'Did they visit the art gallery on Sunday?' следует идеальной структуре вопроса.",
@@ -2928,7 +2928,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["he", "Did", "finish", "reading", "the", "novel", "before", "midnight"],
+            words: ["he", "Did", "finish", "reading", "the", "novel", "before", "midnight?"],
             correctAnswer: "Did he finish reading the novel before midnight?",
             correctFeedback: "Correct! 'Did he finish reading the novel before midnight?' is perfectly formed.",
             correctFeedbackRu: "Правильно! 'Did he finish reading the novel before midnight?' идеально сформирован.",
@@ -2938,7 +2938,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["we", "Did", "enjoy", "the", "musical", "performance", "last", "evening"],
+            words: ["we", "Did", "enjoy", "the", "musical", "performance", "last", "evening?"],
             correctAnswer: "Did we enjoy the musical performance last evening?",
             correctFeedback: "Perfect! 'Did we enjoy the musical performance last evening?' is excellent.",
             correctFeedbackRu: "Идеально! 'Did we enjoy the musical performance last evening?' отлично.",
@@ -2948,7 +2948,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Build a correct question:",
             questionRu: "Постройте правильный вопрос:",
-            words: ["you", "Did", "remember", "to", "bring", "your", "camera", "today"],
+            words: ["you", "Did", "remember", "to", "bring", "your", "camera", "today?"],
             correctAnswer: "Did you remember to bring your camera today?",
             correctFeedback: "Excellent! 'Did you remember to bring your camera today?' is perfectly structured.",
             correctFeedbackRu: "Отлично! 'Did you remember to bring your camera today?' идеально структурирован.",
@@ -2958,7 +2958,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Arrange into a proper question:",
             questionRu: "Расположите в правильный вопрос:",
-            words: ["it", "Did", "rain", "heavily", "during", "the", "storm", "yesterday"],
+            words: ["it", "Did", "rain", "heavily", "during", "the", "storm", "yesterday?"],
             correctAnswer: "Did it rain heavily during the storm yesterday?",
             correctFeedback: "Great! 'Did it rain heavily during the storm yesterday?' is correct weather question.",
             correctFeedbackRu: "Отлично! 'Did it rain heavily during the storm yesterday?' - правильный вопрос о погоде.",
@@ -2968,7 +2968,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Create a question from these words:",
             questionRu: "Создайте вопрос из этих слов:",
-            words: ["your", "parents", "Did", "approve", "of", "your", "decision", "immediately"],
+            words: ["your", "parents", "Did", "approve", "of", "your", "decision", "immediately?"],
             correctAnswer: "Did your parents approve of your decision immediately?",
             correctFeedback: "Correct! 'Did your parents approve of your decision immediately?' is well-formed.",
             correctFeedbackRu: "Правильно! 'Did your parents approve of your decision immediately?' хорошо сформирован.",
@@ -2978,7 +2978,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Form a question with all words:",
             questionRu: "Сформируйте вопрос со всеми словами:",
-            words: ["the", "students", "Did", "understand", "the", "complex", "math", "problem"],
+            words: ["the", "students", "Did", "understand", "the", "complex", "math", "problem?"],
             correctAnswer: "Did the students understand the complex math problem?",
             correctFeedback: "Perfect! 'Did the students understand the complex math problem?' is excellent.",
             correctFeedbackRu: "Идеально! 'Did the students understand the complex math problem?' отлично.",
@@ -2988,7 +2988,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page1'] =
         {
             question: "Build the final question:",
             questionRu: "Постройте финальный вопрос:",
-            words: ["you", "Did", "learn", "something", "new", "from", "this", "exercise"],
+            words: ["you", "Did", "learn", "something", "new", "from", "this", "exercise?"],
             correctAnswer: "Did you learn something new from this exercise?",
             correctFeedback: "Excellent! 'Did you learn something new from this exercise?' Perfect completion of page 1!",
             correctFeedbackRu: "Отлично! 'Did you learn something new from this exercise?' Идеальное завершение страницы 1!",
@@ -3007,7 +3007,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Form a correct wh-question using these words:",
             questionRu: "Сформируйте правильный специальный вопрос, используя эти слова:",
-            words: ["Where", "did", "you", "spend", "your", "summer", "vacation", "last", "year"],
+            words: ["Where", "did", "you", "spend", "your", "summer", "vacation", "last", "year?"],
             correctAnswer: "Where did you spend your summer vacation last year?",
             correctFeedback: "Perfect! 'Where did you spend your summer vacation last year?' is correctly formed.",
             correctFeedbackRu: "Отлично! 'Where did you spend your summer vacation last year?' правильно сформирован.",
@@ -3017,7 +3017,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["What", "did", "she", "cook", "for", "the", "dinner", "party"],
+            words: ["What", "did", "she", "cook", "for", "the", "dinner", "party?"],
             correctAnswer: "What did she cook for the dinner party?",
             correctFeedback: "Excellent! 'What did she cook for the dinner party?' follows perfect wh-question structure.",
             correctFeedbackRu: "Отлично! 'What did she cook for the dinner party?' следует идеальной структуре специального вопроса.",
@@ -3027,7 +3027,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Arrange these words into a proper question:",
             questionRu: "Расположите эти слова в правильный вопрос:",
-            words: ["When", "did", "the", "concert", "begin", "last", "Saturday", "night"],
+            words: ["When", "did", "the", "concert", "begin", "last", "Saturday", "night?"],
             correctAnswer: "When did the concert begin last Saturday night?",
             correctFeedback: "Great! 'When did the concert begin last Saturday night?' is perfectly structured.",
             correctFeedbackRu: "Отлично! 'When did the concert begin last Saturday night?' идеально структурирован.",
@@ -3037,7 +3037,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["How", "did", "they", "travel", "to", "the", "mountain", "resort"],
+            words: ["How", "did", "they", "travel", "to", "the", "mountain", "resort?"],
             correctAnswer: "How did they travel to the mountain resort?",
             correctFeedback: "Correct! 'How did they travel to the mountain resort?' asks about method perfectly.",
             correctFeedbackRu: "Правильно! 'How did they travel to the mountain resort?' идеально спрашивает о способе.",
@@ -3047,7 +3047,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["Why", "did", "he", "change", "his", "major", "in", "college"],
+            words: ["Why", "did", "he", "change", "his", "major", "in", "college?"],
             correctAnswer: "Why did he change his major in college?",
             correctFeedback: "Perfect! 'Why did he change his major in college?' asks about reasons correctly.",
             correctFeedbackRu: "Идеально! 'Why did he change his major in college?' правильно спрашивает о причинах.",
@@ -3057,7 +3057,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Build a correct question:",
             questionRu: "Постройте правильный вопрос:",
-            words: ["Who", "did", "you", "meet", "at", "the", "networking", "event"],
+            words: ["Who", "did", "you", "meet", "at", "the", "networking", "event?"],
             correctAnswer: "Who did you meet at the networking event?",
             correctFeedback: "Excellent! 'Who did you meet at the networking event?' is perfectly formed.",
             correctFeedbackRu: "Отлично! 'Who did you meet at the networking event?' идеально сформирован.",
@@ -3067,7 +3067,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Arrange into a proper question:",
             questionRu: "Расположите в правильный вопрос:",
-            words: ["How", "much", "did", "the", "renovation", "project", "cost", "altogether"],
+            words: ["How", "much", "did", "the", "renovation", "project", "cost", "altogether?"],
             correctAnswer: "How much did the renovation project cost altogether?",
             correctFeedback: "Great! 'How much did the renovation project cost altogether?' asks about price correctly.",
             correctFeedbackRu: "Отлично! 'How much did the renovation project cost altogether?' правильно спрашивает о цене.",
@@ -3077,7 +3077,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Create a question from these words:",
             questionRu: "Создайте вопрос из этих слов:",
-            words: ["How", "many", "people", "did", "you", "invite", "to", "your", "birthday"],
+            words: ["How", "many", "people", "did", "you", "invite", "to", "your", "birthday?"],
             correctAnswer: "How many people did you invite to your birthday?",
             correctFeedback: "Correct! 'How many people did you invite to your birthday?' is well-structured.",
             correctFeedbackRu: "Правильно! 'How many people did you invite to your birthday?' хорошо структурирован.",
@@ -3087,7 +3087,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Form a question with all words:",
             questionRu: "Сформируйте вопрос со всеми словами:",
-            words: ["How", "long", "did", "the", "flight", "take", "from", "London", "to", "Tokyo"],
+            words: ["How", "long", "did", "the", "flight", "take", "from", "London", "to", "Tokyo?"],
             correctAnswer: "How long did the flight take from London to Tokyo?",
             correctFeedback: "Perfect! 'How long did the flight take from London to Tokyo?' measures duration correctly.",
             correctFeedbackRu: "Идеально! 'How long did the flight take from London to Tokyo?' правильно измеряет продолжительность.",
@@ -3097,7 +3097,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page2'] =
         {
             question: "Build the final wh-question:",
             questionRu: "Постройте финальный специальный вопрос:",
-            words: ["What", "time", "did", "the", "important", "meeting", "end", "yesterday"],
+            words: ["What", "time", "did", "the", "important", "meeting", "end", "yesterday?"],
             correctAnswer: "What time did the important meeting end yesterday?",
             correctFeedback: "Excellent! 'What time did the important meeting end yesterday?' Perfect completion of wh-questions!",
             correctFeedbackRu: "Отлично! 'What time did the important meeting end yesterday?' Идеальное завершение специальных вопросов!",
@@ -3116,7 +3116,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Form a negative question using these words:",
             questionRu: "Сформируйте отрицательный вопрос, используя эти слова:",
-            words: ["Didn't", "you", "receive", "my", "email", "message", "yesterday", "morning"],
+            words: ["Didn't", "you", "receive", "my", "email", "message", "yesterday", "morning?"],
             correctAnswer: "Didn't you receive my email message yesterday morning?",
             correctFeedback: "Perfect! 'Didn't you receive my email message yesterday morning?' expresses surprise correctly.",
             correctFeedbackRu: "Отлично! 'Didn't you receive my email message yesterday morning?' правильно выражает удивление.",
@@ -3126,7 +3126,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Build a question with 'who' as subject:",
             questionRu: "Постройте вопрос с 'who' в роли подлежащего:",
-            words: ["Who", "organized", "the", "surprise", "farewell", "party", "for", "Sarah"],
+            words: ["Who", "organized", "the", "surprise", "farewell", "party", "for", "Sarah?"],
             correctAnswer: "Who organized the surprise farewell party for Sarah?",
             correctFeedback: "Excellent! 'Who organized the surprise farewell party for Sarah?' uses subject 'who' correctly.",
             correctFeedbackRu: "Отлично! 'Who organized the surprise farewell party for Sarah?' правильно использует 'who' как подлежащее.",
@@ -3136,7 +3136,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Arrange these words into an alternative question:",
             questionRu: "Расположите эти слова в альтернативный вопрос:",
-            words: ["Did", "you", "walk", "to", "work", "or", "did", "you", "drive"],
+            words: ["Did", "you", "walk", "to", "work", "or", "did", "you", "drive?"],
             correctAnswer: "Did you walk to work or did you drive?",
             correctFeedback: "Great! 'Did you walk to work or did you drive?' offers two clear alternatives.",
             correctFeedbackRu: "Отлично! 'Did you walk to work or did you drive?' предлагает два четких альтернативы.",
@@ -3146,7 +3146,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Build a direct question with 'where':",
             questionRu: "Постройте прямой вопрос с 'where':",
-            words: ["Where", "did", "she", "buy", "that", "beautiful", "dress"],
+            words: ["Where", "did", "she", "buy", "that", "beautiful", "dress?"],
             correctAnswer: "Where did she buy that beautiful dress?",
             correctFeedback: "Correct! 'Where did she buy that beautiful dress?' uses did + subject + base verb.",
             correctFeedbackRu: "Правильно! 'Where did she buy that beautiful dress?' использует did + подлежащее + основной глагол.",
@@ -3156,7 +3156,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Form a question tag sentence:",
             questionRu: "Сформируйте предложение с разделительным вопросом:",
-            words: ["You", "finished", "your", "project", "on", "time", "didn't", "you"],
+            words: ["You", "finished", "your", "project", "on", "time,", "didn't", "you?"],
             correctAnswer: "You finished your project on time, didn't you?",
             correctFeedback: "Perfect! 'You finished your project on time, didn't you?' has correct tag structure.",
             correctFeedbackRu: "Идеально! 'You finished your project on time, didn't you?' имеет правильную структуру хвостика.",
@@ -3166,7 +3166,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Build a question about possession:",
             questionRu: "Постройте вопрос о принадлежности:",
-            words: ["Whose", "car", "did", "you", "borrow", "for", "the", "weekend", "trip"],
+            words: ["Whose", "car", "did", "you", "borrow", "for", "the", "weekend", "trip?"],
             correctAnswer: "Whose car did you borrow for the weekend trip?",
             correctFeedback: "Excellent! 'Whose car did you borrow for the weekend trip?' asks about ownership correctly.",
             correctFeedbackRu: "Отлично! 'Whose car did you borrow for the weekend trip?' правильно спрашивает о владении.",
@@ -3176,7 +3176,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Arrange into a selection question:",
             questionRu: "Расположите в вопрос выбора:",
-            words: ["Which", "restaurant", "did", "they", "choose", "for", "their", "anniversary", "dinner"],
+            words: ["Which", "restaurant", "did", "they", "choose", "for", "their", "anniversary", "dinner?"],
             correctAnswer: "Which restaurant did they choose for their anniversary dinner?",
             correctFeedback: "Great! 'Which restaurant did they choose for their anniversary dinner?' asks for specific selection.",
             correctFeedbackRu: "Отлично! 'Which restaurant did they choose for their anniversary dinner?' спрашивает о конкретном выборе.",
@@ -3186,7 +3186,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Create a complex question with preposition:",
             questionRu: "Создайте сложный вопрос с предлогом:",
-            words: ["What", "did", "you", "talk", "about", "at", "the", "family", "reunion"],
+            words: ["What", "did", "you", "talk", "about", "at", "the", "family", "reunion?"],
             correctAnswer: "What did you talk about at the family reunion?",
             correctFeedback: "Correct! 'What did you talk about at the family reunion?' handles preposition correctly.",
             correctFeedbackRu: "Правильно! 'What did you talk about at the family reunion?' правильно обрабатывает предлог.",
@@ -3196,7 +3196,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Form a causative question:",
             questionRu: "Сформируйте каузативный вопрос:",
-            words: ["What", "made", "you", "decide", "to", "quit", "your", "previous", "job"],
+            words: ["What", "made", "you", "decide", "to", "quit", "your", "previous", "job?"],
             correctAnswer: "What made you decide to quit your previous job?",
             correctFeedback: "Perfect! 'What made you decide to quit your previous job?' asks about cause correctly.",
             correctFeedbackRu: "Идеально! 'What made you decide to quit your previous job?' правильно спрашивает о причине.",
@@ -3206,7 +3206,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page3'] =
         {
             question: "Build the final mixed question:",
             questionRu: "Постройте финальный смешанный вопрос:",
-            words: ["How", "well", "did", "you", "perform", "in", "the", "final", "presentation"],
+            words: ["How", "well", "did", "you", "perform", "in", "the", "final", "presentation?"],
             correctAnswer: "How well did you perform in the final presentation?",
             correctFeedback: "Excellent! 'How well did you perform in the final presentation?' Perfect mastery of mixed questions!",
             correctFeedbackRu: "Отлично! 'How well did you perform in the final presentation?' Идеальное освоение смешанных вопросов!",
@@ -3225,7 +3225,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Form a question about type/category using these words:",
             questionRu: "Сформируйте вопрос о типе/категории, используя эти слова:",
-            words: ["What", "kind", "of", "music", "did", "you", "listen", "to", "growing", "up"],
+            words: ["What", "kind", "of", "music", "did", "you", "listen", "to", "growing", "up?"],
             correctAnswer: "What kind of music did you listen to growing up?",
             correctFeedback: "Perfect! 'What kind of music did you listen to growing up?' asks about categories correctly.",
             correctFeedbackRu: "Отлично! 'What kind of music did you listen to growing up?' правильно спрашивает о категориях.",
@@ -3235,7 +3235,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Build a selection question from these words:",
             questionRu: "Постройте вопрос выбора из этих слов:",
-            words: ["Which", "subject", "did", "you", "find", "most", "challenging", "in", "university"],
+            words: ["Which", "subject", "did", "you", "find", "most", "challenging", "in", "university?"],
             correctAnswer: "Which subject did you find most challenging in university?",
             correctFeedback: "Excellent! 'Which subject did you find most challenging in university?' selects from options perfectly.",
             correctFeedbackRu: "Отлично! 'Which subject did you find most challenging in university?' идеально выбирает из вариантов.",
@@ -3245,7 +3245,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Arrange these words into a distance question:",
             questionRu: "Расположите эти слова в вопрос о расстоянии:",
-            words: ["How", "far", "did", "you", "walk", "during", "your", "hiking", "adventure"],
+            words: ["How", "far", "did", "you", "walk", "during", "your", "hiking", "adventure?"],
             correctAnswer: "How far did you walk during your hiking adventure?",
             correctFeedback: "Great! 'How far did you walk during your hiking adventure?' measures distance correctly.",
             correctFeedbackRu: "Отлично! 'How far did you walk during your hiking adventure?' правильно измеряет расстояние.",
@@ -3255,7 +3255,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Create a speed question with these words:",
             questionRu: "Создайте вопрос о скорости с этими словами:",
-            words: ["How", "fast", "did", "the", "racing", "car", "go", "around", "the", "track"],
+            words: ["How", "fast", "did", "the", "racing", "car", "go", "around", "the", "track?"],
             correctAnswer: "How fast did the racing car go around the track?",
             correctFeedback: "Correct! 'How fast did the racing car go around the track?' asks about speed perfectly.",
             correctFeedbackRu: "Правильно! 'How fast did the racing car go around the track?' идеально спрашивает о скорости.",
@@ -3265,7 +3265,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Form an age question using all these words:",
             questionRu: "Сформируйте вопрос о возрасте, используя все эти слова:",
-            words: ["How", "old", "were", "you", "when", "you", "learned", "to", "ride", "a", "bicycle"],
+            words: ["How", "old", "were", "you", "when", "you", "learned", "to", "ride", "a", "bicycle?"],
             correctAnswer: "How old were you when you learned to ride a bicycle?",
             correctFeedback: "Perfect! 'How old were you when you learned to ride a bicycle?' combines age with past achievement.",
             correctFeedbackRu: "Идеально! 'How old were you when you learned to ride a bicycle?' сочетает возраст с прошлым достижением.",
@@ -3275,7 +3275,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Build a frequency question:",
             questionRu: "Постройте вопрос о частоте:",
-            words: ["How", "often", "did", "you", "visit", "your", "grandparents", "during", "childhood"],
+            words: ["How", "often", "did", "you", "visit", "your", "grandparents", "during", "childhood?"],
             correctAnswer: "How often did you visit your grandparents during childhood?",
             correctFeedback: "Excellent! 'How often did you visit your grandparents during childhood?' asks about frequency correctly.",
             correctFeedbackRu: "Отлично! 'How often did you visit your grandparents during childhood?' правильно спрашивает о частоте.",
@@ -3285,7 +3285,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Arrange into a size question:",
             questionRu: "Расположите в вопрос о размере:",
-            words: ["What", "size", "shoes", "did", "you", "wear", "in", "high", "school"],
+            words: ["What", "size", "shoes", "did", "you", "wear", "in", "high", "school?"],
             correctAnswer: "What size shoes did you wear in high school?",
             correctFeedback: "Great! 'What size shoes did you wear in high school?' asks about measurements correctly.",
             correctFeedbackRu: "Отлично! 'What size shoes did you wear in high school?' правильно спрашивает о размерах.",
@@ -3295,7 +3295,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Create a color question from these words:",
             questionRu: "Создайте вопрос о цвете из этих слов:",
-            words: ["What", "color", "was", "your", "first", "car", "when", "you", "bought", "it"],
+            words: ["What", "color", "was", "your", "first", "car", "when", "you", "bought", "it?"],
             correctAnswer: "What color was your first car when you bought it?",
             correctFeedback: "Correct! 'What color was your first car when you bought it?' describes past appearance perfectly.",
             correctFeedbackRu: "Правильно! 'What color was your first car when you bought it?' идеально описывает прошлый внешний вид.",
@@ -3305,7 +3305,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Form a weight question with all words:",
             questionRu: "Сформируйте вопрос о весе со всеми словами:",
-            words: ["How", "much", "did", "your", "luggage", "weigh", "at", "the", "airport"],
+            words: ["How", "much", "did", "your", "luggage", "weigh", "at", "the", "airport?"],
             correctAnswer: "How much did your luggage weigh at the airport?",
             correctFeedback: "Perfect! 'How much did your luggage weigh at the airport?' asks about weight correctly.",
             correctFeedbackRu: "Идеально! 'How much did your luggage weigh at the airport?' правильно спрашивает о весе.",
@@ -3315,7 +3315,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page4'] =
         {
             question: "Build the final specificity question:",
             questionRu: "Постройте финальный вопрос конкретности:",
-            words: ["What", "brand", "of", "laptop", "did", "you", "buy", "for", "your", "studies"],
+            words: ["What", "brand", "of", "laptop", "did", "you", "buy", "for", "your", "studies?"],
             correctAnswer: "What brand of laptop did you buy for your studies?",
             correctFeedback: "Excellent! 'What brand of laptop did you buy for your studies?' Perfect mastery of specific questions!",
             correctFeedbackRu: "Отлично! 'What brand of laptop did you buy for your studies?' Идеальное освоение конкретных вопросов!",
@@ -3334,7 +3334,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Form a question about time using these words:",
             questionRu: "Сформируйте вопрос о времени, используя эти слова:",
-            words: ["What", "time", "did", "the", "store", "close", "yesterday"],
+            words: ["What", "time", "did", "the", "store", "close", "yesterday?"],
             correctAnswer: "What time did the store close yesterday?",
             correctFeedback: "Perfect! 'What time did the store close yesterday?' uses did + subject + base verb.",
             correctFeedbackRu: "Отлично! 'What time did the store close yesterday?' использует did + подлежащее + основной глагол.",
@@ -3344,7 +3344,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Build a yes/no question from these words:",
             questionRu: "Постройте общий вопрос из этих слов:",
-            words: ["Did", "she", "enjoy", "the", "concert", "last", "night"],
+            words: ["Did", "she", "enjoy", "the", "concert", "last", "night?"],
             correctAnswer: "Did she enjoy the concert last night?",
             correctFeedback: "Excellent! 'Did she enjoy the concert last night?' is a correct yes/no question.",
             correctFeedbackRu: "Отлично! 'Did she enjoy the concert last night?' - правильный общий вопрос.",
@@ -3354,7 +3354,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Arrange these words into a question with 'where':",
             questionRu: "Расположите эти слова в вопрос с 'where':",
-            words: ["Where", "did", "they", "go", "for", "their", "holiday"],
+            words: ["Where", "did", "they", "go", "for", "their", "holiday?"],
             correctAnswer: "Where did they go for their holiday?",
             correctFeedback: "Great! 'Where did they go for their holiday?' uses did + subject + base verb.",
             correctFeedbackRu: "Отлично! 'Where did they go for their holiday?' использует did + подлежащее + основной глагол.",
@@ -3364,7 +3364,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Create a question with 'why' using these words:",
             questionRu: "Создайте вопрос с 'why', используя эти слова:",
-            words: ["Why", "did", "you", "leave", "the", "party", "so", "early"],
+            words: ["Why", "did", "you", "leave", "the", "party", "so", "early?"],
             correctAnswer: "Why did you leave the party so early?",
             correctFeedback: "Correct! 'Why did you leave the party so early?' correctly asks for a reason.",
             correctFeedbackRu: "Правильно! 'Why did you leave the party so early?' правильно спрашивает о причине.",
@@ -3374,7 +3374,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Form a yes/no question with these words:",
             questionRu: "Сформируйте общий вопрос с этими словами:",
-            words: ["Did", "he", "mention", "the", "trip", "yesterday"],
+            words: ["Did", "he", "mention", "the", "trip", "yesterday?"],
             correctAnswer: "Did he mention the trip yesterday?",
             correctFeedback: "Perfect! 'Did he mention the trip yesterday?' is a correct yes/no question.",
             correctFeedbackRu: "Идеально! 'Did he mention the trip yesterday?' - правильный общий вопрос.",
@@ -3384,7 +3384,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Build a question with 'how':",
             questionRu: "Постройте вопрос с 'how':",
-            words: ["How", "did", "you", "solve", "that", "problem"],
+            words: ["How", "did", "you", "solve", "that", "problem?"],
             correctAnswer: "How did you solve that problem?",
             correctFeedback: "Excellent! 'How did you solve that problem?' correctly asks about method.",
             correctFeedbackRu: "Отлично! 'How did you solve that problem?' правильно спрашивает о способе.",
@@ -3394,7 +3394,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Arrange into a question with who as subject:",
             questionRu: "Расположите в вопрос с who в роли подлежащего:",
-            words: ["Who", "told", "you", "about", "the", "party"],
+            words: ["Who", "told", "you", "about", "the", "party?"],
             correctAnswer: "Who told you about the party?",
             correctFeedback: "Great! 'Who told you about the party?' correctly has no auxiliary verb.",
             correctFeedbackRu: "Отлично! 'Who told you about the party?' правильно не имеет вспомогательного глагола.",
@@ -3404,7 +3404,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Create a question with 'when' from these words:",
             questionRu: "Создайте вопрос с 'when' из этих слов:",
-            words: ["When", "did", "the", "meeting", "start"],
+            words: ["When", "did", "the", "meeting", "start?"],
             correctAnswer: "When did the meeting start?",
             correctFeedback: "Correct! 'When did the meeting start?' uses did + subject + base verb.",
             correctFeedbackRu: "Правильно! 'When did the meeting start?' использует did + подлежащее + основной глагол.",
@@ -3414,7 +3414,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Form a yes/no question with all words:",
             questionRu: "Сформируйте общий вопрос со всеми словами:",
-            words: ["Did", "you", "hear", "the", "news", "about", "the", "party"],
+            words: ["Did", "you", "hear", "the", "news", "about", "the", "party?"],
             correctAnswer: "Did you hear the news about the party?",
             correctFeedback: "Perfect! 'Did you hear the news about the party?' is a correct yes/no question.",
             correctFeedbackRu: "Идеально! 'Did you hear the news about the party?' - правильный общий вопрос.",
@@ -3424,7 +3424,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page5'] =
         {
             question: "Build the final question with 'what':",
             questionRu: "Постройте финальный вопрос с 'what':",
-            words: ["What", "happened", "at", "the", "party"],
+            words: ["What", "happened", "at", "the", "party?"],
             correctAnswer: "What happened at the party?",
             correctFeedback: "Excellent! 'What happened at the party?' Great mastery of past simple questions!",
             correctFeedbackRu: "Отлично! 'What happened at the party?' Отличное освоение вопросов Past Simple!",
@@ -3443,7 +3443,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Form a professional follow-up question using these words:",
             questionRu: "Сформируйте профессиональный уточняющий вопрос, используя эти слова:",
-            words: ["How", "did", "the", "client", "respond", "to", "your", "proposal", "presentation"],
+            words: ["How", "did", "the", "client", "respond", "to", "your", "proposal", "presentation?"],
             correctAnswer: "How did the client respond to your proposal presentation?",
             correctFeedback: "Perfect! 'How did the client respond to your proposal presentation?' is professionally structured.",
             correctFeedbackRu: "Отлично! 'How did the client respond to your proposal presentation?' профессионально структурирован.",
@@ -3453,7 +3453,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Build a retrospective analysis question from these words:",
             questionRu: "Постройте ретроспективный аналитический вопрос из этих слов:",
-            words: ["What", "factors", "contributed", "to", "the", "project's", "unexpected", "success"],
+            words: ["What", "factors", "contributed", "to", "the", "project's", "unexpected", "success?"],
             correctAnswer: "What factors contributed to the project's unexpected success?",
             correctFeedback: "Excellent! 'What factors contributed to the project's unexpected success?' analyzes causes correctly.",
             correctFeedbackRu: "Отлично! 'What factors contributed to the project's unexpected success?' правильно анализирует причины.",
@@ -3463,7 +3463,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Arrange these words into a problem-solving question:",
             questionRu: "Расположите эти слова в вопрос решения проблем:",
-            words: ["Which", "approach", "did", "you", "find", "most", "effective", "for", "this", "challenge"],
+            words: ["Which", "approach", "did", "you", "find", "most", "effective", "for", "this", "challenge?"],
             correctAnswer: "Which approach did you find most effective for this challenge?",
             correctFeedback: "Great! 'Which approach did you find most effective for this challenge?' evaluates solutions perfectly.",
             correctFeedbackRu: "Отлично! 'Which approach did you find most effective for this challenge?' идеально оценивает решения.",
@@ -3473,7 +3473,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Create a learning reflection question with these words:",
             questionRu: "Создайте вопрос рефлексии обучения с этими словами:",
-            words: ["What", "did", "you", "learn", "from", "that", "challenging", "experience"],
+            words: ["What", "did", "you", "learn", "from", "that", "challenging", "experience?"],
             correctAnswer: "What did you learn from that challenging experience?",
             correctFeedback: "Correct! 'What did you learn from that challenging experience?' reflects on growth perfectly.",
             correctFeedbackRu: "Правильно! 'What did you learn from that challenging experience?' идеально размышляет о росте.",
@@ -3483,7 +3483,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Form a decision-making process question:",
             questionRu: "Сформируйте вопрос о процессе принятия решений:",
-            words: ["How", "long", "did", "it", "take", "you", "to", "make", "that", "important", "decision"],
+            words: ["How", "long", "did", "it", "take", "you", "to", "make", "that", "important", "decision?"],
             correctAnswer: "How long did it take you to make that important decision?",
             correctFeedback: "Perfect! 'How long did it take you to make that important decision?' asks about process duration.",
             correctFeedbackRu: "Идеально! 'How long did it take you to make that important decision?' спрашивает о продолжительности процесса.",
@@ -3493,7 +3493,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Build a comparative experience question:",
             questionRu: "Постройте сравнительный вопрос об опыте:",
-            words: ["Which", "job", "did", "you", "prefer", "your", "first", "one", "or", "your", "current", "one"],
+            words: ["Which", "job", "did", "you", "prefer,", "your", "first", "one", "or", "your", "current", "one?"],
             correctAnswer: "Which job did you prefer, your first one or your current one?",
             correctFeedback: "Excellent! 'Which job did you prefer, your first one or your current one?' compares experiences well.",
             correctFeedbackRu: "Отлично! 'Which job did you prefer, your first one or your current one?' хорошо сравнивает опыт.",
@@ -3503,7 +3503,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Arrange into a motivational inquiry question:",
             questionRu: "Расположите в мотивационный вопрос-запрос:",
-            words: ["What", "inspired", "you", "to", "start", "your", "own", "business", "venture"],
+            words: ["What", "inspired", "you", "to", "start", "your", "own", "business", "venture?"],
             correctAnswer: "What inspired you to start your own business venture?",
             correctFeedback: "Great! 'What inspired you to start your own business venture?' asks about motivation correctly.",
             correctFeedbackRu: "Отлично! 'What inspired you to start your own business venture?' правильно спрашивает о мотивации.",
@@ -3513,7 +3513,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Create a consequence evaluation question from these words:",
             questionRu: "Создайте вопрос оценки последствий из этих слов:",
-            words: ["How", "did", "that", "decision", "affect", "your", "career", "development", "plans"],
+            words: ["How", "did", "that", "decision", "affect", "your", "career", "development", "plans?"],
             correctAnswer: "How did that decision affect your career development plans?",
             correctFeedback: "Correct! 'How did that decision affect your career development plans?' evaluates consequences well.",
             correctFeedbackRu: "Правильно! 'How did that decision affect your career development plans?' хорошо оценивает последствия.",
@@ -3523,7 +3523,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Form a skills assessment question with all words:",
             questionRu: "Сформируйте вопрос оценки навыков со всеми словами:",
-            words: ["Which", "skills", "did", "you", "develop", "most", "during", "your", "previous", "role"],
+            words: ["Which", "skills", "did", "you", "develop", "most", "during", "your", "previous", "role?"],
             correctAnswer: "Which skills did you develop most during your previous role?",
             correctFeedback: "Perfect! 'Which skills did you develop most during your previous role?' assesses growth effectively.",
             correctFeedbackRu: "Идеально! 'Which skills did you develop most during your previous role?' эффективно оценивает рост.",
@@ -3533,7 +3533,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page6'] =
         {
             question: "Build the final mastery question:",
             questionRu: "Постройте финальный мастерский вопрос:",
-            words: ["Looking", "back", "what", "would", "you", "have", "done", "differently", "if", "you", "could"],
+            words: ["Looking", "back,", "what", "would", "you", "have", "done", "differently", "if", "you", "could?"],
             correctAnswer: "Looking back, what would you have done differently if you could?",
             correctFeedback: "Excellent! 'Looking back, what would you have done differently if you could?' Perfect mastery of complex questions!",
             correctFeedbackRu: "Отлично! 'Looking back, what would you have done differently if you could?' Идеальное освоение сложных вопросов!",
@@ -3552,7 +3552,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Form a negative question expressing surprise using these words:",
             questionRu: "Сформируйте отрицательный вопрос, выражающий удивление, используя эти слова:",
-            words: ["Didn't", "you", "receive", "my", "urgent", "text", "message", "last", "night"],
+            words: ["Didn't", "you", "receive", "my", "urgent", "text", "message", "last", "night?"],
             correctAnswer: "Didn't you receive my urgent text message last night?",
             correctFeedback: "Perfect! 'Didn't you receive my urgent text message last night?' expresses surprise about missing communication.",
             correctFeedbackRu: "Отлично! 'Didn't you receive my urgent text message last night?' выражает удивление о пропущенной связи.",
@@ -3562,7 +3562,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Build a negative question about expectations from these words:",
             questionRu: "Постройте отрицательный вопрос об ожиданиях из этих слов:",
-            words: ["Didn't", "she", "promise", "to", "help", "with", "the", "wedding", "preparations"],
+            words: ["Didn't", "she", "promise", "to", "help", "with", "the", "wedding", "preparations?"],
             correctAnswer: "Didn't she promise to help with the wedding preparations?",
             correctFeedback: "Excellent! 'Didn't she promise to help with the wedding preparations?' questions expected commitment.",
             correctFeedbackRu: "Отлично! 'Didn't she promise to help with the wedding preparations?' подвергает сомнению ожидаемые обязательства.",
@@ -3572,7 +3572,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Arrange these words into a negative question about ability:",
             questionRu: "Расположите эти слова в отрицательный вопрос о способности:",
-            words: ["Didn't", "they", "manage", "to", "finish", "the", "report", "before", "the", "deadline"],
+            words: ["Didn't", "they", "manage", "to", "finish", "the", "report", "before", "the", "deadline?"],
             correctAnswer: "Didn't they manage to finish the report before the deadline?",
             correctFeedback: "Great! 'Didn't they manage to finish the report before the deadline?' questions expected capability.",
             correctFeedbackRu: "Отлично! 'Didn't they manage to finish the report before the deadline?' подвергает сомнению ожидаемую способность.",
@@ -3582,7 +3582,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Create an emphatic confirmation question with these words:",
             questionRu: "Создайте эмфатический подтверждающий вопрос с этими словами:",
-            words: ["You", "did", "say", "you", "would", "attend", "the", "graduation", "ceremony", "didn't", "you"],
+            words: ["You", "did", "say", "you", "would", "attend", "the", "graduation", "ceremony,", "didn't", "you?"],
             correctAnswer: "You did say you would attend the graduation ceremony, didn't you?",
             correctFeedback: "Correct! 'You did say you would attend the graduation ceremony, didn't you?' emphasizes with tag.",
             correctFeedbackRu: "Правильно! 'You did say you would attend the graduation ceremony, didn't you?' подчеркивает с хвостиком.",
@@ -3592,7 +3592,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Form a negative question about memory using all these words:",
             questionRu: "Сформируйте отрицательный вопрос о памяти, используя все эти слова:",
-            words: ["Didn't", "we", "discuss", "this", "issue", "at", "the", "previous", "team", "meeting"],
+            words: ["Didn't", "we", "discuss", "this", "issue", "at", "the", "previous", "team", "meeting?"],
             correctAnswer: "Didn't we discuss this issue at the previous team meeting?",
             correctFeedback: "Perfect! 'Didn't we discuss this issue at the previous team meeting?' questions shared memory.",
             correctFeedbackRu: "Идеально! 'Didn't we discuss this issue at the previous team meeting?' подвергает сомнению общую память.",
@@ -3602,7 +3602,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Build a negative question about timing:",
             questionRu: "Постройте отрицательный вопрос о времени:",
-            words: ["Didn't", "the", "conference", "start", "at", "nine", "o'clock", "this", "morning"],
+            words: ["Didn't", "the", "conference", "start", "at", "nine", "o'clock", "this", "morning?"],
             correctAnswer: "Didn't the conference start at nine o'clock this morning?",
             correctFeedback: "Excellent! 'Didn't the conference start at nine o'clock this morning?' questions expected timing.",
             correctFeedbackRu: "Отлично! 'Didn't the conference start at nine o'clock this morning?' подвергает сомнению ожидаемое время.",
@@ -3612,7 +3612,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Arrange into a negative question about completion:",
             questionRu: "Расположите в отрицательный вопрос о завершении:",
-            words: ["Didn't", "he", "give", "his", "homework", "to", "the", "teacher", "this", "morning"],
+            words: ["Didn't", "he", "give", "his", "homework", "to", "the", "teacher", "this", "morning?"],
             correctAnswer: "Didn't he give his homework to the teacher this morning?",
             correctFeedback: "Great! 'Didn't he give his homework to the teacher this morning?' questions expected action.",
             correctFeedbackRu: "Отлично! 'Didn't he give his homework to the teacher this morning?' подвергает сомнению ожидаемое действие.",
@@ -3622,7 +3622,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Create a negative question with emphasis from these words:",
             questionRu: "Создайте отрицательный вопрос с акцентом из этих слов:",
-            words: ["Didn't", "you", "specifically", "ask", "for", "a", "window", "seat", "on", "the", "flight"],
+            words: ["Didn't", "you", "specifically", "ask", "for", "a", "window", "seat", "on", "the", "flight?"],
             correctAnswer: "Didn't you specifically ask for a window seat on the flight?",
             correctFeedback: "Correct! 'Didn't you specifically ask for a window seat on the flight?' emphasizes specific request.",
             correctFeedbackRu: "Правильно! 'Didn't you specifically ask for a window seat on the flight?' подчеркивает конкретную просьбу.",
@@ -3632,7 +3632,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Form a negative question about group action with all words:",
             questionRu: "Сформируйте отрицательный вопрос о групповом действии со всеми словами:",
-            words: ["Didn't", "all", "the", "students", "clean", "their", "desks", "after", "the", "lesson"],
+            words: ["Didn't", "all", "the", "students", "clean", "their", "desks", "after", "the", "lesson?"],
             correctAnswer: "Didn't all the students clean their desks after the lesson?",
             correctFeedback: "Perfect! 'Didn't all the students clean their desks after the lesson?' questions group compliance.",
             correctFeedbackRu: "Идеально! 'Didn't all the students clean their desks after the lesson?' подвергает сомнению групповое соблюдение.",
@@ -3642,7 +3642,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page7'] =
         {
             question: "Build the final emphatic negative question:",
             questionRu: "Постройте финальный эмфатический отрицательный вопрос:",
-            words: ["Didn't", "I", "clearly", "explain", "the", "instructions", "at", "the", "beginning"],
+            words: ["Didn't", "I", "clearly", "explain", "the", "instructions", "at", "the", "beginning?"],
             correctAnswer: "Didn't I clearly explain the instructions at the beginning?",
             correctFeedback: "Excellent! 'Didn't I clearly explain the instructions at the beginning?' Perfect mastery of negative emphasis!",
             correctFeedbackRu: "Отлично! 'Didn't I clearly explain the instructions at the beginning?' Идеальное освоение отрицательного акцента!",
@@ -3661,7 +3661,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Form a statement with question tag using these words:",
             questionRu: "Сформируйте утверждение с разделительным вопросом, используя эти слова:",
-            words: ["She", "finished", "her", "English", "course", "last", "year", "didn't", "she"],
+            words: ["She", "finished", "her", "English", "course", "last", "year,", "didn't", "she?"],
             correctAnswer: "She finished her English course last year, didn't she?",
             correctFeedback: "Perfect! 'She finished her English course last year, didn't she?' has correct tag structure.",
             correctFeedbackRu: "Отлично! 'She finished her English course last year, didn't she?' имеет правильную структуру хвостика.",
@@ -3671,7 +3671,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Build a negative statement with positive tag from these words:",
             questionRu: "Постройте отрицательное утверждение с положительным хвостиком из этих слов:",
-            words: ["They", "didn't", "cancel", "the", "school", "trip", "did", "they"],
+            words: ["They", "didn't", "cancel", "the", "school", "trip,", "did", "they?"],
             correctAnswer: "They didn't cancel the school trip, did they?",
             correctFeedback: "Excellent! 'They didn't cancel the school trip, did they?' follows the negative-positive rule.",
             correctFeedbackRu: "Отлично! 'They didn't cancel the school trip, did they?' следует правилу отрицательное-положительное.",
@@ -3681,7 +3681,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Arrange these words into an agreement response pattern:",
             questionRu: "Расположите эти слова в паттерн ответа согласия:",
-            words: ["He", "enjoyed", "the", "concert", "and", "so", "did", "his", "girlfriend"],
+            words: ["He", "enjoyed", "the", "concert,", "and", "so", "did", "his", "girlfriend."],
             correctAnswer: "He enjoyed the concert, and so did his girlfriend.",
             correctFeedback: "Great! 'He enjoyed the concert, and so did his girlfriend.' shows agreement with positive statement.",
             correctFeedbackRu: "Отлично! 'He enjoyed the concert, and so did his girlfriend.' показывает согласие с положительным утверждением.",
@@ -3691,7 +3691,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Create a disagreement response pattern with these words:",
             questionRu: "Создайте паттерн ответа несогласия с этими словами:",
-            words: ["She", "didn't", "like", "the", "movie", "but", "I", "did"],
+            words: ["She", "didn't", "like", "the", "movie,", "but", "I", "did."],
             correctAnswer: "She didn't like the movie, but I did.",
             correctFeedback: "Correct! 'She didn't like the movie, but I did.' contrasts opinions using auxiliary 'did'.",
             correctFeedbackRu: "Правильно! 'She didn't like the movie, but I did.' контрастирует мнения, используя вспомогательный 'did'.",
@@ -3701,7 +3701,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Form a tag question with first person using all these words:",
             questionRu: "Сформируйте разделительный вопрос от первого лица, используя все эти слова:",
-            words: ["I", "handled", "the", "situation", "appropriately", "didn't", "I"],
+            words: ["I", "handled", "the", "situation", "appropriately,", "didn't", "I?"],
             correctAnswer: "I handled the situation appropriately, didn't I?",
             correctFeedback: "Perfect! 'I handled the situation appropriately, didn't I?' uses first person tag correctly.",
             correctFeedbackRu: "Идеально! 'I handled the situation appropriately, didn't I?' правильно использует хвостик от первого лица.",
@@ -3711,7 +3711,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Build a neither agreement pattern:",
             questionRu: "Постройте паттерн согласия с neither:",
-            words: ["We", "didn't", "understand", "the", "lesson", "and", "neither", "did", "our", "classmates"],
+            words: ["We", "didn't", "understand", "the", "lesson,", "and", "neither", "did", "our", "classmates."],
             correctAnswer: "We didn't understand the lesson, and neither did our classmates.",
             correctFeedback: "Excellent! 'We didn't understand the lesson, and neither did our classmates.' agrees with negative.",
             correctFeedbackRu: "Отлично! 'We didn't understand the lesson, and neither did our classmates.' соглашается с отрицательным.",
@@ -3721,7 +3721,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Arrange into a short answer confirmation:",
             questionRu: "Расположите в краткий подтверждающий ответ:",
-            words: ["Did", "you", "finish", "the", "assignment", "Yes", "I", "did"],
+            words: ["Did", "you", "finish", "the", "assignment?", "Yes,", "I", "did."],
             correctAnswer: "Did you finish the assignment? Yes, I did.",
             correctFeedback: "Great! 'Did you finish the assignment? Yes, I did.' provides proper short answer format.",
             correctFeedbackRu: "Отлично! 'Did you finish the assignment? Yes, I did.' обеспечивает правильный формат краткого ответа.",
@@ -3731,7 +3731,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Create a tag question with plural subject from these words:",
             questionRu: "Создайте разделительный вопрос с подлежащим во множественном числе из этих слов:",
-            words: ["The", "students", "performed", "well", "in", "the", "exam", "didn't", "they"],
+            words: ["The", "students", "performed", "well", "in", "the", "exam,", "didn't", "they?"],
             correctAnswer: "The students performed well in the exam, didn't they?",
             correctFeedback: "Correct! 'The students performed well in the exam, didn't they?' uses plural pronoun correctly.",
             correctFeedbackRu: "Правильно! 'The students performed well in the exam, didn't they?' правильно использует местоимение во множественном числе.",
@@ -3741,7 +3741,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Form an echo question pattern with all words:",
             questionRu: "Сформируйте паттерн переспроса со всеми словами:",
-            words: ["You", "won", "the", "lottery", "You", "did", "what"],
+            words: ["You", "won", "the", "lottery?", "You", "did", "what?"],
             correctAnswer: "You won the lottery? You did what?",
             correctFeedback: "Perfect! 'You won the lottery? You did what?' expresses disbelief through echo question.",
             correctFeedbackRu: "Идеально! 'You won the lottery? You did what?' выражает недоверие через переспрос.",
@@ -3751,7 +3751,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page8'] =
         {
             question: "Build the final complex response pattern:",
             questionRu: "Постройте финальный сложный паттерн ответа:",
-            words: ["She", "didn't", "attend", "the", "meeting", "and", "neither", "did", "her", "assistant"],
+            words: ["She", "didn't", "attend", "the", "meeting,", "and", "neither", "did", "her", "assistant."],
             correctAnswer: "She didn't attend the meeting, and neither did her assistant.",
             correctFeedback: "Excellent! 'She didn't attend the meeting, and neither did her assistant.' Perfect mastery of response patterns!",
             correctFeedbackRu: "Отлично! 'She didn't attend the meeting, and neither did her assistant.' Идеальное освоение паттернов ответов!",
@@ -3770,7 +3770,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Form a question using these words:",
             questionRu: "Сформируйте вопрос, используя эти слова:",
-            words: ["Did", "you", "play", "football", "after", "school", "yesterday"],
+            words: ["Did", "you", "play", "football", "after", "school", "yesterday?"],
             correctAnswer: "Did you play football after school yesterday?",
             correctFeedback: "Perfect! 'Did you play football after school yesterday?' is a correct yes/no past question.",
             correctFeedbackRu: "Отлично! 'Did you play football after school yesterday?' - правильный общий вопрос в прошлом.",
@@ -3780,7 +3780,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["Where", "did", "you", "go", "for", "your", "summer", "holiday"],
+            words: ["Where", "did", "you", "go", "for", "your", "summer", "holiday?"],
             correctAnswer: "Where did you go for your summer holiday?",
             correctFeedback: "Excellent! 'Where did you go for your summer holiday?' asks about a past place.",
             correctFeedbackRu: "Отлично! 'Where did you go for your summer holiday?' спрашивает о прошлом месте.",
@@ -3790,7 +3790,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Arrange these words into a question:",
             questionRu: "Расположите эти слова в вопрос:",
-            words: ["Did", "she", "cook", "dinner", "for", "her", "family", "last", "night"],
+            words: ["Did", "she", "cook", "dinner", "for", "her", "family", "last", "night?"],
             correctAnswer: "Did she cook dinner for her family last night?",
             correctFeedback: "Great! 'Did she cook dinner for her family last night?' uses 'did' + base verb 'cook'.",
             correctFeedbackRu: "Отлично! 'Did she cook dinner for her family last night?' использует 'did' + базовый глагол 'cook'.",
@@ -3800,7 +3800,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["What", "did", "they", "buy", "at", "the", "market"],
+            words: ["What", "did", "they", "buy", "at", "the", "market?"],
             correctAnswer: "What did they buy at the market?",
             correctFeedback: "Correct! 'What did they buy at the market?' asks about a past purchase.",
             correctFeedbackRu: "Правильно! 'What did they buy at the market?' спрашивает о прошлой покупке.",
@@ -3810,7 +3810,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["Did", "he", "help", "his", "brother", "with", "his", "homework"],
+            words: ["Did", "he", "help", "his", "brother", "with", "his", "homework?"],
             correctAnswer: "Did he help his brother with his homework?",
             correctFeedback: "Perfect! 'Did he help his brother with his homework?' is the correct past simple question.",
             correctFeedbackRu: "Идеально! 'Did he help his brother with his homework?' - правильный вопрос в Past Simple.",
@@ -3820,7 +3820,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["When", "did", "you", "learn", "to", "ride", "a", "bike"],
+            words: ["When", "did", "you", "learn", "to", "ride", "a", "bike?"],
             correctAnswer: "When did you learn to ride a bike?",
             correctFeedback: "Excellent! 'When did you learn to ride a bike?' asks about the past time of an action.",
             correctFeedbackRu: "Отлично! 'When did you learn to ride a bike?' спрашивает о прошлом времени действия.",
@@ -3830,7 +3830,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Arrange these words into a question:",
             questionRu: "Расположите эти слова в вопрос:",
-            words: ["Did", "your", "friends", "visit", "you", "last", "weekend"],
+            words: ["Did", "your", "friends", "visit", "you", "last", "weekend?"],
             correctAnswer: "Did your friends visit you last weekend?",
             correctFeedback: "Great! 'Did your friends visit you last weekend?' is a correct yes/no past question.",
             correctFeedbackRu: "Отлично! 'Did your friends visit you last weekend?' - правильный общий вопрос в прошлом.",
@@ -3840,7 +3840,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["Who", "did", "you", "meet", "at", "the", "park"],
+            words: ["Who", "did", "you", "meet", "at", "the", "park?"],
             correctAnswer: "Who did you meet at the park?",
             correctFeedback: "Correct! 'Who did you meet at the park?' asks about a past meeting.",
             correctFeedbackRu: "Правильно! 'Who did you meet at the park?' спрашивает о прошлой встрече.",
@@ -3850,7 +3850,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["Did", "we", "forget", "the", "tickets", "for", "the", "concert"],
+            words: ["Did", "we", "forget", "the", "tickets", "for", "the", "concert?"],
             correctAnswer: "Did we forget the tickets for the concert?",
             correctFeedback: "Perfect! 'Did we forget the tickets for the concert?' is the correct past simple question.",
             correctFeedbackRu: "Идеально! 'Did we forget the tickets for the concert?' - правильный вопрос в Past Simple.",
@@ -3860,7 +3860,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page9'] =
         {
             question: "Build the final question with these words:",
             questionRu: "Постройте финальный вопрос с этими словами:",
-            words: ["What", "time", "did", "you", "arrive", "at", "the", "station"],
+            words: ["What", "time", "did", "you", "arrive", "at", "the", "station?"],
             correctAnswer: "What time did you arrive at the station?",
             correctFeedback: "Excellent! 'What time did you arrive at the station?' asks about past timing. Well done!",
             correctFeedbackRu: "Отлично! 'What time did you arrive at the station?' спрашивает о прошлом времени. Молодец!",
@@ -3879,7 +3879,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Form a question using these words:",
             questionRu: "Сформируйте вопрос, используя эти слова:",
-            words: ["Did", "you", "watch", "a", "good", "film", "last", "week"],
+            words: ["Did", "you", "watch", "a", "good", "film", "last", "week?"],
             correctAnswer: "Did you watch a good film last week?",
             correctFeedback: "Perfect! 'Did you watch a good film last week?' is a correct yes/no past question.",
             correctFeedbackRu: "Отлично! 'Did you watch a good film last week?' - правильный общий вопрос в прошлом.",
@@ -3889,7 +3889,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["Where", "did", "you", "spend", "your", "last", "birthday"],
+            words: ["Where", "did", "you", "spend", "your", "last", "birthday?"],
             correctAnswer: "Where did you spend your last birthday?",
             correctFeedback: "Excellent! 'Where did you spend your last birthday?' asks about a past place.",
             correctFeedbackRu: "Отлично! 'Where did you spend your last birthday?' спрашивает о прошлом месте.",
@@ -3899,7 +3899,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Arrange these words into a question:",
             questionRu: "Расположите эти слова в вопрос:",
-            words: ["Did", "she", "finish", "her", "homework", "before", "dinner"],
+            words: ["Did", "she", "finish", "her", "homework", "before", "dinner?"],
             correctAnswer: "Did she finish her homework before dinner?",
             correctFeedback: "Great! 'Did she finish her homework before dinner?' uses 'did' + base verb 'finish'.",
             correctFeedbackRu: "Отлично! 'Did she finish her homework before dinner?' использует 'did' + базовый глагол 'finish'.",
@@ -3909,7 +3909,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["What", "did", "you", "learn", "at", "school", "yesterday"],
+            words: ["What", "did", "you", "learn", "at", "school", "yesterday?"],
             correctAnswer: "What did you learn at school yesterday?",
             correctFeedback: "Correct! 'What did you learn at school yesterday?' asks about a past activity.",
             correctFeedbackRu: "Правильно! 'What did you learn at school yesterday?' спрашивает о прошлом занятии.",
@@ -3919,7 +3919,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["Did", "he", "clean", "his", "room", "this", "morning"],
+            words: ["Did", "he", "clean", "his", "room", "this", "morning?"],
             correctAnswer: "Did he clean his room this morning?",
             correctFeedback: "Perfect! 'Did he clean his room this morning?' is the correct past simple question.",
             correctFeedbackRu: "Идеально! 'Did he clean his room this morning?' - правильный вопрос в Past Simple.",
@@ -3929,7 +3929,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Build a question from these words:",
             questionRu: "Постройте вопрос из этих слов:",
-            words: ["When", "did", "you", "start", "learning", "English"],
+            words: ["When", "did", "you", "start", "learning", "English?"],
             correctAnswer: "When did you start learning English?",
             correctFeedback: "Excellent! 'When did you start learning English?' asks about the past time of an action.",
             correctFeedbackRu: "Отлично! 'When did you start learning English?' спрашивает о прошлом времени действия.",
@@ -3939,7 +3939,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Arrange these words into a question:",
             questionRu: "Расположите эти слова в вопрос:",
-            words: ["Did", "your", "family", "go", "on", "holiday", "last", "summer"],
+            words: ["Did", "your", "family", "go", "on", "holiday", "last", "summer?"],
             correctAnswer: "Did your family go on holiday last summer?",
             correctFeedback: "Great! 'Did your family go on holiday last summer?' is a correct yes/no past question.",
             correctFeedbackRu: "Отлично! 'Did your family go on holiday last summer?' - правильный общий вопрос в прошлом.",
@@ -3949,7 +3949,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Create a question with these words:",
             questionRu: "Создайте вопрос с этими словами:",
-            words: ["Who", "did", "you", "play", "with", "after", "school"],
+            words: ["Who", "did", "you", "play", "with", "after", "school?"],
             correctAnswer: "Who did you play with after school?",
             correctFeedback: "Correct! 'Who did you play with after school?' asks about a past activity with a friend.",
             correctFeedbackRu: "Правильно! 'Who did you play with after school?' спрашивает о прошлом занятии с другом.",
@@ -3959,7 +3959,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Form a question using all these words:",
             questionRu: "Сформируйте вопрос, используя все эти слова:",
-            words: ["Did", "it", "rain", "during", "your", "trip"],
+            words: ["Did", "it", "rain", "during", "your", "trip?"],
             correctAnswer: "Did it rain during your trip?",
             correctFeedback: "Perfect! 'Did it rain during your trip?' is the correct past simple question.",
             correctFeedbackRu: "Идеально! 'Did it rain during your trip?' - правильный вопрос в Past Simple.",
@@ -3969,7 +3969,7 @@ window.grammarExercises['past-tenses']['past-simple-questions-sentence-page10'] 
         {
             question: "Build the final question with these words:",
             questionRu: "Постройте финальный вопрос с этими словами:",
-            words: ["How", "did", "you", "feel", "after", "finishing", "all", "ten", "pages"],
+            words: ["How", "did", "you", "feel", "after", "finishing", "all", "ten", "pages?"],
             correctAnswer: "How did you feel after finishing all ten pages?",
             correctFeedback: "Excellent! 'How did you feel after finishing all ten pages?' Congratulations on completing all 10 pages of Past Simple Questions Sentence Building!",
             correctFeedbackRu: "Отлично! 'How did you feel after finishing all ten pages?' Поздравляем с завершением всех 10 страниц Sentence Building для Past Simple Questions!",

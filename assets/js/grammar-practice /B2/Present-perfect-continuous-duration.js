@@ -2924,10 +2924,10 @@ window.grammarExercises['tenses']['present-perfect-continuous-duration-sentence-
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Why", "are", "your", "hands", "dirty?", "-", "I", "have", "been", "gardening."],
-            correctAnswer: "Why are your hands dirty? - I have been gardening.",
-            correctFeedback: "Great! 'Why are your hands dirty? - I have been gardening.' is correct. Perfect connection between present evidence and recent activity!",
-            correctFeedbackRu: "Отлично! 'Why are your hands dirty? - I have been gardening.' верно. Идеальная связь между настоящими уликами и недавней деятельностью!",
+            words: ["Why", "are", "your", "hands", "dirty?", "I", "have", "been", "gardening."],
+            correctAnswer: "Why are your hands dirty? I have been gardening.",
+            correctFeedback: "Great! 'Why are your hands dirty? I have been gardening.' is correct. Perfect connection between present evidence and recent activity!",
+            correctFeedbackRu: "Отлично! 'Why are your hands dirty? I have been gardening.' верно. Идеальная связь между настоящими уликами и недавней деятельностью!",
             incorrectFeedback: "Try again. The question comes first, then the answer explaining the evidence.",
             incorrectFeedbackRu: "Попробуйте снова. Сначала вопрос, затем ответ, объясняющий улики."
         },

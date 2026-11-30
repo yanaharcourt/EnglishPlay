@@ -2881,7 +2881,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "a", "student"],
+            words: ["I", "am", "a", "student."],
             correctAnswer: "I am a student.",
             correctFeedback: "Excellent! 'I am a student' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Отлично! 'I am a student' верно. Используйте 'am' с подлежащим 'I'.",
@@ -2891,7 +2891,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "teacher", "a"],
+            words: ["she", "is", "teacher.", "a"],
             correctAnswer: "She is a teacher.",
             correctFeedback: "Great job! 'She is a teacher' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Отличная работа! 'She is a teacher' верно. Используйте 'is' с подлежащим 'she'.",
@@ -2901,7 +2901,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "friend", "my"],
+            words: ["you", "are", "friend.", "my"],
             correctAnswer: "You are my friend.",
             correctFeedback: "Perfect! 'You are my friend' is correct. Use 'are' with the subject 'you'.",
             correctFeedbackRu: "Идеально! 'You are my friend' верно. Используйте 'are' с подлежащим 'you'.",
@@ -2911,7 +2911,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "doctor", "a"],
+            words: ["he", "is", "doctor.", "a"],
             correctAnswer: "He is a doctor.",
             correctFeedback: "Well done! 'He is a doctor' is correct. Use 'is' with the subject 'he'.",
             correctFeedbackRu: "Отлично сделано! 'He is a doctor' верно. Используйте 'is' с подлежащим 'he'.",
@@ -2921,7 +2921,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "students"],
+            words: ["we", "are", "students."],
             correctAnswer: "We are students.",
             correctFeedback: "Great! 'We are students' is the correct form. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Отлично! 'We are students' - правильная форма. Используйте 'are' с подлежащим 'we'.",
@@ -2931,7 +2931,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "friends", "my"],
+            words: ["they", "are", "friends.", "my"],
             correctAnswer: "They are my friends.",
             correctFeedback: "Perfect! 'They are my friends' is correct. Use 'are' with the subject 'they'.",
             correctFeedbackRu: "Идеально! 'They are my friends' верно. Используйте 'are' с подлежащим 'they'.",
@@ -2941,7 +2941,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "book", "a"],
+            words: ["it", "is", "book.", "a"],
             correctAnswer: "It is a book.",
             correctFeedback: "Great job! 'It is a book' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отличная работа! 'It is a book' верно. Используйте 'is' с подлежащим 'it'.",
@@ -2951,7 +2951,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Peter", "is", "engineer", "an"],
+            words: ["Peter", "is", "engineer.", "an"],
             correctAnswer: "Peter is an engineer.",
             correctFeedback: "Correct! 'Peter is an engineer' is right. Use 'is' with singular subjects like 'Peter'.",
             correctFeedbackRu: "Правильно! 'Peter is an engineer' верно. Используйте 'is' с подлежащими в единственном числе, как 'Peter'.",
@@ -2961,7 +2961,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Mary", "and", "John", "are", "teachers"],
+            words: ["Mary", "and", "John", "are", "teachers."],
             correctAnswer: "Mary and John are teachers.",
             correctFeedback: "Perfect! 'Mary and John are teachers' is correct. Use 'are' with plural subjects.",
             correctFeedbackRu: "Идеально! 'Mary and John are teachers' верно. Используйте 'are' с подлежащими во множественном числе.",
@@ -2971,7 +2971,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "happy", "am"],
+            words: ["I", "happy.", "am"],
             correctAnswer: "I am happy.",
             correctFeedback: "Very good! 'I am happy' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Очень хорошо! 'I am happy' верно. Используйте 'am' с подлежащим 'I'.",
@@ -2989,7 +2989,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "name", "is", "John"],
+            words: ["my", "name", "is", "John."],
             correctAnswer: "My name is John.",
             correctFeedback: "Excellent! 'My name is John' is correct. The verb 'is' matches with the singular subject 'name'.",
             correctFeedbackRu: "Отлично! 'My name is John' верно. Глагол 'is' согласуется с подлежащим в единственном числе 'name'.",
@@ -2999,7 +2999,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "teacher", "an", "English", "is"],
+            words: ["she", "teacher.", "an", "English", "is"],
             correctAnswer: "She is an English teacher.",
             correctFeedback: "Perfect! 'She is an English teacher' is correct. Use 'is' with 'she'.",
             correctFeedbackRu: "Идеально! 'She is an English teacher' верно. Используйте 'is' с 'she'.",
@@ -3009,7 +3009,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "doctors", "good"],
+            words: ["they", "are", "doctors.", "good"],
             correctAnswer: "They are good doctors.",
             correctFeedback: "Great job! 'They are good doctors' is correct. Use 'are' with 'they'.",
             correctFeedbackRu: "Отличная работа! 'They are good doctors' верно. Используйте 'are' с 'they'.",
@@ -3019,7 +3019,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Tom", "and", "I", "friends", "are"],
+            words: ["Tom", "and", "I", "friends.", "are"],
             correctAnswer: "Tom and I are friends.",
             correctFeedback: "Excellent! 'Tom and I are friends' is correct. Use 'are' with plural subjects.",
             correctFeedbackRu: "Отлично! 'Tom and I are friends' верно. Используйте 'are' с подлежащими во множественном числе.",
@@ -3029,7 +3029,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "student", "a", "good", "are"],
+            words: ["you", "student.", "a", "good", "are"],
             correctAnswer: "You are a good student.",
             correctFeedback: "Well done! 'You are a good student' is correct. Use 'are' with 'you'.",
             correctFeedbackRu: "Отлично сделано! 'You are a good student' верно. Используйте 'are' с 'you'.",
@@ -3039,7 +3039,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["David", "engineer", "an", "is"],
+            words: ["David", "engineer.", "an", "is"],
             correctAnswer: "David is an engineer.",
             correctFeedback: "Perfect! 'David is an engineer' is correct. Use 'is' with singular proper nouns.",
             correctFeedbackRu: "Идеально! 'David is an engineer' верно. Используйте 'is' с именами собственными в единственном числе.",
@@ -3049,7 +3049,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "classmates", "are"],
+            words: ["we", "classmates.", "are"],
             correctAnswer: "We are classmates.",
             correctFeedback: "Great job! 'We are classmates' is correct. Use 'are' with 'we'.",
             correctFeedbackRu: "Отличная работа! 'We are classmates' верно. Используйте 'are' с 'we'.",
@@ -3059,7 +3059,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["his", "name", "is", "Michael"],
+            words: ["his", "name", "is", "Michael."],
             correctAnswer: "His name is Michael.",
             correctFeedback: "Excellent! 'His name is Michael' is correct. Use 'is' with singular subjects like 'name'.",
             correctFeedbackRu: "Отлично! 'His name is Michael' верно. Используйте 'is' с подлежащими в единственном числе, как 'name'.",
@@ -3069,7 +3069,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "doctor", "good", "a", "is"],
+            words: ["she", "doctor.", "good", "a", "is"],
             correctAnswer: "She is a good doctor.",
             correctFeedback: "Perfect! 'She is a good doctor' is correct. Use 'is' with 'she'.",
             correctFeedbackRu: "Идеально! 'She is a good doctor' верно. Используйте 'is' с 'she'.",
@@ -3079,7 +3079,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["their", "names", "are", "Tom", "and", "Lisa"],
+            words: ["their", "names", "are", "Tom", "and", "Lisa."],
             correctAnswer: "Their names are Tom and Lisa.",
             correctFeedback: "Well done! 'Their names are Tom and Lisa' is correct. Use 'are' with plural subjects like 'names'.",
             correctFeedbackRu: "Отлично сделано! 'Their names are Tom and Lisa' верно. Используйте 'are' с подлежащими во множественном числе, как 'names'.",
@@ -3097,7 +3097,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "25", "years", "old", "am"],
+            words: ["I", "25", "years", "old.", "am"],
             correctAnswer: "I am 25 years old.",
             correctFeedback: "Excellent! 'I am 25 years old' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Отлично! 'I am 25 years old' верно. Используйте 'am' с подлежащим 'I'.",
@@ -3107,7 +3107,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "from", "Russia", "is"],
+            words: ["she", "from", "Russia.", "is"],
             correctAnswer: "She is from Russia.",
             correctFeedback: "Perfect! 'She is from Russia' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Идеально! 'She is from Russia' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3117,7 +3117,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "in", "the", "same", "class"],
+            words: ["we", "are", "in", "the", "same", "class."],
             correctAnswer: "We are in the same class.",
             correctFeedback: "Great job! 'We are in the same class' is correct. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Отличная работа! 'We are in the same class' верно. Используйте 'are' с подлежащим 'we'.",
@@ -3127,7 +3127,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "students", "university"],
+            words: ["they", "are", "students.", "university"],
             correctAnswer: "They are university students.",
             correctFeedback: "Perfect! 'They are university students' is correct. 'University' acts as an adjective here.",
             correctFeedbackRu: "Идеально! 'They are university students' верно. 'University' действует здесь как прилагательное.",
@@ -3137,7 +3137,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["his", "email", "is", "john@example.com"],
+            words: ["his", "email", "is", "john@example.com."],
             correctAnswer: "His email is john@example.com.",
             correctFeedback: "Excellent! 'His email is john@example.com' is correct. 'Email' is a singular subject that takes 'is'.",
             correctFeedbackRu: "Отлично! 'His email is john@example.com' верно. 'Email' - подлежащее в единственном числе, которое принимает 'is'.",
@@ -3147,7 +3147,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "in", "my", "group"],
+            words: ["you", "are", "in", "my", "group."],
             correctAnswer: "You are in my group.",
             correctFeedback: "Well done! 'You are in my group' is correct. Use 'are' with the subject 'you'.",
             correctFeedbackRu: "Отлично сделано! 'You are in my group' верно. Используйте 'are' с подлежащим 'you'.",
@@ -3157,7 +3157,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Peter", "is", "30", "years", "old"],
+            words: ["Peter", "is", "30", "years", "old."],
             correctAnswer: "Peter is 30 years old.",
             correctFeedback: "Perfect! 'Peter is 30 years old' is correct. Use 'is' with singular names.",
             correctFeedbackRu: "Идеально! 'Peter is 30 years old' верно. Используйте 'is' с именами в единственном числе.",
@@ -3167,7 +3167,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "from", "different", "countries"],
+            words: ["we", "are", "from", "different", "countries."],
             correctAnswer: "We are from different countries.",
             correctFeedback: "Great job! 'We are from different countries' is correct. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Отличная работа! 'We are from different countries' верно. Используйте 'are' с подлежащим 'we'.",
@@ -3177,7 +3177,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "an", "architect", "experienced"],
+            words: ["she", "is", "an", "architect.", "experienced"],
             correctAnswer: "She is an experienced architect.",
             correctFeedback: "Perfect! 'She is an experienced architect' is correct. The adjective comes before the noun.",
             correctFeedbackRu: "Идеально! 'She is an experienced architect' верно. Прилагательное стоит перед существительным.",
@@ -3187,7 +3187,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "my", "phone", "number"],
+            words: ["it", "is", "my", "phone", "number."],
             correctAnswer: "It is my phone number.",
             correctFeedback: "Excellent! 'It is my phone number' is correct. Use 'is' with 'it'.",
             correctFeedbackRu: "Отлично! 'It is my phone number' верно. Используйте 'is' с 'it'.",
@@ -3205,7 +3205,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "American"],
+            words: ["I", "am", "American."],
             correctAnswer: "I am American.",
             correctFeedback: "Excellent! 'I am American' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Отлично! 'I am American' верно. Используйте 'am' с подлежащим 'I'.",
@@ -3215,7 +3215,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "French"],
+            words: ["they", "are", "French."],
             correctAnswer: "They are French.",
             correctFeedback: "Perfect! 'They are French' is correct. Use 'are' with the subject 'they'.",
             correctFeedbackRu: "Идеально! 'They are French' верно. Используйте 'are' с подлежащим 'they'.",
@@ -3225,7 +3225,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "Russian"],
+            words: ["she", "is", "Russian."],
             correctAnswer: "She is Russian.",
             correctFeedback: "Great job! 'She is Russian' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Отличная работа! 'She is Russian' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3235,7 +3235,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "from", "Brazil"],
+            words: ["we", "are", "from", "Brazil."],
             correctAnswer: "We are from Brazil.",
             correctFeedback: "Perfect! 'We are from Brazil' is correct. Use 'are' with 'we'.",
             correctFeedbackRu: "Идеально! 'We are from Brazil' верно. Используйте 'are' с 'we'.",
@@ -3245,7 +3245,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "Spanish"],
+            words: ["he", "is", "Spanish."],
             correctAnswer: "He is Spanish.",
             correctFeedback: "Excellent! 'He is Spanish' is correct. Use 'is' with the subject 'he'.",
             correctFeedbackRu: "Отлично! 'He is Spanish' верно. Используйте 'is' с подлежащим 'he'.",
@@ -3255,7 +3255,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "English"],
+            words: ["you", "are", "English."],
             correctAnswer: "You are English.",
             correctFeedback: "Well done! 'You are English' is correct. Use 'are' with the subject 'you'.",
             correctFeedbackRu: "Отлично сделано! 'You are English' верно. Используйте 'are' с подлежащим 'you'.",
@@ -3265,7 +3265,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "from", "Germany"],
+            words: ["she", "is", "from", "Germany."],
             correctAnswer: "She is from Germany.",
             correctFeedback: "Perfect! 'She is from Germany' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Идеально! 'She is from Germany' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3275,7 +3275,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "parents", "are", "Italian"],
+            words: ["my", "parents", "are", "Italian."],
             correctAnswer: "My parents are Italian.",
             correctFeedback: "Great job! 'My parents are Italian' is correct. Use 'are' with plural subjects like 'parents'.",
             correctFeedbackRu: "Отличная работа! 'My parents are Italian' верно. Используйте 'are' с подлежащими во множественном числе, как 'parents'.",
@@ -3285,7 +3285,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "a", "Chinese", "restaurant"],
+            words: ["it", "is", "a", "Chinese", "restaurant."],
             correctAnswer: "It is a Chinese restaurant.",
             correctFeedback: "Perfect! 'It is a Chinese restaurant' is correct. 'Chinese' acts as an adjective here.",
             correctFeedbackRu: "Идеально! 'It is a Chinese restaurant' верно. 'Chinese' действует здесь как прилагательное.",
@@ -3295,7 +3295,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "from", "Canada"],
+            words: ["I", "am", "from", "Canada."],
             correctAnswer: "I am from Canada.",
             correctFeedback: "Excellent! 'I am from Canada' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Отлично! 'I am from Canada' верно. Используйте 'am' с подлежащим 'I'.",
@@ -3313,7 +3313,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "book", "is", "on", "the", "table"],
+            words: ["the", "book", "is", "on", "the", "table."],
             correctAnswer: "The book is on the table.",
             correctFeedback: "Excellent! 'The book is on the table' is correct. Use 'is' with singular subjects like 'book'.",
             correctFeedbackRu: "Отлично! 'The book is on the table' верно. Используйте 'is' с подлежащими в единственном числе, как 'book'.",
@@ -3323,7 +3323,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "at", "school", "now"],
+            words: ["we", "are", "at", "school", "now."],
             correctAnswer: "We are at school now.",
             correctFeedback: "Perfect! 'We are at school now' is correct. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Идеально! 'We are at school now' верно. Используйте 'are' с подлежащим 'we'.",
@@ -3333,7 +3333,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "in", "the", "garden"],
+            words: ["they", "are", "in", "the", "garden."],
             correctAnswer: "They are in the garden.",
             correctFeedback: "Great job! 'They are in the garden' is correct. Use 'are' with the subject 'they'.",
             correctFeedbackRu: "Отличная работа! 'They are in the garden' верно. Используйте 'are' с подлежащим 'they'.",
@@ -3343,7 +3343,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "at", "home", "today"],
+            words: ["I", "am", "at", "home", "today."],
             correctAnswer: "I am at home today.",
             correctFeedback: "Perfect! 'I am at home today' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Идеально! 'I am at home today' верно. Используйте 'am' с подлежащим 'I'.",
@@ -3353,7 +3353,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "in", "the", "kitchen", "now"],
+            words: ["she", "is", "in", "the", "kitchen", "now."],
             correctAnswer: "She is in the kitchen now.",
             correctFeedback: "Excellent! 'She is in the kitchen now' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Отлично! 'She is in the kitchen now' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3363,7 +3363,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "bag", "is", "under", "the", "desk"],
+            words: ["my", "bag", "is", "under", "the", "desk."],
             correctAnswer: "My bag is under the desk.",
             correctFeedback: "Well done! 'My bag is under the desk' is correct. Use 'is' with singular subjects like 'bag'.",
             correctFeedbackRu: "Отлично сделано! 'My bag is under the desk' верно. Используйте 'is' с подлежащими в единственном числе, как 'bag'.",
@@ -3373,7 +3373,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "children", "are", "in", "the", "classroom"],
+            words: ["the", "children", "are", "in", "the", "classroom."],
             correctAnswer: "The children are in the classroom.",
             correctFeedback: "Perfect! 'The children are in the classroom' is correct. Use 'are' with plural subjects like 'children'.",
             correctFeedbackRu: "Идеально! 'The children are in the classroom' верно. Используйте 'are' с подлежащими во множественном числе, как 'children'.",
@@ -3383,7 +3383,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "behind", "the", "door"],
+            words: ["he", "is", "behind", "the", "door."],
             correctAnswer: "He is behind the door.",
             correctFeedback: "Great job! 'He is behind the door' is correct. Use 'is' with the subject 'he'.",
             correctFeedbackRu: "Отличная работа! 'He is behind the door' верно. Используйте 'is' с подлежащим 'he'.",
@@ -3393,7 +3393,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "next", "to", "me"],
+            words: ["you", "are", "next", "to", "me."],
             correctAnswer: "You are next to me.",
             correctFeedback: "Perfect! 'You are next to me' is correct. Use 'are' with the subject 'you'.",
             correctFeedbackRu: "Идеально! 'You are next to me' верно. Используйте 'are' с подлежащим 'you'.",
@@ -3403,7 +3403,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "on", "the", "shelf"],
+            words: ["it", "is", "on", "the", "shelf."],
             correctAnswer: "It is on the shelf.",
             correctFeedback: "Excellent! 'It is on the shelf' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отлично! 'It is on the shelf' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3421,7 +3421,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "am", "happy"],
+            words: ["I", "am", "happy."],
             correctAnswer: "I am happy.",
             correctFeedback: "Excellent! 'I am happy' is correct. Use 'am' with the subject 'I'.",
             correctFeedbackRu: "Отлично! 'I am happy' верно. Используйте 'am' с подлежащим 'I'.",
@@ -3431,7 +3431,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "beautiful"],
+            words: ["she", "is", "beautiful."],
             correctAnswer: "She is beautiful.",
             correctFeedback: "Perfect! 'She is beautiful' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Идеально! 'She is beautiful' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3441,7 +3441,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "tired", "very"],
+            words: ["they", "are", "tired.", "very"],
             correctAnswer: "They are very tired.",
             correctFeedback: "Great job! 'They are very tired' is correct. The adverb 'very' goes before the adjective 'tired'.",
             correctFeedbackRu: "Отличная работа! 'They are very tired' верно. Наречие 'very' идет перед прилагательным 'tired'.",
@@ -3451,7 +3451,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "ready", "for", "the", "test"],
+            words: ["we", "are", "ready", "for", "the", "test."],
             correctAnswer: "We are ready for the test.",
             correctFeedback: "Perfect! 'We are ready for the test' is correct. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Идеально! 'We are ready for the test' верно. Используйте 'are' с подлежащим 'we'.",
@@ -3461,7 +3461,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "coffee", "is", "hot"],
+            words: ["the", "coffee", "is", "hot."],
             correctAnswer: "The coffee is hot.",
             correctFeedback: "Excellent! 'The coffee is hot' is correct. Use 'is' with singular subjects like 'coffee'.",
             correctFeedbackRu: "Отлично! 'The coffee is hot' верно. Используйте 'is' с подлежащими в единственном числе, как 'coffee'.",
@@ -3471,7 +3471,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "are", "right"],
+            words: ["you", "are", "right."],
             correctAnswer: "You are right.",
             correctFeedback: "Well done! 'You are right' is correct. Use 'are' with the subject 'you'.",
             correctFeedbackRu: "Отлично сделано! 'You are right' верно. Используйте 'are' с подлежащим 'you'.",
@@ -3481,7 +3481,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["his", "car", "is", "new"],
+            words: ["his", "car", "is", "new."],
             correctAnswer: "His car is new.",
             correctFeedback: "Perfect! 'His car is new' is correct. Use 'is' with singular subjects like 'car'.",
             correctFeedbackRu: "Идеально! 'His car is new' верно. Используйте 'is' с подлежащими в единственном числе, как 'car'.",
@@ -3491,7 +3491,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "students", "are", "intelligent"],
+            words: ["the", "students", "are", "intelligent."],
             correctAnswer: "The students are intelligent.",
             correctFeedback: "Great job! 'The students are intelligent' is correct. Use 'are' with plural subjects like 'students'.",
             correctFeedbackRu: "Отличная работа! 'The students are intelligent' верно. Используйте 'are' с подлежащими во множественном числе, как 'students'.",
@@ -3501,7 +3501,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "very", "strong"],
+            words: ["he", "is", "very", "strong."],
             correctAnswer: "He is very strong.",
             correctFeedback: "Perfect! 'He is very strong' is correct. The adverb 'very' goes before the adjective 'strong'.",
             correctFeedbackRu: "Идеально! 'He is very strong' верно. Наречие 'very' идет перед прилагательным 'strong'.",
@@ -3511,7 +3511,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "cold", "today"],
+            words: ["it", "is", "cold", "today."],
             correctAnswer: "It is cold today.",
             correctFeedback: "Excellent! 'It is cold today' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отлично! 'It is cold today' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3529,7 +3529,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["this", "is", "my", "book"],
+            words: ["this", "is", "my", "book."],
             correctAnswer: "This is my book.",
             correctFeedback: "Excellent! 'This is my book' is correct. Use 'is' with the subject 'this'.",
             correctFeedbackRu: "Отлично! 'This is my book' верно. Используйте 'is' с подлежащим 'this'.",
@@ -3539,7 +3539,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["these", "are", "your", "keys"],
+            words: ["these", "are", "your", "keys."],
             correctAnswer: "These are your keys.",
             correctFeedback: "Perfect! 'These are your keys' is correct. Use 'are' with the plural subject 'these'.",
             correctFeedbackRu: "Идеально! 'These are your keys' верно. Используйте 'are' с подлежащим во множественном числе 'these'.",
@@ -3549,7 +3549,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "is", "my", "sister"],
+            words: ["she", "is", "my", "sister."],
             correctAnswer: "She is my sister.",
             correctFeedback: "Great job! 'She is my sister' is correct. Use 'is' with the subject 'she'.",
             correctFeedbackRu: "Отличная работа! 'She is my sister' верно. Используйте 'is' с подлежащим 'she'.",
@@ -3559,7 +3559,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "are", "cousins"],
+            words: ["we", "are", "cousins."],
             correctAnswer: "We are cousins.",
             correctFeedback: "Perfect! 'We are cousins' is correct. Use 'are' with the subject 'we'.",
             correctFeedbackRu: "Идеально! 'We are cousins' верно. Используйте 'are' с подлежащим 'we'.",
@@ -3569,7 +3569,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["that", "is", "their", "car"],
+            words: ["that", "is", "their", "car."],
             correctAnswer: "That is their car.",
             correctFeedback: "Excellent! 'That is their car' is correct. Use 'is' with the subject 'that'.",
             correctFeedbackRu: "Отлично! 'That is their car' верно. Используйте 'is' с подлежащим 'that'.",
@@ -3579,7 +3579,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "my", "parents"],
+            words: ["they", "are", "my", "parents."],
             correctAnswer: "They are my parents.",
             correctFeedback: "Well done! 'They are my parents' is correct. Use 'are' with the subject 'they'.",
             correctFeedbackRu: "Отлично сделано! 'They are my parents' верно. Используйте 'are' с подлежащим 'they'.",
@@ -3589,7 +3589,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "dog", "is", "ours"],
+            words: ["the", "dog", "is", "ours."],
             correctAnswer: "The dog is ours.",
             correctFeedback: "Perfect! 'The dog is ours' is correct. Use 'is' with singular subjects like 'dog'.",
             correctFeedbackRu: "Идеально! 'The dog is ours' верно. Используйте 'is' с подлежащими в единственном числе, как 'dog'.",
@@ -3599,7 +3599,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "is", "John's", "brother"],
+            words: ["he", "is", "John's", "brother."],
             correctAnswer: "He is John's brother.",
             correctFeedback: "Great job! 'He is John's brother' is correct. Use 'is' with the subject 'he'.",
             correctFeedbackRu: "Отличная работа! 'He is John's brother' верно. Используйте 'is' с подлежащим 'he'.",
@@ -3609,7 +3609,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["these", "books", "are", "mine"],
+            words: ["these", "books", "are", "mine."],
             correctAnswer: "These books are mine.",
             correctFeedback: "Perfect! 'These books are mine' is correct. Use 'are' with plural subjects like 'books'.",
             correctFeedbackRu: "Идеально! 'These books are mine' верно. Используйте 'are' с подлежащими во множественном числе, как 'books'.",
@@ -3619,7 +3619,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Peter", "is", "my", "friend's", "father"],
+            words: ["Peter", "is", "my", "friend's", "father."],
             correctAnswer: "Peter is my friend's father.",
             correctFeedback: "Perfect! 'Peter is my friend's father' is correct. Use 'is' with singular proper nouns.",
             correctFeedbackRu: "Идеально! 'Peter is my friend's father' верно. Используйте 'is' с именами собственными в единственном числе.",
@@ -3636,7 +3636,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "ten", "o'clock"],
+            words: ["it", "is", "ten", "o'clock."],
             correctAnswer: "It is ten o'clock.",
             correctFeedback: "Excellent! 'It is ten o'clock' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отлично! 'It is ten o'clock' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3646,7 +3646,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["today", "is", "Monday"],
+            words: ["today", "is", "Monday."],
             correctAnswer: "Today is Monday.",
             correctFeedback: "Perfect! 'Today is Monday' is correct. Use 'is' with the subject 'today'.",
             correctFeedbackRu: "Идеально! 'Today is Monday' верно. Используйте 'is' с подлежащим 'today'.",
@@ -3656,7 +3656,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "time", "for", "lunch"],
+            words: ["it", "is", "time", "for", "lunch."],
             correctAnswer: "It is time for lunch.",
             correctFeedback: "Great job! 'It is time for lunch' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отличная работа! 'It is time for lunch' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3666,7 +3666,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "weather", "is", "nice", "today"],
+            words: ["the", "weather", "is", "nice", "today."],
             correctAnswer: "The weather is nice today.",
             correctFeedback: "Perfect! 'The weather is nice today' is correct. Use 'is' with singular subjects like 'weather'.",
             correctFeedbackRu: "Идеально! 'The weather is nice today' верно. Используйте 'is' с подлежащими в единственном числе, как 'weather'.",
@@ -3676,7 +3676,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "spring", "now"],
+            words: ["it", "is", "spring", "now."],
             correctAnswer: "It is spring now.",
             correctFeedback: "Excellent! 'It is spring now' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отлично! 'It is spring now' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3686,7 +3686,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "are", "on", "vacation", "this", "week"],
+            words: ["they", "are", "on", "vacation", "this", "week."],
             correctAnswer: "They are on vacation this week.",
             correctFeedback: "Well done! 'They are on vacation this week' is correct. Use 'are' with the subject 'they'.",
             correctFeedbackRu: "Отлично сделано! 'They are on vacation this week' верно. Используйте 'are' с подлежащим 'they'.",
@@ -3696,7 +3696,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "rainy", "outside"],
+            words: ["it", "is", "rainy", "outside."],
             correctAnswer: "It is rainy outside.",
             correctFeedback: "Perfect! 'It is rainy outside' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Идеально! 'It is rainy outside' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3706,7 +3706,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["our", "appointment", "is", "at", "two", "o'clock"],
+            words: ["our", "appointment", "is", "at", "two", "o'clock."],
             correctAnswer: "Our appointment is at two o'clock.",
             correctFeedback: "Great job! 'Our appointment is at two o'clock' is correct. Use 'is' with singular subjects like 'appointment'.",
             correctFeedbackRu: "Отличная работа! 'Our appointment is at two o'clock' верно. Используйте 'is' с подлежащими в единственном числе, как 'appointment'.",
@@ -3716,7 +3716,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "days", "are", "long", "in", "summer"],
+            words: ["the", "days", "are", "long", "in", "summer."],
             correctAnswer: "The days are long in summer.",
             correctFeedback: "Perfect! 'The days are long in summer' is correct. Use 'are' with plural subjects like 'days'.",
             correctFeedbackRu: "Идеально! 'The days are long in summer' верно. Используйте 'are' с подлежащими во множественном числе, как 'days'.",
@@ -3726,7 +3726,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it", "is", "a", "beautiful", "day"],
+            words: ["it", "is", "a", "beautiful", "day."],
             correctAnswer: "It is a beautiful day.",
             correctFeedback: "Excellent! 'It is a beautiful day' is correct. Use 'is' with the subject 'it'.",
             correctFeedbackRu: "Отлично! 'It is a beautiful day' верно. Используйте 'is' с подлежащим 'it'.",
@@ -3744,7 +3744,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "is", "a", "book", "on", "the", "table"],
+            words: ["there", "is", "a", "book", "on", "the", "table."],
             correctAnswer: "There is a book on the table.",
             correctFeedback: "Excellent! 'There is a book on the table' is correct. Use 'is' with singular subjects like 'a book'.",
             correctFeedbackRu: "Отлично! 'There is a book on the table' верно. Используйте 'is' с подлежащими в единственном числе, как 'a book'.",
@@ -3754,7 +3754,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "are", "many", "students", "in", "the", "classroom"],
+            words: ["there", "are", "many", "students", "in", "the", "classroom."],
             correctAnswer: "There are many students in the classroom.",
             correctFeedback: "Perfect! 'There are many students in the classroom' is correct. Use 'are' with plural subjects like 'students'.",
             correctFeedbackRu: "Идеально! 'There are many students in the classroom' верно. Используйте 'are' с подлежащими во множественном числе, как 'students'.",
@@ -3764,7 +3764,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "is", "some", "milk", "in", "the", "fridge"],
+            words: ["there", "is", "some", "milk", "in", "the", "fridge."],
             correctAnswer: "There is some milk in the fridge.",
             correctFeedback: "Great job! 'There is some milk in the fridge' is correct. Use 'is' with uncountable nouns like 'milk'.",
             correctFeedbackRu: "Отличная работа! 'There is some milk in the fridge' верно. Используйте 'is' с неисчисляемыми существительными, как 'milk'.",
@@ -3774,7 +3774,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "are", "five", "people", "at", "the", "meeting"],
+            words: ["there", "are", "five", "people", "at", "the", "meeting."],
             correctAnswer: "There are five people at the meeting.",
             correctFeedback: "Perfect! 'There are five people at the meeting' is correct. Use 'are' with plural subjects like 'people'.",
             correctFeedbackRu: "Идеально! 'There are five people at the meeting' верно. Используйте 'are' с подлежащими во множественном числе, как 'people'.",
@@ -3784,7 +3784,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "is", "a", "problem", "with", "my", "computer"],
+            words: ["there", "is", "a", "problem", "with", "my", "computer."],
             correctAnswer: "There is a problem with my computer.",
             correctFeedback: "Excellent! 'There is a problem with my computer' is correct. Use 'is' with singular subjects like 'a problem'.",
             correctFeedbackRu: "Отлично! 'There is a problem with my computer' верно. Используйте 'is' с подлежащими в единственном числе, как 'a problem'.",
@@ -3794,7 +3794,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "are", "some", "apples", "on", "the", "table"],
+            words: ["there", "are", "some", "apples", "on", "the", "table."],
             correctAnswer: "There are some apples on the table.",
             correctFeedback: "Well done! 'There are some apples on the table' is correct. Use 'are' with plural subjects like 'apples'.",
             correctFeedbackRu: "Отлично сделано! 'There are some apples on the table' верно. Используйте 'are' с подлежащими во множественном числе, как 'apples'.",
@@ -3804,7 +3804,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "is", "a", "cat", "in", "the", "garden"],
+            words: ["there", "is", "a", "cat", "in", "the", "garden."],
             correctAnswer: "There is a cat in the garden.",
             correctFeedback: "Perfect! 'There is a cat in the garden' is correct. Use 'is' with singular subjects like 'a cat'.",
             correctFeedbackRu: "Идеально! 'There is a cat in the garden' верно. Используйте 'is' с подлежащими в единственном числе, как 'a cat'.",
@@ -3814,7 +3814,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "are", "two", "bathrooms", "in", "the", "house"],
+            words: ["there", "are", "two", "bathrooms", "in", "the", "house."],
             correctAnswer: "There are two bathrooms in the house.",
             correctFeedback: "Great job! 'There are two bathrooms in the house' is correct. Use 'are' with plural subjects like 'bathrooms'.",
             correctFeedbackRu: "Отличная работа! 'There are two bathrooms in the house' верно. Используйте 'are' с подлежащими во множественном числе, как 'bathrooms'.",
@@ -3824,7 +3824,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "is", "coffee", "in", "the", "cup"],
+            words: ["there", "is", "coffee", "in", "the", "cup."],
             correctAnswer: "There is coffee in the cup.",
             correctFeedback: "Perfect! 'There is coffee in the cup' is correct. Use 'is' with uncountable nouns like 'coffee'.",
             correctFeedbackRu: "Идеально! 'There is coffee in the cup' верно. Используйте 'is' с неисчисляемыми существительными, как 'coffee'.",
@@ -3834,7 +3834,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there", "are", "many", "books", "on", "the", "shelf"],
+            words: ["there", "are", "many", "books", "on", "the", "shelf."],
             correctAnswer: "There are many books on the shelf.",
             correctFeedback: "Excellent! 'There are many books on the shelf' is correct. Use 'are' with plural subjects like 'books'.",
             correctFeedbackRu: "Отлично! 'There are many books on the shelf' верно. Используйте 'are' с подлежащими во множественном числе, как 'books'.",
@@ -3851,7 +3851,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I'm", "a", "student"],
+            words: ["I'm", "a", "student."],
             correctAnswer: "I'm a student.",
             correctFeedback: "Excellent! 'I'm a student' is correct. 'I'm' is the contraction of 'I am'.",
             correctFeedbackRu: "Отлично! 'I'm a student' верно. 'I'm' - это сокращение от 'I am'.",
@@ -3861,7 +3861,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she's", "my", "sister"],
+            words: ["she's", "my", "sister."],
             correctAnswer: "She's my sister.",
             correctFeedback: "Perfect! 'She's my sister' is correct. 'She's' is the contraction of 'She is'.",
             correctFeedbackRu: "Идеально! 'She's my sister' верно. 'She's' - это сокращение от 'She is'.",
@@ -3871,7 +3871,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they're", "from", "Spain"],
+            words: ["they're", "from", "Spain."],
             correctAnswer: "They're from Spain.",
             correctFeedback: "Great job! 'They're from Spain' is correct. 'They're' is the contraction of 'They are'.",
             correctFeedbackRu: "Отличная работа! 'They're from Spain' верно. 'They're' - это сокращение от 'They are'.",
@@ -3881,7 +3881,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we're", "happy", "today"],
+            words: ["we're", "happy", "today."],
             correctAnswer: "We're happy today.",
             correctFeedback: "Perfect! 'We're happy today' is correct. 'We're' is the contraction of 'We are'.",
             correctFeedbackRu: "Идеально! 'We're happy today' верно. 'We're' - это сокращение от 'We are'.",
@@ -3891,7 +3891,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["it's", "cold", "outside"],
+            words: ["it's", "cold", "outside."],
             correctAnswer: "It's cold outside.",
             correctFeedback: "Excellent! 'It's cold outside' is correct. 'It's' is the contraction of 'It is'.",
             correctFeedbackRu: "Отлично! 'It's cold outside' верно. 'It's' - это сокращение от 'It is'.",
@@ -3901,7 +3901,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you're", "late", "again"],
+            words: ["you're", "late", "again."],
             correctAnswer: "You're late again.",
             correctFeedback: "Well done! 'You're late again' is correct. 'You're' is the contraction of 'You are'.",
             correctFeedbackRu: "Отлично сделано! 'You're late again' верно. 'You're' - это сокращение от 'You are'.",
@@ -3911,7 +3911,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he's", "an", "engineer"],
+            words: ["he's", "an", "engineer."],
             correctAnswer: "He's an engineer.",
             correctFeedback: "Perfect! 'He's an engineer' is correct. 'He's' is the contraction of 'He is'.",
             correctFeedbackRu: "Идеально! 'He's an engineer' верно. 'He's' - это сокращение от 'He is'.",
@@ -3921,7 +3921,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["there's", "a", "cat", "under", "the", "table"],
+            words: ["there's", "a", "cat", "under", "the", "table."],
             correctAnswer: "There's a cat under the table.",
             correctFeedback: "Great job! 'There's a cat under the table' is correct. 'There's' is the contraction of 'There is'.",
             correctFeedbackRu: "Отличная работа! 'There's a cat under the table' верно. 'There's' - это сокращение от 'There is'.",
@@ -3931,7 +3931,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I'm", "from", "Canada"],
+            words: ["I'm", "from", "Canada."],
             correctAnswer: "I'm from Canada.",
             correctFeedback: "Perfect! 'I'm from Canada' is correct. 'I'm' is the contraction of 'I am'.",
             correctFeedbackRu: "Идеально! 'I'm from Canada' верно. 'I'm' - это сокращение от 'I am'.",
@@ -3941,7 +3941,7 @@ window.grammarExercises['to-be']['to-be-with-names-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they're", "in", "the", "garden", "now"],
+            words: ["they're", "in", "the", "garden", "now."],
             correctAnswer: "They're in the garden now.",
             correctFeedback: "Excellent! 'They're in the garden now' is correct. 'They're' is the contraction of 'They are'.",
             correctFeedbackRu: "Отлично! 'They're in the garden now' верно. 'They're' - это сокращение от 'They are'.",

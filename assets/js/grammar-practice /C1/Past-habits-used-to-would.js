@@ -3841,7 +3841,7 @@ window.grammarExercises['past-tenses']['past-habits-used-to-would-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["During ", "harsh", "winters,", "shepherds", "would", "never", "leave ", "flocks", "in", "high", "pastures."],
+            words: ["During", "harsh", "winters,", "shepherds", "would", "never", "leave", "flocks", "in", "high", "pastures."],
             correctAnswer: "During harsh winters, shepherds would never leave flocks in high pastures.",
             correctFeedback: "Perfect! The negative architecture 'would never' + bare infinitive 'leave' is the formal standard used to express an unyielding survival routine or strict operational constraint in past agricultural management.",
             correctFeedbackRu: "Отлично! Отрицательная структура 'would never' + чистый инфинитив 'leave' является официальным стандартом для выражения неизменной рутины выживания или строгого операционного ограничения в управлении сельским хозяйством прошлого.",

@@ -3133,7 +3133,7 @@ window.grammarExercises['clauses-structure']['substitution-so-one-not-sentence-p
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "warned", "you", "this", "would", "happen", "—", "I", "told", "you", "so!"],
+            words: ["I", "warned", "you", "this", "would", "happen", "I", "told", "you", "so!", "—"],
             correctAnswer: "I warned you this would happen — I told you so!",
             correctFeedback: "Perfect! 'I told you so' is a fixed idiom in which 'so' substitutes for the earlier warning.",
             correctFeedbackRu: "Отлично! 'I told you so' — устойчивая идиома, в которой 'so' заменяет ранее данное предупреждение.",
@@ -3419,7 +3419,7 @@ window.grammarExercises['clauses-structure']['substitution-so-one-not-sentence-p
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "warned", "them,", "but", "they", "wouldn't", "listen", "—", "I", "told", "them", "so!"],
+            words: ["I", "warned", "them,", "but", "they", "wouldn't", "listen", "I", "told", "them", "so!", "—"],
             correctAnswer: "I warned them, but they wouldn't listen — I told them so!",
             correctFeedback: "Perfect! 'I told them so' is the fixed idiom, with 'so' substituting for the earlier warning.",
             correctFeedbackRu: "Отлично! 'I told them so' — устойчивая идиома, где 'so' заменяет ранее данное предупреждение.",

@@ -2912,7 +2912,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["scrutinized", "have", "Had", "contract", "more", "the", "advised", "I", "signing", "against", "known,", "would", "I", "it."],
+            words: ["Had", "I", "known,", "I", "would", "have", "advised", "against", "signing", "the", "contract."],
             correctAnswer: "Had I known, I would have advised against signing the contract.",
             correctFeedback: "Excellent! 'Had I known...' creates an immaculate retrospective conditional advice frame.",
             correctFeedbackRu: "Отлично! Конструкция 'Had I known...' создает безупречную структуру ретроспективного условного совета.",
@@ -2922,7 +2922,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["you", "assets", "invest", "Should", "to", "overseas,", "all", "prudently", "reinvest", "your", "dividends."],
+            words: ["Should", "you", "invest", "assets", "overseas,", "reinvest", "all", "your", "dividends", "prudently."],
             correctAnswer: "Should you invest assets overseas, reinvest all your dividends prudently.",
             correctFeedback: "Brilliant! Inverted 'Should you + verb' effectively replaces 'If you should' to initiate conditional recommendations.",
             correctFeedbackRu: "Блестяще! Инверсия 'Should you + глагол' эффективно заменяет 'If you should' для введения условных рекомендаций.",
@@ -2932,7 +2932,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["position,", "I", "were", "tender", "my", "immediate", "in", "resignation", "If", "your", "would", "tomorrow."],
+            words: ["If", "I", "were", "in", "your", "position,", "I", "would", "tender", "my", "resignation", "tomorrow."],
             correctAnswer: "If I were in your position, I would tender my resignation tomorrow.",
             correctFeedback: "Correct! The subjunctive 'were' coupled with a formal vocabulary item ('tender') satisfies C1 parameters.",
             correctFeedbackRu: "Верно! Сослагательное наклонение 'were' в сочетании с официальной лексикой ('tender') соответствует параметрам C1.",
@@ -2942,7 +2942,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["caution,", "recommit", "exercised", "I", "not", "to", "Were", "capital", "would", "the", "venture."],
+            words: ["Were", "I", "to", "exercise", "caution,", "I", "would", "not", "recommit", "capital", "to", "the", "venture."],
             correctAnswer: "Were I to exercise caution, I would not recommit capital to the venture.",
             correctFeedback: "Perfect! The negative element 'not' smoothly pairs with 'would' inside the matrix advisory clause.",
             correctFeedbackRu: "Прекрасно! Отрицательный элемент 'not' плавно сочетается с 'would' внутри главного предложения совета.",
@@ -2952,7 +2952,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["divulged", "he", "have", "strategy", "the", "advised", "secrecy", "Had", "earlier,", "would", "strict", "concerning", "marketing."],
+            words: ["Had", "he", "divulged", "the", "strategy", "earlier,", "I", "would", "have", "advised", "strict", "secrecy", "concerning", "marketing."],
             correctAnswer: "Had he divulged the strategy earlier, I would have advised strict secrecy concerning marketing.",
             correctFeedback: "Excellent structural coordination for past critique and structural corporate advice.",
             correctFeedbackRu: "Отличная структурная координация для прошлой критики и структурного корпоративного совета.",
@@ -2962,7 +2962,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["encounter", "technical", "Should", "discrepancies,", "notify", "the", "officer", "immediately", "compliance", "we", "must."],
+            words: ["Should", "we", "encounter", "technical", "discrepancies,", "we", "must", "notify", "the", "compliance", "officer", "immediately."],
             correctAnswer: "Should we encounter technical discrepancies, we must notify the compliance officer immediately.",
             correctFeedback: "Correct! Mixing an inverted conditional trigger with an obligatory modal ('must') elevates the advisory pressure.",
             correctFeedbackRu: "Верно! Сочетание инвертированного условного триггера с обязательным модальным глаголом ('must') усиливает весомость совета.",
@@ -2972,7 +2972,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["shoes,", "I", "accept", "severance", "the", "package", "If", "were", "in", "your", "would", "without", "hesitation."],
+            words: ["If", "I", "were", "in", "your", "shoes,", "I", "would", "accept", "the", "severance", "package", "without", "hesitation."],
             correctAnswer: "If I were in your shoes, I would accept the severance package without hesitation.",
             correctFeedback: "Perfect! The idiom 'in your shoes' paired with conditional structures yields impeccable advice delivery.",
             correctFeedbackRu: "Прекрасно! Идиома 'in your shoes' в сочетании с условными структурами дает безупречное выражение совета.",
@@ -2982,7 +2982,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["out-of-court", "Were", "litigation", "to", "threaten,", "I", "settlement", "an", "pursue", "would", "firmly."],
+            words: ["out-of-court", "Were", "litigation", "to", "threaten,", "I", "settlement.", "an", "pursue", "would", "firmly"],
             correctAnswer: "Were litigation to threaten, I would firmly pursue an out-of-court settlement.",
             correctFeedback: "Excellent syntax coordination using the formal inverted subjunctive matrix.",
             correctFeedbackRu: "Отличная координация синтаксиса с использованием официальной инвертированной матрицы сослагательного наклонения.",
@@ -2992,7 +2992,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["foreseen", "market", "volatility,", "diversification", "have", "Had", "they", "the", "recommended", "portfolio", "would", "I", "immediate."],
+            words: ["foreseen", "market", "volatility,", "diversification.", "have", "Had", "they", "the", "recommended", "portfolio", "would", "I", "immediate"],
             correctAnswer: "Had they foreseen the market volatility, I would have recommended immediate portfolio diversification.",
             correctFeedback: "Brilliant! You mastered the complex inverted past conditional for giving expert business opinions.",
             correctFeedbackRu: "Блестяще! Вы освоили сложную инвертированную форму прошедшего условного времени для вынесения экспертных бизнес-мнений.",
@@ -3021,7 +3021,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["crucial", "be", "auditor", "all", "It", "is", "that", "the", "financial", "granted", "unrestricted", "ledgers", "access", "to."],
+            words: ["crucial", "be", "auditor", "all", "It", "is", "that", "the", "financial", "granted", "unrestricted", "ledgers.", "access", "to"],
             correctAnswer: "It is crucial that the auditor be granted unrestricted access to all financial ledgers.",
             correctFeedback: "Correct! The passive subjunctive 'be granted' perfectly conveys formal advisory protocols.",
             correctFeedbackRu: "Верно! Пассивный субъюнкт 'be granted' идеально передает официальные протоколы рекомендаций.",
@@ -3031,7 +3031,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["recommends", "executive", "board", "seek", "counsel", "The", "independent", "legal", "immediately.", "that"],
+            words: ["The", "board", "recommends", "that", "the", "executive", "seek", "independent", "legal", "counsel", "immediately."],
             correctAnswer: "The board recommends that the executive seek independent legal counsel immediately.",
             correctFeedback: "Perfect! 'Recommend that + bare verb' is an essential C1 corporate advice pattern.",
             correctFeedbackRu: "Прекрасно! Модель 'Recommend that + голый глагол' — важнейшая корпоративная схема выражения совета на уровне C1.",
@@ -3041,7 +3041,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["vital", "not", "public", "relations", "leak", "It", "is", "the", "department", "confidential", "statistics."],
+            words: ["It", "is", "vital", "that", "the", "public", "relations", "department", "not", "leak", "confidential", "statistics."],
             correctAnswer: "It is vital that the public relations department not leak confidential statistics.",
             correctFeedback: "Superb negation logic. Negative subjunctive places 'not' directly before the bare infinitive ('not leak').",
             correctFeedbackRu: "Превосходная логика отрицания. Отрицательное сослагательное наклонение помещает 'not' прямо перед голым инфинитивом ('not leak').",
@@ -3210,7 +3210,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["prudent", "allocate", "capital", "It", "would", "be", "environmentally", "to", "sustainable", "projects.", "more"],
+            words: ["It", "would", "be", "more", "prudent", "to", "allocate", "capital", "to", "environmentally", "sustainable", "projects."],
             correctAnswer: "It would be more prudent to allocate capital to environmentally sustainable projects.",
             correctFeedback: "Superb structural organization utilizing comparative adverbial attributes seamlessly.",
             correctFeedbackRu: "Превосходная структурная организация с плавным использованием сравнительных наречных признаков.",
@@ -3269,7 +3269,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["department", "better", "implement", "two-factor", "authentication", "Your", "had", "immediate."],
+            words: ["department", "better", "implement", "two-factor", "authentication.", "Your", "had", "immediate"],
             correctAnswer: "Your department had better implement immediate two-factor authentication.",
             correctFeedback: "Correct! The urgent directive is cleanly targeted via the bare root verb 'implement'.",
             correctFeedbackRu: "Верно! Срочная директива четко нацелена через голый корневой глагол 'implement'.",
@@ -3309,7 +3309,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["auditors", "had", "better", "cross-reference", "every", "invoice", "The", "single."],
+            words: ["auditors", "had", "better", "cross-reference", "every", "invoice.", "The", "single"],
             correctAnswer: "The auditors had better cross-reference every single invoice.",
             correctFeedback: "Brilliant! You mapped the subject to the idiomatic verb complex accurately.",
             correctFeedbackRu: "Блестяще! Вы точно соотнесли подлежащее с идиоматическим глагольным комплексом.",
@@ -3883,7 +3883,7 @@ window.grammarExercises['modals']['giving-advice-and-opinions-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["should", "be", "focusing", "on", "core", "business", "development", "now.", "You", "instead"],
+            words: ["should", "be", "focusing", "on", "core", "business", "development", "now", "You", "instead."],
             correctAnswer: "You should be focusing on core business development now instead.",
             correctFeedback: "Perfect! 'Should + be + verb-ing' targets current ongoing tasks that are highly recommended.",
             correctFeedbackRu: "Прекрасно! Конструкция 'Should + be + verb-ing' нацелена на текущие выполняемые задачи, которые настоятельно рекомендуются.",

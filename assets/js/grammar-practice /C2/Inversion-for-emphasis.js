@@ -2900,7 +2900,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Rarely", "have", "I", "seen", "such", "an", "exhibition"],
+            words: ["Rarely", "have", "I", "seen", "such", "an", "exhibition."],
             correctAnswer: "Rarely have I seen such an exhibition.",
             correctFeedback: "Верно! Отрицательное наречие 'Rarely' в начале предложения требует инверсии: вспомогательный глагол 'have' должен стоять перед подлежащим 'I'.",
             correctFeedbackRu: "Верно! Отрицательное наречие 'Rarely' в начале предложения требует инверсии: вспомогательный глагол 'have' должен стоять перед подлежащим 'I'.",
@@ -2910,7 +2910,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Seldom", "does", "he", "arrive", "on", "time"],
+            words: ["Seldom", "does", "he", "arrive", "on", "time."],
             correctAnswer: "Seldom does he arrive on time.",
             correctFeedback: "Верно! Наречие 'Seldom' инициирует инверсию. Так как это Present Simple, мы используем вспомогательный глагол 'does' перед подлежащим.",
             correctFeedbackRu: "Верно! Наречие 'Seldom' инициирует инверсию. Так как это Present Simple, мы используем вспомогательный глагол 'does' перед подлежащим.",
@@ -2920,7 +2920,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Never", "had", "they", "visited", "that", "city"],
+            words: ["Never", "had", "they", "visited", "that", "city."],
             correctAnswer: "Never had they visited that city.",
             correctFeedback: "Верно! 'Never' требует инверсии. Мы выносим 'had' перед подлежащим 'they' для формирования вопросительного порядка слов в утвердительном предложении.",
             correctFeedbackRu: "Верно! 'Never' требует инверсии. Мы выносим 'had' перед подлежащим 'they' для формирования вопросительного порядка слов в утвердительном предложении.",
@@ -2930,7 +2930,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Rarely", "did", "we", "expect", "such", "results"],
+            words: ["Rarely", "did", "we", "expect", "such", "results."],
             correctAnswer: "Rarely did we expect such results.",
             correctFeedback: "Верно! Использование 'did' перед 'we' правильно передает инверсию в Past Simple после отрицательного наречия.",
             correctFeedbackRu: "Верно! Использование 'did' перед 'we' правильно передает инверсию в Past Simple после отрицательного наречия.",
@@ -2940,7 +2940,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Seldom", "is", "the", "weather", "so", "mild"],
+            words: ["Seldom", "is", "the", "weather", "so", "mild."],
             correctAnswer: "Seldom is the weather so mild.",
             correctFeedback: "Верно! С глаголом 'to be' в инвертированных конструкциях мы ставим 'is' перед подлежащим 'the weather'.",
             correctFeedbackRu: "Верно! С глаголом 'to be' в инвертированных конструкциях мы ставим 'is' перед подлежащим 'the weather'.",
@@ -2950,7 +2950,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Never", "have", "I", "felt", "so", "tired"],
+            words: ["Never", "have", "I", "felt", "so", "tired."],
             correctAnswer: "Never have I felt so tired.",
             correctFeedback: "Верно! Вы правильно инвертировали подлежащее 'I' и вспомогательный глагол 'have' после 'Never'.",
             correctFeedbackRu: "Верно! Вы правильно инвертировали подлежащее 'I' и вспомогательный глагол 'have' после 'Never'.",
@@ -2960,7 +2960,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Rarely", "were", "they", "invited", "to", "parties"],
+            words: ["Rarely", "were", "they", "invited", "to", "parties."],
             correctAnswer: "Rarely were they invited to parties.",
             correctFeedback: "Верно! Инверсия с 'were' перед 'they' корректно отражает правила формального английского языка.",
             correctFeedbackRu: "Верно! Инверсия с 'were' перед 'they' корректно отражает правила формального английского языка.",
@@ -2970,7 +2970,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Seldom", "do", "you", "see", "him", "here"],
+            words: ["Seldom", "do", "you", "see", "him", "here."],
             correctAnswer: "Seldom do you see him here.",
             correctFeedback: "Верно! Структура 'do' + подлежащее ('you') — это правильный способ задать инверсию для Present Simple.",
             correctFeedbackRu: "Верно! Структура 'do' + подлежащее ('you') — это правильный способ задать инверсию для Present Simple.",
@@ -2980,7 +2980,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Never", "had", "she", "heard", "such", "news"],
+            words: ["Never", "had", "she", "heard", "such", "news."],
             correctAnswer: "Never had she heard such news.",
             correctFeedback: "Верно! Мы поставили 'had' перед 'she', что соответствует правилам Past Perfect при инверсии.",
             correctFeedbackRu: "Верно! Мы поставили 'had' перед 'she', что соответствует правилам Past Perfect при инверсии.",
@@ -2990,7 +2990,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page1'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Rarely", "does", "the", "sun", "shine", "here"],
+            words: ["Rarely", "does", "the", "sun", "shine", "here."],
             correctAnswer: "Rarely does the sun shine here.",
             correctFeedback: "Верно! 'does' перед 'the sun' — единственно правильный порядок при инверсии.",
             correctFeedbackRu: "Верно! 'does' перед 'the sun' — единственно правильный порядок при инверсии.",
@@ -3009,7 +3009,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "did", "he", "laugh", "but", "also", "cried"],
+            words: ["Not", "only", "did", "he", "laugh,", "but", "he", "also", "cried."],
             correctAnswer: "Not only did he laugh, but he also cried.",
             correctFeedback: "Верно! 'Not only' вызывает инверсию в первой части: вспомогательный глагол 'did' перед 'he'.",
             correctFeedbackRu: "Верно! 'Not only' вызывает инверсию в первой части: вспомогательный глагол 'did' перед 'he'.",
@@ -3019,7 +3019,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "is", "he", "smart", "but", "kind"],
+            words: ["Not", "only", "is", "he", "smart,", "but", "kind."],
             correctAnswer: "Not only is he smart, but kind.",
             correctFeedback: "Верно! 'is' ставится перед 'he' из-за начального 'Not only'.",
             correctFeedbackRu: "Верно! 'is' ставится перед 'he' из-за начального 'Not only'.",
@@ -3029,7 +3029,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "have", "they", "paid", "but", "finished"],
+            words: ["Not", "only", "have", "they", "paid,", "but", "finished."],
             correctAnswer: "Not only have they paid, but finished.",
             correctFeedback: "Верно! 'have' перед 'they' — верная инверсия для Present Perfect.",
             correctFeedbackRu: "Верно! 'have' перед 'they' — верная инверсия для Present Perfect.",
@@ -3039,7 +3039,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "was", "the", "car", "fast", "but", "safe"],
+            words: ["Not", "only", "was", "the", "car", "fast,", "but", "safe."],
             correctAnswer: "Not only was the car fast, but safe.",
             correctFeedback: "Верно! 'was' вынесено перед 'the car', как того требует правило.",
             correctFeedbackRu: "Верно! 'was' вынесено перед 'the car', как того требует правило.",
@@ -3049,7 +3049,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "does", "she", "work", "but", "studies"],
+            words: ["Not", "only", "does", "she", "work,", "but", "studies."],
             correctAnswer: "Not only does she work, but studies.",
             correctFeedback: "Верно! 'does' перед 'she' — правильный маркер инверсии в Present Simple.",
             correctFeedbackRu: "Верно! 'does' перед 'she' — правильный маркер инверсии в Present Simple.",
@@ -3059,7 +3059,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "can", "he", "dance", "but", "sing"],
+            words: ["Not", "only", "can", "he", "dance,", "but", "sing."],
             correctAnswer: "Not only can he dance, but sing.",
             correctFeedback: "Верно! Модальный глагол 'can' вынесен перед 'he'.",
             correctFeedbackRu: "Верно! Модальный глагол 'can' вынесен перед 'he'.",
@@ -3069,7 +3069,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "will", "we", "attend", "but", "perform"],
+            words: ["Not", "only", "will", "we", "attend,", "but", "perform."],
             correctAnswer: "Not only will we attend, but perform.",
             correctFeedback: "Верно! 'will' перед 'we' — правильная инверсия для Future Simple.",
             correctFeedbackRu: "Верно! 'will' перед 'we' — правильная инверсия для Future Simple.",
@@ -3079,7 +3079,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "did", "I", "cook", "but", "cleaned"],
+            words: ["Not", "only", "did", "I", "cook,", "but", "cleaned."],
             correctAnswer: "Not only did I cook, but cleaned.",
             correctFeedback: "Верно! 'did' перед 'I' корректно задает инверсию.",
             correctFeedbackRu: "Верно! 'did' перед 'I' корректно задает инверсию.",
@@ -3089,7 +3089,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "were", "they", "invited", "but", "paid"],
+            words: ["Not", "only", "were", "they", "invited,", "but", "paid."],
             correctAnswer: "Not only were they invited, but paid.",
             correctFeedback: "Верно! 'were' перед 'they' — это правильный порядок слов.",
             correctFeedbackRu: "Верно! 'were' перед 'they' — это правильный порядок слов.",
@@ -3099,7 +3099,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page2'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "has", "he", "been", "there", "but", "lived"],
+            words: ["Not", "only", "has", "he", "been", "there,", "but", "lived."],
             correctAnswer: "Not only has he been there, but lived.",
             correctFeedback: "Верно! 'has' перед 'he' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'has' перед 'he' — правильная инверсия.",
@@ -3118,7 +3118,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "then", "did", "I", "understand", "the", "problem"],
+            words: ["Only", "then", "did", "I", "understand", "the", "problem."],
             correctAnswer: "Only then did I understand the problem.",
             correctFeedback: "Верно! После 'Only then' мы обязаны инвертировать вспомогательный глагол 'did'.",
             correctFeedbackRu: "Верно! После 'Only then' мы обязаны инвертировать вспомогательный глагол 'did'.",
@@ -3128,7 +3128,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "after", "I", "arrived", "did", "he", "speak"],
+            words: ["Only", "after", "I", "arrived", "did", "he", "speak."],
             correctAnswer: "Only after I arrived did he speak.",
             correctFeedback: "Верно! Инверсия происходит в главной части предложения ('did he speak').",
             correctFeedbackRu: "Верно! Инверсия происходит в главной части предложения ('did he speak').",
@@ -3138,7 +3138,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "in", "this", "way", "can", "he", "be", "saved"],
+            words: ["Only", "in", "this", "way", "can", "he", "be", "saved."],
             correctAnswer: "Only in this way can he be saved.",
             correctFeedback: "Верно! 'can' вынесено вперед перед подлежащим 'he'.",
             correctFeedbackRu: "Верно! 'can' вынесено вперед перед подлежащим 'he'.",
@@ -3148,7 +3148,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "later", "did", "we", "find", "the", "key"],
+            words: ["Only", "later", "did", "we", "find", "the", "key."],
             correctAnswer: "Only later did we find the key.",
             correctFeedback: "Верно! 'did we' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'did we' — правильная инверсия.",
@@ -3158,7 +3158,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "by", "asking", "did", "she", "learn"],
+            words: ["Only", "by", "asking", "did", "she", "learn."],
             correctAnswer: "Only by asking did she learn.",
             correctFeedback: "Верно! Инверсия после 'Only by'.",
             correctFeedbackRu: "Верно! Инверсия после 'Only by'.",
@@ -3168,7 +3168,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "when", "it", "stops", "will", "we", "leave"],
+            words: ["Only", "when", "it", "stops", "will", "we", "leave."],
             correctAnswer: "Only when it stops will we leave.",
             correctFeedback: "Верно! 'will we' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'will we' — правильная инверсия.",
@@ -3178,7 +3178,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "now", "do", "I", "understand", "the", "logic"],
+            words: ["Only", "now", "do", "I", "understand", "the", "logic."],
             correctAnswer: "Only now do I understand the logic.",
             correctFeedback: "Верно! 'do I' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'do I' — правильная инверсия.",
@@ -3188,7 +3188,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "yesterday", "did", "he", "call", "me"],
+            words: ["Only", "yesterday", "did", "he", "call", "me."],
             correctAnswer: "Only yesterday did he call me.",
             correctFeedback: "Верно! 'did he' — верный порядок.",
             correctFeedbackRu: "Верно! 'did he' — верный порядок.",
@@ -3198,7 +3198,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "if", "you", "try", "can", "you", "win"],
+            words: ["Only", "if", "you", "try", "can", "you", "win."],
             correctAnswer: "Only if you try can you win.",
             correctFeedback: "Верно! 'can you' — правильная инверсия в главной части.",
             correctFeedbackRu: "Верно! 'can you' — правильная инверсия в главной части.",
@@ -3208,7 +3208,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page3'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "that", "way", "can", "it", "work"],
+            words: ["Only", "that", "way", "can", "it", "work."],
             correctAnswer: "Only that way can it work.",
             correctFeedback: "Верно! 'can it' — корректный порядок.",
             correctFeedbackRu: "Верно! 'can it' — корректный порядок.",
@@ -3227,7 +3227,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Had", "I", "known", "I", "would", "come"],
+            words: ["Had", "I", "known,", "I", "would", "come."],
             correctAnswer: "Had I known, I would come.",
             correctFeedback: "Верно! При удалении 'if' мы используем инверсию 'Had I' (3-й тип условного предложения).",
             correctFeedbackRu: "Верно! При удалении 'if' мы используем инверсию 'Had I' (3-й тип условного предложения).",
@@ -3237,7 +3237,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Were", "I", "you", "I", "would", "run"],
+            words: ["Were", "I", "you,", "I", "would", "run."],
             correctAnswer: "Were I you, I would run.",
             correctFeedback: "Верно! Инверсия 'Were I' заменяет 'If I were'.",
             correctFeedbackRu: "Верно! Инверсия 'Were I' заменяет 'If I were'.",
@@ -3247,7 +3247,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Should", "you", "see", "him", "say", "hello"],
+            words: ["Should", "you", "see", "him,", "say", "hello."],
             correctAnswer: "Should you see him, say hello.",
             correctFeedback: "Верно! 'Should' перед 'you' заменяет 'If you should see'.",
             correctFeedbackRu: "Верно! 'Should' перед 'you' заменяет 'If you should see'.",
@@ -3257,7 +3257,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Had", "they", "left", "they", "would", "be", "safe"],
+            words: ["Had", "they", "left,", "they", "would", "be", "safe."],
             correctAnswer: "Had they left, they would be safe.",
             correctFeedback: "Верно! 'Had' перед 'they' — верный порядок.",
             correctFeedbackRu: "Верно! 'Had' перед 'they' — верный порядок.",
@@ -3267,7 +3267,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Were", "he", "to", "ask", "I", "would", "say"],
+            words: ["Were", "he", "to", "ask,", "I", "would", "say."],
             correctAnswer: "Were he to ask, I would say.",
             correctFeedback: "Верно! 'Were' перед 'he' — правильная конструкция.",
             correctFeedbackRu: "Верно! 'Were' перед 'he' — правильная конструкция.",
@@ -3277,7 +3277,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Should", "it", "rain", "we", "go", "home"],
+            words: ["Should", "it", "rain,", "we", "go", "home."],
             correctAnswer: "Should it rain, we go home.",
             correctFeedback: "Верно! 'Should it' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'Should it' — правильная инверсия.",
@@ -3287,7 +3287,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Had", "we", "time", "we", "would", "help"],
+            words: ["Had", "we", "time,", "we", "would", "help."],
             correctAnswer: "Had we time, we would help.",
             correctFeedback: "Верно! 'Had we' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'Had we' — правильная инверсия.",
@@ -3297,7 +3297,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Were", "they", "here", "it", "would", "be", "great"],
+            words: ["Were", "they", "here,", "it", "would", "be", "great."],
             correctAnswer: "Were they here, it would be great.",
             correctFeedback: "Верно! 'Were they' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'Were they' — правильная инверсия.",
@@ -3307,7 +3307,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Had", "she", "eaten", "she", "would", "be", "fine"],
+            words: ["Had", "she", "eaten,", "she", "would", "be", "fine."],
             correctAnswer: "Had she eaten, she would be fine.",
             correctFeedback: "Верно! 'Had she' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'Had she' — правильная инверсия.",
@@ -3317,7 +3317,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page4'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Should", "I", "forget", "remind", "me"],
+            words: ["Should", "I", "forget,", "remind", "me."],
             correctAnswer: "Should I forget, remind me.",
             correctFeedback: "Верно! 'Should I' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'Should I' — правильная инверсия.",
@@ -3336,7 +3336,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["No", "sooner", "had", "he", "spoken", "than", "they", "left"],
+            words: ["No", "sooner", "had", "he", "spoken", "than", "they", "left."],
             correctAnswer: "No sooner had he spoken than they left.",
             correctFeedback: "Верно! 'No sooner' требует 'had' перед 'he' и союза 'than'.",
             correctFeedbackRu: "Верно! 'No sooner' требует 'had' перед 'he' и союза 'than'.",
@@ -3346,7 +3346,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Hardly", "had", "I", "woken", "up", "when", "it", "rained"],
+            words: ["Hardly", "had", "I", "woken", "up", "when", "it", "rained."],
             correctAnswer: "Hardly had I woken up when it rained.",
             correctFeedback: "Верно! 'Hardly' требует 'had' перед 'I' и союза 'when'.",
             correctFeedbackRu: "Верно! 'Hardly' требует 'had' перед 'I' и союза 'when'.",
@@ -3356,7 +3356,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Scarcely", "had", "they", "finished", "when", "he", "arrived"],
+            words: ["Scarcely", "had", "they", "finished", "when", "he", "arrived."],
             correctAnswer: "Scarcely had they finished when he arrived.",
             correctFeedback: "Верно! 'Scarcely' требует 'had' перед 'they' и союза 'when'.",
             correctFeedbackRu: "Верно! 'Scarcely' требует 'had' перед 'they' и союза 'when'.",
@@ -3366,7 +3366,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["No", "sooner", "had", "the", "bell", "rung", "than", "they", "went"],
+            words: ["No", "sooner", "had", "the", "bell", "rung", "than", "they", "went."],
             correctAnswer: "No sooner had the bell rung than they went.",
             correctFeedback: "Верно! 'had the bell' — верная инверсия.",
             correctFeedbackRu: "Верно! 'had the bell' — верная инверсия.",
@@ -3376,7 +3376,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Hardly", "had", "she", "entered", "when", "lights", "failed"],
+            words: ["Hardly", "had", "she", "entered", "when", "lights", "failed."],
             correctAnswer: "Hardly had she entered when lights failed.",
             correctFeedback: "Верно! 'had she' — верная инверсия.",
             correctFeedbackRu: "Верно! 'had she' — верная инверсия.",
@@ -3386,7 +3386,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Scarcely", "had", "we", "eaten", "when", "he", "called"],
+            words: ["Scarcely", "had", "we", "eaten", "when", "he", "called."],
             correctAnswer: "Scarcely had we eaten when he called.",
             correctFeedback: "Верно! 'had we' — правильный порядок.",
             correctFeedbackRu: "Верно! 'had we' — правильный порядок.",
@@ -3396,7 +3396,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["No", "sooner", "had", "it", "started", "than", "it", "stopped"],
+            words: ["No", "sooner", "had", "it", "started", "than", "it", "stopped."],
             correctAnswer: "No sooner had it started than it stopped.",
             correctFeedback: "Верно! 'had it' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'had it' — правильная инверсия.",
@@ -3406,7 +3406,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Hardly", "had", "they", "met", "when", "they", "argued"],
+            words: ["Hardly", "had", "they", "met", "when", "they", "argued."],
             correctAnswer: "Hardly had they met when they argued.",
             correctFeedback: "Верно! 'had they' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'had they' — правильная инверсия.",
@@ -3416,7 +3416,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Scarcely", "had", "the", "train", "left", "when", "I", "arrived"],
+            words: ["Scarcely", "had", "the", "train", "left", "when", "I", "arrived."],
             correctAnswer: "Scarcely had the train left when I arrived.",
             correctFeedback: "Верно! 'had the train' — корректная инверсия.",
             correctFeedbackRu: "Верно! 'had the train' — корректная инверсия.",
@@ -3426,7 +3426,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page5'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["No", "sooner", "had", "you", "arrived", "than", "it", "rained"],
+            words: ["No", "sooner", "had", "you", "arrived", "than", "it", "rained."],
             correctAnswer: "No sooner had you arrived than it rained.",
             correctFeedback: "Верно! 'had you' — верный порядок.",
             correctFeedbackRu: "Верно! 'had you' — верный порядок.",
@@ -3445,7 +3445,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "should", "you", "smoke", "here"],
+            words: ["Under", "no", "circumstances", "should", "you", "smoke", "here."],
             correctAnswer: "Under no circumstances should you smoke here.",
             correctFeedback: "Верно! 'should' перед 'you' — правильная инверсия модального глагола.",
             correctFeedbackRu: "Верно! 'should' перед 'you' — правильная инверсия модального глагола.",
@@ -3455,7 +3455,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["On", "no", "account", "must", "they", "leave", "now"],
+            words: ["On", "no", "account", "must", "they", "leave", "now."],
             correctAnswer: "On no account must they leave now.",
             correctFeedback: "Верно! 'must' перед 'they' — верная инверсия.",
             correctFeedbackRu: "Верно! 'must' перед 'they' — верная инверсия.",
@@ -3465,7 +3465,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "can", "he", "be", "right"],
+            words: ["Under", "no", "circumstances", "can", "he", "be", "right."],
             correctAnswer: "Under no circumstances can he be right.",
             correctFeedback: "Верно! 'can' перед 'he' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'can' перед 'he' — правильная инверсия.",
@@ -3475,7 +3475,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["On", "no", "account", "should", "we", "be", "late"],
+            words: ["On", "no", "account", "should", "we", "be", "late."],
             correctAnswer: "On no account should we be late.",
             correctFeedback: "Верно! 'should we' — верный порядок.",
             correctFeedbackRu: "Верно! 'should we' — верный порядок.",
@@ -3485,7 +3485,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "is", "this", "allowed"],
+            words: ["Under", "no", "circumstances", "is", "this", "allowed."],
             correctAnswer: "Under no circumstances is this allowed.",
             correctFeedback: "Верно! 'is' перед 'this' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'is' перед 'this' — правильная инверсия.",
@@ -3495,7 +3495,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["On", "no", "account", "may", "you", "open", "this"],
+            words: ["On", "no", "account", "may", "you", "open", "this."],
             correctAnswer: "On no account may you open this.",
             correctFeedback: "Верно! 'may' перед 'you' — верная инверсия.",
             correctFeedbackRu: "Верно! 'may' перед 'you' — верная инверсия.",
@@ -3505,7 +3505,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "shall", "they", "enter"],
+            words: ["Under", "no", "circumstances", "shall", "they", "enter."],
             correctAnswer: "Under no circumstances shall they enter.",
             correctFeedback: "Верно! 'shall' перед 'they' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'shall' перед 'they' — правильная инверсия.",
@@ -3515,7 +3515,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["On", "no", "account", "must", "the", "door", "open"],
+            words: ["On", "no", "account", "must", "the", "door", "open."],
             correctAnswer: "On no account must the door open.",
             correctFeedback: "Верно! 'must the door' — правильный порядок.",
             correctFeedbackRu: "Верно! 'must the door' — правильный порядок.",
@@ -3525,7 +3525,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "would", "I", "agree"],
+            words: ["Under", "no", "circumstances", "would", "I", "agree."],
             correctAnswer: "Under no circumstances would I agree.",
             correctFeedback: "Верно! 'would' перед 'I' — верная инверсия.",
             correctFeedbackRu: "Верно! 'would' перед 'I' — верная инверсия.",
@@ -3535,7 +3535,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page6'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["On", "no", "account", "could", "he", "help", "us"],
+            words: ["On", "no", "account", "could", "he", "help", "us."],
             correctAnswer: "On no account could he help us.",
             correctFeedback: "Верно! 'could' перед 'he' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'could' перед 'he' — правильная инверсия.",
@@ -3554,7 +3554,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "I", "realize", "the", "mistake"],
+            words: ["Little", "did", "I", "realize", "the", "mistake."],
             correctAnswer: "Little did I realize the mistake.",
             correctFeedback: "Верно! 'did' перед 'I' — правильная инверсия Past Simple.",
             correctFeedbackRu: "Верно! 'did' перед 'I' — правильная инверсия Past Simple.",
@@ -3564,7 +3564,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "does", "he", "know", "my", "name"],
+            words: ["Little", "does", "he", "know", "my", "name."],
             correctAnswer: "Little does he know my name.",
             correctFeedback: "Верно! 'does' перед 'he' — верная инверсия для Present Simple.",
             correctFeedbackRu: "Верно! 'does' перед 'he' — верная инверсия для Present Simple.",
@@ -3574,7 +3574,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "they", "expect", "this"],
+            words: ["Little", "did", "they", "expect", "this."],
             correctAnswer: "Little did they expect this.",
             correctFeedback: "Верно! 'did they' — правильный порядок.",
             correctFeedbackRu: "Верно! 'did they' — правильный порядок.",
@@ -3584,7 +3584,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "do", "we", "understand", "them"],
+            words: ["Little", "do", "we", "understand", "them."],
             correctAnswer: "Little do we understand them.",
             correctFeedback: "Верно! 'do we' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'do we' — правильная инверсия.",
@@ -3594,7 +3594,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "she", "think", "it", "easy"],
+            words: ["Little", "did", "she", "think", "it", "easy."],
             correctAnswer: "Little did she think it easy.",
             correctFeedback: "Верно! 'did she' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'did she' — правильная инверсия.",
@@ -3604,7 +3604,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "does", "the", "cat", "care"],
+            words: ["Little", "does", "the", "cat", "care."],
             correctAnswer: "Little does the cat care.",
             correctFeedback: "Верно! 'does the cat' — правильный порядок.",
             correctFeedbackRu: "Верно! 'does the cat' — правильный порядок.",
@@ -3614,7 +3614,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "I", "dream", "of", "it"],
+            words: ["Little", "did", "I", "dream", "of", "it."],
             correctAnswer: "Little did I dream of it.",
             correctFeedback: "Верно! 'did I' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'did I' — правильная инверсия.",
@@ -3624,7 +3624,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "does", "it", "matter", "now"],
+            words: ["Little", "does", "it", "matter", "now."],
             correctAnswer: "Little does it matter now.",
             correctFeedback: "Верно! 'does it' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'does it' — правильная инверсия.",
@@ -3634,7 +3634,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "you", "guess", "it"],
+            words: ["Little", "did", "you", "guess", "it."],
             correctAnswer: "Little did you guess it.",
             correctFeedback: "Верно! 'did you' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'did you' — правильная инверсия.",
@@ -3644,7 +3644,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page7'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "do", "they", "know", "about", "us"],
+            words: ["Little", "do", "they", "know", "about", "us."],
             correctAnswer: "Little do they know about us.",
             correctFeedback: "Верно! 'do they' — верная инверсия.",
             correctFeedbackRu: "Верно! 'do they' — верная инверсия.",
@@ -3663,7 +3663,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "was", "the", "joy", "that", "he", "cried"],
+            words: ["Such", "was", "the", "joy", "that", "he", "cried."],
             correctAnswer: "Such was the joy that he cried.",
             correctFeedback: "Верно! Конструкция 'Such + be' требует инверсии: 'was the joy'.",
             correctFeedbackRu: "Верно! Конструкция 'Such + be' требует инверсии: 'was the joy'.",
@@ -3673,7 +3673,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["So", "tired", "was", "she", "that", "she", "fell"],
+            words: ["So", "tired", "was", "she", "that", "she", "fell."],
             correctAnswer: "So tired was she that she fell.",
             correctFeedback: "Верно! 'So + adjective' + инвертированный глагол ('was she').",
             correctFeedbackRu: "Верно! 'So + adjective' + инвертированный глагол ('was she').",
@@ -3683,7 +3683,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "were", "the", "costs", "that", "we", "quit"],
+            words: ["Such", "were", "the", "costs", "that", "we", "quit."],
             correctAnswer: "Such were the costs that we quit.",
             correctFeedback: "Верно! 'were the costs' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'were the costs' — правильная инверсия.",
@@ -3693,7 +3693,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["So", "bad", "was", "the", "food", "that", "I", "left"],
+            words: ["So", "bad", "was", "the", "food", "that", "I", "left."],
             correctAnswer: "So bad was the food that I left.",
             correctFeedback: "Верно! 'was the food' — верный порядок.",
             correctFeedbackRu: "Верно! 'was the food' — верный порядок.",
@@ -3703,7 +3703,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "is", "his", "power", "that", "he", "rules"],
+            words: ["Such", "is", "his", "power", "that", "he", "rules."],
             correctAnswer: "Such is his power that he rules.",
             correctFeedback: "Верно! 'is his power' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'is his power' — правильная инверсия.",
@@ -3713,7 +3713,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["So", "smart", "is", "he", "that", "I", "admire"],
+            words: ["So", "smart", "is", "he", "that", "I", "admire."],
             correctAnswer: "So smart is he that I admire.",
             correctFeedback: "Верно! 'is he' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'is he' — правильная инверсия.",
@@ -3723,7 +3723,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "were", "my", "doubts", "that", "I", "hesitated"],
+            words: ["Such", "were", "my", "doubts", "that", "I", "hesitated."],
             correctAnswer: "Such were my doubts that I hesitated.",
             correctFeedback: "Верно! 'were my doubts' — правильный порядок.",
             correctFeedbackRu: "Верно! 'were my doubts' — правильный порядок.",
@@ -3733,7 +3733,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["So", "long", "was", "the", "wait", "that", "I", "slept"],
+            words: ["So", "long", "was", "the", "wait", "that", "I", "slept."],
             correctAnswer: "So long was the wait that I slept.",
             correctFeedback: "Верно! 'was the wait' — верный порядок.",
             correctFeedbackRu: "Верно! 'was the wait' — верный порядок.",
@@ -3743,7 +3743,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "are", "his", "ways", "that", "nobody", "likes"],
+            words: ["Such", "are", "his", "ways", "that", "nobody", "likes."],
             correctAnswer: "Such are his ways that nobody likes.",
             correctFeedback: "Верно! 'are his ways' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'are his ways' — правильная инверсия.",
@@ -3753,7 +3753,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page8'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["So", "loud", "were", "they", "that", "I", "woke"],
+            words: ["So", "loud", "were", "they", "that", "I", "woke."],
             correctAnswer: "So loud were they that I woke.",
             correctFeedback: "Верно! 'were they' — верный порядок.",
             correctFeedbackRu: "Верно! 'were they' — верный порядок.",
@@ -3772,7 +3772,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "time", "did", "he", "leave", "us"],
+            words: ["At", "no", "time", "did", "he", "leave", "us."],
             correctAnswer: "At no time did he leave us.",
             correctFeedback: "Верно! После 'At no time' мы используем инверсию 'did he'.",
             correctFeedbackRu: "Верно! После 'At no time' мы используем инверсию 'did he'.",
@@ -3782,7 +3782,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["In", "no", "way", "will", "I", "do", "it"],
+            words: ["In", "no", "way", "will", "I", "do", "it."],
             correctAnswer: "In no way will I do it.",
             correctFeedback: "Верно! 'will I' — правильная инверсия модального глагола.",
             correctFeedbackRu: "Верно! 'will I' — правильная инверсия модального глагола.",
@@ -3792,7 +3792,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "point", "was", "I", "invited"],
+            words: ["At", "no", "point", "was", "I", "invited."],
             correctAnswer: "At no point was I invited.",
             correctFeedback: "Верно! 'was I' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'was I' — правильная инверсия.",
@@ -3802,7 +3802,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["In", "no", "case", "should", "they", "go"],
+            words: ["In", "no", "case", "should", "they", "go."],
             correctAnswer: "In no case should they go.",
             correctFeedback: "Верно! 'should they' — верная инверсия.",
             correctFeedbackRu: "Верно! 'should they' — верная инверсия.",
@@ -3812,7 +3812,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "moment", "have", "you", "paid"],
+            words: ["At", "no", "moment", "have", "you", "paid."],
             correctAnswer: "At no moment have you paid.",
             correctFeedback: "Верно! 'have you' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'have you' — правильная инверсия.",
@@ -3822,7 +3822,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["In", "no", "event", "can", "they", "succeed"],
+            words: ["In", "no", "event", "can", "they", "succeed."],
             correctAnswer: "In no event can they succeed.",
             correctFeedback: "Верно! 'can they' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'can they' — правильная инверсия.",
@@ -3832,7 +3832,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "stage", "were", "we", "told"],
+            words: ["At", "no", "stage", "were", "we", "told."],
             correctAnswer: "At no stage were we told.",
             correctFeedback: "Верно! 'were we' — правильный порядок.",
             correctFeedbackRu: "Верно! 'were we' — правильный порядок.",
@@ -3842,7 +3842,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["In", "no", "way", "is", "he", "responsible"],
+            words: ["In", "no", "way", "is", "he", "responsible."],
             correctAnswer: "In no way is he responsible.",
             correctFeedback: "Верно! 'is he' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'is he' — правильная инверсия.",
@@ -3852,7 +3852,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "time", "had", "they", "seen", "it"],
+            words: ["At", "no", "time", "had", "they", "seen", "it."],
             correctAnswer: "At no time had they seen it.",
             correctFeedback: "Верно! 'had they' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'had they' — правильная инверсия.",
@@ -3862,7 +3862,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page9'] =
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["In", "no", "way", "could", "I", "stay"],
+            words: ["In", "no", "way", "could", "I", "stay."],
             correctAnswer: "In no way could I stay.",
             correctFeedback: "Верно! 'could I' — верная инверсия.",
             correctFeedbackRu: "Верно! 'could I' — верная инверсия.",
@@ -3881,7 +3881,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Rarely", "do", "we", "encounter", "this"],
+            words: ["Rarely", "do", "we", "encounter", "this."],
             correctAnswer: "Rarely do we encounter this.",
             correctFeedback: "Верно! 'do we' — правильная инверсия после 'Rarely'.",
             correctFeedbackRu: "Верно! 'do we' — правильная инверсия после 'Rarely'.",
@@ -3891,7 +3891,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Not", "only", "did", "he", "call", "but", "wrote"],
+            words: ["Not", "only", "did", "he", "call,", "but", "wrote."],
             correctAnswer: "Not only did he call, but wrote.",
             correctFeedback: "Верно! 'did he' — верная инверсия после 'Not only'.",
             correctFeedbackRu: "Верно! 'did he' — верная инверсия после 'Not only'.",
@@ -3901,7 +3901,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Had", "she", "known", "she", "would", "come"],
+            words: ["Had", "she", "known,", "she", "would", "come."],
             correctAnswer: "Had she known, she would come.",
             correctFeedback: "Верно! 'Had she' — верная инверсия для Past Perfect.",
             correctFeedbackRu: "Верно! 'Had she' — верная инверсия для Past Perfect.",
@@ -3911,7 +3911,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Only", "then", "could", "I", "understand"],
+            words: ["Only", "then", "could", "I", "understand."],
             correctAnswer: "Only then could I understand.",
             correctFeedback: "Верно! 'could I' — верная инверсия.",
             correctFeedbackRu: "Верно! 'could I' — верная инверсия.",
@@ -3921,7 +3921,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Hardly", "had", "they", "arrived", "when", "he", "spoke"],
+            words: ["Hardly", "had", "they", "arrived", "when", "he", "spoke."],
             correctAnswer: "Hardly had they arrived when he spoke.",
             correctFeedback: "Верно! 'had they' — верная инверсия.",
             correctFeedbackRu: "Верно! 'had they' — верная инверсия.",
@@ -3931,7 +3931,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Under", "no", "circumstances", "should", "you", "go"],
+            words: ["Under", "no", "circumstances", "should", "you", "go."],
             correctAnswer: "Under no circumstances should you go.",
             correctFeedback: "Верно! 'should you' — правильная инверсия.",
             correctFeedbackRu: "Верно! 'should you' — правильная инверсия.",
@@ -3941,7 +3941,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Little", "did", "he", "expect", "that"],
+            words: ["Little", "did", "he", "expect", "that."],
             correctAnswer: "Little did he expect that.",
             correctFeedback: "Верно! 'did he' — верный порядок.",
             correctFeedbackRu: "Верно! 'did he' — верный порядок.",
@@ -3951,7 +3951,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Such", "was", "the", "fury", "that", "it", "killed"],
+            words: ["Such", "was", "the", "fury", "that", "it", "killed."],
             correctAnswer: "Such was the fury that it killed.",
             correctFeedback: "Верно! 'was the fury' — верная инверсия.",
             correctFeedbackRu: "Верно! 'was the fury' — верная инверсия.",
@@ -3961,7 +3961,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["At", "no", "time", "did", "she", "agree"],
+            words: ["At", "no", "time", "did", "she", "agree."],
             correctAnswer: "At no time did she agree.",
             correctFeedback: "Верно! 'did she' — правильный порядок.",
             correctFeedbackRu: "Верно! 'did she' — правильный порядок.",
@@ -3971,7 +3971,7 @@ window.grammarExercises['adjectives']['inversion-for-emphasis-sentence-page10'] 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение:",
-            words: ["Never", "have", "we", "been", "so", "happy"],
+            words: ["Never", "have", "we", "been", "so", "happy."],
             correctAnswer: "Never have we been so happy.",
             correctFeedback: "Верно! 'have we' — верная инверсия.",
             correctFeedbackRu: "Верно! 'have we' — верная инверсия.",

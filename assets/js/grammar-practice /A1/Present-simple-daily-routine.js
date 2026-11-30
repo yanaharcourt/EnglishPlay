@@ -2889,7 +2889,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "drink", "water", "immediately", "after", "waking", "up"],
+            words: ["I", "drink", "water", "immediately", "after", "waking", "up."],
             correctAnswer: "I drink water immediately after waking up.",
             correctFeedback: "Excellent! 'I drink water immediately after waking up' is correct. Perfect healthy morning routine!",
             correctFeedbackRu: "Отлично! 'I drink water immediately after waking up' верно. Идеальная здоровая утренняя рутина!",
@@ -2899,7 +2899,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "stretch", "your", "body", "every", "morning"],
+            words: ["You", "stretch", "your", "body", "every", "morning."],
             correctAnswer: "You stretch your body every morning.",
             correctFeedback: "Perfect! 'You stretch your body every morning' is correct. Great fitness routine!",
             correctFeedbackRu: "Идеально! 'You stretch your body every morning' верно. Отличная фитнес-рутина!",
@@ -2909,7 +2909,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "prepare", "breakfast", "together", "on", "weekends"],
+            words: ["We", "prepare", "breakfast", "together", "on", "weekends."],
             correctAnswer: "We prepare breakfast together on weekends.",
             correctFeedback: "Great job! 'We prepare breakfast together on weekends' is correct. Perfect family time!",
             correctFeedbackRu: "Отличная работа! 'We prepare breakfast together on weekends' верно. Идеальное семейное время!",
@@ -2919,7 +2919,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "meditates", "for", "ten", "minutes", "daily"],
+            words: ["She", "meditates", "for", "ten", "minutes", "daily."],
             correctAnswer: "She meditates for ten minutes daily.",
             correctFeedback: "Excellent! 'She meditates for ten minutes daily' is correct. Great mindfulness practice!",
             correctFeedbackRu: "Отлично! 'She meditates for ten minutes daily' верно. Отличная практика осознанности!",
@@ -2929,7 +2929,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "listen", "to", "music", "while", "exercising"],
+            words: ["They", "listen", "to", "music", "while", "exercising."],
             correctAnswer: "They listen to music while exercising.",
             correctFeedback: "Well done! 'They listen to music while exercising' is correct. Perfect workout motivation!",
             correctFeedbackRu: "Отлично сделано! 'They listen to music while exercising' верно. Идеальная мотивация для тренировок!",
@@ -2939,7 +2939,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "checks", "the", "weather", "before", "leaving", "home"],
+            words: ["He", "checks", "the", "weather", "before", "leaving", "home."],
             correctAnswer: "He checks the weather before leaving home.",
             correctFeedback: "Great! 'He checks the weather before leaving home' is correct. Smart daily planning!",
             correctFeedbackRu: "Отлично! 'He checks the weather before leaving home' верно. Умное ежедневное планирование!",
@@ -2949,7 +2949,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "organize", "my", "desk", "before", "starting", "work"],
+            words: ["I", "organize", "my", "desk", "before", "starting", "work."],
             correctAnswer: "I organize my desk before starting work.",
             correctFeedback: "Perfect! 'I organize my desk before starting work' is correct. Great productivity habit!",
             correctFeedbackRu: "Идеально! 'I organize my desk before starting work' верно. Отличная привычка продуктивности!",
@@ -2959,7 +2959,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "pack", "your", "lunch", "the", "night", "before"],
+            words: ["You", "pack", "your", "lunch", "the", "night", "before."],
             correctAnswer: "You pack your lunch the night before.",
             correctFeedback: "Excellent! 'You pack your lunch the night before' is correct. Perfect time management!",
             correctFeedbackRu: "Отлично! 'You pack your lunch the night before' верно. Идеальное управление временем!",
@@ -2969,7 +2969,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "review", "our", "goals", "every", "Sunday"],
+            words: ["We", "review", "our", "goals", "every", "Sunday."],
             correctAnswer: "We review our goals every Sunday.",
             correctFeedback: "Great job! 'We review our goals every Sunday' is correct. Excellent planning routine!",
             correctFeedbackRu: "Отличная работа! 'We review our goals every Sunday' верно. Отличная рутина планирования!",
@@ -2979,7 +2979,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page1'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "waters", "her", "plants", "every", "other", "day"],
+            words: ["She", "waters", "her", "plants", "every", "other", "day."],
             correctAnswer: "She waters her plants every other day.",
             correctFeedback: "Perfect! 'She waters her plants every other day' is correct. Excellent plant care routine!",
             correctFeedbackRu: "Идеально! 'She waters her plants every other day' верно. Отличная рутина ухода за растениями!",
@@ -2997,7 +2997,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "start", "work", "every", "morning"],
+            words: ["I", "start", "work", "every", "morning."],
             correctAnswer: "I start work every morning.",
             correctFeedback: "Perfect! 'I start work every morning' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I start work every morning' верно. Простое предложение о ежедневной рутине!",
@@ -3007,7 +3007,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "answer", "phone", "calls", "at", "your", "job"],
+            words: ["You", "answer", "phone", "calls", "at", "your", "job."],
             correctAnswer: "You answer phone calls at your job.",
             correctFeedback: "Excellent! 'You answer phone calls at your job' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You answer phone calls at your job' верно. Простое предложение о ежедневной рутине!",
@@ -3017,7 +3017,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "eat", "lunch", "together", "at", "work"],
+            words: ["We", "eat", "lunch", "together", "at", "work."],
             correctAnswer: "We eat lunch together at work.",
             correctFeedback: "Correct! 'We eat lunch together at work' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We eat lunch together at work' верно. Простое предложение о ежедневной рутине!",
@@ -3027,7 +3027,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "writes", "emails", "every", "day"],
+            words: ["She", "writes", "emails", "every", "day."],
             correctAnswer: "She writes emails every day.",
             correctFeedback: "Great job! 'She writes emails every day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She writes emails every day' верно. Простое предложение о ежедневной рутине!",
@@ -3037,7 +3037,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "finish", "work", "at", "five"],
+            words: ["They", "finish", "work", "at", "five."],
             correctAnswer: "They finish work at five.",
             correctFeedback: "Well done! 'They finish work at five' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They finish work at five' верно. Простое предложение о ежедневной рутине!",
@@ -3047,7 +3047,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "cleans", "his", "desk", "every", "evening"],
+            words: ["He", "cleans", "his", "desk", "every", "evening."],
             correctAnswer: "He cleans his desk every evening.",
             correctFeedback: "Great! 'He cleans his desk every evening' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He cleans his desk every evening' верно. Простое предложение о ежедневной рутине!",
@@ -3057,7 +3057,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "read", "the", "newspaper", "before", "work"],
+            words: ["I", "read", "the", "newspaper", "before", "work."],
             correctAnswer: "I read the newspaper before work.",
             correctFeedback: "Perfect! 'I read the newspaper before work' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I read the newspaper before work' верно. Простое предложение о ежедневной рутине!",
@@ -3067,7 +3067,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "save", "your", "work", "on", "the", "computer"],
+            words: ["You", "save", "your", "work", "on", "the", "computer."],
             correctAnswer: "You save your work on the computer.",
             correctFeedback: "Excellent! 'You save your work on the computer' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You save your work on the computer' верно. Простое предложение о ежедневной рутине!",
@@ -3077,7 +3077,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "take", "a", "short", "break", "every", "day"],
+            words: ["We", "take", "a", "short", "break", "every", "day."],
             correctAnswer: "We take a short break every day.",
             correctFeedback: "Correct! 'We take a short break every day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We take a short break every day' верно. Простое предложение о ежедневной рутине!",
@@ -3087,7 +3087,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page2'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "helps", "new", "students", "at", "school"],
+            words: ["She", "helps", "new", "students", "at", "school."],
             correctAnswer: "She helps new students at school.",
             correctFeedback: "Great job! 'She helps new students at school' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She helps new students at school' верно. Простое предложение о ежедневной рутине!",
@@ -3105,7 +3105,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "study", "English", "every", "evening"],
+            words: ["I", "study", "English", "every", "evening."],
             correctAnswer: "I study English every evening.",
             correctFeedback: "Perfect! 'I study English every evening' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I study English every evening' верно. Простое предложение о ежедневной рутине!",
@@ -3115,7 +3115,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "read", "your", "books", "before", "bed"],
+            words: ["You", "read", "your", "books", "before", "bed."],
             correctAnswer: "You read your books before bed.",
             correctFeedback: "Excellent! 'You read your books before bed' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You read your books before bed' верно. Простое предложение о ежедневной рутине!",
@@ -3125,7 +3125,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "ask", "questions", "in", "class"],
+            words: ["We", "ask", "questions", "in", "class."],
             correctAnswer: "We ask questions in class.",
             correctFeedback: "Correct! 'We ask questions in class' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We ask questions in class' верно. Простое предложение о ежедневной рутине!",
@@ -3135,7 +3135,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "writes", "new", "words", "in", "her", "notebook"],
+            words: ["She", "writes", "new", "words", "in", "her", "notebook."],
             correctAnswer: "She writes new words in her notebook.",
             correctFeedback: "Great job! 'She writes new words in her notebook' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She writes new words in her notebook' верно. Простое предложение о ежедневной рутине!",
@@ -3145,7 +3145,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "practice", "English", "together", "after", "school"],
+            words: ["They", "practice", "English", "together", "after", "school."],
             correctAnswer: "They practice English together after school.",
             correctFeedback: "Well done! 'They practice English together after school' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They practice English together after school' верно. Простое предложение о ежедневной рутине!",
@@ -3155,7 +3155,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "makes", "flashcards", "for", "new", "words"],
+            words: ["He", "makes", "flashcards", "for", "new", "words."],
             correctAnswer: "He makes flashcards for new words.",
             correctFeedback: "Great! 'He makes flashcards for new words' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He makes flashcards for new words' верно. Простое предложение о ежедневной рутине!",
@@ -3165,7 +3165,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "check", "my", "homework", "every", "night"],
+            words: ["I", "check", "my", "homework", "every", "night."],
             correctAnswer: "I check my homework every night.",
             correctFeedback: "Perfect! 'I check my homework every night' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I check my homework every night' верно. Простое предложение о ежедневной рутине!",
@@ -3175,7 +3175,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "learn", "ten", "new", "words", "every", "week"],
+            words: ["You", "learn", "ten", "new", "words", "every", "week."],
             correctAnswer: "You learn ten new words every week.",
             correctFeedback: "Excellent! 'You learn ten new words every week' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You learn ten new words every week' верно. Простое предложение о ежедневной рутине!",
@@ -3185,7 +3185,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "listen", "to", "the", "teacher", "carefully"],
+            words: ["We", "listen", "to", "the", "teacher", "carefully."],
             correctAnswer: "We listen to the teacher carefully.",
             correctFeedback: "Correct! 'We listen to the teacher carefully' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We listen to the teacher carefully' верно. Простое предложение о ежедневной рутине!",
@@ -3195,7 +3195,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page3'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "shows", "her", "homework", "to", "the", "teacher"],
+            words: ["She", "shows", "her", "homework", "to", "the", "teacher."],
             correctAnswer: "She shows her homework to the teacher.",
             correctFeedback: "Great job! 'She shows her homework to the teacher' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She shows her homework to the teacher' верно. Простое предложение о ежедневной рутине!",
@@ -3213,7 +3213,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "make", "my", "bed", "every", "morning"],
+            words: ["I", "make", "my", "bed", "every", "morning."],
             correctAnswer: "I make my bed every morning.",
             correctFeedback: "Perfect! 'I make my bed every morning' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I make my bed every morning' верно. Простое предложение о ежедневной рутине!",
@@ -3223,7 +3223,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "help", "your", "mother", "in", "the", "kitchen"],
+            words: ["You", "help", "your", "mother", "in", "the", "kitchen."],
             correctAnswer: "You help your mother in the kitchen.",
             correctFeedback: "Excellent! 'You help your mother in the kitchen' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You help your mother in the kitchen' верно. Простое предложение о ежедневной рутине!",
@@ -3233,7 +3233,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "clean", "the", "house", "on", "Saturdays"],
+            words: ["We", "clean", "the", "house", "on", "Saturdays."],
             correctAnswer: "We clean the house on Saturdays.",
             correctFeedback: "Correct! 'We clean the house on Saturdays' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We clean the house on Saturdays' верно. Простое предложение о ежедневной рутине!",
@@ -3243,7 +3243,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "waters", "the", "flowers", "every", "day"],
+            words: ["She", "waters", "the", "flowers", "every", "day."],
             correctAnswer: "She waters the flowers every day.",
             correctFeedback: "Great job! 'She waters the flowers every day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She waters the flowers every day' верно. Простое предложение о ежедневной рутине!",
@@ -3253,7 +3253,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "eat", "dinner", "together", "every", "night"],
+            words: ["They", "eat", "dinner", "together", "every", "night."],
             correctAnswer: "They eat dinner together every night.",
             correctFeedback: "Well done! 'They eat dinner together every night' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They eat dinner together every night' верно. Простое предложение о ежедневной рутине!",
@@ -3263,7 +3263,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "fixes", "things", "around", "the", "house"],
+            words: ["He", "fixes", "things", "around", "the", "house."],
             correctAnswer: "He fixes things around the house.",
             correctFeedback: "Great! 'He fixes things around the house' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He fixes things around the house' верно. Простое предложение о ежедневной рутине!",
@@ -3273,7 +3273,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "feed", "our", "cat", "every", "morning"],
+            words: ["I", "feed", "our", "cat", "every", "morning."],
             correctAnswer: "I feed our cat every morning.",
             correctFeedback: "Perfect! 'I feed our cat every morning' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I feed our cat every morning' верно. Простое предложение о ежедневной рутине!",
@@ -3283,7 +3283,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "help", "your", "children", "with", "homework"],
+            words: ["You", "help", "your", "children", "with", "homework."],
             correctAnswer: "You help your children with homework.",
             correctFeedback: "Excellent! 'You help your children with homework' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You help your children with homework' верно. Простое предложение о ежедневной рутине!",
@@ -3293,7 +3293,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "visit", "our", "grandparents", "every", "month"],
+            words: ["We", "visit", "our", "grandparents", "every", "month."],
             correctAnswer: "We visit our grandparents every month.",
             correctFeedback: "Correct! 'We visit our grandparents every month' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We visit our grandparents every month' верно. Простое предложение о ежедневной рутине!",
@@ -3303,7 +3303,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "grows", "vegetables", "in", "the", "garden"],
+            words: ["She", "grows", "vegetables", "in", "the", "garden."],
             correctAnswer: "She grows vegetables in the garden.",
             correctFeedback: "Great job! 'She grows vegetables in the garden' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She grows vegetables in the garden' верно. Простое предложение о ежедневной рутине!",
@@ -3321,7 +3321,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "walk", "to", "school", "every", "day"],
+            words: ["I", "walk", "to", "school", "every", "day."],
             correctAnswer: "I walk to school every day.",
             correctFeedback: "Perfect! 'I walk to school every day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I walk to school every day' верно. Простое предложение о ежедневной рутине!",
@@ -3331,7 +3331,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "drink", "water", "after", "exercise"],
+            words: ["You", "drink", "water", "after", "exercise."],
             correctAnswer: "You drink water after exercise.",
             correctFeedback: "Excellent! 'You drink water after exercise' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You drink water after exercise' верно. Простое предложение о ежедневной рутине!",
@@ -3341,7 +3341,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "play", "sports", "every", "weekend"],
+            words: ["We", "play", "sports", "every", "weekend."],
             correctAnswer: "We play sports every weekend.",
             correctFeedback: "Correct! 'We play sports every weekend' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We play sports every weekend' верно. Простое предложение о ежедневной рутине!",
@@ -3351,7 +3351,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "checks", "her", "weight", "every", "week"],
+            words: ["She", "checks", "her", "weight", "every", "week."],
             correctAnswer: "She checks her weight every week.",
             correctFeedback: "Great job! 'She checks her weight every week' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She checks her weight every week' верно. Простое предложение о ежедневной рутине!",
@@ -3361,7 +3361,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "visit", "the", "doctor", "every", "year"],
+            words: ["They", "visit", "the", "doctor", "every", "year."],
             correctAnswer: "They visit the doctor every year.",
             correctFeedback: "Well done! 'They visit the doctor every year' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They visit the doctor every year' верно. Простое предложение о ежедневной рутине!",
@@ -3371,7 +3371,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "rests", "after", "a", "long", "day"],
+            words: ["He", "rests", "after", "a", "long", "day."],
             correctAnswer: "He rests after a long day.",
             correctFeedback: "Great! 'He rests after a long day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He rests after a long day' верно. Простое предложение о ежедневной рутине!",
@@ -3381,7 +3381,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "sleep", "eight", "hours", "every", "night"],
+            words: ["I", "sleep", "eight", "hours", "every", "night."],
             correctAnswer: "I sleep eight hours every night.",
             correctFeedback: "Perfect! 'I sleep eight hours every night' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I sleep eight hours every night' верно. Простое предложение о ежедневной рутине!",
@@ -3391,7 +3391,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "eat", "fruit", "every", "morning"],
+            words: ["You", "eat", "fruit", "every", "morning."],
             correctAnswer: "You eat fruit every morning.",
             correctFeedback: "Excellent! 'You eat fruit every morning' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You eat fruit every morning' верно. Простое предложение о ежедневной рутине!",
@@ -3401,7 +3401,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "go", "for", "a", "walk", "after", "dinner"],
+            words: ["We", "go", "for", "a", "walk", "after", "dinner."],
             correctAnswer: "We go for a walk after dinner.",
             correctFeedback: "Correct! 'We go for a walk after dinner' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We go for a walk after dinner' верно. Простое предложение о ежедневной рутине!",
@@ -3411,7 +3411,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page5'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sleeps", "early", "every", "night"],
+            words: ["She", "sleeps", "early", "every", "night."],
             correctAnswer: "She sleeps early every night.",
             correctFeedback: "Great job! 'She sleeps early every night' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She sleeps early every night' верно. Простое предложение о ежедневной рутине!",
@@ -3429,7 +3429,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "turn", "on", "my", "computer", "every", "morning"],
+            words: ["I", "turn", "on", "my", "computer", "every", "morning."],
             correctAnswer: "I turn on my computer every morning.",
             correctFeedback: "Perfect! 'I turn on my computer every morning' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I turn on my computer every morning' верно. Простое предложение о ежедневной рутине!",
@@ -3439,7 +3439,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "send", "messages", "to", "your", "friends"],
+            words: ["You", "send", "messages", "to", "your", "friends."],
             correctAnswer: "You send messages to your friends.",
             correctFeedback: "Excellent! 'You send messages to your friends' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You send messages to your friends' верно. Простое предложение о ежедневной рутине!",
@@ -3449,7 +3449,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "watch", "videos", "together", "at", "home"],
+            words: ["We", "watch", "videos", "together", "at", "home."],
             correctAnswer: "We watch videos together at home.",
             correctFeedback: "Correct! 'We watch videos together at home' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We watch videos together at home' верно. Простое предложение о ежедневной рутине!",
@@ -3459,7 +3459,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "takes", "photos", "with", "her", "phone"],
+            words: ["She", "takes", "photos", "with", "her", "phone."],
             correctAnswer: "She takes photos with her phone.",
             correctFeedback: "Great job! 'She takes photos with her phone' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She takes photos with her phone' верно. Простое предложение о ежедневной рутине!",
@@ -3469,7 +3469,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "play", "games", "on", "their", "tablets"],
+            words: ["They", "play", "games", "on", "their", "tablets."],
             correctAnswer: "They play games on their tablets.",
             correctFeedback: "Well done! 'They play games on their tablets' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They play games on their tablets' верно. Простое предложение о ежедневной рутине!",
@@ -3479,7 +3479,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "types", "his", "homework", "on", "the", "computer"],
+            words: ["He", "types", "his", "homework", "on", "the", "computer."],
             correctAnswer: "He types his homework on the computer.",
             correctFeedback: "Great! 'He types his homework on the computer' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He types his homework on the computer' верно. Простое предложение о ежедневной рутине!",
@@ -3489,7 +3489,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "close", "my", "laptop", "before", "bed"],
+            words: ["I", "close", "my", "laptop", "before", "bed."],
             correctAnswer: "I close my laptop before bed.",
             correctFeedback: "Perfect! 'I close my laptop before bed' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I close my laptop before bed' верно. Простое предложение о ежедневной рутине!",
@@ -3499,7 +3499,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "call", "your", "family", "on", "the", "phone"],
+            words: ["You", "call", "your", "family", "on", "the", "phone."],
             correctAnswer: "You call your family on the phone.",
             correctFeedback: "Excellent! 'You call your family on the phone' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You call your family on the phone' верно. Простое предложение о ежедневной рутине!",
@@ -3509,7 +3509,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "use", "the", "internet", "for", "homework"],
+            words: ["We", "use", "the", "internet", "for", "homework."],
             correctAnswer: "We use the internet for homework.",
             correctFeedback: "Correct! 'We use the internet for homework' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We use the internet for homework' верно. Простое предложение о ежедневной рутине!",
@@ -3519,7 +3519,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page6'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "charges", "her", "phone", "every", "night"],
+            words: ["She", "charges", "her", "phone", "every", "night."],
             correctAnswer: "She charges her phone every night.",
             correctFeedback: "Great job! 'She charges her phone every night' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She charges her phone every night' верно. Простое предложение о ежедневной рутине!",
@@ -3537,7 +3537,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "help", "my", "neighbors", "sometimes"],
+            words: ["I", "help", "my", "neighbors", "sometimes."],
             correctAnswer: "I help my neighbors sometimes.",
             correctFeedback: "Perfect! 'I help my neighbors sometimes' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I help my neighbors sometimes' верно. Простое предложение о ежедневной рутине!",
@@ -3547,7 +3547,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "visit", "your", "friends", "every", "weekend"],
+            words: ["You", "visit", "your", "friends", "every", "weekend."],
             correctAnswer: "You visit your friends every weekend.",
             correctFeedback: "Excellent! 'You visit your friends every weekend' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You visit your friends every weekend' верно. Простое предложение о ежедневной рутине!",
@@ -3557,7 +3557,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "meet", "our", "neighbors", "in", "the", "park"],
+            words: ["We", "meet", "our", "neighbors", "in", "the", "park."],
             correctAnswer: "We meet our neighbors in the park.",
             correctFeedback: "Correct! 'We meet our neighbors in the park' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We meet our neighbors in the park' верно. Простое предложение о ежедневной рутине!",
@@ -3567,7 +3567,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "speaks", "to", "new", "people", "kindly"],
+            words: ["She", "speaks", "to", "new", "people", "kindly."],
             correctAnswer: "She speaks to new people kindly.",
             correctFeedback: "Great job! 'She speaks to new people kindly' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She speaks to new people kindly' верно. Простое предложение о ежедневной рутине!",
@@ -3577,7 +3577,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "plan", "a", "party", "for", "the", "street"],
+            words: ["They", "plan", "a", "party", "for", "the", "street."],
             correctAnswer: "They plan a party for the street.",
             correctFeedback: "Well done! 'They plan a party for the street' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They plan a party for the street' верно. Простое предложение о ежедневной рутине!",
@@ -3587,7 +3587,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "teaches", "young", "children", "how", "to", "swim"],
+            words: ["He", "teaches", "young", "children", "how", "to", "swim."],
             correctAnswer: "He teaches young children how to swim.",
             correctFeedback: "Great! 'He teaches young children how to swim' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He teaches young children how to swim' верно. Простое предложение о ежедневной рутине!",
@@ -3597,7 +3597,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "join", "a", "club", "at", "my", "school"],
+            words: ["I", "join", "a", "club", "at", "my", "school."],
             correctAnswer: "I join a club at my school.",
             correctFeedback: "Perfect! 'I join a club at my school' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I join a club at my school' верно. Простое предложение о ежедневной рутине!",
@@ -3607,7 +3607,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "work", "with", "different", "people", "at", "school"],
+            words: ["You", "work", "with", "different", "people", "at", "school."],
             correctAnswer: "You work with different people at school.",
             correctFeedback: "Excellent! 'You work with different people at school' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You work with different people at school' верно. Простое предложение о ежедневной рутине!",
@@ -3617,7 +3617,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "buy", "food", "from", "the", "local", "shop"],
+            words: ["We", "buy", "food", "from", "the", "local", "shop."],
             correctAnswer: "We buy food from the local shop.",
             correctFeedback: "Correct! 'We buy food from the local shop' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We buy food from the local shop' верно. Простое предложение о ежедневной рутине!",
@@ -3627,7 +3627,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page7'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "talks", "with", "her", "neighbors", "every", "day"],
+            words: ["She", "talks", "with", "her", "neighbors", "every", "day."],
             correctAnswer: "She talks with her neighbors every day.",
             correctFeedback: "Great job! 'She talks with her neighbors every day' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She talks with her neighbors every day' верно. Простое предложение о ежедневной рутине!",
@@ -3645,7 +3645,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "draw", "pictures", "in", "my", "free", "time"],
+            words: ["I", "draw", "pictures", "in", "my", "free", "time."],
             correctAnswer: "I draw pictures in my free time.",
             correctFeedback: "Perfect! 'I draw pictures in my free time' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I draw pictures in my free time' верно. Простое предложение о ежедневной рутине!",
@@ -3655,7 +3655,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "sing", "songs", "on", "weekends"],
+            words: ["You", "sing", "songs", "on", "weekends."],
             correctAnswer: "You sing songs on weekends.",
             correctFeedback: "Excellent! 'You sing songs on weekends' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You sing songs on weekends' верно. Простое предложение о ежедневной рутине!",
@@ -3665,7 +3665,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "paint", "pictures", "together", "at", "home"],
+            words: ["We", "paint", "pictures", "together", "at", "home."],
             correctAnswer: "We paint pictures together at home.",
             correctFeedback: "Correct! 'We paint pictures together at home' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We paint pictures together at home' верно. Простое предложение о ежедневной рутине!",
@@ -3675,7 +3675,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "dances", "every", "Friday", "evening"],
+            words: ["She", "dances", "every", "Friday", "evening."],
             correctAnswer: "She dances every Friday evening.",
             correctFeedback: "Great job! 'She dances every Friday evening' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She dances every Friday evening' верно. Простое предложение о ежедневной рутине!",
@@ -3685,7 +3685,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "make", "art", "together", "every", "month"],
+            words: ["They", "make", "art", "together", "every", "month."],
             correctAnswer: "They make art together every month.",
             correctFeedback: "Well done! 'They make art together every month' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They make art together every month' верно. Простое предложение о ежедневной рутине!",
@@ -3695,7 +3695,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "builds", "small", "models", "with", "wood"],
+            words: ["He", "builds", "small", "models", "with", "wood."],
             correctAnswer: "He builds small models with wood.",
             correctFeedback: "Great! 'He builds small models with wood' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He builds small models with wood' верно. Простое предложение о ежедневной рутине!",
@@ -3705,7 +3705,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "take", "photos", "of", "the", "city"],
+            words: ["I", "take", "photos", "of", "the", "city."],
             correctAnswer: "I take photos of the city.",
             correctFeedback: "Perfect! 'I take photos of the city' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I take photos of the city' верно. Простое предложение о ежедневной рутине!",
@@ -3715,7 +3715,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "make", "things", "from", "old", "boxes"],
+            words: ["You", "make", "things", "from", "old", "boxes."],
             correctAnswer: "You make things from old boxes.",
             correctFeedback: "Excellent! 'You make things from old boxes' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You make things from old boxes' верно. Простое предложение о ежедневной рутине!",
@@ -3725,7 +3725,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "show", "our", "pictures", "to", "our", "friends"],
+            words: ["We", "show", "our", "pictures", "to", "our", "friends."],
             correctAnswer: "We show our pictures to our friends.",
             correctFeedback: "Correct! 'We show our pictures to our friends' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We show our pictures to our friends' верно. Простое предложение о ежедневной рутине!",
@@ -3735,7 +3735,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "paints", "old", "chairs", "a", "new", "color"],
+            words: ["She", "paints", "old", "chairs", "a", "new", "color."],
             correctAnswer: "She paints old chairs a new color.",
             correctFeedback: "Great job! 'She paints old chairs a new color' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She paints old chairs a new color' верно. Простое предложение о ежедневной рутине!",
@@ -3753,7 +3753,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "save", "some", "money", "every", "month"],
+            words: ["I", "save", "some", "money", "every", "month."],
             correctAnswer: "I save some money every month.",
             correctFeedback: "Perfect! 'I save some money every month' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I save some money every month' верно. Простое предложение о ежедневной рутине!",
@@ -3763,7 +3763,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "pay", "less", "for", "things", "on", "sale"],
+            words: ["You", "pay", "less", "for", "things", "on", "sale."],
             correctAnswer: "You pay less for things on sale.",
             correctFeedback: "Excellent! 'You pay less for things on sale' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You pay less for things on sale' верно. Простое предложение о ежедневной рутине!",
@@ -3773,7 +3773,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "keep", "money", "for", "emergencies"],
+            words: ["We", "keep", "money", "for", "emergencies."],
             correctAnswer: "We keep money for emergencies.",
             correctFeedback: "Correct! 'We keep money for emergencies' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We keep money for emergencies' верно. Простое предложение о ежедневной рутине!",
@@ -3783,7 +3783,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "checks", "prices", "before", "shopping"],
+            words: ["She", "checks", "prices", "before", "shopping."],
             correctAnswer: "She checks prices before shopping.",
             correctFeedback: "Great job! 'She checks prices before shopping' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She checks prices before shopping' верно. Простое предложение о ежедневной рутине!",
@@ -3793,7 +3793,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "pay", "their", "bills", "every", "month"],
+            words: ["They", "pay", "their", "bills", "every", "month."],
             correctAnswer: "They pay their bills every month.",
             correctFeedback: "Well done! 'They pay their bills every month' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They pay their bills every month' верно. Простое предложение о ежедневной рутине!",
@@ -3803,7 +3803,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "saves", "money", "for", "a", "new", "bike"],
+            words: ["He", "saves", "money", "for", "a", "new", "bike."],
             correctAnswer: "He saves money for a new bike.",
             correctFeedback: "Great! 'He saves money for a new bike' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He saves money for a new bike' верно. Простое предложение о ежедневной рутине!",
@@ -3813,7 +3813,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "pay", "my", "bills", "on", "time"],
+            words: ["I", "pay", "my", "bills", "on", "time."],
             correctAnswer: "I pay my bills on time.",
             correctFeedback: "Perfect! 'I pay my bills on time' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I pay my bills on time' верно. Простое предложение о ежедневной рутине!",
@@ -3823,7 +3823,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "look", "for", "cheap", "prices", "online"],
+            words: ["You", "look", "for", "cheap", "prices", "online."],
             correctAnswer: "You look for cheap prices online.",
             correctFeedback: "Excellent! 'You look for cheap prices online' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You look for cheap prices online' верно. Простое предложение о ежедневной рутине!",
@@ -3833,7 +3833,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "put", "money", "in", "the", "bank", "every", "month"],
+            words: ["We", "put", "money", "in", "the", "bank", "every", "month."],
             correctAnswer: "We put money in the bank every month.",
             correctFeedback: "Correct! 'We put money in the bank every month' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We put money in the bank every month' верно. Простое предложение о ежедневной рутине!",
@@ -3843,7 +3843,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page9'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "checks", "her", "bank", "account", "every", "week"],
+            words: ["She", "checks", "her", "bank", "account", "every", "week."],
             correctAnswer: "She checks her bank account every week.",
             correctFeedback: "Great job! 'She checks her bank account every week' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She checks her bank account every week' верно. Простое предложение о ежедневной рутине!",
@@ -3861,7 +3861,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "turn", "off", "the", "lights", "to", "save", "energy"],
+            words: ["I", "turn", "off", "the", "lights", "to", "save", "energy."],
             correctAnswer: "I turn off the lights to save energy.",
             correctFeedback: "Perfect! 'I turn off the lights to save energy' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I turn off the lights to save energy' верно. Простое предложение о ежедневной рутине!",
@@ -3871,7 +3871,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "put", "your", "rubbish", "in", "the", "bin"],
+            words: ["You", "put", "your", "rubbish", "in", "the", "bin."],
             correctAnswer: "You put your rubbish in the bin.",
             correctFeedback: "Excellent! 'You put your rubbish in the bin' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You put your rubbish in the bin' верно. Простое предложение о ежедневной рутине!",
@@ -3881,7 +3881,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "collect", "rainwater", "for", "the", "garden"],
+            words: ["We", "collect", "rainwater", "for", "the", "garden."],
             correctAnswer: "We collect rainwater for the garden.",
             correctFeedback: "Correct! 'We collect rainwater for the garden' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We collect rainwater for the garden' верно. Простое предложение о ежедневной рутине!",
@@ -3891,7 +3891,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "reuses", "old", "jars", "and", "boxes"],
+            words: ["She", "reuses", "old", "jars", "and", "boxes."],
             correctAnswer: "She reuses old jars and boxes.",
             correctFeedback: "Great job! 'She reuses old jars and boxes' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She reuses old jars and boxes' верно. Простое предложение о ежедневной рутине!",
@@ -3901,7 +3901,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "plant", "trees", "near", "their", "house"],
+            words: ["They", "plant", "trees", "near", "their", "house."],
             correctAnswer: "They plant trees near their house.",
             correctFeedback: "Well done! 'They plant trees near their house' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично сделано! 'They plant trees near their house' верно. Простое предложение о ежедневной рутине!",
@@ -3911,7 +3911,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "uses", "solar", "panels", "at", "his", "house"],
+            words: ["He", "uses", "solar", "panels", "at", "his", "house."],
             correctAnswer: "He uses solar panels at his house.",
             correctFeedback: "Great! 'He uses solar panels at his house' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'He uses solar panels at his house' верно. Простое предложение о ежедневной рутине!",
@@ -3921,7 +3921,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "use", "a", "bag", "again", "at", "the", "shop"],
+            words: ["I", "use", "a", "bag", "again", "at", "the", "shop."],
             correctAnswer: "I use a bag again at the shop.",
             correctFeedback: "Perfect! 'I use a bag again at the shop' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Идеально! 'I use a bag again at the shop' верно. Простое предложение о ежедневной рутине!",
@@ -3931,7 +3931,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "talk", "about", "nature", "with", "your", "friends"],
+            words: ["You", "talk", "about", "nature", "with", "your", "friends."],
             correctAnswer: "You talk about nature with your friends.",
             correctFeedback: "Excellent! 'You talk about nature with your friends' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отлично! 'You talk about nature with your friends' верно. Простое предложение о ежедневной рутине!",
@@ -3941,7 +3941,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "keep", "our", "garden", "clean", "and", "tidy"],
+            words: ["We", "keep", "our", "garden", "clean", "and", "tidy."],
             correctAnswer: "We keep our garden clean and tidy.",
             correctFeedback: "Correct! 'We keep our garden clean and tidy' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Правильно! 'We keep our garden clean and tidy' верно. Простое предложение о ежедневной рутине!",
@@ -3951,7 +3951,7 @@ window.grammarExercises['tenses']['present-simple-daily-routines-sentence-page10
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "teaches", "children", "about", "nature"],
+            words: ["She", "teaches", "children", "about", "nature."],
             correctAnswer: "She teaches children about nature.",
             correctFeedback: "Great job! 'She teaches children about nature' is correct. Good, simple daily routine sentence!",
             correctFeedbackRu: "Отличная работа! 'She teaches children about nature' верно. Простое предложение о ежедневной рутине!",

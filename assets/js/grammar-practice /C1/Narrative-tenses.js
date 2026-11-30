@@ -3255,7 +3255,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "the", "were", "interpreting", "telemetry", "data", "satellites", "while", "ground", "engineers", "lost", "contact.", "abruptly"],
+            words: ["The", "the", "were", "interpreting", "telemetry", "data,", "satellites", "while", "ground", "engineers", "lost", "contact.", "abruptly"],
             correctAnswer: "While ground engineers were interpreting the telemetry data, the satellites abruptly lost contact.",
             correctFeedback: "Perfect! The Past Continuous ('were interpreting') frames the ongoing process during which a sudden, disruptive event occurred in the Past Simple ('lost').",
             correctFeedbackRu: "Отлично! Past Continuous ('were interpreting') оформляет длительный фоновый процесс, во время которого произошло внезапное прерывающее событие в Past Simple ('lost').",
@@ -3523,7 +3523,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "politician", "entered", "the", "podium,", "adjusted", "his", "glasses,", "and", "unfolded ", "his", "written", "statement."],
+            words: ["The", "politician", "entered", "the", "podium,", "adjusted", "his", "glasses,", "and", "unfolded", "his", "written", "statement."],
             correctAnswer: "The politician entered the podium, adjusted his glasses, and unfolded his written statement.",
             correctFeedback: "Perfect! This layout outlines a continuous series of rapid, chronological steps in a story. All action units are appropriately balanced in the Past Simple.",
             correctFeedbackRu: "Отлично! Эта структура описывает непрерывную серию быстрых хронологических шагов в повествовании. Все смысловые единицы сбалансированы в Past Simple.",
@@ -3562,7 +3562,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "magistrate", "discovered", "that", "the", "clerk", "had", "been", "destroying", "subpoenas", "for ", "several", "months."],
+            words: ["The", "magistrate", "discovered", "that", "the", "clerk", "had", "been", "destroying", "subpoenas", "for", "several", "months."],
             correctAnswer: "The magistrate discovered that the clerk had been destroying subpoenas for several months.",
             correctFeedback: "Perfect! The Past Perfect Continuous ('had been destroying') is accurate here because the duration marker 'for several months' underscores an ongoing past activity completed prior to the discovery.",
             correctFeedbackRu: "Отлично! Форма Past Perfect Continuous ('had been destroying') точна, так как маркер длительности 'for several months' подчёркивает непрерывный процесс в прошлом, предшествовавший моменту обнаружения.",
@@ -3592,7 +3592,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["While", "the", "analysts", "were", "compiling", "the", "quarterly", "data,", "the", "server", "suffered ", "a", "catastrophic", "hardware", "failure."],
+            words: ["While", "the", "analysts", "were", "compiling", "the", "quarterly", "data,", "the", "server", "suffered", "a", "catastrophic", "hardware", "failure."],
             correctAnswer: "While the analysts were compiling the quarterly data, the server suffered a catastrophic hardware failure.",
             correctFeedback: "Perfect! The Past Continuous ('were compiling') sets the ongoing background process, which is interrupted by a punctual, completed narrative action in the Past Simple ('suffered').",
             correctFeedbackRu: "Отлично! Past Continuous ('were compiling') задаёт длительный фоновый процесс, который прерывается точечным завершённым действием в Past Simple ('suffered').",
@@ -3602,7 +3602,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "corporation", "restructured ", "its", "debt", "because", "revenues", "had", "declined", "sharply", "over", "the", "preceding", "year."],
+            words: ["The", "corporation", "restructured", "its", "debt", "because", "revenues", "had", "declined", "sharply", "over", "the", "preceding", "year."],
             correctAnswer: "The corporation restructured its debt because revenues had declined sharply over the preceding year.",
             correctFeedback: "Perfect! The decline in revenue occurred prior to the restructuring and represents its logical cause, correctly necessitating Past Perfect Simple ('had declined').",
             correctFeedbackRu: "Отлично! Снижение доходов произошло до реструктуризации и является её логической причиной, что справедливо требует Past Perfect Simple ('had declined').",
@@ -3642,7 +3642,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "agronomy", "team", "had", "been", "testing", "the", "soil", "for", "years", "before ", "they", "isolated ", "the", "contaminant."],
+            words: ["The", "agronomy", "team", "had", "been", "testing", "the", "soil", "for", "years", "before", "they", "isolated", "the", "contaminant."],
             correctAnswer: "The agronomy team had been testing the soil for years before they isolated the contaminant.",
             correctFeedback: "Perfect! The duration marker 'for years' paired with the subsequent past discovery ('isolated') dictates the use of Past Perfect Continuous to highlight the prior process.",
             correctFeedbackRu: "Отлично! Маркер длительности 'for years' в сочетании с последующим открытием в прошлом ('isolated') диктует использование Past Perfect Continuous для выделения предшествующего процесса.",
@@ -3661,7 +3661,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "the", "whistleblower", "did", "was", "leak", "files", "that", "the", "agency", "had", "classified", "for ", "decades."],
+            words: ["What", "the", "whistleblower", "did", "was", "leak", "files", "that", "the", "agency", "had", "classified", "for", "decades."],
             correctAnswer: "What the whistleblower did was leak files that the agency had classified for decades.",
             correctFeedback: "Perfect! This Pseudo-Cleft construction successfully shifts focus to the act of leaking, while the relative clause correctly integrates Past Perfect Simple for the prior long-term classification.",
             correctFeedbackRu: "Отлично! Эта псевдо-расщеплённая конструкция (Pseudo-Cleft) успешно смещает фокус на акт утечки, в то время как относительное придаточное предложение правильно использует Past Perfect Simple для фиксации предшествующей классификации документов.",
@@ -3681,7 +3681,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "compliance", "officer", "noticed", "that", "the", "trader", "had", "been", "executing", "unauthorized ", "transactions", "all", "week."],
+            words: ["The", "compliance", "officer", "noticed", "that", "the", "trader", "had", "been", "executing", "unauthorized", "transactions", "all", "week."],
             correctAnswer: "The compliance officer noticed that the trader had been executing unauthorized transactions all week.",
             correctFeedback: "Perfect! The aspectual modifier 'all week' points to a continuous past loop of activity that preceded the officer's observation, demanding Past Perfect Continuous.",
             correctFeedbackRu: "Отлично! Аспектный модификатор 'all week' указывает на непрерывный цикл действий в прошлом, который предшествовал моменту фиксации офицером, что требует Past Perfect Continuous.",
@@ -3691,7 +3691,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "monarch", "ascended", "the", "dais,", "adjusted", "the", "crown,", "and", "signed", "the", "instrument", "of ", "abdication."],
+            words: ["The", "monarch", "ascended", "the", "dais,", "adjusted", "the", "crown,", "and", "signed", "the", "instrument", "of", "abdication."],
             correctAnswer: "The monarch ascended the dais, adjusted the crown, and signed the instrument of abdication.",
             correctFeedback: "Perfect! This series of completed chronological milestones represents the backbone of narrative prose, implemented via three consecutive Past Simple verbs.",
             correctFeedbackRu: "Отлично! Эта серия завершённых хронологических этапов представляет собой основу повествовательной прозы, реализованную через три последовательных глагола в Past Simple.",
@@ -3711,7 +3711,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["During ", "the", "entire", "course", "of ", "the", "hearing,", "the", "senator", "was", "scribbling", "notes", "on", "a", "pad."],
+            words: ["During", "the", "entire", "course", "of", "the", "hearing,", "the", "senator", "was", "scribbling", "notes", "on", "a", "pad."],
             correctAnswer: "During the entire course of the hearing, the senator was scribbling notes on a pad.",
             correctFeedback: "Perfect! 'During the entire course' sets a continuous past frame, requiring Past Continuous ('was scribbling') to represent a persistent activity unfolding across that block of time.",
             correctFeedbackRu: "Отлично! Оборот 'During the entire course' задаёт длительные рамки прошлого, требуя Past Continuous ('was scribbling') для передачи непрерывной деятельности на протяжении этого блока времени.",
@@ -3721,7 +3721,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Until", "the", "leaks", "exposed ", "the ", "ledger,", "no", "one", "had", "questioned", "the ", "charity’s", "financial", "integrity."],
+            words: ["Until", "the", "leaks", "exposed", "the", "ledger,", "no", "one", "had", "questioned", "the", "charity’s", "financial", "integrity."],
             correctAnswer: "Until the leaks exposed the ledger, no one had questioned the charity’s financial integrity.",
             correctFeedback: "Perfect! 'Until' establishes a past boundary point. The state of trust or absence of questioning prior to that boundary must be rendered in Past Perfect Simple.",
             correctFeedbackRu: "Отлично! Союз 'Until' устанавливает пограничную точку в прошлом. Состояние доверия или отсутствие вопросов до этой границы должно быть выражено в Past Perfect Simple.",
@@ -3731,7 +3731,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "regulatory", "board", "revoked", "the ", "license", "when", "they", "found", "that", "the", "firm", "had", "falsified ", "audits."],
+            words: ["The", "regulatory", "board", "revoked", "the", "license", "when", "they", "found", "that", "the", "firm", "had", "falsified", "audits."],
             correctAnswer: "The regulatory board revoked the license when they found that the firm had falsified audits.",
             correctFeedback: "Perfect! Falsifying audits was a completed infraction that occurred before the board's finding and revocation, properly requiring Past Perfect Simple ('had falsified').",
             correctFeedbackRu: "Отлично! Фальсификация аудиторских отчётов была завершённым нарушением, произошедшим до расследования и отзыва лицензии комиссией, что требует Past Perfect Simple ('had falsified').",
@@ -3751,7 +3751,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["By", "the", "close", "of", "the", "century,", "the", "empire", "had", "annexed ", "territories", "across", "the", "entire", "continent."],
+            words: ["By", "the", "close", "of", "the", "century,", "the", "empire", "had", "annexed", "territories", "across", "the", "entire", "continent."],
             correctAnswer: "By the close of the century, the empire had annexed territories across the entire continent.",
             correctFeedback: "Perfect! The past temporal limit 'By the close of the century' requires the main clause to implement Past Perfect Simple to show that the expansion was already completed.",
             correctFeedbackRu: "Отлично! Временной предел в прошлом 'By the close of the century' требует, чтобы главное предложение использовало Past Perfect Simple для демонстрации завершённости экспансии.",
@@ -3770,7 +3770,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Having", "dissolved", "the", "parliament,", "the", "president", "called ", "for", "immediate", "snap", "elections", "in ", "autumn."],
+            words: ["Having", "dissolved", "the", "parliament,", "the", "president", "called", "for", "immediate", "snap", "elections", "in", "autumn."],
             correctAnswer: "Having dissolved the parliament, the president called for immediate snap elections in autumn.",
             correctFeedback: "Perfect! The Perfect Participle clause ('Having dissolved...') is an advanced narrative tool that replaces a past perfect adverbial clause to establish chronological priority.",
             correctFeedbackRu: "Отлично! Деепричастный оборот с перфектным причастием ('Having dissolved...') — это высокоуровневая структура, заменяющая придаточное времени в Past Perfect для установления хронологического приоритета.",
@@ -3780,7 +3780,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "curator", "was", "thrilled", "because ", "the ", "fresco", "had", "remained", "hidden", "behind ", "plaster", "for", "generations."],
+            words: ["The", "curator", "was", "thrilled", "because", "the", "fresco", "had", "remained", "hidden", "behind", "plaster", "for", "generations."],
             correctAnswer: "The curator was thrilled because the fresco had remained hidden behind plaster for generations.",
             correctFeedback: "Perfect! The stative verb 'remain' takes the Past Perfect Simple form ('had remained') to illustrate a long-term state that concluded at a specific narrative point in the past.",
             correctFeedbackRu: "Отлично! Стативный глагол 'remain' принимает форму Past Perfect Simple ('had remained') для иллюстрации длительного состояния, завершившегося в определённой точке повествования в прошлом.",
@@ -3790,7 +3790,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "pilot", "ejected", "from", "the", "jet", "because", "the", "engines", "had", "been", "losing", "thrust ", "for ", "minutes."],
+            words: ["The", "pilot", "ejected", "from", "the", "jet", "because", "the", "engines", "had", "been", "losing", "thrust", "for", "minutes."],
             correctAnswer: "The pilot ejected from the jet because the engines had been losing thrust for minutes.",
             correctFeedback: "Perfect! The emergency ejection was triggered by a mechanical process with an explicit duration ('for minutes'), requiring Past Perfect Continuous.",
             correctFeedbackRu: "Отлично! Экстренное катапультирование было вызвано техническим процессом с чётким указанием длительности ('for minutes'), что требует Past Perfect Continuous.",
@@ -3800,7 +3800,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "the", "dam", "burst,", "the", "emergency", "services", "had", "already", "evacuated ", "the", "low-lying", "valley."],
+            words: ["When", "the", "dam", "burst,", "the", "emergency", "services", "had", "already", "evacuated", "the", "low-lying", "valley."],
             correctAnswer: "When the dam burst, the emergency services had already evacuated the low-lying valley.",
             correctFeedback: "Perfect! The adverb 'already' is correctly integrated into the Past Perfect Simple ('had already evacuated') to confirm that evacuation was completed before the structural failure.",
             correctFeedbackRu: "Отлично! Наречие 'already' правильно интегрировано в структуру Past Perfect Simple ('had already evacuated'), подтверждая, что эвакуация завершилась до разрушения плотины.",
@@ -3810,7 +3810,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "net", "worth", "of", "the", "magnate", "plummeted", "because ", "he", "had", "invested", "in", "highly ", "speculative", "derivatives."],
+            words: ["The", "net", "worth", "of", "the", "magnate", "plummeted", "because", "he", "had", "invested", "in", "highly", "speculative", "derivatives."],
             correctAnswer: "The net worth of the magnate plummeted because he had invested in highly speculative derivatives.",
             correctFeedback: "Perfect! Investing in speculative assets was a prior choice completed before the financial crash, making Past Perfect Simple the precise choice for a past cause.",
             correctFeedbackRu: "Отлично! Инвестирование в спекулятивные активы было более ранним выбором, совершённым до финансового краха, что делает Past Perfect Simple точным выбором для выражения причины в прошлом.",
@@ -3820,7 +3820,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Just", "as", "the ", "surgeon", "was", "preparing", "to", "make", "the", "incision,", "the", "auxiliary", "power ", "activated."],
+            words: ["Just", "as", "the", "surgeon", "was", "preparing", "to", "make", "the", "incision,", "the", "auxiliary", "power", "activated."],
             correctAnswer: "Just as the surgeon was preparing to make the incision, the auxiliary power activated.",
             correctFeedback: "Perfect! 'Just as' operates with Past Continuous ('was preparing') to snapshot an active medical process at the exact second a sudden event occurs in Past Simple.",
             correctFeedbackRu: "Отлично! Союз 'Just as' работает с Past Continuous ('was preparing'), чтобы зафиксировать активный медицинский процесс в ту самую секунду, когда происходит событие в Past Simple.",
@@ -3830,7 +3830,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "sanctions", "committee", "refused", "to ", "relent", "until", "the ", "regime", "had", "dismantled ", "its", "nuclear", "facilities."],
+            words: ["The", "sanctions", "committee", "refused", "to", "relent", "until", "the", "regime", "had", "dismantled", "its", "nuclear", "facilities."],
             correctAnswer: "The sanctions committee refused to relent until the regime had dismantled its nuclear facilities.",
             correctFeedback: "Perfect! The conjunction 'until' requires the subsequent baseline condition to be in Past Perfect Simple, demonstrating that dismantling was a prerequisite to lifting sanctions.",
             correctFeedbackRu: "Отлично! Союз 'until' требует, чтобы последующее условие стояло в Past Perfect Simple, демонстрируя, что демонтаж объектов был обязательным условием для смягчения санкций.",
@@ -3840,7 +3840,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["No", "sooner", "had", "the", "engineer", "patched", "the", "vulnerability", "than", "the ", "network", "detected", "another", "intrusion."],
+            words: ["No", "sooner", "had", "the", "engineer", "patched", "the", "vulnerability", "than", "the", "network", "detected", "another", "intrusion."],
             correctAnswer: "No sooner had the engineer patched the vulnerability than the network detected another intrusion.",
             correctFeedback: "Perfect! The classic narrative inversion 'No sooner had... than' is accurately constructed, positioning the auxiliary 'had' before the subject 'the engineer'.",
             correctFeedbackRu: "Отлично! Классическая повествовательная инверсия 'No sooner had... than' построена точно: вспомогательный глагол 'had' расположен перед подлежащим 'the engineer'.",
@@ -3850,7 +3850,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "officer", "approached", "the", "podium,", "adjusted", "the", "lens,", "and", "started", "the ", "classified ", "slide", "presentation."],
+            words: ["The", "officer", "approached", "the", "podium,", "adjusted", "the", "lens,", "and", "started", "the", "classified", "slide", "presentation."],
             correctAnswer: "The officer approached the podium, adjusted the lens, and started the classified slide presentation.",
             correctFeedback: "Perfect! This sentence maps a strict chronological sequence of completed actions where each step is framed uniformly in the Past Simple.",
             correctFeedbackRu: "Отлично! Это предложение отображает строгую хронологическую последовательность завершённых действий, где каждый шаг оформлен одинаково в Past Simple.",
@@ -3860,7 +3860,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "prosecutor", "noted", "that", "the", "syndicate", "had", "been", "laundering", "assets", "through", "shell", "firms", "for", "years"],
+            words: ["The", "prosecutor", "noted", "that", "the", "syndicate", "had", "been", "laundering", "assets", "through", "shell", "firms", "for", "years."],
             correctAnswer: "The prosecutor noted that the syndicate had been laundering assets through shell firms for years.",
             correctFeedback: "Perfect! The historical duration marker 'for years' denotes an ongoing financial crime prior to the prosecutor's logging, requiring Past Perfect Continuous.",
             correctFeedbackRu: "Отлично! Исторический маркер длительности 'for years' обозначает длящееся финансовое преступление, предшествовавшее фиксации факта прокурором, что требует Past Perfect Continuous.",
@@ -3879,7 +3879,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "detectives", "secured ", "a ", "conviction", "because ", "the", "forensic", "lab", "had", "processed", "the ", "samples", "immaculately."],
+            words: ["The", "detectives", "secured", "a", "conviction", "because", "the", "forensic", "lab", "had", "processed", "the", "samples", "immaculately."],
             correctAnswer: "The detectives secured a conviction because the forensic lab had processed the samples immaculately.",
             correctFeedback: "Perfect! Processing the samples was a discrete action completed prior to securing the conviction, making Past Perfect Simple ('had processed') the correct causal aspect.",
             correctFeedbackRu: "Отлично! Обработка образцов была отдельным действием, завершённым до вынесения приговора, что делает Past Perfect Simple ('had processed') правильным аспектом для выражения причины.",
@@ -3889,7 +3889,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Hardly", "had", "the", "physicist", "calibrated", "the", "laser", "when ", "the", "power", "grid", "experienced", "a ", "surge."],
+            words: ["Hardly", "had", "the", "physicist", "calibrated", "the", "laser", "when", "the", "power", "grid", "experienced", "a", "surge."],
             correctAnswer: "Hardly had the physicist calibrated the laser when the power grid experienced a surge.",
             correctFeedback: "Perfect! 'Hardly had... when' causes an inversion where 'had' is placed before the subject 'the physicist' to capture an immediate, consecutive sequence of past events.",
             correctFeedbackRu: "Отлично! Конструкция 'Hardly had... when' вызывает инверсию, где 'had' ставится перед подлежащим 'the physicist' для фиксации немедленной последовательности событий в прошлом.",
@@ -3899,7 +3899,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "chief", "ranger", "reported ", "that", "the ", "poachers", "had", "been", "operating", "inside ", "the ", "reserve", "all", "season."],
+            words: ["The", "chief", "ranger", "reported", "that", "the", "poachers", "had", "been", "operating", "inside", "the", "reserve", "all", "season."],
             correctAnswer: "The chief ranger reported that the poachers had been operating inside the reserve all season.",
             correctFeedback: "Perfect! The aspectual modifier 'all season' tracks an ongoing illicit operation preceding the ranger's report, which mandates Past Perfect Continuous.",
             correctFeedbackRu: "Отлично! Аспектный модификатор 'all season' отслеживает длящуюся незаконную деятельность, предшествовавшую отчёту рейнджера, что обязывает использовать Past Perfect Continuous.",
@@ -3909,7 +3909,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "attorney", "opened", "the ", "briefcase,", "extracted", "the", "affidavit,", "and", "handed ", "it", "to", "the", "presiding", "judge."],
+            words: ["The", "attorney", "opened", "the", "briefcase,", "extracted", "the", "affidavit,", "and", "handed", "it", "to", "the", "presiding", "judge."],
             correctAnswer: "The attorney opened the briefcase, extracted the affidavit, and handed it to the presiding judge.",
             correctFeedback: "Perfect! This layout accurately groups consecutive actions in a story. All action units take the standard uniform Past Simple form.",
             correctFeedbackRu: "Отлично! Эта структура точно группирует последовательные действия в повествовании. Все смысловые единицы принимают стандартную форму Past Simple.",
@@ -3919,7 +3919,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "expedition", "stalled", "primarily", "because", "the", "guide", "had", "misinterpreted", "the", "topographical ", "charts."],
+            words: ["The", "expedition", "stalled", "primarily", "because", "the", "guide", "had", "misinterpreted", "the", "topographical", "charts."],
             correctAnswer: "The expedition stalled primarily because the guide had misinterpreted the topographical charts.",
             correctFeedback: "Perfect! Misinterpreting the charts occurred before the stalling and was its direct cause. This requires Past Perfect Simple ('had misinterpreted').",
             correctFeedbackRu: "Отлично! Ошибка гида в чтении карт произошла до остановки экспедиции и стала её прямой причиной. Это требует формы Past Perfect Simple ('had misinterpreted').",
@@ -3929,7 +3929,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["During", "the", "entire", "length", "of", "the", "flight,", "the ", "air ", "marshal", "was", "observing", "the", "cabin", "vigilantly."],
+            words: ["During", "the", "entire", "length", "of", "the", "flight,", "the", "air", "marshal", "was", "observing", "the", "cabin", "vigilantly."],
             correctAnswer: "During the entire length of the flight, the air marshal was observing the cabin vigilantly.",
             correctFeedback: "Perfect! 'During the entire length' demands a continuous aspect to represent a prolonged background state or activity in the Past Continuous ('was observing').",
             correctFeedbackRu: "Отлично! Фраза 'During the entire length' требует длительного аспекта для выражения продолжительного фонового действия или состояния в Past Continuous ('was observing').",
@@ -3939,7 +3939,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Until", "the ", "auditors ", "uncovered ", "the", "spreadsheets,", "no", "one", "had", "suspected", "the ", "executive", "of ", "embezzlement."],
+            words: ["Until", "the", "auditors", "uncovered", "the", "spreadsheets,", "no", "one", "had", "suspected", "the", "executive", "of", "embezzlement."],
             correctAnswer: "Until the auditors uncovered the spreadsheets, no one had suspected the executive of embezzlement.",
             correctFeedback: "Perfect! 'Until' creates a past chronological limit. The complete lack of suspicion prior to that disclosure must be rendered via Past Perfect Simple.",
             correctFeedbackRu: "Отлично! Союз 'Until' создаёт хронологическую границу в прошлом. Полное отсутствие подозрений до этого раскрытия должно быть выражено через Past Perfect Simple.",
@@ -3949,7 +3949,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "governor", "commuted ", "the", "sentence", "when ", "she", "learned", "that", "the", "witness", "had", "perjured", "himself."],
+            words: ["The", "governor", "commuted", "the", "sentence", "when", "she", "learned", "that", "the", "witness", "had", "perjured", "himself."],
             correctAnswer: "The governor commuted the sentence when she learned that the witness had perjured himself.",
             correctFeedback: "Perfect! Perjury was a completed action that occurred before the governor's learning and subsequent commutation, accurately requiring Past Perfect Simple ('had perjured').",
             correctFeedbackRu: "Отлично! Лжесвидетельство было завершённым действием, которое произошло до того, как губернатор узнала об этом и смягчила приговор, что требует Past Perfect Simple ('had perjured').",
@@ -3969,7 +3969,7 @@ window.grammarExercises['past-tenses']['narrative-tenses-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["By", "the", "termination", "of", "the", "lease,", "the ", "tenant", "had", "renovated", "the", "entire", "commercial", "property."],
+            words: ["By", "the", "termination", "of", "the", "lease,", "the", "tenant", "had", "renovated", "the", "entire", "commercial", "property."],
             correctAnswer: "By the termination of the lease, the tenant had renovated the entire commercial property.",
             correctFeedback: "Perfect! The past deadline marker 'By the termination of the lease' indicates completion of the renovation before that point, forcing the use of Past Perfect Simple.",
             correctFeedbackRu: "Отлично! Маркер дедлайна в прошлом 'By the termination of the lease' указывает на завершение ремонта до этой точки, обязывая использовать Past Perfect Simple.",

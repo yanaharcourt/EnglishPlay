@@ -2893,7 +2893,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["word", "written", "the", "requires", "preservation", "institutional", "meticulous"],
+            words: ["word", "written", "the", "requires", "preservation.", "institutional", "meticulous"],
             correctAnswer: "The written word requires meticulous institutional preservation.",
             correctFeedback: "Perfect! 'The written word' is an abstract nominalization functioning as a generic class, which strictly requires the definite article. It is followed by the singular verb 'requires'.",
             correctFeedbackRu: "Отлично! 'The written word' — это абстрактная субстантивация, функционирующая как обобщенный класс, которая строго требует определенного артикля. За ней следует глагол в единственном числе 'requires'.",
@@ -2903,7 +2903,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["human", "perception", "sculpture", "by", "physical", "volume", "alters"],
+            words: ["human", "perception", "sculpture", "by", "physical", "volume.", "alters"],
             correctAnswer: "Sculpture alters human perception by physical volume.",
             correctFeedback: "Perfect! When an entire artistic medium or abstract creative category ('sculpture') is discussed in general terms, it functions with a zero article.",
             correctFeedbackRu: "Отлично! Когда целый художественный инструмент или абстрактная творческая категория ('sculpture') обсуждается в общем смысле, она функционирует с нулевым артиклем.",
@@ -2913,7 +2913,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "as", "incubator", "functions", "artificial", "city", "an", "evolutionary"],
+            words: ["the", "as", "incubator.", "functions", "artificial", "city", "an", "evolutionary"],
             correctAnswer: "The city functions as an artificial evolutionary incubator.",
             correctFeedback: "Perfect! 'The city' functions here as a singular generic archetype representing urban space as a macro-concept, which mandates the definite article.",
             correctFeedbackRu: "Отлично! 'The city' функционирует здесь как обобщенный архетип единственного числа, представляющий городское пространство как макроконцепт, что требует определенного артикля.",
@@ -2923,7 +2923,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["depends", "human", "technology", "external", "on", "the", "systematically"],
+            words: ["depends", "human", "technology.", "external", "on", "the", "systematically"],
             correctAnswer: "The human systematically depends on external technology.",
             correctFeedback: "Perfect! Formal scientific or anthropological classification uses 'the' + singular noun ('the human') to generalize an entire evolutionary species.",
             correctFeedbackRu: "Отлично! Формальная научная или антропологическая классификация использует артикль 'the' + существительное в единственном числе ('the human') для обобщения всего эволюционного вида.",
@@ -2933,7 +2933,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["contingency", "rejects", "absolute", "empirical", "mathematics", "structural"],
+            words: ["Mathematics", "rejects", "absolute", "empirical", "contingency."],
             correctAnswer: "Mathematics rejects absolute empirical contingency.",
             correctFeedback: "Perfect! Academic disciplines and branches of hard science ('mathematics') structurally reject articles when evaluated as universal domains of human knowledge.",
             correctFeedbackRu: "Отлично! Академические дисциплины и отрасли точных наук ('mathematics') структурно отвергают артикли, когда они оцениваются как универсальные области человеческих знаний.",
@@ -2943,7 +2943,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["word", "by", "differences", "is", "purely", "the", "defined", "internal"],
+            words: ["word", "by", "differences.", "is", "purely", "the", "defined", "internal"],
             correctAnswer: "The word is defined purely by internal differences.",
             correctFeedback: "Perfect! In structural linguistics, evaluating the universal unit of communication requires 'the' + singular noun to form a generic class overview.",
             correctFeedbackRu: "Отлично! В структурной лингвистике оценка универсальной единицы коммуникации требует артикля 'the' + существительного в единственном числе для формирования общего обзора класса.",
@@ -2953,7 +2953,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["vulnerability", "civilization", "inherent", "structural", "displays", "profound"],
+            words: ["vulnerability.", "civilization", "inherent", "structural", "displays", "profound"],
             correctAnswer: "Civilization displays profound inherent structural vulnerability.",
             correctFeedback: "Perfect! Macro-cultural states and large abstract conditions of human development ('civilization') drop articles when evaluated at their highest level of generalization.",
             correctFeedbackRu: "Отлично! Макрокультурные состояния и крупные абстрактные условия человеческого развития ('civilization') сбрасывают артикли, когда они оцениваются на наивысшем уровне обобщения.",
@@ -2963,7 +2963,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["digital", "currency", "secondary", "ledgers", "physical", "to", "becomes"],
+            words: ["digital", "currency", "secondary", "ledgers.", "physical", "to", "becomes"],
             correctAnswer: "Physical currency becomes secondary to digital ledgers.",
             correctFeedback: "Perfect! Mass economic non-count categories and financial mediums ('physical currency') omit articles entirely when their generic operational status is stated.",
             correctFeedbackRu: "Отлично! Массовые экономические неисчисляемые категории и финансовые среды ('physical currency') полностью опускают артикли, когда излагается их общий операционный статус.",
@@ -2973,7 +2973,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["organs", "power", "among", "is", "sovereign", "governance", "distributed", "distinct"],
+            words: ["organs.", "power", "among", "is", "sovereign", "governance", "distributed", "distinct"],
             correctAnswer: "Sovereign power is distributed among distinct governance organs.",
             correctFeedback: "Perfect! Legal doctrines and systemic jurisprudential abstractions ('sovereign power') require a zero article layout when stated as absolute political axioms.",
             correctFeedbackRu: "Отлично! Правовые доктрины и системные юридические абстракции ('sovereign power') требуют структуры нулевого артикля, когда они излагаются как абсолютные политические аксиомы.",
@@ -2983,7 +2983,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["spontaneous", "speech", "behavioral", "manifests", "real-time", "as", "events"],
+            words: ["spontaneous", "speech", "behavioral", "manifests", "real-time", "as", "events."],
             correctAnswer: "Speech manifests as spontaneous real-time behavioral events.",
             correctFeedback: "Perfect! The abstract non-count noun 'speech' rejects determiners when contrasted broadly with formal media, operating as an open generic concept.",
             correctFeedbackRu: "Отлично! Абстрактное неисчисляемое существительное 'speech' отвергает определители при широком сопоставлении с формальными средствами коммуникации, выступая как открытый общий концепт.",
@@ -3002,7 +3002,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["must", "possess", "nuances", "translator", "experienced", "an", "cultural"],
+            words: ["must", "possess", "nuances.", "translator", "experienced", "an", "cultural"],
             correctAnswer: "An experienced translator must possess cultural nuances.",
             correctFeedback: "Perfect! The indefinite article 'an' introduces a single representative member of a class ('an experienced translator') to express a standard conditional requirement for the whole profession.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'an' вводит отдельного репрезентативного представителя класса ('an experienced translator') для выражения стандартного условного требования ко всей профессии.",
@@ -3012,7 +3012,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["a", "precision", "spectrometer", "chemists", "calibrated", "to", "identify", "compounds", "allows", "with"],
+            words: ["a", "precision.", "spectrometer", "chemists", "calibrated", "to", "identify", "compounds", "allows", "with"],
             correctAnswer: "A calibrated spectrometer allows chemists to identify compounds with precision.",
             correctFeedback: "Perfect! The indefinite article 'a' sets up a conditional generalization: any single representative instrument belonging to this class, provided it is calibrated, performs this function.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' задает условное обобщение: любой отдельный репрезентативный инструмент, принадлежащий к этому классу, при условии, что он откалиброван, выполняет данную функцию.",
@@ -3022,7 +3022,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["intricate", "traditions", "relies", "hunter-gatherer", "a", "oral", "community", "on"],
+            words: ["intricate", "traditions.", "relies", "hunter-gatherer", "a", "oral", "community", "on"],
             correctAnswer: "A hunter-gatherer community relies on intricate oral traditions.",
             correctFeedback: "Perfect! 'A' acts here as an exemplar marker, meaning any random socio-economic community of this specific type naturally demonstrates these operational traits.",
             correctFeedbackRu: "Отлично! Артикль 'a' выступает здесь в роли маркера образца, означая, что любая случайная социально-экономическая община этого конкретного типа естественным образом демонстрирует данные операционные признаки.",
@@ -3032,7 +3032,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["ultimate", "conscience", "tranquility", "requires", "clear", "psychological", "a"],
+            words: ["ultimate", "conscience", "tranquility.", "requires", "clear", "psychological", "a"],
             correctAnswer: "A clear conscience requires ultimate psychological tranquility.",
             correctFeedback: "Perfect! When an abstract condition is pre-modified by a descriptive adjective ('clear'), the indefinite article 'a' is deployed to define a typical individualized state of being.",
             correctFeedbackRu: "Отлично! Когда абстрактное состояние определяется описательным прилагательным ('clear'), используется неопределенный артикль 'a' для определения типичного индивидуализированного состояния бытия.",
@@ -3042,7 +3042,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["neural", "massive", "datasets", "an", "network", "analyzes", "artificial"],
+            words: ["neural", "massive", "datasets.", "an", "network", "analyzes", "artificial"],
             correctAnswer: "An artificial neural network analyzes massive datasets.",
             correctFeedback: "Perfect! The indefinite article 'an' sets up an exemplar framework, indicating that any random technological instance of this architecture operates in this manner.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'an' задает структуру образца, указывая на то, что любой случайный технологический пример данной архитектуры работает подобным образом.",
@@ -3052,7 +3052,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["microscopic", "simulation", "replicate", "physics", "must", "a", "high-fidelity", "behavioral"],
+            words: ["microscopic", "simulation", "replicate", "physics.", "must", "a", "high-fidelity", "behavioral"],
             correctAnswer: "A high-fidelity simulation must replicate microscopic behavioral physics.",
             correctFeedback: "Perfect! The singular count noun takes 'a' to define a generic technical benchmark or engineering standard applicable to any model within that category.",
             correctFeedbackRu: "Отлично! Исчисляемое существительное в единственном числе принимает артикль 'a' для определения общего технического критерия или инженерного стандарта, применимого к любой модели внутри этой категории.",
@@ -3062,7 +3062,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["predator", "habits", "apex", "populations", "prey", "an", "alters", "of"],
+            words: ["predator", "habits", "apex", "populations.", "prey", "an", "alters", "of"],
             correctAnswer: "An apex predator alters habits of prey populations.",
             correctFeedback: "Perfect! The article 'an' states an open ecological rule using any individual representative creature belonging to that specific predatory tier as an exemplar.",
             correctFeedbackRu: "Отлично! Артикль 'an' излагает открытое экологическое правило, используя любого отдельного репрезентативного представителя, принадлежащего к этому конкретному хищному ярусу, в качестве образца.",
@@ -3072,7 +3072,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["survive", "to", "forest", "frost", "adapted", "coniferous", "is", "a", "cyclical"],
+            words: ["survive", "to", "forest", "frost.", "adapted", "coniferous", "is", "a", "cyclical"],
             correctAnswer: "A coniferous forest is adapted to survive cyclical frost.",
             correctFeedback: "Perfect! The indefinite article 'a' introduces a generic eco-environmental classification, denoting that any forest of this biome type possesses these adaptive traits.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' вводит общую эколого-географическую классификацию, означая, что любой лес этого типа биома обладает данными адаптивными признаками.",
@@ -3082,7 +3082,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["animal", "proteins", "feline", "metabolism", "possesses", "a", "fine-tuned", "healthy", "for"],
+            words: ["animal", "proteins.", "feline", "metabolism", "possesses", "a", "fine-tuned", "healthy", "for"],
             correctAnswer: "A healthy feline possesses metabolism fine-tuned for animal proteins.",
             correctFeedback: "Perfect! The indefinite marker 'a' initializes an exemplar generalization, meaning 'any single representative specimen of a healthy feline' will display this biological setup.",
             correctFeedbackRu: "Отлично! Неопределенный маркер 'a' инициализирует обобщение по образцу, означая, что 'любой отдельный репрезентативный экземпляр здорового кошачьего' проявит данную биологическую структуру.",
@@ -3092,7 +3092,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page2
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["individual", "temporary", "unemployed", "requires", "liquidity", "an", "injections"],
+            words: ["individual", "temporary", "unemployed", "requires", "liquidity", "an", "injections."],
             correctAnswer: "An unemployed individual requires temporary liquidity injections.",
             correctFeedback: "Perfect! When the adjectival noun modifier 'unemployed' is bound to the singular count noun 'individual', it functions as an exemplar requiring the indefinite article 'an'.",
             correctFeedbackRu: "Отлично! Когда определительное прилагательное 'unemployed' связано с исчисляемым существительным в единственном числе 'individual', оно функционирует как образец, требующий неопределенного артикля 'an'.",
@@ -3111,7 +3111,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["centralized", "maintain", "apparatus", "French", "administrative", "a", "the"],
+            words: ["centralized", "maintain", "apparatus.", "French", "administrative", "a", "the"],
             correctAnswer: "The French maintain a centralized administrative apparatus.",
             correctFeedback: "Perfect! Pluralized nationality adjectives ending in '-ch' require the definite article 'the' to generalize the entire population as a collective civic entity, matching the plural verb 'maintain'.",
             correctFeedbackRu: "Отлично! Прилагательные национальности во множественном числе, оканчивающиеся на '-ch', требуют определенного артикля 'the' для обобщения всего населения как коллективного гражданского целого, сочетаясь с глаголом во множественном числе 'maintain'.",
@@ -3121,7 +3121,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["disproportionate", "middle", "bears", "tax", "class", "the", "burdens"],
+            words: ["disproportionate", "middle", "bears", "tax", "class", "the", "burdens."],
             correctAnswer: "The middle class bears disproportionate tax burdens.",
             correctFeedback: "Perfect! Specific socio-economic layers and demographic strata ('the middle class') require the definite article 'the' when generalized as monolithic structural blocks in formal economics.",
             correctFeedbackRu: "Отлично! Конкретные социально-экономические слои и демографические страты ('the middle class') требуют определенного артикля 'the' при обобщении в качестве монолитных структурных блоков в формальной экономике.",
@@ -3131,7 +3131,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["access", "possess", "wealthy", "the", "regulatory", "loopholes", "to", "greater"],
+            words: ["access", "possess", "wealthy", "the", "regulatory", "loopholes.", "to", "greater"],
             correctAnswer: "The wealthy possess greater access to regulatory loopholes.",
             correctFeedback: "Perfect! Nominalized descriptive adjectives representing an entire socio-economic class or demographic layer ('the wealthy') require the definite article 'the' and take a plural verb ('possess').",
             correctFeedbackRu: "Отлично! Субстантивированные описательные прилагательные, представляющие весь социально-экономический класс или демографический слой ('the wealthy'), требуют определенного артикля 'the' и сочетаются с глаголом во множественном числе ('possess').",
@@ -3141,7 +3141,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["articles", "broad", "Swedes", "omit", "in", "generalizations"],
+            words: ["articles", "broad", "Swedes", "omit", "in", "generalizations."],
             correctAnswer: "Swedes omit articles in broad generalizations.",
             correctFeedback: "Perfect! Plural nationality nouns ending in '-s' ('Swedes') take the zero article when making unrestricted sociological generalizations, unlike adjectival nationality forms.",
             correctFeedbackRu: "Отлично! Существительные национальности во множественном числе, оканчивающиеся на '-s' ('Swedes'), принимают нулевой артикль при создании неограниченных социологических обобщений, в отличие от форм прилагательных национальности.",
@@ -3151,7 +3151,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["critiques", "intelligentsia", "the", "formulates", "structural", "governance", "against"],
+            words: ["critiques", "intelligentsia", "the", "formulates", "structural", "governance.", "against"],
             correctAnswer: "The intelligentsia formulates structural critiques against governance.",
             correctFeedback: "Perfect! Collective intellectual or cultural strata evaluated as a unified historical entity ('the intelligentsia') demand the definite article 'the' to maintain morphosyntactic precision.",
             correctFeedbackRu: "Отлично! Собирательные интеллектуальные или культурные слои, оцениваемые как единый исторический объект ('the intelligentsia'), требуют определенного артикля 'the' для сохранения морфосинтаксической точности.",
@@ -3161,7 +3161,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["traditional", "social", "capital", "elderly", "retain", "the", "in", "setups"],
+            words: ["traditional", "social", "capital", "elderly", "retain", "the", "in", "setups."],
             correctAnswer: "The elderly retain social capital in traditional setups.",
             correctFeedback: "Perfect! The nominalized age adjective 'the elderly' operates as a collective generic plural subject, requiring the definite determiner and matching the bare plural verb 'retain'.",
             correctFeedbackRu: "Отлично! Субстантивированное прилагательное возраста 'the elderly' выступает в роли собирательного обобщенного подлежащего во множественном числе, требуя определенного детерминатива и сочетаясь с чистым глаголом множественного числа 'retain'.",
@@ -3171,7 +3171,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["software", "of", "young", "early", "adopters", "are", "disruptive", "the", "platforms"],
+            words: ["software", "of", "young", "early", "adopters", "are", "disruptive", "the", "platforms."],
             correctAnswer: "The young are early adopters of disruptive software platforms.",
             correctFeedback: "Perfect! Class-defining adjectives acting as collective human plural entities ('the young') are systematically introduced by the definite determiner 'the' and require the plural verb 'are'.",
             correctFeedbackRu: "Отлично! Определяющие класс прилагательные, выступающие в роли собирательных человеческих объектов во множественном числе ('the young'), систематически вводятся определенным детерминативом 'the' и требуют глагола во множественном числе 'are'.",
@@ -3181,7 +3181,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["unemployed", "temporary", "liquidity", "require", "injections", "the"],
+            words: ["unemployed", "temporary", "liquidity", "require", "injections.", "the"],
             correctAnswer: "The unemployed require temporary liquidity injections.",
             correctFeedback: "Perfect! The adjectival nominalization 'the unemployed' functions as a generic plural subject denoting the entire socio-demographic layer under macroeconomic evaluation.",
             correctFeedbackRu: "Отлично! Субстантивированное прилагательное 'the unemployed' функционирует как обобщенное подлежащее во множественном числе, обозначая весь социально-демографический слой, находящийся под макроэкономической оценкой.",
@@ -3191,7 +3191,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["codes", "Romans", "ancient", "constructed", "complex", "legal"],
+            words: ["codes.", "Romans", "ancient", "constructed", "complex", "legal"],
             correctAnswer: "Ancient Romans constructed complex legal codes.",
             correctFeedback: "Perfect! Plural proper nouns representing historical civilizations or ancient populations ('Ancient Romans') take a zero article layout when generalized broadly as macro historical actors.",
             correctFeedbackRu: "Отлично! Имена собственные во множественном числе, представляющие исторические цивилизации или древние популяции ('Ancient Romans'), принимают структуру нулевого артикля при широком обобщении в качестве макроисторических акторов.",
@@ -3201,7 +3201,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page3
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["solidarity", "class", "working", "develops", "the", "mutual", "during", "recessions"],
+            words: ["solidarity", "class", "working", "develops", "the", "mutual", "during", "recessions."],
             correctAnswer: "The working class develops mutual solidarity during recessions.",
             correctFeedback: "Perfect! Defined historical labor strata evaluated as a uniform systemic agent ('the working class') require the definite article 'the' and grammatically control a singular verb ('develops').",
             correctFeedbackRu: "Отлично! Определенные исторические трудовые слои, оцениваемые как единый системный агент ('the working class'), требуют определенного артикля 'the' и грамматически управляют глаголом в единственном числе ('develops').",
@@ -3220,7 +3220,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["orchid", "adaptations", "exhibits", "morphological", "the", "extraordinary"],
+            words: ["orchid", "adaptations.", "exhibits", "morphological", "the", "extraordinary"],
             correctAnswer: "The orchid exhibits extraordinary morphological adaptations.",
             correctFeedback: "Perfect! The definite article 'the' combined with a singular countable plant noun ('the orchid') successfully synthesizes the entire species into a generic singular archetype in scientific prose.",
             correctFeedbackRu: "Отлично! Определенный артикль 'the' в сочетании с исчисляемым существительным растения в единственном числе ('the orchid') успешно синтезирует весь вид в обобщенный архетип единственного числа в научной прозе.",
@@ -3230,7 +3230,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["honeybees", "cross-pollinating", "percentage", "a", "responsible", "are", "vast", "for"],
+            words: ["honeybees", "cross-pollinating", "percentage.", "a", "responsible", "are", "vast", "for"],
             correctAnswer: "Honeybees are responsible for cross-pollinating a vast percentage.",
             correctFeedback: "Perfect! Plural countable entomological entities take the zero article 'Ø' when their global environmental function or biological traits are summarized broadly.",
             correctFeedbackRu: "Отлично! Исчисляемые энтомологические объекты во множественном числе принимают нулевой артикль 'Ø', когда в широком смысле суммируется их глобальная экологическая функция или биологические признаки.",
@@ -3240,7 +3240,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["falcon", "diving", "the", "achieves", "speeds", "peregrine", "extraordinary"],
+            words: ["falcon", "diving", "the", "achieves", "speeds.", "peregrine", "extraordinary"],
             correctAnswer: "The peregrine falcon achieves extraordinary diving speeds.",
             correctFeedback: "Perfect! Evaluating a singular avian type as an evolutionary benchmark within zoology mandates the definite generic layout ('the' + singular noun).",
             correctFeedbackRu: "Отлично! Оценка конкретного вида птиц в единственном числе как эволюционного критерия в зоологии требует определенной обобщающей структуры ('the' + существительное в ед. ч.).",
@@ -3250,7 +3250,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["problem-solving", "cephalopods", "intelligence", "rare", "demonstrate"],
+            words: ["problem-solving", "cephalopods", "intelligence.", "rare", "demonstrate"],
             correctAnswer: "Cephalopods demonstrate rare problem-solving intelligence.",
             correctFeedback: "Perfect! Making broad neuro-biological assertions about an entire marine class in the plural format ('cephalopods') requires a bare zero article layout in academic writing.",
             correctFeedbackRu: "Отлично! Выдвижение широких нейробиологических утверждений обо всем морском классе во множественном числе ('cephalopods') требует чистого нулевого артикля в академическом письме.",
@@ -3260,7 +3260,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["whale", "largest", "the", "is", "animal", "blue", "the"],
+            words: ["whale", "largest", "the", "is", "animal.", "blue", "the"],
             correctAnswer: "The blue whale is the largest animal.",
             correctFeedback: "Perfect! High-level scientific taxonomy utilizes 'the' + singular countable noun ('the blue whale') to generalize an entire animal species as an abstract concept.",
             correctFeedbackRu: "Отлично! Высокоуровневая научная таксономия использует 'the' + исчисляемое существительное в единственном числе ('the blue whale') для обобщения всего вида животного как абстрактного понятия.",
@@ -3270,7 +3270,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["acoustic", "evolved", "cetaceans", "have", "complex", "patterns"],
+            words: ["acoustic", "evolved", "cetaceans", "have", "complex", "patterns."],
             correctAnswer: "Cetaceans have evolved complex acoustic patterns.",
             correctFeedback: "Perfect! Biological orders, classes, and families stated in the plural format ('cetaceans') utilize the zero article to make universal scientific generalizations.",
             correctFeedbackRu: "Отлично! Биологические отряды, классы и семейства, изложенные во множественном числе ('cetaceans'), используют нулевой артикль для вывода универсальных научных обобщений.",
@@ -3280,7 +3280,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["mammal", "shared", "a", "physiological", "traits", "possesses"],
+            words: ["mammal", "shared", "a", "physiological", "traits.", "possesses"],
             correctAnswer: "A mammal possesses shared physiological traits.",
             correctFeedback: "Perfect! The indefinite article 'a' initializes an exemplar framework here, meaning 'any random individual creature that qualifies as a mammal' must display these baseline traits.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' инициализирует здесь структуру образца, означая, что 'любое случайное индивидуальное существо, квалифицируемое как млекопитающее', должно проявлять эти базовые признаки.",
@@ -3290,7 +3290,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["ambiguous", "viruses", "positions", "taxonomic", "occupy", "highly"],
+            words: ["ambiguous", "viruses", "positions.", "taxonomic", "occupy", "highly"],
             correctAnswer: "Viruses occupy highly ambiguous taxonomic positions.",
             correctFeedback: "Perfect! Plural countable microorganisms and biological agents ('viruses') utilize the zero article when making comprehensive generic statements regarding their classification.",
             correctFeedbackRu: "Отлично! Исчисляемые микроорганизмы и биологические агенты во множественном числе ('viruses') используют нулевой артикль при создании комплексных обобщающих утверждений относительно их классификации.",
@@ -3300,7 +3300,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["complex", "reptiles", "mechanisms", "thermoregulatory", "lack", "internal"],
+            words: ["complex", "reptiles", "mechanisms.", "thermoregulatory", "lack", "internal"],
             correctAnswer: "Reptiles lack complex internal thermoregulatory mechanisms.",
             correctFeedback: "Perfect! Universal physiological claims about an entire animal group use the bare plural configuration ('reptiles') without determiners to represent an open class generalization.",
             correctFeedbackRu: "Отлично! Универсальные физиологические утверждения обо всей группе животных используют чистую форму множественного числа ('reptiles') без определителей для представления открытого обобщения класса.",
@@ -3310,7 +3310,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page4
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["mammals", "aquatic", "thick", "insulation", "blubber", "require", "for"],
+            words: ["mammals", "aquatic", "thick", "insulation.", "blubber", "require", "for"],
             correctAnswer: "Aquatic mammals require thick blubber for insulation.",
             correctFeedback: "Perfect! Modified plural countable nouns ('aquatic mammals') structurally drop articles when generalized globally as an open ecological class.",
             correctFeedbackRu: "Отлично! Модифицированные исчисляемые существительные во множественном числе ('aquatic mammals') структурно сбрасывают артикли при глобальном обобщении как открытый экологический класс.",
@@ -3329,7 +3329,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["combustion", "internal", "engines", "urban", "concentrations", "carbon", "produce"],
+            words: ["combustion", "internal", "engines", "urban", "concentrations.", "carbon", "produce"],
             correctAnswer: "Internal combustion engines produce urban carbon concentrations.",
             correctFeedback: "Perfect! Plural countable mechanical objects and industrial assets ('internal combustion engines') take a zero article layout when their broad operational output is analyzed.",
             correctFeedbackRu: "Отлично! Исчисляемые механические объекты и промышленные активы во множественном числе ('internal combustion engines') принимают структуру нулевого артикля, когда анализируется их общая производительность.",
@@ -3339,7 +3339,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["infrastructure", "parks", "public", "essential", "constitute", "civic"],
+            words: ["infrastructure.", "parks", "public", "essential", "constitute", "civic"],
             correctAnswer: "Public parks constitute essential civic infrastructure.",
             correctFeedback: "Perfect! Plural countable spatial or municipal structures ('public parks') take a zero article when making unrestricted, universal assertions about their civic utility.",
             correctFeedbackRu: "Отлично! Исчисляемые пространственные или муниципальные структуры во множественном числе ('public parks') принимают нулевой артикль при создании неограниченных, универсальных утверждений об их общественной полезности.",
@@ -3349,7 +3349,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["engagement", "institutions", "democratic", "continuous", "civic", "require"],
+            words: ["engagement.", "institutions", "democratic", "continuous", "civic", "require"],
             correctAnswer: "Democratic institutions require continuous civic engagement.",
             correctFeedback: "Perfect! Plural countable political or systemic concepts ('democratic institutions') drop determiners completely when evaluated as a global class of governance mechanisms.",
             correctFeedbackRu: "Отлично! Исчисляемые политические или системные концепты ('democratic institutions') полностью сбрасывают определители, когда они оцениваются как глобальный класс механизмов управления.",
@@ -3359,7 +3359,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["atypical", "goods", "luxury", "demand", "curves", "exhibit"],
+            words: ["atypical", "goods", "luxury", "demand", "curves.", "exhibit"],
             correctAnswer: "Luxury goods exhibit atypical demand curves.",
             correctFeedback: "Perfect! Plural countable commercial segments and commodity designations ('luxury goods') drop articles entirely when analyzed as an open market category in economics.",
             correctFeedbackRu: "Отлично! Исчисляемые коммерческие сегменты и товарные обозначения во множественном числе ('luxury goods') полностью опускают артикли, когда они анализируются как открытая рыночная категория в экономике.",
@@ -3369,7 +3369,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["vehicles", "electric", "surges", "market", "exponential", "experience"],
+            words: ["vehicles", "electric", "surges.", "market", "exponential", "experience"],
             correctAnswer: "Electric vehicles experience exponential market surges.",
             correctFeedback: "Perfect! When a plural countable automotive category ('electric vehicles') is generalized to describe macro industry trends, it operates under the zero article rule.",
             correctFeedbackRu: "Отлично! Когда исчисляемая автомобильная категория во множественном числе ('electric vehicles') обобщается для описания макроэкономических тенденций отрасли, она работает по правилу нулевого артикля.",
@@ -3379,7 +3379,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["subcultures", "modern", "traditional", "nodes", "digital", "bypass", "gatekeepers"],
+            words: ["Modern", "subcultures", "bypass", "traditional", "digital", "nodes."],
             correctAnswer: "Modern subcultures bypass traditional digital nodes.",
             correctFeedback: "Perfect! Plural countable social phenomena and human collectives ('modern subcultures') take a zero article when making open generalizations about their structural behaviors.",
             correctFeedbackRu: "Отлично! Исчисляемые социальные явления и человеческие коллективы во множественном числе ('modern subcultures') принимают нулевой артикль при создании открытых обобщений об их структурном поведении.",
@@ -3389,7 +3389,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["mergers", "corporate", "synergies", "fail", "structural", "achieve", "to"],
+            words: ["mergers", "corporate", "synergies.", "fail", "structural", "achieve", "to"],
             correctAnswer: "Corporate mergers fail to achieve structural synergies.",
             correctFeedback: "Perfect! Plural business processes and economic events ('corporate mergers') omit determiners entirely when corporate theory evaluates their systemic failure rates.",
             correctFeedbackRu: "Отлично! Бизнес-процессы и экономические события во множественном числе ('corporate mergers') полностью опускают определители, когда корпоративная теория оценивает показатели их системных неудач.",
@@ -3399,7 +3399,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["computers", "quantum", "asymmetric", "threaten", "standards", "encryption"],
+            words: ["computers", "quantum", "asymmetric", "threaten", "standards.", "encryption"],
             correctAnswer: "Quantum computers threaten asymmetric encryption standards.",
             correctFeedback: "Perfect! Pluralized emerging technological hardware categories ('quantum computers') drop articles completely when discussed as an open-ended future vector.",
             correctFeedbackRu: "Отлично! Категории развивающегося технологического оборудования во множественном числе ('quantum computers') полностью сбрасывают артикли, когда они обсуждаются как открытый будущий вектор.",
@@ -3409,7 +3409,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["banks", "central", "currencies", "fiat", "stabilize", "systemically"],
+            words: ["banks", "central", "currencies.", "fiat", "stabilize", "systemically"],
             correctAnswer: "Central banks systemically stabilize fiat currencies.",
             correctFeedback: "Perfect! Plural countable institutional entities ('central banks') take a zero article layout when making generalized assertions regarding their systemic economic powers.",
             correctFeedbackRu: "Отлично! Исчисляемые институциональные объекты во множественном числе ('central banks') принимают структуру нулевого артикля при создании обобщенных утверждений относительно их системных экономических полномочий.",
@@ -3419,7 +3419,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page5
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["cathedrals", "Gothic", "vertical", "volume", "maximized", "structural"],
+            words: ["cathedrals", "Gothic", "vertical", "volume.", "maximized", "structural"],
             correctAnswer: "Gothic cathedrals maximized vertical structural volume.",
             correctFeedback: "Perfect! Plural architectural typologies and historic building styles ('Gothic cathedrals') drop determiners when evaluated as an open historical category.",
             correctFeedbackRu: "Отлично! Архитектурные типологии и исторические стили зданий во множественном числе ('Gothic cathedrals') сбрасывают определители, когда они оцениваются как открытая историческая категория.",
@@ -3438,7 +3438,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["architectural", "safety", "design", "meticulous", "synthesis", "requires", "structural"],
+            words: ["Architectural", "design", "requires", "meticulous", "structural", "synthesis."],
             correctAnswer: "Architectural design requires meticulous structural synthesis.",
             correctFeedback: "Perfect! Uncountable professional disciplines, field names, and abstract practices ('architectural design') reject articles entirely when evaluated as broad human activities.",
             correctFeedbackRu: "Отлично! Неисчисляемые профессиональные дисциплины, названия областей и абстрактные практики ('architectural design') полностью отвергают артикли, когда они оцениваются как широкие сферы человеческой деятельности.",
@@ -3448,7 +3448,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["liberty", "human", "demands", "constant", "legal", "protection"],
+            words: ["liberty", "human", "demands", "constant", "legal", "protection."],
             correctAnswer: "Human liberty demands constant legal protection.",
             correctFeedback: "Perfect! Pure non-count philosophical or political abstractions ('human liberty') drop articles completely when stated as absolute universal conditions in formal texts.",
             correctFeedbackRu: "Отлично! Чистые неисчисляемые философские или политические абстракции ('human liberty') полностью сбрасывают артикли, когда они излагаются как абсолютные универсальные условия в формальных текстах.",
@@ -3458,7 +3458,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["micro-economic", "analysis", "behavioral", "provides", "granular", "data"],
+            words: ["micro-economic", "analysis", "behavioral", "provides", "granular", "data."],
             correctAnswer: "Micro-economic analysis provides granular behavioral data.",
             correctFeedback: "Perfect! Named sub-fields of academic research or scientific methodologies ('micro-economic analysis') operate as bare generic concepts and completely reject determiners.",
             correctFeedbackRu: "Отлично! Названные подразделы академических исследований или научных методологий ('micro-economic analysis') функционируют как чистые общие понятия и полностью отвергают определители.",
@@ -3468,7 +3468,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["knowledge", "human", "is", "dynamic", "a", "system"],
+            words: ["knowledge", "human", "is", "dynamic", "a", "system."],
             correctAnswer: "Human knowledge is a dynamic system.",
             correctFeedback: "Perfect! Mass abstract cognitive concepts ('human knowledge') operate under zero-article syntax when generalized at a high philosophical level, followed by the predicate phrase.",
             correctFeedbackRu: "Отлично! Массовые абстрактные когнитивные концепты ('human knowledge') работают в рамках синтаксиса нулевого артикля при обобщении на высоком философском уровне, сопровождаясь предикативным оборотом.",
@@ -3478,7 +3478,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["justice", "legal", "is", "an", "absolute", "ideal"],
+            words: ["justice", "legal", "is", "an", "absolute", "ideal."],
             correctAnswer: "Justice is an absolute legal ideal.",
             correctFeedback: "Perfect! Absolute jurisprudential virtues and legal abstractions ('justice') operate without determiners when evaluated as global systemic ideals.",
             correctFeedbackRu: "Отлично! Абсолютные юридические добродетели и правовые абстракции ('justice') функционируют без определителей, когда они оцениваются как глобальные системные идеалы.",
@@ -3488,7 +3488,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["development", "sustainable", "constitutes", "core", "governance", "metrics"],
+            words: ["development", "sustainable", "constitutes", "core", "governance", "metrics."],
             correctAnswer: "Sustainable development constitutes core governance metrics.",
             correctFeedback: "Perfect! Mass modern socio-political or socio-economic frameworks ('sustainable development') drop articles entirely when evaluated broad-scale as systemic concepts.",
             correctFeedbackRu: "Отлично! Массовые современные общественно-политические или социально-экономические концепции ('sustainable development') полностью сбрасывают артикли при широком обобщении как системные понятия.",
@@ -3498,7 +3498,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["space", "architectural", "manipulates", "emotional", "baselines", "human"],
+            words: ["space", "architectural", "manipulates", "emotional", "baselines.", "human"],
             correctAnswer: "Architectural space manipulates human emotional baselines.",
             correctFeedback: "Perfect! Abstract spatial categories and design domains ('architectural space') drop determiners when analyzed as an open, non-count conceptual dimension.",
             correctFeedbackRu: "Отлично! Абстрактные пространственные категории и сферы дизайна ('architectural space') сбрасывают определители, когда они анализируются как открытое неисчисляемое концептуальное измерение.",
@@ -3508,7 +3508,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["analysis", "historical", "reveals", "deeply", "entrenched", "dependencies"],
+            words: ["analysis", "historical", "reveals", "deeply", "entrenched", "dependencies."],
             correctAnswer: "Historical analysis reveals deeply entrenched dependencies.",
             correctFeedback: "Perfect! Universal academic methodologies and scientific disciplines ('historical analysis') take the zero article when generalized as an ongoing mode of human research.",
             correctFeedbackRu: "Отлично! Универсальные академические методологии и научные дисциплины ('historical analysis') принимают нулевой артикль, когда они обобщаются как непрерывный режим человеческих исследований.",
@@ -3518,7 +3518,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["density", "urban", "accelerates", "economic", "transaction", "velocity"],
+            words: ["density", "urban", "accelerates", "economic", "transaction", "velocity."],
             correctAnswer: "Urban density accelerates economic transaction velocity.",
             correctFeedback: "Perfect! Abstract demographic variables and non-count sociological terms ('urban density') operate under a zero-article rule when integrated into structural theses.",
             correctFeedbackRu: "Отлично! Абстрактные демографические переменные и неисчисляемые социологические термины ('urban density') работают по правилу нулевого артикля при интеграции в структурные тезисы.",
@@ -3528,7 +3528,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page6
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["engineering", "structural", "requires", "advanced", "algorithmic", "simulation"],
+            words: ["engineering", "structural", "requires", "advanced", "algorithmic", "simulation."],
             correctAnswer: "Structural engineering requires advanced algorithmic simulation.",
             correctFeedback: "Perfect! Highly specialized sub-disciplines of applied science ('structural engineering') completely reject determiners when their systemic requirements are summarized.",
             correctFeedbackRu: "Отлично! Высокоспециализированные подразделы прикладной науки ('structural engineering') полностью отвергают определители, когда суммируются их системные требования.",
@@ -3547,7 +3547,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["velocity", "of", "transmission", "pathogen's", "a", "is", "the", "critical"],
+            words: ["velocity", "of", "transmission", "pathogen's", "a", "is", "the", "critical."],
             correctAnswer: "The velocity of a pathogen's transmission is critical.",
             correctFeedback: "Perfect! The abstract noun 'velocity' is strictly bound and post-modified by the specific genitive phrase 'of a pathogen's transmission', which syntactically enforces the definite article 'the'.",
             correctFeedbackRu: "Отлично! Абстрактное существительное 'velocity' строго связано и ограничено последующим родительным оборотом 'of a pathogen's transmission', что синтаксически навязывает использование определенного артикля 'the'.",
@@ -3557,7 +3557,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["integrity", "architectural", "of", "skyscraper", "a", "depends", "the", "on", "foundations"],
+            words: ["integrity", "architectural", "of", "skyscraper", "a", "depends", "the", "on", "foundations."],
             correctAnswer: "The architectural integrity of a skyscraper depends on foundations.",
             correctFeedback: "Perfect! The definite article 'the' is mandatory because the abstract pre-modified noun phrase 'architectural integrity' is explicitly restricted by the genitive complement 'of a skyscraper'.",
             correctFeedbackRu: "Отлично! Определенный артикль 'the' обязателен, поскольку абстрактный комплекс существительного 'architectural integrity' явно ограничен родительным дополнением 'of a skyscraper'.",
@@ -3567,7 +3567,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["execution", "of", "surveys", "empirical", "requires", "the", "tight", "controls"],
+            words: ["execution", "of", "surveys", "empirical", "requires", "the", "tight", "controls."],
             correctAnswer: "The execution of empirical surveys requires tight controls.",
             correctFeedback: "Perfect! Nominalized process actions followed by an 'of' phrase describing a specific technical task ('the execution of empirical surveys') systematically require the definite article.",
             correctFeedbackRu: "Отлично! Отглагольные существительные процессов, за которыми следует оборот с 'of', описывающий конкретную техническую задачу ('the execution of empirical surveys'), систематически требуют определенного артикля.",
@@ -3577,7 +3577,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["evolution", "continuous", "of", "language", "is", "the", "dynamic"],
+            words: ["evolution", "continuous", "of", "language", "is", "the", "dynamic."],
             correctAnswer: "The continuous evolution of language is dynamic.",
             correctFeedback: "Perfect! Even though pre-modified by an adjective, the noun 'evolution' is structurally restricted by 'of language', locking it into a definite framework via 'the'.",
             correctFeedbackRu: "Отлично! Даже несмотря на наличие предварительного определения прилагательным, существительное 'evolution' структурно ограничено оборотом 'of language', что замыкает его в рамки определенности через 'the'.",
@@ -3587,7 +3587,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["perception", "of", "beauty", "aesthetic", "is", "the", "cross-modified"],
+            words: ["perception", "of", "beauty", "aesthetic", "is", "the", "cross-modified."],
             correctAnswer: "The perception of aesthetic beauty is cross-modified.",
             correctFeedback: "Perfect! The abstract noun 'perception' is grammatically defined and enclosed by the genitive phrase 'of aesthetic beauty', requiring definite determination via 'the'.",
             correctFeedbackRu: "Отлично! Абстрактное существительное 'perception' грамматически определено и ограничено родительской цепочкой 'of aesthetic beauty', требуя определенного выражения через 'the'.",
@@ -3597,7 +3597,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["stability", "ultimate", "of", "ecosystems", "financial", "requires", "the", "confidence"],
+            words: ["stability", "ultimate", "of", "ecosystems", "financial", "requires", "the", "confidence."],
             correctAnswer: "The ultimate stability of financial ecosystems requires confidence.",
             correctFeedback: "Perfect! Superlative adjectival pre-modifiers ('ultimate') combined with a restrictive post-modifying 'of' clause syntactically lock the noun into absolute definite determination.",
             correctFeedbackRu: "Отлично! Превосходная степень прилагательного-определения ('ultimate') в сочетании с ограничительным последующим оборотом с 'of' синтаксически замыкают существительное в рамки определенного выражения.",
@@ -3607,7 +3607,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["defense", "structural", "of", "data", "user", "relies", "the", "on", "complexity"],
+            words: ["defense", "structural", "of", "data", "user", "relies", "the", "on", "complexity."],
             correctAnswer: "The structural defense of user data relies on complexity.",
             correctFeedback: "Perfect! Bounded abstract operational terms post-modified by specific target concepts ('the structural defense of user data') command the definite generic marker.",
             correctFeedbackRu: "Отлично! Ограниченные абстрактные операционные термины, определяемые последующими целевыми концептами ('the structural defense of user data'), требуют определенного обобщающего маркера.",
@@ -3617,7 +3617,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["preservation", "historical", "of", "monuments", "requires", "the", "continuous", "allocations"],
+            words: ["preservation", "historical", "of", "monuments", "requires", "the", "continuous", "allocations."],
             correctAnswer: "The historical preservation of monuments requires continuous allocations.",
             correctFeedback: "Perfect! The complex nominalized action compound is structurally tied to its physical target by 'of monuments', which transforms the generic action into a definite syntax entity.",
             correctFeedbackRu: "Отлично! Сложный комплекс отглагольного существительного структурно привязан к своей физической цели оборотом 'of monuments', что превращает обобщенное действие в определенный синтаксический объект.",
@@ -3627,7 +3627,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["distribution", "spatial", "of", "hubs", "industrial", "impacts", "the", "development"],
+            words: ["distribution", "spatial", "of", "hubs", "industrial", "impacts", "the", "development."],
             correctAnswer: "The spatial distribution of industrial hubs impacts development.",
             correctFeedback: "Perfect! The geographic abstraction 'spatial distribution' is restricted by the exact phrase 'of industrial hubs', mandating absolute definite determination via 'the'.",
             correctFeedbackRu: "Отлично! Географическая абстракция 'spatial distribution' ограничена конкретным оборотом 'of industrial hubs', требуя абсолютного определенного выражения через 'the'.",
@@ -3637,7 +3637,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page7
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["efficiency", "thermodynamic", "of", "engines", "internal", "combustion", "is", "the", "regulated"],
+            words: ["efficiency", "thermodynamic", "of", "engines", "internal", "combustion", "is", "the", "regulated."],
             correctAnswer: "The thermodynamic efficiency of internal combustion engines is regulated.",
             correctFeedback: "Perfect! The highly complex engineering abstraction 'thermodynamic efficiency' is structurally bound by 'of internal combustion engines', locking it into the definite determiner 'the'.",
             correctFeedbackRu: "Отлично! Высокосложная инженерная абстракция 'thermodynamic efficiency' структурно ограничена оборотом 'of internal combustion engines', что замыкает её на определенном детерминативе 'the'.",
@@ -3656,7 +3656,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["investors", "institutional", "market", "liquid", "assets", "accumulate"],
+            words: ["investors", "institutional", "market", "liquid", "assets.", "accumulate"],
             correctAnswer: "Institutional investors accumulate liquid market assets.",
             correctFeedback: "Perfect! Plural countable financial agents ('institutional investors') require a bare zero article layout when making broad generalizations about their corporate market behavior.",
             correctFeedbackRu: "Отлично! Исчисляемые финансовые агенты во множественном числе ('institutional investors') требуют структуры без артикля при широком обобщении их корпоративного рыночного поведения.",
@@ -3666,7 +3666,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["jurisdictions", "sovereign", "enact", "stringent", "regulatory", "frameworks"],
+            words: ["jurisdictions", "sovereign", "enact", "stringent", "regulatory", "frameworks."],
             correctAnswer: "Sovereign jurisdictions enact stringent regulatory frameworks.",
             correctFeedback: "Perfect! Geopolitical entities expressed as modified plural nouns ('sovereign jurisdictions') reject articles completely when generalized as an open category in legal theory.",
             correctFeedbackRu: "Отлично! Геополитические объекты, выраженные измененными существительными во множественном числе ('sovereign jurisdictions'), полностью отвергают артикли при обобщении в качестве открытой категории в правовой теории.",
@@ -3676,7 +3676,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "violin", "orchestral", "demands", "rigorous", "training"],
+            words: ["the", "violin", "orchestral", "demands", "rigorous", "training."],
             correctAnswer: "The violin demands rigorous orchestral training.",
             correctFeedback: "Perfect! Musical instruments utilized as a singular generic archetype representing an entire artistic medium ('the violin') systematically command the definite article.",
             correctFeedbackRu: "Отлично! Музыкальные инструменты, используемые в качестве обобщенного архетипа единственного числа для представления всей художественной среды ('the violin'), систематически требуют определенного артикля.",
@@ -3686,7 +3686,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["monolithic", "corporations", "stifle", "decentralized", "technological", "innovation"],
+            words: ["monolithic", "corporations", "stifle", "decentralized", "technological", "innovation."],
             correctAnswer: "Monolithic corporations stifle decentralized technological innovation.",
             correctFeedback: "Perfect! Plural countable market entities take the zero article when their structural economic impact or systemic features are summarized broadly.",
             correctFeedbackRu: "Отлично! Исчисляемые рыночные объекты во множественном числе принимают нулевой артикль, когда их структурное экономическое влияние или системные особенности суммируются в широком смысле.",
@@ -3696,7 +3696,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["a", "state", "totalitarian", "suppresses", "independent", "journalistic", "inquiry"],
+            words: ["a", "state", "totalitarian", "suppresses", "independent", "journalistic", "inquiry."],
             correctAnswer: "A totalitarian state suppresses independent journalistic inquiry.",
             correctFeedback: "Perfect! The indefinite article 'a' establishes a diagnostic exemplar framework, meaning 'any random state that meets the criteria of being totalitarian' will execute this action.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' задает диагностическую структуру образца, означая, что 'любое случайное государство, отвечающее критериям тоталитарного', выполняет данное действие.",
@@ -3706,7 +3706,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["academic", "journals", "disseminate", "peer-reviewed", "scientific", "findings"],
+            words: ["academic", "journals", "disseminate", "peer-reviewed", "scientific", "findings."],
             correctAnswer: "Academic journals disseminate peer-reviewed scientific findings.",
             correctFeedback: "Perfect! Modified countable plural media items ('academic journals') drop determiners entirely when generalized as a broad functional class in research sectors.",
             correctFeedbackRu: "Отлично! Исчисляемые элементы медиа во множественном числе с определением ('academic journals') полностью опускают детерминативы при обобщении в качестве широкого функционального класса.",
@@ -3716,7 +3716,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "microscope", "transformed", "early", "biological", "research"],
+            words: ["the", "microscope", "transformed", "early", "biological", "research."],
             correctAnswer: "The microscope transformed early biological research.",
             correctFeedback: "Perfect! In technological and scientific history, an entire invention category is generalized using 'the' + singular noun to represent a technological paradigm shift.",
             correctFeedbackRu: "Отлично! В истории технологий и науки целая категория изобретений обобщается с помощью 'the' + существительное в единственном числе для представления технологического сдвига.",
@@ -3726,7 +3726,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["organic", "compounds", "exhibit", "diverse", "structural", "configurations"],
+            words: ["organic", "compounds", "exhibit", "diverse", "structural", "configurations."],
             correctAnswer: "Organic compounds exhibit diverse structural configurations.",
             correctFeedback: "Perfect! Chemical classifications stated in the plural format ('organic compounds') utilize the bare zero article to formulate universal scientific axioms.",
             correctFeedbackRu: "Отлично! Химические классификации, изложенные во множественном числе ('organic compounds'), используют чистый нулевой артикль для формулирования универсальных научных аксиом.",
@@ -3736,7 +3736,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["a", "contract", "legal", "requires", "mutual", "consensual", "obligations"],
+            words: ["a", "contract", "legal", "requires", "mutual", "consensual", "obligations."],
             correctAnswer: "A legal contract requires mutual consensual obligations.",
             correctFeedback: "Perfect! The article 'a' acts here as a definitive exemplar marker, asserting that any legal document qualifying as a contract must contain these criteria.",
             correctFeedbackRu: "Отлично! Артикль 'a' выступает здесь в роли дефинитивного маркера образца, утверждающего, что любой правовой документ, квалифицируемый как контракт, должен содержать эти критерии.",
@@ -3746,7 +3746,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page8
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["metropolitan", "areas", "generate", "substantial", "economic", "externalities"],
+            words: ["metropolitan", "areas", "generate", "substantial", "economic", "externalities."],
             correctAnswer: "Metropolitan areas generate substantial economic externalities.",
             correctFeedback: "Perfect! Plural spatial demographics ('metropolitan areas') drop articles completely when macroeconomic syntax tracks their general regional output.",
             correctFeedbackRu: "Отлично! Пространственно-демографические термины во множественном числе ('metropolitan areas') полностью сбрасывают артикли, когда макроэкономический синтаксис отслеживает их общие региональные результаты.",
@@ -3765,7 +3765,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["linguistic", "theory", "evaluates", "abstract", "semantic", "structures"],
+            words: ["linguistic", "theory", "evaluates", "abstract", "semantic", "structures."],
             correctAnswer: "Linguistic theory evaluates abstract semantic structures.",
             correctFeedback: "Perfect! Theoretical disciplines and named academic sub-fields ('linguistic theory') act as bare generic concepts and strictly reject determiners.",
             correctFeedbackRu: "Отлично! Теоретические дисциплины и названные академические подразделы ('linguistic theory') выступают как чистые общие понятия и строго отвергают детерминативы.",
@@ -3775,7 +3775,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["raw", "data", "fuels", "modern", "algorithmic", "analytics"],
+            words: ["raw", "data", "fuels", "modern", "algorithmic", "analytics."],
             correctAnswer: "Raw data fuels modern algorithmic analytics.",
             correctFeedback: "Perfect! Mass non-count corporate resources or technical abstractions ('raw data') operate under zero-article syntax when evaluated at a broad systemic level.",
             correctFeedbackRu: "Отлично! Массовые неисчисляемые корпоративные ресурсы или технические абстракции ('raw data') работают в рамках синтаксиса нулевого артикля при оценке на широком системном уровне.",
@@ -3785,7 +3785,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["corporate", "governance", "demands", "absolute", "financial", "transparency"],
+            words: ["corporate", "governance", "demands", "absolute", "financial", "transparency."],
             correctAnswer: "Corporate governance demands absolute financial transparency.",
             correctFeedback: "Perfect! Institutional abstractions and non-count administrative practices ('corporate governance') drop articles entirely when stated as broad structural concepts.",
             correctFeedbackRu: "Отлично! Институциональные абстракции и неисчисляемые административные практики ('corporate governance') полностью сбрасывают артикли, когда они излагаются как широкие структурные понятия.",
@@ -3795,7 +3795,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["empirical", "evidence", "validates", "theoretical", "physics", "models"],
+            words: ["empirical", "evidence", "validates", "theoretical", "physics", "models."],
             correctAnswer: "Empirical evidence validates theoretical physics models.",
             correctFeedback: "Perfect! Abstract mass nouns functioning as epistemological core metrics ('empirical evidence') require a zero article layout to preserve universal scope.",
             correctFeedbackRu: "Отлично! Абстрактные вещественные существительные, функционирующие как основные эпистемологические показатели ('empirical evidence'), требуют нулевого артикля для сохранения универсального масштаба.",
@@ -3805,7 +3805,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["cognitive", "psychology", "investigates", "human", "information", "processing"],
+            words: ["cognitive", "psychology", "investigates", "human", "information", "processing."],
             correctAnswer: "Cognitive psychology investigates human information processing.",
             correctFeedback: "Perfect! Named branches of social and natural sciences ('cognitive psychology') operate as open generic domains and completely reject modifiers or articles.",
             correctFeedbackRu: "Отлично! Названные отрасли социальных и естественных наук ('cognitive psychology') функционируют как открытые общие области и полностью отвергают модификаторы или артикли.",
@@ -3815,7 +3815,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["international", "law", "regulates", "trans-national", "commercial", "disputes"],
+            words: ["international", "law", "regulates", "trans-national", "commercial", "disputes."],
             correctAnswer: "International law regulates trans-national commercial disputes.",
             correctFeedback: "Perfect! Legal sub-systems and comprehensive jurisprudential domains ('international law') drop articles entirely when evaluated broad-scale as a regulatory medium.",
             correctFeedbackRu: "Отлично! Правовые подсистемы и комплексные юридические области ('international law') полностью сбрасывают артикли при широком анализе в качестве регулятивной среды.",
@@ -3825,7 +3825,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["strategic", "management", "optimizes", "institutional", "resource", "allocations"],
+            words: ["strategic", "management", "optimizes", "institutional", "resource", "allocations."],
             correctAnswer: "Strategic management optimizes institutional resource allocations.",
             correctFeedback: "Perfect! Uncountable corporate operational methods and professional systems ('strategic management') take the zero article when generalized as a business paradigm.",
             correctFeedbackRu: "Отлично! Неисчисляемые корпоративные операционные методы и профессиональные системы ('strategic management') принимают нулевой артикль при обобщении в качестве бизнес-парадигмы.",
@@ -3835,7 +3835,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["public", "policy", "shapes", "regional", "socio-economic", "landscapes"],
+            words: ["public", "policy", "shapes", "regional", "socio-economic", "landscapes."],
             correctAnswer: "Public policy shapes regional socio-economic landscapes.",
             correctFeedback: "Perfect! Mass socio-political administrative functions ('public policy') drop determiners when discussed as an ongoing, open generic macro-influence.",
             correctFeedbackRu: "Отлично! Массовые общественно-политические административные функции ('public policy') сбрасывают детерминативы, когда они обсуждаются как непрерывное открытое общее макросвойство.",
@@ -3845,7 +3845,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["macroeconomic", "theory", "assumes", "rational", "behavioral", "patterns"],
+            words: ["macroeconomic", "theory", "assumes", "rational", "behavioral", "patterns."],
             correctAnswer: "Macroeconomic theory assumes rational behavioral patterns.",
             correctFeedback: "Perfect! Named subsets of economic science function at an absolute level of abstraction, requiring a zero article configuration to retain their general scientific status.",
             correctFeedbackRu: "Отлично! Названные подразделы экономической науки функционируют на абсолютном уровне абстракции, требуя конфигурации с нулевым артиклем для сохранения своего общего научного статуса.",
@@ -3855,7 +3855,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page9
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["digital", "literacy", "accelerates", "professional", "workforce", "adaptation"],
+            words: ["digital", "literacy", "accelerates", "professional", "workforce", "adaptation."],
             correctAnswer: "Digital literacy accelerates professional workforce adaptation.",
             correctFeedback: "Perfect! Abstract educational metrics and modern non-count cognitive competencies ('digital literacy') omit articles completely when evaluated broad-scale.",
             correctFeedbackRu: "Отлично! Абстрактные образовательные показатели и современные неисчисляемые когнитивные компетенции ('digital literacy') полностью опускают артикли при широком анализе.",
@@ -3874,7 +3874,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "telescope", "expanded", "humanity's", "cosmological", "understanding"],
+            words: ["the", "telescope", "expanded", "humanity's", "cosmological", "understanding."],
             correctAnswer: "The telescope expanded humanity's cosmological understanding.",
             correctFeedback: "Perfect! Scientific instruments treated as paradigm-defining inventions ('the telescope') require the definite article when generalized as a singular technological archetype that changed human knowledge.",
             correctFeedbackRu: "Отлично! Научные инструменты, рассматриваемые как парадигмообразующие изобретения ('the telescope'), требуют определенного артикля при обобщении в качестве единственного в своем роде технологического архетипа, изменившего человеческое знание.",
@@ -3884,7 +3884,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["neural", "networks", "simulate", "distributed", "cognitive", "processes"],
+            words: ["neural", "networks", "simulate", "distributed", "cognitive", "processes."],
             correctAnswer: "Neural networks simulate distributed cognitive processes.",
             correctFeedback: "Perfect! Plural computational architecture types ('neural networks') take the zero article when stating broad technical capabilities as universal scientific generalizations.",
             correctFeedbackRu: "Отлично! Типы вычислительной архитектуры во множественном числе ('neural networks') принимают нулевой артикль при изложении широких технических возможностей в виде универсальных научных обобщений.",
@@ -3894,7 +3894,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["a", "bureaucratic", "system", "filters", "institutional", "decision-making"],
+            words: ["a", "bureaucratic", "system", "filters", "institutional", "decision-making."],
             correctAnswer: "A bureaucratic system filters institutional decision-making.",
             correctFeedback: "Perfect! The indefinite article 'a' introduces a singular representative exemplar, asserting that any entity classifiable as a bureaucratic system will exhibit this filtering function.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' вводит типичного представителя класса в единственном числе, утверждая, что любая организация, квалифицируемая как бюрократическая система, будет выполнять данную функцию фильтрации.",
@@ -3904,7 +3904,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["political", "philosophy", "examines", "normative", "foundations", "of", "authority"],
+            words: ["political", "philosophy", "examines", "normative", "foundations", "of", "authority."],
             correctAnswer: "Political philosophy examines normative foundations of authority.",
             correctFeedback: "Perfect! Named branches of theoretical inquiry ('political philosophy') operate as bare uncountable generics and reject all determiners when making broad disciplinary claims.",
             correctFeedbackRu: "Отлично! Названные отрасли теоретических исследований ('political philosophy') функционируют как чистые неисчисляемые обобщения и отвергают все детерминативы при формулировании широких дисциплинарных утверждений.",
@@ -3914,7 +3914,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["transparency", "fiscal", "of", "institutions", "public", "builds", "the", "trust"],
+            words: ["transparency", "fiscal", "of", "institutions", "public", "builds", "the", "trust."],
             correctAnswer: "The fiscal transparency of public institutions builds trust.",
             correctFeedback: "Perfect! The abstract governance concept 'fiscal transparency' is post-modified and restricted by 'of public institutions', which syntactically obligates the definite article 'the'.",
             correctFeedbackRu: "Отлично! Абстрактная концепция управления 'fiscal transparency' ограничена последующим оборотом 'of public institutions', что синтаксически обязывает использовать определенный артикль 'the'.",
@@ -3924,7 +3924,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "piano", "bridges", "classical", "and", "contemporary", "traditions"],
+            words: ["the", "piano", "bridges", "classical", "and", "contemporary", "traditions."],
             correctAnswer: "The piano bridges classical and contemporary traditions.",
             correctFeedback: "Perfect! Musical instruments functioning as singular cultural archetypes ('the piano') require the definite article when the statement applies universally to that instrument as an artistic form.",
             correctFeedbackRu: "Отлично! Музыкальные инструменты, функционирующие как единственные культурные архетипы ('the piano'), требуют определенного артикля, когда утверждение универсально применяется к данному инструменту как виду искусства.",
@@ -3934,7 +3934,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["venture", "capitalists", "finance", "high-risk", "disruptive", "ventures"],
+            words: ["venture", "capitalists", "finance", "high-risk", "disruptive", "ventures."],
             correctAnswer: "Venture capitalists finance high-risk disruptive ventures.",
             correctFeedback: "Perfect! Modified plural professional agent nouns ('venture capitalists') use the bare zero article when their characteristic economic behavior is stated as a universal class-level generalization.",
             correctFeedbackRu: "Отлично! Профессиональные агенты во множественном числе с определением ('venture capitalists') используют нулевой артикль, когда их характерное экономическое поведение излагается как универсальное обобщение на уровне класса.",
@@ -3944,7 +3944,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["resilience", "adaptive", "of", "ecosystems", "marine", "is", "the", "measurable"],
+            words: ["resilience", "adaptive", "of", "ecosystems", "marine", "is", "the", "measurable."],
             correctAnswer: "The adaptive resilience of marine ecosystems is measurable.",
             correctFeedback: "Perfect! The compound abstract attribute 'adaptive resilience' is definitized by the restrictive post-modifier 'of marine ecosystems', requiring the definite article 'the' to mark this bounded concept.",
             correctFeedbackRu: "Отлично! Составное абстрактное свойство 'adaptive resilience' определяется ограничительным последующим оборотом 'of marine ecosystems', требуя определенного артикля 'the' для обозначения этого ограниченного понятия.",
@@ -3954,7 +3954,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["a", "democratic", "constitution", "enshrines", "fundamental", "civil", "liberties"],
+            words: ["a", "democratic", "constitution", "enshrines", "fundamental", "civil", "liberties."],
             correctAnswer: "A democratic constitution enshrines fundamental civil liberties.",
             correctFeedback: "Perfect! The indefinite article 'a' functions here as a definitional exemplar marker — any document meeting the criteria of a democratic constitution will by definition contain these enshrined protections.",
             correctFeedbackRu: "Отлично! Неопределенный артикль 'a' функционирует здесь как маркер дефиниционного образца — любой документ, отвечающий критериям демократической конституции, по определению будет содержать эти закреплённые защиты.",
@@ -3964,7 +3964,7 @@ window.grammarExercises['articles']['using-articles-to-generalize-sentence-page1
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["computational", "linguistics", "bridges", "formal", "semantics", "and", "pragmatics"],
+            words: ["computational", "linguistics", "bridges", "formal", "semantics", "and", "pragmatics."],
             correctAnswer: "Computational linguistics bridges formal semantics and pragmatics.",
             correctFeedback: "Perfect! Named interdisciplinary academic fields ('computational linguistics') function as open uncountable generics, requiring the zero article to preserve their full disciplinary scope.",
             correctFeedbackRu: "Отлично! Именованные междисциплинарные академические области ('computational linguistics') функционируют как открытые неисчисляемые обобщения, требуя нулевого артикля для сохранения полного дисциплинарного охвата.",

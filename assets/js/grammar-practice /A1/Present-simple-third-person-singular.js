@@ -2894,7 +2894,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "listens", "to", "music", "every", "day"],
+            words: ["She", "listens", "to", "music", "every", "day."],
             correctAnswer: "She listens to music every day.",
             correctFeedback: "Excellent! 'She listens to music every day' is correct. Perfect third person singular with -s!",
             correctFeedbackRu: "Отлично! 'She listens to music every day' верно. Идеальное третье лицо единственного числа с -s!",
@@ -2904,7 +2904,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "often", "travels", "by", "train"],
+            words: ["He", "often", "travels", "by", "train."],
             correctAnswer: "He often travels by train.",
             correctFeedback: "Perfect! 'He often travels by train' is correct. Great third person form!",
             correctFeedbackRu: "Идеально! 'He often travels by train' верно. Отличная форма третьего лица!",
@@ -2914,7 +2914,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "happens", "every", "winter"],
+            words: ["It", "happens", "every", "winter."],
             correctAnswer: "It happens every winter.",
             correctFeedback: "Great! 'It happens every winter' is correct. Perfect use of 'it' with -s ending!",
             correctFeedbackRu: "Отлично! 'It happens every winter' верно. Идеальное использование 'it' с окончанием -s!",
@@ -2924,7 +2924,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "owns", "a", "beautiful", "garden"],
+            words: ["She", "owns", "a", "beautiful", "garden."],
             correctAnswer: "She owns a beautiful garden.",
             correctFeedback: "Excellent! 'She owns a beautiful garden' is correct. Perfect possession with third person!",
             correctFeedbackRu: "Отлично! 'She owns a beautiful garden' верно. Идеальное выражение принадлежности с третьим лицом!",
@@ -2934,7 +2934,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "understands", "the", "lesson", "well"],
+            words: ["He", "understands", "the", "lesson", "well."],
             correctAnswer: "He understands the lesson well.",
             correctFeedback: "Perfect! 'He understands the lesson well' is correct. Great academic sentence!",
             correctFeedbackRu: "Идеально! 'He understands the lesson well' верно. Отличное академическое предложение!",
@@ -2944,7 +2944,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "seems", "impossible", "sometimes"],
+            words: ["It", "seems", "impossible", "sometimes."],
             correctAnswer: "It seems impossible sometimes.",
             correctFeedback: "Great! 'It seems impossible sometimes' is correct. Perfect expression with 'it'!",
             correctFeedbackRu: "Отлично! 'It seems impossible sometimes' верно. Идеальное выражение с 'it'!",
@@ -2954,7 +2954,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "easily", "remembers", "important", "dates"],
+            words: ["She", "easily", "remembers", "important", "dates."],
             correctAnswer: "She easily remembers important dates.",
             correctFeedback: "Excellent! 'She easily remembers important dates' is correct. Perfect memory sentence!",
             correctFeedbackRu: "Отлично! 'She easily remembers important dates' верно. Идеальное предложение о памяти!",
@@ -2964,7 +2964,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "believes", "in", "hard", "work"],
+            words: ["He", "believes", "in", "hard", "work."],
             correctAnswer: "He believes in hard work.",
             correctFeedback: "Perfect! 'He believes in hard work' is correct. Great personal philosophy!",
             correctFeedbackRu: "Идеально! 'He believes in hard work' верно. Отличная личная философия!",
@@ -2974,7 +2974,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "requires", "patience", "and", "practice"],
+            words: ["It", "requires", "patience", "and", "practice."],
             correctAnswer: "It requires patience and practice.",
             correctFeedback: "Great! 'It requires patience and practice' is correct. Perfect advice sentence!",
             correctFeedbackRu: "Отлично! 'It requires patience and practice' верно. Идеальное предложение-совет!",
@@ -2984,7 +2984,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "always", "prefers", "quiet", "places"],
+            words: ["She", "always", "prefers", "quiet", "places."],
             correctAnswer: "She always prefers quiet places.",
             correctFeedback: "Excellent! 'She always prefers quiet places' is correct. Perfect preference sentence!",
             correctFeedbackRu: "Отлично! 'She always prefers quiet places' верно. Идеальное предложение о предпочтениях!",
@@ -3002,7 +3002,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "washes", "his", "car", "weekly"],
+            words: ["He", "washes", "his", "car", "weekly."],
             correctAnswer: "He washes his car weekly.",
             correctFeedback: "Excellent! 'He washes his car weekly' is correct. Perfect -sh verb with -es ending!",
             correctFeedbackRu: "Отлично! 'He washes his car weekly' верно. Идеальный глагол на -sh с окончанием -es!",
@@ -3012,7 +3012,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "watches", "cartoons", "on", "weekends"],
+            words: ["She", "watches", "cartoons", "on", "weekends."],
             correctAnswer: "She watches cartoons on weekends.",
             correctFeedback: "Perfect! 'She watches cartoons on weekends' is correct. Great -ch verb with -es!",
             correctFeedbackRu: "Идеально! 'She watches cartoons on weekends' верно. Отличный глагол на -ch с -es!",
@@ -3022,7 +3022,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "fixes", "computers", "professionally"],
+            words: ["He", "fixes", "computers", "professionally."],
             correctAnswer: "He fixes computers professionally.",
             correctFeedback: "Great! 'He fixes computers professionally' is correct. Perfect -x verb with -es ending!",
             correctFeedbackRu: "Отлично! 'He fixes computers professionally' верно. Идеальный глагол на -x с окончанием -es!",
@@ -3032,7 +3032,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "teaches", "science", "at", "university"],
+            words: ["She", "teaches", "science", "at", "university."],
             correctAnswer: "She teaches science at university.",
             correctFeedback: "Excellent! 'She teaches science at university' is correct. Perfect -ch verb form!",
             correctFeedbackRu: "Отлично! 'She teaches science at university' верно. Идеальная форма глагола на -ch!",
@@ -3042,7 +3042,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "crosses", "the", "street", "carefully"],
+            words: ["He", "crosses", "the", "street", "carefully."],
             correctAnswer: "He crosses the street carefully.",
             correctFeedback: "Perfect! 'He crosses the street carefully' is correct. Great -ss verb with -es!",
             correctFeedbackRu: "Идеально! 'He crosses the street carefully' верно. Отличный глагол на -ss с -es!",
@@ -3052,7 +3052,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "rushes", "to", "work", "mornings"],
+            words: ["She", "rushes", "to", "work", "mornings."],
             correctAnswer: "She rushes to work mornings.",
             correctFeedback: "Great! 'She rushes to work mornings' is correct. Perfect -sh verb with -es ending!",
             correctFeedbackRu: "Отлично! 'She rushes to work mornings' верно. Идеальный глагол на -sh с окончанием -es!",
@@ -3062,7 +3062,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "reaches", "the", "office", "early"],
+            words: ["He", "reaches", "the", "office", "early."],
             correctAnswer: "He reaches the office early.",
             correctFeedback: "Excellent! 'He reaches the office early' is correct. Perfect -ch verb form!",
             correctFeedbackRu: "Отлично! 'He reaches the office early' верно. Идеальная форма глагола на -ch!",
@@ -3072,7 +3072,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "relaxes", "after", "school", "every", "day"],
+            words: ["She", "relaxes", "after", "school", "every", "day."],
             correctAnswer: "She relaxes after school every day.",
             correctFeedback: "Perfect! 'She relaxes after school every day' is correct. Great -x verb with -es!",
             correctFeedbackRu: "Идеально! 'She relaxes after school every day' верно. Отличный глагол на -x с -es!",
@@ -3082,7 +3082,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "finishes", "his", "homework", "on", "time"],
+            words: ["He", "finishes", "his", "homework", "on", "time."],
             correctAnswer: "He finishes his homework on time.",
             correctFeedback: "Great! 'He finishes his homework on time' is correct. Perfect -sh verb with -es ending!",
             correctFeedbackRu: "Отлично! 'He finishes his homework on time' верно. Идеальный глагол на -sh с окончанием -es!",
@@ -3092,7 +3092,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "searches", "for", "her", "keys"],
+            words: ["She", "searches", "for", "her", "keys."],
             correctAnswer: "She searches for her keys.",
             correctFeedback: "Excellent! 'She searches for her keys' is correct. Perfect -ch verb form!",
             correctFeedbackRu: "Отлично! 'She searches for her keys' верно. Идеальная форма глагола на -ch!",
@@ -3110,7 +3110,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "studies", "chemistry", "at", "college"],
+            words: ["She", "studies", "chemistry", "at", "college."],
             correctAnswer: "She studies chemistry at college.",
             correctFeedback: "Excellent! 'She studies chemistry at college' is correct. Perfect consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She studies chemistry at college' верно. Идеальное согласная + y становится 'ies'!",
@@ -3120,7 +3120,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "hurries", "to", "meetings", "always"],
+            words: ["He", "hurries", "to", "meetings", "always."],
             correctAnswer: "He hurries to meetings always.",
             correctFeedback: "Perfect! 'He hurries to meetings always' is correct. Great consonant + y rule!",
             correctFeedbackRu: "Идеально! 'He hurries to meetings always' верно. Отличное правило согласная + y!",
@@ -3130,7 +3130,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "relies", "on", "public", "transport"],
+            words: ["She", "relies", "on", "public", "transport."],
             correctAnswer: "She relies on public transport.",
             correctFeedback: "Great! 'She relies on public transport' is correct. Perfect consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She relies on public transport' верно. Идеальное согласная + y становится 'ies'!",
@@ -3140,7 +3140,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "tries", "new", "recipes", "frequently"],
+            words: ["He", "tries", "new", "recipes", "frequently."],
             correctAnswer: "He tries new recipes frequently.",
             correctFeedback: "Excellent! 'He tries new recipes frequently' is correct. Perfect consonant + y rule!",
             correctFeedbackRu: "Отлично! 'He tries new recipes frequently' верно. Идеальное правило согласная + y!",
@@ -3150,7 +3150,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "copies", "important", "documents", "carefully"],
+            words: ["She", "copies", "important", "documents", "carefully."],
             correctAnswer: "She copies important documents carefully.",
             correctFeedback: "Perfect! 'She copies important documents carefully' is correct. Great consonant + y becomes 'ies'!",
             correctFeedbackRu: "Идеально! 'She copies important documents carefully' верно. Отличное согласная + y становится 'ies'!",
@@ -3160,7 +3160,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "worries", "about", "his", "future"],
+            words: ["He", "worries", "about", "his", "future."],
             correctAnswer: "He worries about his future.",
             correctFeedback: "Great! 'He worries about his future' is correct. Perfect consonant + y rule!",
             correctFeedbackRu: "Отлично! 'He worries about his future' верно. Идеальное правило согласная + y!",
@@ -3170,7 +3170,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "applies", "for", "a", "new", "job"],
+            words: ["She", "applies", "for", "a", "new", "job."],
             correctAnswer: "She applies for a new job.",
             correctFeedback: "Excellent! 'She applies for a new job' is correct. Perfect consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She applies for a new job' верно. Идеальное согласная + y становится 'ies'!",
@@ -3180,7 +3180,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "carries", "heavy", "bags", "easily"],
+            words: ["He", "carries", "heavy", "bags", "easily."],
             correctAnswer: "He carries heavy bags easily.",
             correctFeedback: "Perfect! 'He carries heavy bags easily' is correct. Great consonant + y rule!",
             correctFeedbackRu: "Идеально! 'He carries heavy bags easily' верно. Отличное правило согласная + y!",
@@ -3190,7 +3190,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "marries", "a", "kind", "man"],
+            words: ["She", "marries", "a", "kind", "man."],
             correctAnswer: "She marries a kind man.",
             correctFeedback: "Great! 'She marries a kind man' is correct. Perfect consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She marries a kind man' верно. Идеальное согласная + y становится 'ies'!",
@@ -3200,7 +3200,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "denies", "his", "mistake", "completely"],
+            words: ["He", "denies", "his", "mistake", "completely."],
             correctAnswer: "He denies his mistake completely.",
             correctFeedback: "Excellent! 'He denies his mistake completely' is correct. Perfect consonant + y rule!",
             correctFeedbackRu: "Отлично! 'He denies his mistake completely' верно. Идеальное правило согласная + y!",
@@ -3218,7 +3218,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "exercises", "at", "the", "gym", "daily"],
+            words: ["She", "exercises", "at", "the", "gym", "daily."],
             correctAnswer: "She exercises at the gym daily.",
             correctFeedback: "Excellent! 'She exercises at the gym daily' is correct. Perfect daily routine sentence!",
             correctFeedbackRu: "Отлично! 'She exercises at the gym daily' верно. Идеальное предложение о ежедневной рутине!",
@@ -3228,7 +3228,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "showers", "before", "going", "to", "work"],
+            words: ["He", "showers", "before", "going", "to", "work."],
             correctAnswer: "He showers before going to work.",
             correctFeedback: "Perfect! 'He showers before going to work' is correct. Great morning routine!",
             correctFeedbackRu: "Идеально! 'He showers before going to work' верно. Отличная утренняя рутина!",
@@ -3238,7 +3238,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "prepares", "lunch", "every", "morning"],
+            words: ["She", "prepares", "lunch", "every", "morning."],
             correctAnswer: "She prepares lunch every morning.",
             correctFeedback: "Great! 'She prepares lunch every morning' is correct. Perfect meal preparation routine!",
             correctFeedbackRu: "Отлично! 'She prepares lunch every morning' верно. Идеальная рутина подготовки еды!",
@@ -3248,7 +3248,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "walks", "his", "dog", "twice", "daily"],
+            words: ["He", "walks", "his", "dog", "twice", "daily."],
             correctAnswer: "He walks his dog twice daily.",
             correctFeedback: "Excellent! 'He walks his dog twice daily' is correct. Perfect pet care routine!",
             correctFeedbackRu: "Отлично! 'He walks his dog twice daily' верно. Идеальная рутина ухода за питомцем!",
@@ -3258,7 +3258,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "organizes", "her", "desk", "weekly"],
+            words: ["She", "organizes", "her", "desk", "weekly."],
             correctAnswer: "She organizes her desk weekly.",
             correctFeedback: "Perfect! 'She organizes her desk weekly' is correct. Great organization habit!",
             correctFeedbackRu: "Идеально! 'She organizes her desk weekly' верно. Отличная привычка организации!",
@@ -3268,7 +3268,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "stretches", "after", "long", "workdays"],
+            words: ["He", "stretches", "after", "long", "workdays."],
             correctAnswer: "He stretches after long workdays.",
             correctFeedback: "Great! 'He stretches after long workdays' is correct. Perfect health routine!",
             correctFeedbackRu: "Отлично! 'He stretches after long workdays' верно. Идеальная рутина для здоровья!",
@@ -3278,7 +3278,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "meditates", "for", "twenty", "minutes", "daily"],
+            words: ["She", "meditates", "for", "twenty", "minutes", "daily."],
             correctAnswer: "She meditates for twenty minutes daily.",
             correctFeedback: "Excellent! 'She meditates for twenty minutes daily' is correct. Perfect mindfulness routine!",
             correctFeedbackRu: "Отлично! 'She meditates for twenty minutes daily' верно. Идеальная рутина осознанности!",
@@ -3288,7 +3288,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "waters", "his", "plants", "every", "evening"],
+            words: ["He", "waters", "his", "plants", "every", "evening."],
             correctAnswer: "He waters his plants every evening.",
             correctFeedback: "Perfect! 'He waters his plants every evening' is correct. Great gardening routine!",
             correctFeedbackRu: "Идеально! 'He waters his plants every evening' верно. Отличная садоводческая рутина!",
@@ -3298,7 +3298,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "journals", "about", "her", "day", "nightly"],
+            words: ["She", "journals", "about", "her", "day", "nightly."],
             correctAnswer: "She journals about her day nightly.",
             correctFeedback: "Great! 'She journals about her day nightly' is correct. Perfect reflection habit!",
             correctFeedbackRu: "Отлично! 'She journals about her day nightly' верно. Идеальная привычка рефлексии!",
@@ -3308,7 +3308,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sets", "his", "alarm", "before", "bedtime"],
+            words: ["He", "sets", "his", "alarm", "before", "bedtime."],
             correctAnswer: "He sets his alarm before bedtime.",
             correctFeedback: "Excellent! 'He sets his alarm before bedtime' is correct. Perfect evening preparation routine!",
             correctFeedbackRu: "Отлично! 'He sets his alarm before bedtime' верно. Идеальная рутина вечерней подготовки!",
@@ -3326,7 +3326,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "works", "in", "a", "shop"],
+            words: ["She", "works", "in", "a", "shop."],
             correctAnswer: "She works in a shop.",
             correctFeedback: "Excellent! 'She works in a shop' is correct. Regular verb + -s with third person singular!",
             correctFeedbackRu: "Отлично! 'She works in a shop' верно. Правильный глагол + -s с третьим лицом единственного числа!",
@@ -3336,7 +3336,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "drives", "a", "taxi", "every", "day"],
+            words: ["He", "drives", "a", "taxi", "every", "day."],
             correctAnswer: "He drives a taxi every day.",
             correctFeedback: "Perfect! 'He drives a taxi every day' is correct. Great use of third person singular!",
             correctFeedbackRu: "Идеально! 'He drives a taxi every day' верно. Отличное использование третьего лица единственного числа!",
@@ -3346,7 +3346,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "helps", "sick", "people"],
+            words: ["She", "helps", "sick", "people."],
             correctAnswer: "She helps sick people.",
             correctFeedback: "Great! 'She helps sick people' is correct. Perfect -s ending with third person singular!",
             correctFeedbackRu: "Отлично! 'She helps sick people' верно. Идеальное окончание -s с третьим лицом единственного числа!",
@@ -3356,7 +3356,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "builds", "new", "houses"],
+            words: ["He", "builds", "new", "houses."],
             correctAnswer: "He builds new houses.",
             correctFeedback: "Excellent! 'He builds new houses' is correct. Regular verb with -s for third person singular!",
             correctFeedbackRu: "Отлично! 'He builds new houses' верно. Правильный глагол с -s для третьего лица единственного числа!",
@@ -3366,7 +3366,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "cooks", "food", "in", "a", "restaurant"],
+            words: ["She", "cooks", "food", "in", "a", "restaurant."],
             correctAnswer: "She cooks food in a restaurant.",
             correctFeedback: "Perfect! 'She cooks food in a restaurant' is correct. Great job description!",
             correctFeedbackRu: "Идеально! 'She cooks food in a restaurant' верно. Отличное описание работы!",
@@ -3376,7 +3376,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "teaches", "children", "at", "school"],
+            words: ["He", "teaches", "children", "at", "school."],
             correctAnswer: "He teaches children at school.",
             correctFeedback: "Great! 'He teaches children at school' is correct. Verbs ending in -ch add -es!",
             correctFeedbackRu: "Отлично! 'He teaches children at school' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
@@ -3386,7 +3386,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sells", "bread", "in", "a", "shop"],
+            words: ["She", "sells", "bread", "in", "a", "shop."],
             correctAnswer: "She sells bread in a shop.",
             correctFeedback: "Excellent! 'She sells bread in a shop' is correct. Perfect job description!",
             correctFeedbackRu: "Отлично! 'She sells bread in a shop' верно. Идеальное описание работы!",
@@ -3396,7 +3396,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "cleans", "the", "office", "every", "night"],
+            words: ["He", "cleans", "the", "office", "every", "night."],
             correctAnswer: "He cleans the office every night.",
             correctFeedback: "Perfect! 'He cleans the office every night' is correct. Great work routine!",
             correctFeedbackRu: "Идеально! 'He cleans the office every night' верно. Отличная рабочая рутина!",
@@ -3406,7 +3406,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "answers", "the", "phone", "at", "work"],
+            words: ["She", "answers", "the", "phone", "at", "work."],
             correctAnswer: "She answers the phone at work.",
             correctFeedback: "Great! 'She answers the phone at work' is correct. Perfect job duty!",
             correctFeedbackRu: "Отлично! 'She answers the phone at work' верно. Отличная рабочая обязанность!",
@@ -3416,7 +3416,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "carries", "boxes", "all", "day"],
+            words: ["He", "carries", "boxes", "all", "day."],
             correctAnswer: "He carries boxes all day.",
             correctFeedback: "Excellent! 'He carries boxes all day' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'He carries boxes all day' верно. Согласная + y становится 'ies'!",
@@ -3434,7 +3434,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "plays", "tennis", "on", "Sunday"],
+            words: ["She", "plays", "tennis", "on", "Sunday."],
             correctAnswer: "She plays tennis on Sunday.",
             correctFeedback: "Excellent! 'She plays tennis on Sunday' is correct. Perfect hobby sentence!",
             correctFeedbackRu: "Отлично! 'She plays tennis on Sunday' верно. Идеальное предложение о хобби!",
@@ -3444,7 +3444,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "reads", "books", "every", "night"],
+            words: ["He", "reads", "books", "every", "night."],
             correctAnswer: "He reads books every night.",
             correctFeedback: "Perfect! 'He reads books every night' is correct. Great reading hobby!",
             correctFeedbackRu: "Идеально! 'He reads books every night' верно. Отличное хобби чтения!",
@@ -3454,7 +3454,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "paints", "pictures", "at", "home"],
+            words: ["She", "paints", "pictures", "at", "home."],
             correctAnswer: "She paints pictures at home.",
             correctFeedback: "Great! 'She paints pictures at home' is correct. Perfect creative hobby!",
             correctFeedbackRu: "Отлично! 'She paints pictures at home' верно. Идеальное творческое хобби!",
@@ -3464,7 +3464,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "swims", "in", "the", "river"],
+            words: ["He", "swims", "in", "the", "river."],
             correctAnswer: "He swims in the river.",
             correctFeedback: "Excellent! 'He swims in the river' is correct. Perfect exercise hobby!",
             correctFeedbackRu: "Отлично! 'He swims in the river' верно. Идеальное спортивное хобби!",
@@ -3474,7 +3474,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "dances", "at", "the", "party"],
+            words: ["She", "dances", "at", "the", "party."],
             correctAnswer: "She dances at the party.",
             correctFeedback: "Perfect! 'She dances at the party' is correct. Great fun hobby!",
             correctFeedbackRu: "Идеально! 'She dances at the party' верно. Отличное веселое хобби!",
@@ -3484,7 +3484,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sings", "songs", "every", "day"],
+            words: ["He", "sings", "songs", "every", "day."],
             correctAnswer: "He sings songs every day.",
             correctFeedback: "Great! 'He sings songs every day' is correct. Perfect music hobby!",
             correctFeedbackRu: "Отлично! 'He sings songs every day' верно. Идеальное музыкальное хобби!",
@@ -3494,7 +3494,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "rides", "her", "bike", "in", "the", "park"],
+            words: ["She", "rides", "her", "bike", "in", "the", "park."],
             correctAnswer: "She rides her bike in the park.",
             correctFeedback: "Excellent! 'She rides her bike in the park' is correct. Perfect outdoor hobby!",
             correctFeedbackRu: "Отлично! 'She rides her bike in the park' верно. Идеальное хобби на свежем воздухе!",
@@ -3504,7 +3504,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "watches", "films", "every", "evening"],
+            words: ["He", "watches", "films", "every", "evening."],
             correctAnswer: "He watches films every evening.",
             correctFeedback: "Perfect! 'He watches films every evening' is correct. Verbs ending in -ch add -es!",
             correctFeedbackRu: "Идеально! 'He watches films every evening' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
@@ -3514,7 +3514,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "collects", "stamps", "from", "other", "countries"],
+            words: ["She", "collects", "stamps", "from", "other", "countries."],
             correctAnswer: "She collects stamps from other countries.",
             correctFeedback: "Great! 'She collects stamps from other countries' is correct. Perfect collecting hobby!",
             correctFeedbackRu: "Отлично! 'She collects stamps from other countries' верно. Идеальное хобби коллекционирования!",
@@ -3524,7 +3524,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "tries", "new", "food", "every", "week"],
+            words: ["He", "tries", "new", "food", "every", "week."],
             correctAnswer: "He tries new food every week.",
             correctFeedback: "Excellent! 'He tries new food every week' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'He tries new food every week' верно. Согласная + y становится 'ies'!",
@@ -3542,7 +3542,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "loves", "her", "family", "very", "much"],
+            words: ["She", "loves", "her", "family", "very", "much."],
             correctAnswer: "She loves her family very much.",
             correctFeedback: "Excellent! 'She loves her family very much' is correct. Perfect family sentence!",
             correctFeedbackRu: "Отлично! 'She loves her family very much' верно. Идеальное предложение о семье!",
@@ -3552,7 +3552,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "helps", "his", "mother", "in", "the", "kitchen"],
+            words: ["He", "helps", "his", "mother", "in", "the", "kitchen."],
             correctAnswer: "He helps his mother in the kitchen.",
             correctFeedback: "Perfect! 'He helps his mother in the kitchen' is correct. Great family help!",
             correctFeedbackRu: "Идеально! 'He helps his mother in the kitchen' верно. Отличная семейная помощь!",
@@ -3562,7 +3562,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "calls", "her", "sister", "every", "week"],
+            words: ["She", "calls", "her", "sister", "every", "week."],
             correctAnswer: "She calls her sister every week.",
             correctFeedback: "Great! 'She calls her sister every week' is correct. Perfect family communication!",
             correctFeedbackRu: "Отлично! 'She calls her sister every week' верно. Идеальное семейное общение!",
@@ -3572,7 +3572,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "plays", "with", "his", "little", "brother"],
+            words: ["He", "plays", "with", "his", "little", "brother."],
             correctAnswer: "He plays with his little brother.",
             correctFeedback: "Excellent! 'He plays with his little brother' is correct. Perfect family sentence!",
             correctFeedbackRu: "Отлично! 'He plays with his little brother' верно. Идеальное предложение о семье!",
@@ -3582,7 +3582,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "hugs", "her", "children", "every", "morning"],
+            words: ["She", "hugs", "her", "children", "every", "morning."],
             correctAnswer: "She hugs her children every morning.",
             correctFeedback: "Perfect! 'She hugs her children every morning' is correct. Great parental care!",
             correctFeedbackRu: "Идеально! 'She hugs her children every morning' верно. Отличная родительская забота!",
@@ -3592,7 +3592,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "reads", "stories", "to", "his", "son"],
+            words: ["He", "reads", "stories", "to", "his", "son."],
             correctAnswer: "He reads stories to his son.",
             correctFeedback: "Great! 'He reads stories to his son' is correct. Perfect parental care!",
             correctFeedbackRu: "Отлично! 'He reads stories to his son' верно. Идеальная родительская забота!",
@@ -3602,7 +3602,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "cooks", "dinner", "for", "her", "family"],
+            words: ["She", "cooks", "dinner", "for", "her", "family."],
             correctAnswer: "She cooks dinner for her family.",
             correctFeedback: "Excellent! 'She cooks dinner for her family' is correct. Perfect family routine!",
             correctFeedbackRu: "Отлично! 'She cooks dinner for her family' верно. Идеальная семейная рутина!",
@@ -3612,7 +3612,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "walks", "his", "dog", "every", "day"],
+            words: ["He", "walks", "his", "dog", "every", "day."],
             correctAnswer: "He walks his dog every day.",
             correctFeedback: "Perfect! 'He walks his dog every day' is correct. Great pet care routine!",
             correctFeedbackRu: "Идеально! 'He walks his dog every day' верно. Отличная рутина ухода за питомцем!",
@@ -3622,7 +3622,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "visits", "her", "grandmother", "on", "Sunday"],
+            words: ["She", "visits", "her", "grandmother", "on", "Sunday."],
             correctAnswer: "She visits her grandmother on Sunday.",
             correctFeedback: "Great! 'She visits her grandmother on Sunday' is correct. Perfect family tradition!",
             correctFeedbackRu: "Отлично! 'She visits her grandmother on Sunday' верно. Идеальная семейная традиция!",
@@ -3632,7 +3632,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "carries", "his", "baby", "daughter"],
+            words: ["He", "carries", "his", "baby", "daughter."],
             correctAnswer: "He carries his baby daughter.",
             correctFeedback: "Excellent! 'He carries his baby daughter' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'He carries his baby daughter' верно. Согласная + y становится 'ies'!",
@@ -3650,7 +3650,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "uses", "her", "phone", "every", "day"],
+            words: ["She", "uses", "her", "phone", "every", "day."],
             correctAnswer: "She uses her phone every day.",
             correctFeedback: "Excellent! 'She uses her phone every day' is correct. Perfect modern habit!",
             correctFeedbackRu: "Отлично! 'She uses her phone every day' верно. Идеальная современная привычка!",
@@ -3660,7 +3660,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "plays", "games", "on", "his", "computer"],
+            words: ["He", "plays", "games", "on", "his", "computer."],
             correctAnswer: "He plays games on his computer.",
             correctFeedback: "Perfect! 'He plays games on his computer' is correct. Great gaming habit!",
             correctFeedbackRu: "Идеально! 'He plays games on his computer' верно. Отличная привычка игр!",
@@ -3670,7 +3670,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sends", "messages", "to", "her", "friends"],
+            words: ["She", "sends", "messages", "to", "her", "friends."],
             correctAnswer: "She sends messages to her friends.",
             correctFeedback: "Great! 'She sends messages to her friends' is correct. Perfect communication habit!",
             correctFeedbackRu: "Отлично! 'She sends messages to her friends' верно. Идеальная привычка общения!",
@@ -3680,7 +3680,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "watches", "videos", "on", "his", "phone"],
+            words: ["He", "watches", "videos", "on", "his", "phone."],
             correctAnswer: "He watches videos on his phone.",
             correctFeedback: "Excellent! 'He watches videos on his phone' is correct. Verbs ending in -ch add -es!",
             correctFeedbackRu: "Отлично! 'He watches videos on his phone' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
@@ -3690,7 +3690,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "takes", "photos", "with", "her", "phone"],
+            words: ["She", "takes", "photos", "with", "her", "phone."],
             correctAnswer: "She takes photos with her phone.",
             correctFeedback: "Perfect! 'She takes photos with her phone' is correct. Great modern habit!",
             correctFeedbackRu: "Идеально! 'She takes photos with her phone' верно. Отличная современная привычка!",
@@ -3700,7 +3700,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "listens", "to", "music", "on", "his", "phone"],
+            words: ["He", "listens", "to", "music", "on", "his", "phone."],
             correctAnswer: "He listens to music on his phone.",
             correctFeedback: "Great! 'He listens to music on his phone' is correct. Perfect daily habit!",
             correctFeedbackRu: "Отлично! 'He listens to music on his phone' верно. Идеальная ежедневная привычка!",
@@ -3710,7 +3710,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "checks", "her", "email", "every", "morning"],
+            words: ["She", "checks", "her", "email", "every", "morning."],
             correctAnswer: "She checks her email every morning.",
             correctFeedback: "Excellent! 'She checks her email every morning' is correct. Perfect morning habit!",
             correctFeedbackRu: "Отлично! 'She checks her email every morning' верно. Идеальная утренняя привычка!",
@@ -3720,7 +3720,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "buys", "things", "on", "the", "internet"],
+            words: ["He", "buys", "things", "on", "the", "internet."],
             correctAnswer: "He buys things on the internet.",
             correctFeedback: "Perfect! 'He buys things on the internet' is correct. Great modern shopping habit!",
             correctFeedbackRu: "Идеально! 'He buys things on the internet' верно. Отличная современная привычка покупок!",
@@ -3730,7 +3730,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "calls", "her", "friends", "on", "video", "chat"],
+            words: ["She", "calls", "her", "friends", "on", "video", "chat."],
             correctAnswer: "She calls her friends on video chat.",
             correctFeedback: "Great! 'She calls her friends on video chat' is correct. Perfect video communication!",
             correctFeedbackRu: "Отлично! 'She calls her friends on video chat' верно. Идеальное видео-общение!",
@@ -3740,7 +3740,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "fixes", "computers", "in", "a", "shop"],
+            words: ["He", "fixes", "computers", "in", "a", "shop."],
             correctAnswer: "He fixes computers in a shop.",
             correctFeedback: "Excellent! 'He fixes computers in a shop' is correct. Verbs ending in -x add -es!",
             correctFeedbackRu: "Отлично! 'He fixes computers in a shop' верно. Глаголы, оканчивающиеся на -x, добавляют -es!",
@@ -3758,7 +3758,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "flies", "to", "Spain", "every", "summer"],
+            words: ["She", "flies", "to", "Spain", "every", "summer."],
             correctAnswer: "She flies to Spain every summer.",
             correctFeedback: "Excellent! 'She flies to Spain every summer' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She flies to Spain every summer' верно. Согласная + y становится 'ies'!",
@@ -3768,7 +3768,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "drives", "to", "work", "every", "day"],
+            words: ["He", "drives", "to", "work", "every", "day."],
             correctAnswer: "He drives to work every day.",
             correctFeedback: "Perfect! 'He drives to work every day' is correct. Great transportation habit!",
             correctFeedbackRu: "Идеально! 'He drives to work every day' верно. Отличная привычка передвижения!",
@@ -3778,7 +3778,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "walks", "to", "school", "every", "morning"],
+            words: ["She", "walks", "to", "school", "every", "morning."],
             correctAnswer: "She walks to school every morning.",
             correctFeedback: "Great! 'She walks to school every morning' is correct. Perfect transportation choice!",
             correctFeedbackRu: "Отлично! 'She walks to school every morning' верно. Идеальный выбор транспорта!",
@@ -3788,7 +3788,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "rides", "his", "bike", "to", "the", "park"],
+            words: ["He", "rides", "his", "bike", "to", "the", "park."],
             correctAnswer: "He rides his bike to the park.",
             correctFeedback: "Excellent! 'He rides his bike to the park' is correct. Perfect transportation method!",
             correctFeedbackRu: "Отлично! 'He rides his bike to the park' верно. Идеальный способ передвижения!",
@@ -3798,7 +3798,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "takes", "the", "train", "to", "the", "city"],
+            words: ["She", "takes", "the", "train", "to", "the", "city."],
             correctAnswer: "She takes the train to the city.",
             correctFeedback: "Perfect! 'She takes the train to the city' is correct. Great transportation choice!",
             correctFeedbackRu: "Идеально! 'She takes the train to the city' верно. Отличный выбор транспорта!",
@@ -3808,7 +3808,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "catches", "the", "bus", "every", "morning"],
+            words: ["He", "catches", "the", "bus", "every", "morning."],
             correctAnswer: "He catches the bus every morning.",
             correctFeedback: "Great! 'He catches the bus every morning' is correct. Verbs ending in -ch add -es!",
             correctFeedbackRu: "Отлично! 'He catches the bus every morning' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
@@ -3818,7 +3818,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "packs", "her", "bag", "before", "a", "trip"],
+            words: ["She", "packs", "her", "bag", "before", "a", "trip."],
             correctAnswer: "She packs her bag before a trip.",
             correctFeedback: "Excellent! 'She packs her bag before a trip' is correct. Perfect travel preparation!",
             correctFeedbackRu: "Отлично! 'She packs her bag before a trip' верно. Идеальная подготовка к поездке!",
@@ -3828,7 +3828,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "buys", "a", "ticket", "at", "the", "station"],
+            words: ["He", "buys", "a", "ticket", "at", "the", "station."],
             correctAnswer: "He buys a ticket at the station.",
             correctFeedback: "Perfect! 'He buys a ticket at the station' is correct. Great travel arrangement!",
             correctFeedbackRu: "Идеально! 'He buys a ticket at the station' верно. Отличная организация поездки!",
@@ -3838,7 +3838,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "waits", "for", "the", "plane", "at", "the", "airport"],
+            words: ["She", "waits", "for", "the", "plane", "at", "the", "airport."],
             correctAnswer: "She waits for the plane at the airport.",
             correctFeedback: "Great! 'She waits for the plane at the airport' is correct. Perfect travel moment!",
             correctFeedbackRu: "Отлично! 'She waits for the plane at the airport' верно. Идеальный момент путешествия!",
@@ -3848,7 +3848,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "carries", "his", "suitcase", "to", "the", "taxi"],
+            words: ["He", "carries", "his", "suitcase", "to", "the", "taxi."],
             correctAnswer: "He carries his suitcase to the taxi.",
             correctFeedback: "Excellent! 'He carries his suitcase to the taxi' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'He carries his suitcase to the taxi' верно. Согласная + y становится 'ies'!",
@@ -3866,7 +3866,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "washes", "the", "dishes", "every", "day"],
+            words: ["She", "washes", "the", "dishes", "every", "day."],
             correctAnswer: "She washes the dishes every day.",
             correctFeedback: "Excellent! 'She washes the dishes every day' is correct. Verbs ending in -sh add -es!",
             correctFeedbackRu: "Отлично! 'She washes the dishes every day' верно. Глаголы, оканчивающиеся на -sh, добавляют -es!",
@@ -3876,7 +3876,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "goes", "to", "school", "every", "morning"],
+            words: ["He", "goes", "to", "school", "every", "morning."],
             correctAnswer: "He goes to school every morning.",
             correctFeedback: "Perfect! 'He goes to school every morning' is correct. Verbs ending in -o add -es!",
             correctFeedbackRu: "Идеально! 'He goes to school every morning' верно. Глаголы, оканчивающиеся на -o, добавляют -es!",
@@ -3886,7 +3886,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "studies", "English", "at", "home"],
+            words: ["She", "studies", "English", "at", "home."],
             correctAnswer: "She studies English at home.",
             correctFeedback: "Great! 'She studies English at home' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She studies English at home' верно. Согласная + y становится 'ies'!",
@@ -3896,7 +3896,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "watches", "TV", "after", "dinner"],
+            words: ["He", "watches", "TV", "after", "dinner."],
             correctAnswer: "He watches TV after dinner.",
             correctFeedback: "Excellent! 'He watches TV after dinner' is correct. Verbs ending in -ch add -es!",
             correctFeedbackRu: "Отлично! 'He watches TV after dinner' верно. Глаголы, оканчивающиеся на -ch, добавляют -es!",
@@ -3906,7 +3906,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "plays", "the", "piano", "every", "day"],
+            words: ["She", "plays", "the", "piano", "every", "day."],
             correctAnswer: "She plays the piano every day.",
             correctFeedback: "Perfect! 'She plays the piano every day' is correct. Vowel + y just adds -s!",
             correctFeedbackRu: "Идеально! 'She plays the piano every day' верно. Гласная + y просто добавляет -s!",
@@ -3916,7 +3916,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "does", "his", "homework", "every", "evening"],
+            words: ["He", "does", "his", "homework", "every", "evening."],
             correctAnswer: "He does his homework every evening.",
             correctFeedback: "Great! 'He does his homework every evening' is correct. Irregular verb 'do' becomes 'does'!",
             correctFeedbackRu: "Отлично! 'He does his homework every evening' верно. Неправильный глагол 'do' становится 'does'!",
@@ -3926,7 +3926,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "has", "breakfast", "at", "eight", "o'clock"],
+            words: ["She", "has", "breakfast", "at", "eight", "o'clock."],
             correctAnswer: "She has breakfast at eight o'clock.",
             correctFeedback: "Excellent! 'She has breakfast at eight o'clock' is correct. Irregular verb 'have' becomes 'has'!",
             correctFeedbackRu: "Отлично! 'She has breakfast at eight o'clock' верно. Неправильный глагол 'have' становится 'has'!",
@@ -3936,7 +3936,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "fixes", "his", "bike", "every", "weekend"],
+            words: ["He", "fixes", "his", "bike", "every", "weekend."],
             correctAnswer: "He fixes his bike every weekend.",
             correctFeedback: "Perfect! 'He fixes his bike every weekend' is correct. Verbs ending in -x add -es!",
             correctFeedbackRu: "Идеально! 'He fixes his bike every weekend' верно. Глаголы, оканчивающиеся на -x, добавляют -es!",
@@ -3946,7 +3946,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "carries", "her", "books", "to", "school"],
+            words: ["She", "carries", "her", "books", "to", "school."],
             correctAnswer: "She carries her books to school.",
             correctFeedback: "Great! 'She carries her books to school' is correct. Consonant + y becomes 'ies'!",
             correctFeedbackRu: "Отлично! 'She carries her books to school' верно. Согласная + y становится 'ies'!",
@@ -3956,7 +3956,7 @@ window.grammarExercises['tenses']['present-simple-third-person-singular-sentence
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "tries", "his", "best", "every", "day"],
+            words: ["He", "tries", "his", "best", "every", "day."],
             correctAnswer: "He tries his best every day.",
             correctFeedback: "Excellent! 'He tries his best every day' is correct. Congratulations! You've completed all 10 pages of Present Simple Third Person Singular Sentence Building exercises!",
             correctFeedbackRu: "Отлично! 'He tries his best every day' верно. Поздравляем! Вы завершили все 10 страниц упражнений Sentence Building для Present Simple Third Person Singular!",

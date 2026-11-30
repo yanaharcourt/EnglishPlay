@@ -2966,7 +2966,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["proposed", "They", "funding", "that", "the", "allocated.", "immediately", "be"],
+            words: ["proposed", "They", "funding", "that", "the", "allocated", "immediately.", "be"],
             correctAnswer: "They proposed that the funding be allocated immediately.",
             correctFeedback: "Correct! Proposals utilize the mandative subjunctive passive 'be allocated' to indicate a formal recommendation.",
             correctFeedbackRu: "Правильно! Предложения используют мандативный пассив сослагательного наклонения 'be allocated' для выражения официальной рекомендации.",
@@ -3015,7 +3015,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Were", "I", "to", "accept,", "would", "regret", "it."],
+            words: ["Were", "I", "to", "accept,", "I", "would", "regret", "it."],
             correctAnswer: "Were I to accept, I would regret it.",
             correctFeedback: "Perfect! 'Were I to accept' serves as an inverted formal alternative to 'If I were to accept' in the second conditional.",
             correctFeedbackRu: "Отлично! Конструкция 'Were I to accept' служит инвертированной формальной альтернативой для 'If I were to accept' во втором типе условных предложений.",
@@ -3035,7 +3035,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Were", "she", "prime", "minister,", "would", "reforms", "begin.", "she"],
+            words: ["Were", "she", "prime", "minister,", "would", "reforms.", "begin", "she"],
             correctAnswer: "Were she prime minister, she would begin reforms.",
             correctFeedback: "Perfect! When 'be' is the main verb, inversion is achieved by placing subjunctive 'Were' before the subject without adding 'to'.",
             correctFeedbackRu: "Отлично! Когда 'be' является главным глаголом, инверсия достигается путем постановки сослагательного 'Were' перед подлежащим без добавления частицы 'to'.",
@@ -3114,7 +3114,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Had", "known,", "I", "would", "have", "acted", "differently."],
+            words: ["Had", "I", "known,", "I", "would", "have", "acted", "differently."],
             correctAnswer: "Had I known, I would have acted differently.",
             correctFeedback: "Correct! 'Had I known' is the inverted past perfect subjunctive equivalent of 'If I had known', reflecting on a past unreal situation.",
             correctFeedbackRu: "Правильно! 'Had I known' — это инвертированный эквивалент прошедшего совершенного сослагательного наклонения для 'If I had known', отражающий нереальную ситуацию в прошлом.",
@@ -3174,7 +3174,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Had", "the", "signed", "been", "treaty,", "peace", "reigned.", "would", "have"],
+            words: ["Had", "the", "signed,", "been", "treaty", "peace", "reigned.", "would", "have"],
             correctAnswer: "Had the treaty been signed, peace would have reigned.",
             correctFeedback: "Correct! 'Had the treaty been signed' is an inverted past perfect passive subjunctive clause ('Had + subject + been + V3').",
             correctFeedbackRu: "Правильно! 'Had the treaty been signed' — это инвертированное пассивное придаточное перфекта прошедшего времени ('Had + подлежащее + been + V3').",
@@ -3194,7 +3194,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Had", "fled,", "the", "suspect", "justice", "eluded.", "would", "have"],
+            words: ["Had", "the", "suspect", "fled,", "he", "would", "have", "eluded", "justice."],
             correctAnswer: "Had the suspect fled, he would have eluded justice.",
             correctFeedback: "Excellent! The auxiliary 'Had' correctly takes precedence over the logical subject 'the suspect' to construct the inversion.",
             correctFeedbackRu: "Великолепно! Вспомогательный глагол 'Had' правильно предшествует логическому подлежащему 'the suspect' для построения инверсии.",
@@ -3313,7 +3313,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["If", "only", "I", "had", "the", "foresight", "to", "withdraw."],
+            words: ["If", "only", "I", "had", "had", "the", "foresight", "to", "withdraw."],
             correctAnswer: "If only I had had the foresight to withdraw.",
             correctFeedback: "Perfect! The double 'had had' represents the past perfect tense (auxiliary 'had' + main verb 'had') required for past regrets.",
             correctFeedbackRu: "Отлично! Двойное 'had had' представляет время перфект прошедшего времени (вспомогательный 'had' + главный глагол 'had'), необходимый для выражения сожалений о прошлом.",
@@ -3641,7 +3641,7 @@ window.grammarExercises['modals']['subjunctive-forms-sentence-page7'] = {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["if", "truth", "told,", "were", "The", "scandal", "is", "immense."],
-            correctAnswer: "The truth were told, if truth were told, the scandal is immense.",
+            correctAnswer: "If truth were told, the scandal is immense.",
             correctFeedback: "Correct! 'If truth were told' is a formulaic conditional clause that uses the past subjunctive 'were' to introduce an honest disclosure.",
             correctFeedbackRu: "Правильно! 'If truth were told' — это устойчивое условное придаточное предложение, которое использует прошедшее сослагательное 'were' для введения честного признания.",
             incorrectFeedback: "Incorrect. Place the conditional formula 'if truth were told' ahead of the main descriptive predicate.",

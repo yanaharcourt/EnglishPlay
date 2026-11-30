@@ -2925,10 +2925,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "car", "do", "you", "prefer", "-", "red", "or", "blue?"],
-            correctAnswer: "Which car do you prefer - red or blue?",
-            correctFeedback: "Excellent! 'Which car do you prefer - red or blue?' is correct. Great use of 'Which' for choosing between options!",
-            correctFeedbackRu: "Превосходно! 'Which car do you prefer - red or blue?' верно. Отличное использование 'Which' для выбора между вариантами!",
+            words: ["Which", "car", "do", "you", "prefer,", "red", "or", "blue?"],
+            correctAnswer: "Which car do you prefer, red or blue?",
+            correctFeedback: "Excellent! 'Which car do you prefer, red or blue?' is correct. Great use of 'Which' for choosing between options!",
+            correctFeedbackRu: "Превосходно! 'Which car do you prefer, red or blue?' верно. Отличное использование 'Which' для выбора между вариантами!",
             incorrectFeedback: "Try again. Remember: Which + noun + do + you + verb + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + do + you + глагол + варианты"
         },
@@ -2965,10 +2965,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "dress", "looks", "better", "-", "this", "one", "or", "that", "one?"],
-            correctAnswer: "Which dress looks better - this one or that one?",
-            correctFeedback: "Great! 'Which dress looks better - this one or that one?' is correct. Perfect use of 'Which' for comparison!",
-            correctFeedbackRu: "Отлично! 'Which dress looks better - this one or that one?' верно. Идеальное использование 'Which' для сравнения!",
+            words: ["Which", "dress", "looks", "better,", "this", "one", "or", "that", "one?"],
+            correctAnswer: "Which dress looks better, this one or that one?",
+            correctFeedback: "Great! 'Which dress looks better, this one or that one?' is correct. Perfect use of 'Which' for comparison!",
+            correctFeedbackRu: "Отлично! 'Which dress looks better, this one or that one?' верно. Идеальное использование 'Which' для сравнения!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adjective + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + прилагательное + варианты"
         },
@@ -3005,10 +3005,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "way", "is", "faster", "-", "by", "car", "or", "by", "train?"],
-            correctAnswer: "Which way is faster - by car or by train?",
-            correctFeedback: "Perfect! 'Which way is faster - by car or by train?' is correct. Excellent use of 'Which' for comparing transportation methods!",
-            correctFeedbackRu: "Идеально! 'Which way is faster - by car or by train?' верно. Превосходное использование 'Which' для сравнения способов транспорта!",
+            words: ["Which", "way", "is", "faster,", "by", "car", "or", "by", "train?"],
+            correctAnswer: "Which way is faster, by car or by train?",
+            correctFeedback: "Perfect! 'Which way is faster, by car or by train?' is correct. Excellent use of 'Which' for comparing transportation methods!",
+            correctFeedbackRu: "Идеально! 'Which way is faster, by car or by train?' верно. Превосходное использование 'Which' для сравнения способов транспорта!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты"
         }
@@ -3034,10 +3034,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "store", "has", "better", "prices", "-", "the", "mall", "or", "the", "market?"],
-            correctAnswer: "Which store has better prices - the mall or the market?",
-            correctFeedback: "Excellent! 'Which store has better prices - the mall or the market?' is correct. Perfect use of 'Which' for comparing specific places!",
-            correctFeedbackRu: "Превосходно! 'Which store has better prices - the mall or the market?' верно. Идеальное использование 'Which' для сравнения конкретных мест!",
+            words: ["Which", "store", "has", "better", "prices,", "the", "mall", "or", "the", "market?"],
+            correctAnswer: "Which store has better prices, the mall or the market?",
+            correctFeedback: "Excellent! 'Which store has better prices, the mall or the market?' is correct. Perfect use of 'Which' for comparing specific places!",
+            correctFeedbackRu: "Превосходно! 'Which store has better prices, the mall or the market?' верно. Идеальное использование 'Which' для сравнения конкретных мест!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + варианты"
         },
@@ -3054,10 +3054,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "payment", "method", "do", "you", "prefer", "-", "cash", "or", "card?"],
-            correctAnswer: "Which payment method do you prefer - cash or card?",
-            correctFeedback: "Perfect! 'Which payment method do you prefer - cash or card?' is correct. Excellent use of 'Which' for choosing between specific options!",
-            correctFeedbackRu: "Идеально! 'Which payment method do you prefer - cash or card?' верно. Превосходное использование 'Which' для выбора между конкретными вариантами!",
+            words: ["Which", "payment", "method", "do", "you", "prefer,", "cash", "or", "card?"],
+            correctAnswer: "Which payment method do you prefer, cash or card?",
+            correctFeedback: "Perfect! 'Which payment method do you prefer, cash or card?' is correct. Excellent use of 'Which' for choosing between specific options!",
+            correctFeedbackRu: "Идеально! 'Which payment method do you prefer, cash or card?' верно. Превосходное использование 'Which' для выбора между конкретными вариантами!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + do + you + verb + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + do + you + глагол + варианты"
         },
@@ -3074,10 +3074,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "shoes", "are", "more", "comfortable", "-", "sneakers", "or", "boots?"],
-            correctAnswer: "Which shoes are more comfortable - sneakers or boots?",
-            correctFeedback: "Great! 'Which shoes are more comfortable - sneakers or boots?' is correct. Great use of 'Which' for comparing specific shoe types!",
-            correctFeedbackRu: "Отлично! 'Which shoes are more comfortable - sneakers or boots?' верно. Отличное использование 'Which' для сравнения конкретных типов обуви!",
+            words: ["Which", "shoes", "are", "more", "comfortable,", "sneakers", "or", "boots?"],
+            correctAnswer: "Which shoes are more comfortable, sneakers or boots?",
+            correctFeedback: "Great! 'Which shoes are more comfortable, sneakers or boots?' is correct. Great use of 'Which' for comparing specific shoe types!",
+            correctFeedbackRu: "Отлично! 'Which shoes are more comfortable, sneakers or boots?' верно. Отличное использование 'Which' для сравнения конкретных типов обуви!",
             incorrectFeedback: "Try again. Remember: Which + noun + are + more + adjective + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + are + more + прилагательное + варианты"
         },
@@ -3094,10 +3094,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "bag", "is", "cheaper", "-", "the", "leather", "one", "or", "the", "fabric", "one?"],
-            correctAnswer: "Which bag is cheaper - the leather one or the fabric one?",
-            correctFeedback: "Excellent! 'Which bag is cheaper - the leather one or the fabric one?' is correct. Perfect use of 'Which' for price comparison!",
-            correctFeedbackRu: "Превосходно! 'Which bag is cheaper - the leather one or the fabric one?' верно. Идеальное использование 'Which' для сравнения цен!",
+            words: ["Which", "bag", "is", "cheaper,", "the", "leather", "one", "or", "the", "fabric", "one?"],
+            correctAnswer: "Which bag is cheaper, the leather one or the fabric one?",
+            correctFeedback: "Excellent! 'Which bag is cheaper, the leather one or the fabric one?' is correct. Perfect use of 'Which' for price comparison!",
+            correctFeedbackRu: "Превосходно! 'Which bag is cheaper, the leather one or the fabric one?' верно. Идеальное использование 'Which' для сравнения цен!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + options with materials",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты с материалами"
         },
@@ -3114,10 +3114,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "discount", "is", "better", "-", "20%", "off", "or", "buy", "one", "get", "one", "free?"],
-            correctAnswer: "Which discount is better - 20% off or buy one get one free?",
-            correctFeedback: "Perfect! 'Which discount is better - 20% off or buy one get one free?' is correct. Excellent use of 'Which' for comparing specific offers!",
-            correctFeedbackRu: "Идеально! 'Which discount is better - 20% off or buy one get one free?' верно. Превосходное использование 'Which' для сравнения конкретных предложений!",
+            words: ["Which", "discount", "is", "better,", "20%", "off", "or", "buy", "one", "get", "one", "free?"],
+            correctAnswer: "Which discount is better, 20% off or buy one get one free?",
+            correctFeedback: "Perfect! 'Which discount is better, 20% off or buy one get one free?' is correct. Excellent use of 'Which' for comparing specific offers!",
+            correctFeedbackRu: "Идеально! 'Which discount is better, 20% off or buy one get one free?' верно. Превосходное использование 'Which' для сравнения конкретных предложений!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + specific offer options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты конкретных предложений"
         }
@@ -3143,10 +3143,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "subject", "is", "more", "difficult", "-", "math", "or", "science?"],
-            correctAnswer: "Which subject is more difficult - math or science?",
-            correctFeedback: "Excellent! 'Which subject is more difficult - math or science?' is correct. Perfect use of 'Which' for comparing specific subjects!",
-            correctFeedbackRu: "Превосходно! 'Which subject is more difficult - math or science?' верно. Идеальное использование 'Which' для сравнения конкретных предметов!",
+            words: ["Which", "subject", "is", "more", "difficult,", "math", "or", "science?"],
+            correctAnswer: "Which subject is more difficult, math or science?",
+            correctFeedback: "Excellent! 'Which subject is more difficult, math or science?' is correct. Perfect use of 'Which' for comparing specific subjects!",
+            correctFeedbackRu: "Превосходно! 'Which subject is more difficult, math or science?' верно. Идеальное использование 'Which' для сравнения конкретных предметов!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + варианты"
         },
@@ -3163,10 +3163,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "teacher", "explains", "better", "-", "Mr.", "Smith", "or", "Ms.", "Johnson?"],
-            correctAnswer: "Which teacher explains better - Mr. Smith or Ms. Johnson?",
-            correctFeedback: "Perfect! 'Which teacher explains better - Mr. Smith or Ms. Johnson?' is correct. Excellent use of 'Which' for comparing specific people!",
-            correctFeedbackRu: "Идеально! 'Which teacher explains better - Mr. Smith or Ms. Johnson?' верно. Превосходное использование 'Which' для сравнения конкретных людей!",
+            words: ["Which", "teacher", "explains", "better,", "Mr.", "Smith", "or", "Ms.", "Johnson?"],
+            correctAnswer: "Which teacher explains better, Mr. Smith or Ms. Johnson?",
+            correctFeedback: "Perfect! 'Which teacher explains better, Mr. Smith or Ms. Johnson?' is correct. Excellent use of 'Which' for comparing specific people!",
+            correctFeedbackRu: "Идеально! 'Which teacher explains better, Mr. Smith or Ms. Johnson?' верно. Превосходное использование 'Which' для сравнения конкретных людей!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + better + specific names",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + better + конкретные имена"
         },
@@ -3183,10 +3183,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "office", "is", "quieter", "-", "the", "first", "floor", "or", "the", "second", "floor?"],
-            correctAnswer: "Which office is quieter - the first floor or the second floor?",
-            correctFeedback: "Great! 'Which office is quieter - the first floor or the second floor?' is correct. Perfect use of 'Which' for comparing specific locations!",
-            correctFeedbackRu: "Отлично! 'Which office is quieter - the first floor or the second floor?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений!",
+            words: ["Which", "office", "is", "quieter,", "the", "first", "floor", "or", "the", "second", "floor?"],
+            correctAnswer: "Which office is quieter, the first floor or the second floor?",
+            correctFeedback: "Great! 'Which office is quieter, the first floor or the second floor?' is correct. Perfect use of 'Which' for comparing specific locations!",
+            correctFeedbackRu: "Отлично! 'Which office is quieter, the first floor or the second floor?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + floor options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты этажей"
         },
@@ -3203,10 +3203,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "computer", "works", "faster", "-", "the", "laptop", "or", "the", "desktop?"],
-            correctAnswer: "Which computer works faster - the laptop or the desktop?",
-            correctFeedback: "Excellent! 'Which computer works faster - the laptop or the desktop?' is correct. Great use of 'Which' for comparing specific computer types!",
-            correctFeedbackRu: "Превосходно! 'Which computer works faster - the laptop or the desktop?' верно. Отличное использование 'Which' для сравнения конкретных типов компьютеров!",
+            words: ["Which", "computer", "works", "faster,", "the", "laptop", "or", "the", "desktop?"],
+            correctAnswer: "Which computer works faster, the laptop or the desktop?",
+            correctFeedback: "Excellent! 'Which computer works faster, the laptop or the desktop?' is correct. Great use of 'Which' for comparing specific computer types!",
+            correctFeedbackRu: "Превосходно! 'Which computer works faster, the laptop or the desktop?' верно. Отличное использование 'Which' для сравнения конкретных типов компьютеров!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adjective + computer type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + прилагательное + варианты типов компьютеров"
         },
@@ -3223,10 +3223,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "meeting", "room", "is", "available", "-", "Room", "A", "or", "Room", "B?"],
-            correctAnswer: "Which meeting room is available - Room A or Room B?",
-            correctFeedback: "Perfect! 'Which meeting room is available - Room A or Room B?' is correct. Excellent use of 'Which' for choosing between specific rooms!",
-            correctFeedbackRu: "Идеально! 'Which meeting room is available - Room A or Room B?' верно. Превосходное использование 'Which' для выбора между конкретными комнатами!",
+            words: ["Which", "meeting", "room", "is", "available,", "Room", "A", "or", "Room", "B?"],
+            correctAnswer: "Which meeting room is available, Room A or Room B?",
+            correctFeedback: "Perfect! 'Which meeting room is available, Room A or Room B?' is correct. Excellent use of 'Which' for choosing between specific rooms!",
+            correctFeedbackRu: "Идеально! 'Which meeting room is available, Room A or Room B?' верно. Превосходное использование 'Which' для выбора между конкретными комнатами!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + is + adjective + room options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + is + прилагательное + варианты комнат"
         }
@@ -3252,10 +3252,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "flight", "is", "cheaper", "-", "the", "morning", "one", "or", "the", "evening", "one?"],
-            correctAnswer: "Which flight is cheaper - the morning one or the evening one?",
-            correctFeedback: "Excellent! 'Which flight is cheaper - the morning one or the evening one?' is correct. Perfect use of 'Which' for comparing specific flight times!",
-            correctFeedbackRu: "Превосходно! 'Which flight is cheaper - the morning one or the evening one?' верно. Идеальное использование 'Which' для сравнения конкретных времен рейсов!",
+            words: ["Which", "flight", "is", "cheaper,", "the", "morning", "one", "or", "the", "evening", "one?"],
+            correctAnswer: "Which flight is cheaper, the morning one or the evening one?",
+            correctFeedback: "Excellent! 'Which flight is cheaper, the morning one or the evening one?' is correct. Perfect use of 'Which' for comparing specific flight times!",
+            correctFeedbackRu: "Превосходно! 'Which flight is cheaper, the morning one or the evening one?' верно. Идеальное использование 'Which' для сравнения конкретных времен рейсов!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + time options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + временные варианты"
         },
@@ -3272,10 +3272,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "hotel", "has", "better", "reviews", "-", "Hotel", "Paradise", "or", "Hotel", "Sunshine?"],
-            correctAnswer: "Which hotel has better reviews - Hotel Paradise or Hotel Sunshine?",
-            correctFeedback: "Perfect! 'Which hotel has better reviews - Hotel Paradise or Hotel Sunshine?' is correct. Excellent use of 'Which' for comparing specific hotels!",
-            correctFeedbackRu: "Идеально! 'Which hotel has better reviews - Hotel Paradise or Hotel Sunshine?' верно. Превосходное использование 'Which' для сравнения конкретных отелей!",
+            words: ["Which", "hotel", "has", "better", "reviews,", "Hotel", "Paradise", "or", "Hotel", "Sunshine?"],
+            correctAnswer: "Which hotel has better reviews, Hotel Paradise or Hotel Sunshine?",
+            correctFeedback: "Perfect! 'Which hotel has better reviews, Hotel Paradise or Hotel Sunshine?' is correct. Excellent use of 'Which' for comparing specific hotels!",
+            correctFeedbackRu: "Идеально! 'Which hotel has better reviews, Hotel Paradise or Hotel Sunshine?' верно. Превосходное использование 'Which' для сравнения конкретных отелей!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + specific hotel names",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + конкретные названия отелей"
         },
@@ -3292,10 +3292,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "train", "arrives", "first", "-", "the", "express", "or", "the", "local?"],
-            correctAnswer: "Which train arrives first - the express or the local?",
-            correctFeedback: "Great! 'Which train arrives first - the express or the local?' is correct. Perfect use of 'Which' for comparing specific train types!",
-            correctFeedbackRu: "Отлично! 'Which train arrives first - the express or the local?' верно. Идеальное использование 'Which' для сравнения конкретных типов поездов!",
+            words: ["Which", "train", "arrives", "first,", "the", "express", "or", "the", "local?"],
+            correctAnswer: "Which train arrives first, the express or the local?",
+            correctFeedback: "Great! 'Which train arrives first, the express or the local?' is correct. Perfect use of 'Which' for comparing specific train types!",
+            correctFeedbackRu: "Отлично! 'Which train arrives first, the express or the local?' верно. Идеальное использование 'Which' для сравнения конкретных типов поездов!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adverb + train type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + наречие + варианты типов поездов"
         },
@@ -3312,10 +3312,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "restaurant", "serves", "better", "food", "-", "the", "Italian", "one", "or", "the", "Chinese", "one?"],
-            correctAnswer: "Which restaurant serves better food - the Italian one or the Chinese one?",
-            correctFeedback: "Excellent! 'Which restaurant serves better food - the Italian one or the Chinese one?' is correct. Perfect use of 'Which' for comparing specific restaurant types!",
-            correctFeedbackRu: "Превосходно! 'Which restaurant serves better food - the Italian one or the Chinese one?' верно. Идеальное использование 'Which' для сравнения конкретных типов ресторанов!",
+            words: ["Which", "restaurant", "serves", "better", "food,", "the", "Italian", "one", "or", "the", "Chinese", "one?"],
+            correctAnswer: "Which restaurant serves better food, the Italian one or the Chinese one?",
+            correctFeedback: "Excellent! 'Which restaurant serves better food, the Italian one or the Chinese one?' is correct. Perfect use of 'Which' for comparing specific restaurant types!",
+            correctFeedbackRu: "Превосходно! 'Which restaurant serves better food, the Italian one or the Chinese one?' верно. Идеальное использование 'Which' для сравнения конкретных типов ресторанов!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adjective + noun + restaurant type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + прилагательное + существительное + варианты типов ресторанов"
         },
@@ -3332,10 +3332,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "tour", "is", "more", "interesting", "-", "the", "city", "tour", "or", "the", "museum", "tour?"],
-            correctAnswer: "Which tour is more interesting - the city tour or the museum tour?",
-            correctFeedback: "Perfect! 'Which tour is more interesting - the city tour or the museum tour?' is correct. Excellent use of 'Which' for comparing specific tour options!",
-            correctFeedbackRu: "Идеально! 'Which tour is more interesting - the city tour or the museum tour?' верно. Превосходное использование 'Which' для сравнения конкретных вариантов туров!",
+            words: ["Which", "tour", "is", "more", "interesting,", "the", "city", "tour", "or", "the", "museum", "tour?"],
+            correctAnswer: "Which tour is more interesting, the city tour or the museum tour?",
+            correctFeedback: "Perfect! 'Which tour is more interesting, the city tour or the museum tour?' is correct. Excellent use of 'Which' for comparing specific tour options!",
+            correctFeedbackRu: "Идеально! 'Which tour is more interesting, the city tour or the museum tour?' верно. Превосходное использование 'Which' для сравнения конкретных вариантов туров!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + tour type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + варианты типов туров"
         }
@@ -3361,10 +3361,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "exercise", "is", "better", "for", "your", "back", "-", "swimming", "or", "walking?"],
-            correctAnswer: "Which exercise is better for your back - swimming or walking?",
-            correctFeedback: "Excellent! 'Which exercise is better for your back - swimming or walking?' is correct. Perfect use of 'Which' for comparing specific exercises!",
-            correctFeedbackRu: "Превосходно! 'Which exercise is better for your back - swimming or walking?' верно. Идеальное использование 'Which' для сравнения конкретных упражнений!",
+            words: ["Which", "exercise", "is", "better", "for", "your", "back,", "swimming", "or", "walking?"],
+            correctAnswer: "Which exercise is better for your back, swimming or walking?",
+            correctFeedback: "Excellent! 'Which exercise is better for your back, swimming or walking?' is correct. Perfect use of 'Which' for comparing specific exercises!",
+            correctFeedbackRu: "Превосходно! 'Which exercise is better for your back, swimming or walking?' верно. Идеальное использование 'Which' для сравнения конкретных упражнений!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + for + your + noun + exercise options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + for + your + существительное + варианты упражнений"
         },
@@ -3381,10 +3381,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "doctor", "should", "I", "see", "-", "Dr.", "Brown", "or", "Dr.", "White?"],
-            correctAnswer: "Which doctor should I see - Dr. Brown or Dr. White?",
-            correctFeedback: "Perfect! 'Which doctor should I see - Dr. Brown or Dr. White?' is correct. Excellent use of 'Which' for choosing between specific doctors!",
-            correctFeedbackRu: "Идеально! 'Which doctor should I see - Dr. Brown or Dr. White?' верно. Превосходное использование 'Which' для выбора между конкретными врачами!",
+            words: ["Which", "doctor", "should", "I", "see,", "Dr.", "Brown", "or", "Dr.", "White?"],
+            correctAnswer: "Which doctor should I see, Dr. Brown or Dr. White?",
+            correctFeedback: "Perfect! 'Which doctor should I see, Dr. Brown or Dr. White?' is correct. Excellent use of 'Which' for choosing between specific doctors!",
+            correctFeedbackRu: "Идеально! 'Which doctor should I see, Dr. Brown or Dr. White?' верно. Превосходное использование 'Which' для выбора между конкретными врачами!",
             incorrectFeedback: "Try again. Remember: Which + noun + should + I + verb + doctor name options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + should + I + глагол + варианты имен врачей"
         },
@@ -3401,10 +3401,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "medicine", "works", "faster", "-", "tablets", "or", "liquid", "medicine?"],
-            correctAnswer: "Which medicine works faster - tablets or liquid medicine?",
-            correctFeedback: "Great! 'Which medicine works faster - tablets or liquid medicine?' is correct. Perfect use of 'Which' for comparing specific medicine types!",
-            correctFeedbackRu: "Отлично! 'Which medicine works faster - tablets or liquid medicine?' верно. Идеальное использование 'Which' для сравнения конкретных типов лекарств!",
+            words: ["Which", "medicine", "works", "faster,", "tablets", "or", "liquid", "medicine?"],
+            correctAnswer: "Which medicine works faster, tablets or liquid medicine?",
+            correctFeedback: "Great! 'Which medicine works faster, tablets or liquid medicine?' is correct. Perfect use of 'Which' for comparing specific medicine types!",
+            correctFeedbackRu: "Отлично! 'Which medicine works faster, tablets or liquid medicine?' верно. Идеальное использование 'Which' для сравнения конкретных типов лекарств!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adverb + medicine type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + наречие + варианты типов лекарств"
         },
@@ -3421,10 +3421,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "gym", "is", "closer", "-", "the", "one", "downtown", "or", "the", "one", "uptown?"],
-            correctAnswer: "Which gym is closer - the one downtown or the one uptown?",
-            correctFeedback: "Excellent! 'Which gym is closer - the one downtown or the one uptown?' is correct. Perfect use of 'Which' for comparing specific gym locations!",
-            correctFeedbackRu: "Превосходно! 'Which gym is closer - the one downtown or the one uptown?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений спортзалов!",
+            words: ["Which", "gym", "is", "closer,", "the", "one", "downtown", "or", "the", "one", "uptown?"],
+            correctAnswer: "Which gym is closer, the one downtown or the one uptown?",
+            correctFeedback: "Excellent! 'Which gym is closer, the one downtown or the one uptown?' is correct. Perfect use of 'Which' for comparing specific gym locations!",
+            correctFeedbackRu: "Превосходно! 'Which gym is closer, the one downtown or the one uptown?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений спортзалов!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + location options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты местоположений"
         },
@@ -3441,10 +3441,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "hospital", "is", "better", "-", "City", "Hospital", "or", "General", "Hospital?"],
-            correctAnswer: "Which hospital is better - City Hospital or General Hospital?",
-            correctFeedback: "Perfect! 'Which hospital is better - City Hospital or General Hospital?' is correct. Excellent use of 'Which' for comparing specific hospitals!",
-            correctFeedbackRu: "Идеально! 'Which hospital is better - City Hospital or General Hospital?' верно. Превосходное использование 'Which' для сравнения конкретных больниц!",
+            words: ["Which", "hospital", "is", "better,", "City", "Hospital", "or", "General", "Hospital?"],
+            correctAnswer: "Which hospital is better, City Hospital or General Hospital?",
+            correctFeedback: "Perfect! 'Which hospital is better, City Hospital or General Hospital?' is correct. Excellent use of 'Which' for comparing specific hospitals!",
+            correctFeedbackRu: "Идеально! 'Which hospital is better, City Hospital or General Hospital?' верно. Превосходное использование 'Which' для сравнения конкретных больниц!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + specific hospital names",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + конкретные названия больниц"
         }
@@ -3470,10 +3470,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "phone", "has", "better", "battery", "life", "-", "iPhone", "or", "Samsung?"],
-            correctAnswer: "Which phone has better battery life - iPhone or Samsung?",
-            correctFeedback: "Excellent! 'Which phone has better battery life - iPhone or Samsung?' is correct. Perfect use of 'Which' for comparing specific phone brands!",
-            correctFeedbackRu: "Превосходно! 'Which phone has better battery life - iPhone or Samsung?' верно. Идеальное использование 'Which' для сравнения конкретных брендов телефонов!",
+            words: ["Which", "phone", "has", "better", "battery", "life,", "iPhone", "or", "Samsung?"],
+            correctAnswer: "Which phone has better battery life, iPhone or Samsung?",
+            correctFeedback: "Excellent! 'Which phone has better battery life, iPhone or Samsung?' is correct. Perfect use of 'Which' for comparing specific phone brands!",
+            correctFeedbackRu: "Превосходно! 'Which phone has better battery life, iPhone or Samsung?' верно. Идеальное использование 'Which' для сравнения конкретных брендов телефонов!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + noun + phone brand options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + существительное + варианты брендов телефонов"
         },
@@ -3490,10 +3490,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "computer", "is", "faster", "-", "the", "laptop", "or", "the", "desktop?"],
-            correctAnswer: "Which computer is faster - the laptop or the desktop?",
-            correctFeedback: "Perfect! 'Which computer is faster - the laptop or the desktop?' is correct. Excellent use of 'Which' for comparing specific computer types!",
-            correctFeedbackRu: "Идеально! 'Which computer is faster - the laptop or the desktop?' верно. Превосходное использование 'Which' для сравнения конкретных типов компьютеров!",
+            words: ["Which", "computer", "is", "faster,", "the", "laptop", "or", "the", "desktop?"],
+            correctAnswer: "Which computer is faster, the laptop or the desktop?",
+            correctFeedback: "Perfect! 'Which computer is faster, the laptop or the desktop?' is correct. Excellent use of 'Which' for comparing specific computer types!",
+            correctFeedbackRu: "Идеально! 'Which computer is faster, the laptop or the desktop?' верно. Превосходное использование 'Which' для сравнения конкретных типов компьютеров!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + computer type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты типов компьютеров"
         },
@@ -3510,10 +3510,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "internet", "connection", "is", "more", "stable", "-", "WiFi", "or", "mobile", "data?"],
-            correctAnswer: "Which internet connection is more stable - WiFi or mobile data?",
-            correctFeedback: "Great! 'Which internet connection is more stable - WiFi or mobile data?' is correct. Perfect use of 'Which' for comparing specific connection types!",
-            correctFeedbackRu: "Отлично! 'Which internet connection is more stable - WiFi or mobile data?' верно. Идеальное использование 'Which' для сравнения конкретных типов соединения!",
+            words: ["Which", "internet", "connection", "is", "more", "stable,", "WiFi", "or", "mobile", "data?"],
+            correctAnswer: "Which internet connection is more stable, WiFi or mobile data?",
+            correctFeedback: "Great! 'Which internet connection is more stable, WiFi or mobile data?' is correct. Perfect use of 'Which' for comparing specific connection types!",
+            correctFeedbackRu: "Отлично! 'Which internet connection is more stable, WiFi or mobile data?' верно. Идеальное использование 'Which' для сравнения конкретных типов соединения!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + is + more + adjective + connection options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + is + more + прилагательное + варианты соединения"
         },
@@ -3530,10 +3530,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "video", "quality", "looks", "better", "-", "HD", "or", "4K?"],
-            correctAnswer: "Which video quality looks better - HD or 4K?",
-            correctFeedback: "Excellent! 'Which video quality looks better - HD or 4K?' is correct. Perfect use of 'Which' for comparing specific video formats!",
-            correctFeedbackRu: "Превосходно! 'Which video quality looks better - HD or 4K?' верно. Идеальное использование 'Which' для сравнения конкретных видео форматов!",
+            words: ["Which", "video", "quality", "looks", "better,", "HD", "or", "4K?"],
+            correctAnswer: "Which video quality looks better, HD or 4K?",
+            correctFeedback: "Excellent! 'Which video quality looks better, HD or 4K?' is correct. Perfect use of 'Which' for comparing specific video formats!",
+            correctFeedbackRu: "Превосходно! 'Which video quality looks better, HD or 4K?' верно. Идеальное использование 'Which' для сравнения конкретных видео форматов!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + verb + adjective + format options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + глагол + прилагательное + варианты форматов"
         },
@@ -3550,10 +3550,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "software", "is", "easier", "to", "use", "-", "Windows", "or", "Mac?"],
-            correctAnswer: "Which software is easier to use - Windows or Mac?",
-            correctFeedback: "Perfect! 'Which software is easier to use - Windows or Mac?' is correct. Excellent use of 'Which' for comparing specific operating systems!",
-            correctFeedbackRu: "Идеально! 'Which software is easier to use - Windows or Mac?' верно. Превосходное использование 'Which' для сравнения конкретных операционных систем!",
+            words: ["Which", "software", "is", "easier", "to", "use,", "Windows", "or", "Mac?"],
+            correctAnswer: "Which software is easier to use, Windows or Mac?",
+            correctFeedback: "Perfect! 'Which software is easier to use, Windows or Mac?' is correct. Excellent use of 'Which' for comparing specific operating systems!",
+            correctFeedbackRu: "Идеально! 'Which software is easier to use, Windows or Mac?' верно. Превосходное использование 'Which' для сравнения конкретных операционных систем!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + to + verb + OS options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + to + глагол + варианты ОС"
         }
@@ -3579,10 +3579,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "parent", "is", "stricter", "-", "your", "mother", "or", "your", "father?"],
-            correctAnswer: "Which parent is stricter - your mother or your father?",
-            correctFeedback: "Excellent! 'Which parent is stricter - your mother or your father?' is correct. Perfect use of 'Which' for comparing specific family members!",
-            correctFeedbackRu: "Превосходно! 'Which parent is stricter - your mother or your father?' верно. Идеальное использование 'Which' для сравнения конкретных членов семьи!",
+            words: ["Which", "parent", "is", "stricter,", "your", "mother", "or", "your", "father?"],
+            correctAnswer: "Which parent is stricter, your mother or your father?",
+            correctFeedback: "Excellent! 'Which parent is stricter, your mother or your father?' is correct. Perfect use of 'Which' for comparing specific family members!",
+            correctFeedbackRu: "Превосходно! 'Which parent is stricter, your mother or your father?' верно. Идеальное использование 'Which' для сравнения конкретных членов семьи!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + family member options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты членов семьи"
         },
@@ -3599,10 +3599,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "sibling", "is", "older", "-", "your", "brother", "or", "your", "sister?"],
-            correctAnswer: "Which sibling is older - your brother or your sister?",
-            correctFeedback: "Perfect! 'Which sibling is older - your brother or your sister?' is correct. Excellent use of 'Which' for comparing specific siblings!",
-            correctFeedbackRu: "Идеально! 'Which sibling is older - your brother or your sister?' верно. Превосходное использование 'Which' для сравнения конкретных братьев/сестер!",
+            words: ["Which", "sibling", "is", "older,", "your", "brother", "or", "your", "sister?"],
+            correctAnswer: "Which sibling is older, your brother or your sister?",
+            correctFeedback: "Perfect! 'Which sibling is older, your brother or your sister?' is correct. Excellent use of 'Which' for comparing specific siblings!",
+            correctFeedbackRu: "Идеально! 'Which sibling is older, your brother or your sister?' верно. Превосходное использование 'Which' для сравнения конкретных братьев/сестер!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + sibling options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты братьев/сестер"
         },
@@ -3619,10 +3619,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "holiday", "is", "more", "fun", "-", "Christmas", "or", "New", "Year?"],
-            correctAnswer: "Which holiday is more fun - Christmas or New Year?",
-            correctFeedback: "Great! 'Which holiday is more fun - Christmas or New Year?' is correct. Perfect use of 'Which' for comparing specific holidays!",
-            correctFeedbackRu: "Отлично! 'Which holiday is more fun - Christmas or New Year?' верно. Идеальное использование 'Which' для сравнения конкретных праздников!",
+            words: ["Which", "holiday", "is", "more", "fun,", "Christmas", "or", "New", "Year?"],
+            correctAnswer: "Which holiday is more fun, Christmas or New Year?",
+            correctFeedback: "Great! 'Which holiday is more fun, Christmas or New Year?' is correct. Perfect use of 'Which' for comparing specific holidays!",
+            correctFeedbackRu: "Отлично! 'Which holiday is more fun, Christmas or New Year?' верно. Идеальное использование 'Which' для сравнения конкретных праздников!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + holiday options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + варианты праздников"
         },
@@ -3639,10 +3639,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "grandparent", "tells", "better", "stories", "-", "grandma", "or", "grandpa?"],
-            correctAnswer: "Which grandparent tells better stories - grandma or grandpa?",
-            correctFeedback: "Excellent! 'Which grandparent tells better stories - grandma or grandpa?' is correct. Perfect use of 'Which' for comparing specific grandparents!",
-            correctFeedbackRu: "Превосходно! 'Which grandparent tells better stories - grandma or grandpa?' верно. Идеальное использование 'Which' для сравнения конкретных дедушек/бабушек!",
+            words: ["Which", "grandparent", "tells", "better", "stories,", "grandma", "or", "grandpa?"],
+            correctAnswer: "Which grandparent tells better stories, grandma or grandpa?",
+            correctFeedback: "Excellent! 'Which grandparent tells better stories, grandma or grandpa?' is correct. Perfect use of 'Which' for comparing specific grandparents!",
+            correctFeedbackRu: "Превосходно! 'Which grandparent tells better stories, grandma or grandpa?' верно. Идеальное использование 'Which' для сравнения конкретных дедушек/бабушек!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adjective + noun + grandparent options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + прилагательное + существительное + варианты дедушек/бабушек"
         },
@@ -3659,10 +3659,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "cousin", "lives", "closer", "-", "Tom", "or", "Sarah?"],
-            correctAnswer: "Which cousin lives closer - Tom or Sarah?",
-            correctFeedback: "Perfect! 'Which cousin lives closer - Tom or Sarah?' is correct. Excellent use of 'Which' for comparing specific cousins by distance!",
-            correctFeedbackRu: "Идеально! 'Which cousin lives closer - Tom or Sarah?' верно. Превосходное использование 'Which' для сравнения конкретных кузенов по расстоянию!",
+            words: ["Which", "cousin", "lives", "closer,", "Tom", "or", "Sarah?"],
+            correctAnswer: "Which cousin lives closer, Tom or Sarah?",
+            correctFeedback: "Perfect! 'Which cousin lives closer, Tom or Sarah?' is correct. Excellent use of 'Which' for comparing specific cousins by distance!",
+            correctFeedbackRu: "Идеально! 'Which cousin lives closer, Tom or Sarah?' верно. Превосходное использование 'Which' для сравнения конкретных кузенов по расстоянию!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adverb + cousin name options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + наречие + варианты имен кузенов"
         }
@@ -3688,10 +3688,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "season", "has", "better", "weather", "-", "spring", "or", "autumn?"],
-            correctAnswer: "Which season has better weather - spring or autumn?",
-            correctFeedback: "Excellent! 'Which season has better weather - spring or autumn?' is correct. Perfect use of 'Which' for comparing specific seasons!",
-            correctFeedbackRu: "Превосходно! 'Which season has better weather - spring or autumn?' верно. Идеальное использование 'Which' для сравнения конкретных сезонов!",
+            words: ["Which", "season", "has", "better", "weather,", "spring", "or", "autumn?"],
+            correctAnswer: "Which season has better weather, spring or autumn?",
+            correctFeedback: "Excellent! 'Which season has better weather, spring or autumn?' is correct. Perfect use of 'Which' for comparing specific seasons!",
+            correctFeedbackRu: "Превосходно! 'Which season has better weather, spring or autumn?' верно. Идеальное использование 'Which' для сравнения конкретных сезонов!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + season options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + варианты сезонов"
         },
@@ -3708,10 +3708,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "park", "is", "more", "beautiful", "-", "Central", "Park", "or", "Riverside", "Park?"],
-            correctAnswer: "Which park is more beautiful - Central Park or Riverside Park?",
-            correctFeedback: "Perfect! 'Which park is more beautiful - Central Park or Riverside Park?' is correct. Excellent use of 'Which' for comparing specific parks!",
-            correctFeedbackRu: "Идеально! 'Which park is more beautiful - Central Park or Riverside Park?' верно. Превосходное использование 'Which' для сравнения конкретных парков!",
+            words: ["Which", "park", "is", "more", "beautiful,", "Central", "Park", "or", "Riverside", "Park?"],
+            correctAnswer: "Which park is more beautiful, Central Park or Riverside Park?",
+            correctFeedback: "Perfect! 'Which park is more beautiful, Central Park or Riverside Park?' is correct. Excellent use of 'Which' for comparing specific parks!",
+            correctFeedbackRu: "Идеально! 'Which park is more beautiful, Central Park or Riverside Park?' верно. Превосходное использование 'Which' для сравнения конкретных парков!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + specific park names",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + конкретные названия парков"
         },
@@ -3728,10 +3728,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "mountain", "is", "higher", "-", "Mount", "Everest", "or", "K2?"],
-            correctAnswer: "Which mountain is higher - Mount Everest or K2?",
-            correctFeedback: "Great! 'Which mountain is higher - Mount Everest or K2?' is correct. Perfect use of 'Which' for comparing specific mountains!",
-            correctFeedbackRu: "Отлично! 'Which mountain is higher - Mount Everest or K2?' верно. Идеальное использование 'Which' для сравнения конкретных гор!",
+            words: ["Which", "mountain", "is", "higher,", "Mount", "Everest", "or", "K2?"],
+            correctAnswer: "Which mountain is higher, Mount Everest or K2?",
+            correctFeedback: "Great! 'Which mountain is higher, Mount Everest or K2?' is correct. Perfect use of 'Which' for comparing specific mountains!",
+            correctFeedbackRu: "Отлично! 'Which mountain is higher, Mount Everest or K2?' верно. Идеальное использование 'Which' для сравнения конкретных гор!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + mountain name options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты названий гор"
         },
@@ -3748,10 +3748,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "ocean", "is", "warmer", "-", "the", "Atlantic", "or", "the", "Pacific?"],
-            correctAnswer: "Which ocean is warmer - the Atlantic or the Pacific?",
-            correctFeedback: "Excellent! 'Which ocean is warmer - the Atlantic or the Pacific?' is correct. Perfect use of 'Which' for comparing specific oceans!",
-            correctFeedbackRu: "Превосходно! 'Which ocean is warmer - the Atlantic or the Pacific?' верно. Идеальное использование 'Which' для сравнения конкретных океанов!",
+            words: ["Which", "ocean", "is", "warmer,", "the", "Atlantic", "or", "the", "Pacific?"],
+            correctAnswer: "Which ocean is warmer, the Atlantic or the Pacific?",
+            correctFeedback: "Excellent! 'Which ocean is warmer, the Atlantic or the Pacific?' is correct. Perfect use of 'Which' for comparing specific oceans!",
+            correctFeedbackRu: "Превосходно! 'Which ocean is warmer, the Atlantic or the Pacific?' верно. Идеальное использование 'Which' для сравнения конкретных океанов!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + ocean name options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты названий океанов"
         },
@@ -3768,10 +3768,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "river", "is", "longer", "-", "the", "Amazon", "or", "the", "Nile?"],
-            correctAnswer: "Which river is longer - the Amazon or the Nile?",
-            correctFeedback: "Perfect! 'Which river is longer - the Amazon or the Nile?' is correct. Excellent use of 'Which' for comparing specific rivers!",
-            correctFeedbackRu: "Идеально! 'Which river is longer - the Amazon or the Nile?' верно. Превосходное использование 'Which' для сравнения конкретных рек!",
+            words: ["Which", "river", "is", "longer,", "the", "Amazon", "or", "the", "Nile?"],
+            correctAnswer: "Which river is longer, the Amazon or the Nile?",
+            correctFeedback: "Perfect! 'Which river is longer, the Amazon or the Nile?' is correct. Excellent use of 'Which' for comparing specific rivers!",
+            correctFeedbackRu: "Идеально! 'Which river is longer, the Amazon or the Nile?' верно. Превосходное использование 'Which' для сравнения конкретных рек!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + river name options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты названий рек"
         }
@@ -3797,10 +3797,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "store", "has", "lower", "prices", "-", "the", "supermarket", "or", "the", "corner", "shop?"],
-            correctAnswer: "Which store has lower prices - the supermarket or the corner shop?",
-            correctFeedback: "Excellent! 'Which store has lower prices - the supermarket or the corner shop?' is correct. Perfect use of 'Which' for comparing specific store types!",
-            correctFeedbackRu: "Превосходно! 'Which store has lower prices - the supermarket or the corner shop?' верно. Идеальное использование 'Which' для сравнения конкретных типов магазинов!",
+            words: ["Which", "store", "has", "lower", "prices,", "the", "supermarket", "or", "the", "corner", "shop?"],
+            correctAnswer: "Which store has lower prices, the supermarket or the corner shop?",
+            correctFeedback: "Excellent! 'Which store has lower prices, the supermarket or the corner shop?' is correct. Perfect use of 'Which' for comparing specific store types!",
+            correctFeedbackRu: "Превосходно! 'Which store has lower prices, the supermarket or the corner shop?' верно. Идеальное использование 'Which' для сравнения конкретных типов магазинов!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + store type options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + варианты типов магазинов"
         },
@@ -3817,10 +3817,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "credit", "card", "offers", "better", "rewards", "-", "Visa", "or", "MasterCard?"],
-            correctAnswer: "Which credit card offers better rewards - Visa or MasterCard?",
-            correctFeedback: "Perfect! 'Which credit card offers better rewards - Visa or MasterCard?' is correct. Excellent use of 'Which' for comparing specific card brands!",
-            correctFeedbackRu: "Идеально! 'Which credit card offers better rewards - Visa or MasterCard?' верно. Превосходное использование 'Which' для сравнения конкретных брендов карт!",
+            words: ["Which", "credit", "card", "offers", "better", "rewards,", "Visa", "or", "MasterCard?"],
+            correctAnswer: "Which credit card offers better rewards, Visa or MasterCard?",
+            correctFeedback: "Perfect! 'Which credit card offers better rewards, Visa or MasterCard?' is correct. Excellent use of 'Which' for comparing specific card brands!",
+            correctFeedbackRu: "Идеально! 'Which credit card offers better rewards, Visa or MasterCard?' верно. Превосходное использование 'Which' для сравнения конкретных брендов карт!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + verb + adjective + noun + card brand options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + глагол + прилагательное + существительное + варианты брендов карт"
         },
@@ -3837,10 +3837,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "bank", "has", "higher", "interest", "rates", "-", "Bank", "A", "or", "Bank", "B?"],
-            correctAnswer: "Which bank has higher interest rates - Bank A or Bank B?",
-            correctFeedback: "Great! 'Which bank has higher interest rates - Bank A or Bank B?' is correct. Perfect use of 'Which' for comparing specific banks!",
-            correctFeedbackRu: "Отлично! 'Which bank has higher interest rates - Bank A or Bank B?' верно. Идеальное использование 'Which' для сравнения конкретных банков!",
+            words: ["Which", "bank", "has", "higher", "interest", "rates,", "Bank", "A", "or", "Bank", "B?"],
+            correctAnswer: "Which bank has higher interest rates, Bank A or Bank B?",
+            correctFeedback: "Great! 'Which bank has higher interest rates, Bank A or Bank B?' is correct. Perfect use of 'Which' for comparing specific banks!",
+            correctFeedbackRu: "Отлично! 'Which bank has higher interest rates, Bank A or Bank B?' верно. Идеальное использование 'Which' для сравнения конкретных банков!",
             incorrectFeedback: "Try again. Remember: Which + noun + has + adjective + noun + noun + bank options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + has + прилагательное + существительное + существительное + варианты банков"
         },
@@ -3857,10 +3857,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "wallet", "is", "more", "expensive", "-", "the", "leather", "one", "or", "the", "fabric", "one?"],
-            correctAnswer: "Which wallet is more expensive - the leather one or the fabric one?",
-            correctFeedback: "Excellent! 'Which wallet is more expensive - the leather one or the fabric one?' is correct. Perfect use of 'Which' for comparing specific wallet materials!",
-            correctFeedbackRu: "Превосходно! 'Which wallet is more expensive - the leather one or the fabric one?' верно. Идеальное использование 'Which' для сравнения конкретных материалов кошельков!",
+            words: ["Which", "wallet", "is", "more", "expensive,", "the", "leather", "one", "or", "the", "fabric", "one?"],
+            correctAnswer: "Which wallet is more expensive, the leather one or the fabric one?",
+            correctFeedback: "Excellent! 'Which wallet is more expensive, the leather one or the fabric one?' is correct. Perfect use of 'Which' for comparing specific wallet materials!",
+            correctFeedbackRu: "Превосходно! 'Which wallet is more expensive, the leather one or the fabric one?' верно. Идеальное использование 'Which' для сравнения конкретных материалов кошельков!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + material options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + варианты материалов"
         },
@@ -3877,10 +3877,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "sale", "offers", "better", "deals", "-", "the", "summer", "sale", "or", "the", "winter", "sale?"],
-            correctAnswer: "Which sale offers better deals - the summer sale or the winter sale?",
-            correctFeedback: "Perfect! 'Which sale offers better deals - the summer sale or the winter sale?' is correct. Excellent use of 'Which' for comparing specific seasonal sales!",
-            correctFeedbackRu: "Идеально! 'Which sale offers better deals - the summer sale or the winter sale?' верно. Превосходное использование 'Which' для сравнения конкретных сезонных распродаж!",
+            words: ["Which", "sale", "offers", "better", "deals,", "the", "summer", "sale", "or", "the", "winter", "sale?"],
+            correctAnswer: "Which sale offers better deals, the summer sale or the winter sale?",
+            correctFeedback: "Perfect! 'Which sale offers better deals, the summer sale or the winter sale?' is correct. Excellent use of 'Which' for comparing specific seasonal sales!",
+            correctFeedbackRu: "Идеально! 'Which sale offers better deals, the summer sale or the winter sale?' верно. Превосходное использование 'Which' для сравнения конкретных сезонных распродаж!",
             incorrectFeedback: "Try again. Remember: Which + noun + verb + adjective + noun + seasonal sale options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + глагол + прилагательное + существительное + варианты сезонных распродаж"
         }
@@ -3906,10 +3906,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "apartment", "is", "quieter", "-", "the", "one", "on", "the", "first", "floor", "or", "the", "second", "floor?"],
-            correctAnswer: "Which apartment is quieter - the one on the first floor or the second floor?",
-            correctFeedback: "Excellent! 'Which apartment is quieter - the one on the first floor or the second floor?' is correct. Perfect use of 'Which' for comparing specific apartment locations!",
-            correctFeedbackRu: "Превосходно! 'Which apartment is quieter - the one on the first floor or the second floor?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений квартир!",
+            words: ["Which", "apartment", "is", "quieter,", "the", "one", "on", "the", "first", "floor", "or", "the", "second", "floor?"],
+            correctAnswer: "Which apartment is quieter, the one on the first floor or the second floor?",
+            correctFeedback: "Excellent! 'Which apartment is quieter, the one on the first floor or the second floor?' is correct. Perfect use of 'Which' for comparing specific apartment locations!",
+            correctFeedbackRu: "Превосходно! 'Which apartment is quieter, the one on the first floor or the second floor?' верно. Идеальное использование 'Which' для сравнения конкретных местоположений квартир!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + adjective + floor location options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + прилагательное + варианты местоположений этажей"
         },
@@ -3926,10 +3926,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "book", "is", "more", "interesting", "-", "the", "mystery", "novel", "or", "the", "romance", "novel?"],
-            correctAnswer: "Which book is more interesting - the mystery novel or the romance novel?",
-            correctFeedback: "Perfect! 'Which book is more interesting - the mystery novel or the romance novel?' is correct. Excellent use of 'Which' for comparing specific book genres!",
-            correctFeedbackRu: "Идеально! 'Which book is more interesting - the mystery novel or the romance novel?' верно. Превосходное использование 'Which' для сравнения конкретных жанров книг!",
+            words: ["Which", "book", "is", "more", "interesting,", "the", "mystery", "novel", "or", "the", "romance", "novel?"],
+            correctAnswer: "Which book is more interesting, the mystery novel or the romance novel?",
+            correctFeedback: "Perfect! 'Which book is more interesting, the mystery novel or the romance novel?' is correct. Excellent use of 'Which' for comparing specific book genres!",
+            correctFeedbackRu: "Идеально! 'Which book is more interesting, the mystery novel or the romance novel?' верно. Превосходное использование 'Which' для сравнения конкретных жанров книг!",
             incorrectFeedback: "Try again. Remember: Which + noun + is + more + adjective + book genre options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + is + more + прилагательное + варианты жанров книг"
         },
@@ -3946,10 +3946,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "vacation", "destination", "is", "more", "relaxing", "-", "the", "beach", "or", "the", "mountains?"],
-            correctAnswer: "Which vacation destination is more relaxing - the beach or the mountains?",
-            correctFeedback: "Great! 'Which vacation destination is more relaxing - the beach or the mountains?' is correct. Perfect use of 'Which' for comparing specific vacation environments!",
-            correctFeedbackRu: "Отлично! 'Which vacation destination is more relaxing - the beach or the mountains?' верно. Идеальное использование 'Which' для сравнения конкретных условий отдыха!",
+            words: ["Which", "vacation", "destination", "is", "more", "relaxing,", "the", "beach", "or", "the", "mountains?"],
+            correctAnswer: "Which vacation destination is more relaxing, the beach or the mountains?",
+            correctFeedback: "Great! 'Which vacation destination is more relaxing, the beach or the mountains?' is correct. Perfect use of 'Which' for comparing specific vacation environments!",
+            correctFeedbackRu: "Отлично! 'Which vacation destination is more relaxing, the beach or the mountains?' верно. Идеальное использование 'Which' для сравнения конкретных условий отдыха!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + is + more + adjective + environment options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + is + more + прилагательное + варианты условий"
         },
@@ -3966,10 +3966,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "career", "path", "is", "more", "challenging", "-", "medicine", "or", "engineering?"],
-            correctAnswer: "Which career path is more challenging - medicine or engineering?",
-            correctFeedback: "Excellent! 'Which career path is more challenging - medicine or engineering?' is correct. Perfect use of 'Which' for comparing specific career fields!",
-            correctFeedbackRu: "Превосходно! 'Which career path is more challenging - medicine or engineering?' верно. Идеальное использование 'Which' для сравнения конкретных сфер карьеры!",
+            words: ["Which", "career", "path", "is", "more", "challenging,", "medicine", "or", "engineering?"],
+            correctAnswer: "Which career path is more challenging, medicine or engineering?",
+            correctFeedback: "Excellent! 'Which career path is more challenging, medicine or engineering?' is correct. Perfect use of 'Which' for comparing specific career fields!",
+            correctFeedbackRu: "Превосходно! 'Which career path is more challenging, medicine or engineering?' верно. Идеальное использование 'Which' для сравнения конкретных сфер карьеры!",
             incorrectFeedback: "Try again. Remember: Which + noun + noun + is + more + adjective + career field options",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + существительное + существительное + is + more + прилагательное + варианты сфер карьеры"
         },
@@ -3986,10 +3986,10 @@ window.grammarExercises['questions']['which-vs-what-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Which", "is", "your", "biggest", "achievement", "-", "graduating", "from", "university", "or", "getting", "your", "first", "job?"],
-            correctAnswer: "Which is your biggest achievement - graduating from university or getting your first job?",
-            correctFeedback: "Perfect! 'Which is your biggest achievement - graduating from university or getting your first job?' is correct. Excellent use of 'Which' for choosing between specific life accomplishments! 🎉 Congratulations on completing all 10 Sentence Building pages!",
-            correctFeedbackRu: "Идеально! 'Which is your biggest achievement - graduating from university or getting your first job?' верно. Превосходное использование 'Which' для выбора между конкретными жизненными достижениями! 🎉 Поздравляем с завершением всех 10 страниц Sentence Building!",
+            words: ["Which", "is", "your", "biggest", "achievement,", "graduating", "from", "university", "or", "getting", "your", "first", "job?"],
+            correctAnswer: "Which is your biggest achievement, graduating from university or getting your first job?",
+            correctFeedback: "Perfect! 'Which is your biggest achievement, graduating from university or getting your first job?' is correct. Excellent use of 'Which' for choosing between specific life accomplishments! 🎉 Congratulations on completing all 10 Sentence Building pages!",
+            correctFeedbackRu: "Идеально! 'Which is your biggest achievement, graduating from university or getting your first job?' верно. Превосходное использование 'Which' для выбора между конкретными жизненными достижениями! 🎉 Поздравляем с завершением всех 10 страниц Sentence Building!",
             incorrectFeedback: "Try again. Remember: Which + is + your + adjective + noun + achievement options. This is your final Sentence Building exercise!",
             incorrectFeedbackRu: "Попробуйте снова. Помните: Which + is + your + прилагательное + существительное + варианты достижений. Это ваше последнее упражнение Sentence Building!"
         }

@@ -3953,10 +3953,10 @@ window.grammarExercises['passive']['present-perfect-passive-sentence-page10'] = 
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "damaged", "bridge", "hasn't", "been", "repaired", "yet", "—", "it's", "still", "closed."],
-            correctAnswer: "The damaged bridge hasn't been repaired yet — it's still closed.",
-            correctFeedback: "Excellent! 'The damaged bridge hasn't been repaired yet — it's still closed.' Negative singular. 'Still closed' confirms the present state.",
-            correctFeedbackRu: "Отлично! 'The damaged bridge hasn't been repaired yet — it's still closed.' Отрицательное единственное число. 'Still closed' подтверждает текущее состояние.",
+            words: ["The", "damaged", "bridge", "hasn't", "been", "repaired", "yet;", "it's", "still", "closed."],
+            correctAnswer: "The damaged bridge hasn't been repaired yet; it's still closed.",
+            correctFeedback: "Excellent! 'The damaged bridge hasn't been repaired yet; it's still closed.' Negative singular. 'Still closed' confirms the present state.",
+            correctFeedbackRu: "Отлично! 'The damaged bridge hasn't been repaired yet; it's still closed.' Отрицательное единственное число. 'Still closed' подтверждает текущее состояние.",
             incorrectFeedback: "Try again. Structure: The damaged bridge + hasn't + been + repaired + yet + — + it's still closed.",
             incorrectFeedbackRu: "Попробуйте снова. Структура: The damaged bridge + hasn't + been + repaired + yet + — + it's still closed."
         },

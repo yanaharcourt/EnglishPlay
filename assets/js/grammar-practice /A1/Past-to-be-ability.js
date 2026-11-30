@@ -2899,7 +2899,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "school", "cafeteria", "was", "crowded", "during", "lunch", "time"],
+            words: ["The", "school", "cafeteria", "was", "crowded", "during", "lunch", "time."],
             correctAnswer: "The school cafeteria was crowded during lunch time.",
             correctFeedback: "Perfect! 'The school cafeteria was crowded during lunch time' correctly describes past conditions.",
             correctFeedbackRu: "Отлично! 'The school cafeteria was crowded during lunch time' правильно описывает прошлые условия.",
@@ -2909,7 +2909,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "new", "shoes", "were", "comfortable", "for", "walking"],
+            words: ["My", "new", "shoes", "were", "comfortable", "for", "walking."],
             correctAnswer: "My new shoes were comfortable for walking.",
             correctFeedback: "Excellent! 'My new shoes were comfortable for walking' uses 'were' correctly with plural subject.",
             correctFeedbackRu: "Отлично! 'My new shoes were comfortable for walking' правильно использует 'were' с подлежащим во множественном числе.",
@@ -2919,7 +2919,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "weather", "was", "perfect", "for", "our", "picnic", "yesterday"],
+            words: ["The", "weather", "was", "perfect", "for", "our", "picnic", "yesterday."],
             correctAnswer: "The weather was perfect for our picnic yesterday.",
             correctFeedback: "Great! 'The weather was perfect for our picnic yesterday' correctly describes past weather.",
             correctFeedbackRu: "Отлично! 'The weather was perfect for our picnic yesterday' правильно описывает прошлую погоду.",
@@ -2929,7 +2929,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["All", "the", "students", "were", "excited", "about", "the", "field", "trip"],
+            words: ["All", "the", "students", "were", "excited", "about", "the", "field", "trip."],
             correctAnswer: "All the students were excited about the field trip.",
             correctFeedback: "Perfect! 'All the students were excited about the field trip' shows plural agreement.",
             correctFeedbackRu: "Идеально! 'All the students were excited about the field trip' показывает согласование во множественном числе.",
@@ -2939,7 +2939,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "birthday", "party", "was", "fun", "and", "memorable"],
+            words: ["The", "birthday", "party", "was", "fun", "and", "memorable."],
             correctAnswer: "The birthday party was fun and memorable.",
             correctFeedback: "Excellent! 'The birthday party was fun and memorable' describes past event quality.",
             correctFeedbackRu: "Отлично! 'The birthday party was fun and memorable' описывает качество прошлого события.",
@@ -2949,7 +2949,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "homework", "assignments", "were", "difficult", "last", "week"],
+            words: ["My", "homework", "assignments", "were", "difficult", "last", "week."],
             correctAnswer: "My homework assignments were difficult last week.",
             correctFeedback: "Correct! 'My homework assignments were difficult last week' uses 'were' with plural subject.",
             correctFeedbackRu: "Правильно! 'My homework assignments were difficult last week' использует 'were' с подлежащим во множественном числе.",
@@ -2959,7 +2959,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "movie", "theater", "was", "busy", "on", "Saturday", "night"],
+            words: ["The", "movie", "theater", "was", "busy", "on", "Saturday", "night."],
             correctAnswer: "The movie theater was busy on Saturday night.",
             correctFeedback: "Great! 'The movie theater was busy on Saturday night' correctly describes past business.",
             correctFeedbackRu: "Отлично! 'The movie theater was busy on Saturday night' правильно описывает прошлую загруженность.",
@@ -2969,7 +2969,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "library", "books", "were", "old", "but", "interesting"],
+            words: ["The", "library", "books", "were", "old", "but", "interesting."],
             correctAnswer: "The library books were old but interesting.",
             correctFeedback: "Perfect! 'The library books were old but interesting' shows contrast with 'but'.",
             correctFeedbackRu: "Идеально! 'The library books were old but interesting' показывает контраст с 'but'.",
@@ -2979,7 +2979,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Our", "vacation", "hotel", "was", "clean", "and", "comfortable"],
+            words: ["Our", "vacation", "hotel", "was", "clean", "and", "comfortable."],
             correctAnswer: "Our vacation hotel was clean and comfortable.",
             correctFeedback: "Excellent! 'Our vacation hotel was clean and comfortable' describes accommodation quality.",
             correctFeedbackRu: "Отлично! 'Our vacation hotel was clean and comfortable' описывает качество жилья.",
@@ -2989,7 +2989,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "store", "employees", "were", "helpful", "and", "friendly", "yesterday"],
+            words: ["The", "store", "employees", "were", "helpful", "and", "friendly", "yesterday."],
             correctAnswer: "The store employees were helpful and friendly yesterday.",
             correctFeedback: "Perfect! 'The store employees were helpful and friendly yesterday' completes page 1 excellently!",
             correctFeedbackRu: "Идеально! 'The store employees were helpful and friendly yesterday' отлично завершает страницу 1!",
@@ -3008,7 +3008,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "I", "was", "young,", "I", "could", "climb", "tall", "trees"],
+            words: ["When", "I", "was", "young,", "I", "could", "climb", "tall", "trees."],
             correctAnswer: "When I was young, I could climb tall trees.",
             correctFeedback: "Perfect! 'When I was young, I could climb tall trees' expresses past childhood ability.",
             correctFeedbackRu: "Отлично! 'When I was young, I could climb tall trees' выражает детскую способность в прошлом.",
@@ -3018,7 +3018,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "couldn't", "find", "her", "keys", "anywhere", "in", "the", "house"],
+            words: ["She", "couldn't", "find", "her", "keys", "anywhere", "in", "the", "house."],
             correctAnswer: "She couldn't find her keys anywhere in the house.",
             correctFeedback: "Excellent! 'She couldn't find her keys anywhere in the house' shows past inability.",
             correctFeedbackRu: "Отлично! 'She couldn't find her keys anywhere in the house' показывает неспособность в прошлом.",
@@ -3028,7 +3028,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "brother", "could", "play", "guitar", "beautifully", "as", "a", "teenager"],
+            words: ["My", "brother", "could", "play", "guitar", "beautifully", "as", "a", "teenager."],
             correctAnswer: "My brother could play guitar beautifully as a teenager.",
             correctFeedback: "Great! 'My brother could play guitar beautifully as a teenager' describes past musical talent.",
             correctFeedbackRu: "Отлично! 'My brother could play guitar beautifully as a teenager' описывает музыкальный талант в прошлом.",
@@ -3038,7 +3038,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "couldn't", "see", "the", "movie", "screen", "from", "our", "seats"],
+            words: ["We", "couldn't", "see", "the", "movie", "screen", "from", "our", "seats."],
             correctAnswer: "We couldn't see the movie screen from our seats.",
             correctFeedback: "Perfect! 'We couldn't see the movie screen from our seats' indicates past visibility problem.",
             correctFeedbackRu: "Идеально! 'We couldn't see the movie screen from our seats' указывает на проблему с видимостью в прошлом.",
@@ -3048,7 +3048,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["At", "age", "five,", "he", "could", "read", "simple", "storybooks", "alone"],
+            words: ["At", "age", "five,", "he", "could", "read", "simple", "storybooks", "alone."],
             correctAnswer: "At age five, he could read simple storybooks alone.",
             correctFeedback: "Excellent! 'At age five, he could read simple storybooks alone' shows early reading development.",
             correctFeedbackRu: "Отлично! 'At age five, he could read simple storybooks alone' показывает раннее развитие чтения.",
@@ -3058,7 +3058,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "children", "couldn't", "stay", "quiet", "during", "the", "long", "meeting"],
+            words: ["The", "children", "couldn't", "stay", "quiet", "during", "the", "long", "meeting."],
             correctAnswer: "The children couldn't stay quiet during the long meeting.",
             correctFeedback: "Correct! 'The children couldn't stay quiet during the long meeting' shows behavioral challenge.",
             correctFeedbackRu: "Правильно! 'The children couldn't stay quiet during the long meeting' показывает поведенческий вызов.",
@@ -3068,7 +3068,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "grandmother", "could", "cook", "delicious", "meals", "without", "recipes"],
+            words: ["My", "grandmother", "could", "cook", "delicious", "meals", "without", "recipes."],
             correctAnswer: "My grandmother could cook delicious meals without recipes.",
             correctFeedback: "Great! 'My grandmother could cook delicious meals without recipes' expresses past culinary skill.",
             correctFeedbackRu: "Отлично! 'My grandmother could cook delicious meals without recipes' выражает кулинарный навык в прошлом.",
@@ -3078,7 +3078,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "couldn't", "hear", "the", "music", "because", "of", "the", "noise"],
+            words: ["They", "couldn't", "hear", "the", "music", "because", "of", "the", "noise."],
             correctAnswer: "They couldn't hear the music because of the noise.",
             correctFeedback: "Perfect! 'They couldn't hear the music because of the noise' shows cause and effect.",
             correctFeedbackRu: "Идеально! 'They couldn't hear the music because of the noise' показывает причину и следствие.",
@@ -3088,7 +3088,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Last", "summer,", "I", "could", "swim", "across", "the", "entire", "lake"],
+            words: ["Last", "summer,", "I", "could", "swim", "across", "the", "entire", "lake."],
             correctAnswer: "Last summer, I could swim across the entire lake.",
             correctFeedback: "Excellent! 'Last summer, I could swim across the entire lake' describes past achievement.",
             correctFeedbackRu: "Отлично! 'Last summer, I could swim across the entire lake' описывает прошлое достижение.",
@@ -3098,7 +3098,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "couldn't", "solve", "the", "puzzle", "without", "help", "yesterday"],
+            words: ["She", "couldn't", "solve", "the", "puzzle", "without", "help", "yesterday."],
             correctAnswer: "She couldn't solve the puzzle without help yesterday.",
             correctFeedback: "Perfect! 'She couldn't solve the puzzle without help yesterday' completes page 2 excellently!",
             correctFeedbackRu: "Идеально! 'She couldn't solve the puzzle without help yesterday' отлично завершает страницу 2!",
@@ -3117,7 +3117,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "exam", "was", "difficult,", "but", "I", "could", "finish", "it"],
+            words: ["The", "exam", "was", "difficult,", "but", "I", "could", "finish", "it."],
             correctAnswer: "The exam was difficult, but I could finish it.",
             correctFeedback: "Perfect! 'The exam was difficult, but I could finish it' combines past state and ability.",
             correctFeedbackRu: "Отлично! 'The exam was difficult, but I could finish it' сочетает прошлое состояние и способность.",
@@ -3127,7 +3127,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "friends", "were", "tired,", "so", "they", "couldn't", "continue", "hiking"],
+            words: ["My", "friends", "were", "tired,", "so", "they", "couldn't", "continue", "hiking."],
             correctAnswer: "My friends were tired, so they couldn't continue hiking.",
             correctFeedback: "Excellent! 'My friends were tired, so they couldn't continue hiking' shows cause and result.",
             correctFeedbackRu: "Отлично! 'My friends were tired, so they couldn't continue hiking' показывает причину и результат.",
@@ -3137,7 +3137,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "park", "was", "quiet", "because", "children", "couldn't", "play", "outside"],
+            words: ["The", "park", "was", "quiet", "because", "children", "couldn't", "play", "outside."],
             correctAnswer: "The park was quiet because children couldn't play outside.",
             correctFeedback: "Great! 'The park was quiet because children couldn't play outside' explains the situation.",
             correctFeedbackRu: "Отлично! 'The park was quiet because children couldn't play outside' объясняет ситуацию.",
@@ -3147,7 +3147,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "she", "was", "little,", "she", "could", "speak", "two", "languages", "fluently"],
+            words: ["When", "she", "was", "little,", "she", "could", "speak", "two", "languages", "fluently."],
             correctAnswer: "When she was little, she could speak two languages fluently.",
             correctFeedback: "Perfect! 'When she was little, she could speak two languages fluently' combines past time and ability.",
             correctFeedbackRu: "Идеально! 'When she was little, she could speak two languages fluently' сочетает прошлое время и способность.",
@@ -3157,7 +3157,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "restaurant", "was", "busy,", "but", "we", "could", "get", "a", "table"],
+            words: ["The", "restaurant", "was", "busy,", "but", "we", "could", "get", "a", "table."],
             correctAnswer: "The restaurant was busy, but we could get a table.",
             correctFeedback: "Excellent! 'The restaurant was busy, but we could get a table' shows contrast and success.",
             correctFeedbackRu: "Отлично! 'The restaurant was busy, but we could get a table' показывает контраст и успех.",
@@ -3167,7 +3167,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "roads", "were", "icy,", "so", "drivers", "couldn't", "go", "fast"],
+            words: ["The", "roads", "were", "icy,", "so", "drivers", "couldn't", "go", "fast."],
             correctAnswer: "The roads were icy, so drivers couldn't go fast.",
             correctFeedback: "Correct! 'The roads were icy, so drivers couldn't go fast' explains weather impact on ability.",
             correctFeedbackRu: "Правильно! 'The roads were icy, so drivers couldn't go fast' объясняет влияние погоды на способность.",
@@ -3177,7 +3177,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "laptop", "was", "broken,", "but", "I", "could", "use", "the", "library", "computer"],
+            words: ["My", "laptop", "was", "broken,", "but", "I", "could", "use", "the", "library", "computer."],
             correctAnswer: "My laptop was broken, but I could use the library computer.",
             correctFeedback: "Great! 'My laptop was broken, but I could use the library computer' shows problem and solution.",
             correctFeedbackRu: "Отлично! 'My laptop was broken, but I could use the library computer' показывает проблему и решение.",
@@ -3187,7 +3187,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "movie", "tickets", "were", "expensive,", "so", "we", "couldn't", "afford", "them"],
+            words: ["The", "movie", "tickets", "were", "expensive,", "so", "we", "couldn't", "afford", "them."],
             correctAnswer: "The movie tickets were expensive, so we couldn't afford them.",
             correctFeedback: "Perfect! 'The movie tickets were expensive, so we couldn't afford them' links cost and ability.",
             correctFeedbackRu: "Идеально! 'The movie tickets were expensive, so we couldn't afford them' связывает стоимость и способность.",
@@ -3197,7 +3197,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "the", "lights", "were", "off,", "we", "couldn't", "see", "anything"],
+            words: ["When", "the", "lights", "were", "off,", "we", "couldn't", "see", "anything."],
             correctAnswer: "When the lights were off, we couldn't see anything.",
             correctFeedback: "Excellent! 'When the lights were off, we couldn't see anything' explains cause of inability.",
             correctFeedbackRu: "Отлично! 'When the lights were off, we couldn't see anything' объясняет причину неспособности.",
@@ -3207,7 +3207,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "teacher", "was", "helpful,", "so", "I", "could", "understand", "the", "lesson"],
+            words: ["The", "teacher", "was", "helpful,", "so", "I", "could", "understand", "the", "lesson."],
             correctAnswer: "The teacher was helpful, so I could understand the lesson.",
             correctFeedback: "Perfect! 'The teacher was helpful, so I could understand the lesson' completes page 3 excellently!",
             correctFeedbackRu: "Идеально! 'The teacher was helpful, so I could understand the lesson' отлично завершает страницу 3!",
@@ -3226,7 +3226,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "school", "trip", "was", "interesting", "and", "fun"],
+            words: ["The", "school", "trip", "was", "interesting", "and", "fun."],
             correctAnswer: "The school trip was interesting and fun.",
             correctFeedback: "Perfect! 'The school trip was interesting and fun' describes school event quality.",
             correctFeedbackRu: "Отлично! 'The school trip was interesting and fun' описывает качество школьного мероприятия.",
@@ -3236,7 +3236,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "uncle's", "garage", "was", "full", "of", "old", "tools"],
+            words: ["My", "uncle's", "garage", "was", "full", "of", "old", "tools."],
             correctAnswer: "My uncle's garage was full of old tools.",
             correctFeedback: "Excellent! 'My uncle's garage was full of old tools' describes workspace contents.",
             correctFeedbackRu: "Отлично! 'My uncle's garage was full of old tools' описывает содержимое рабочего места.",
@@ -3246,7 +3246,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "new", "classrooms", "were", "bright", "and", "clean"],
+            words: ["The", "new", "classrooms", "were", "bright", "and", "clean."],
             correctAnswer: "The new classrooms were bright and clean.",
             correctFeedback: "Great! 'The new classrooms were bright and clean' describes school facilities.",
             correctFeedbackRu: "Отлично! 'The new classrooms were bright and clean' описывает школьные помещения.",
@@ -3256,7 +3256,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "summer", "party", "was", "enjoyed", "by", "many", "people"],
+            words: ["The", "summer", "party", "was", "enjoyed", "by", "many", "people."],
             correctAnswer: "The summer party was enjoyed by many people.",
             correctFeedback: "Perfect! 'The summer party was enjoyed by many people' describes event participation.",
             correctFeedbackRu: "Идеально! 'The summer party was enjoyed by many people' описывает участие в мероприятии.",
@@ -3266,7 +3266,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "test", "results", "were", "good", "for", "most", "students"],
+            words: ["The", "test", "results", "were", "good", "for", "most", "students."],
             correctAnswer: "The test results were good for most students.",
             correctFeedback: "Excellent! 'The test results were good for most students' describes academic outcomes.",
             correctFeedbackRu: "Отлично! 'The test results were good for most students' описывает академические результаты.",
@@ -3276,7 +3276,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Our", "family", "dinner", "was", "shared", "by", "everyone"],
+            words: ["Our", "family", "dinner", "was", "shared", "by", "everyone."],
             correctAnswer: "Our family dinner was shared by everyone.",
             correctFeedback: "Correct! 'Our family dinner was shared by everyone' describes family gathering.",
             correctFeedbackRu: "Правильно! 'Our family dinner was shared by everyone' описывает семейное собрание.",
@@ -3286,7 +3286,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "hospital", "rooms", "were", "quiet", "during", "the", "night"],
+            words: ["The", "hospital", "rooms", "were", "quiet", "during", "the", "night."],
             correctAnswer: "The hospital rooms were quiet during the night.",
             correctFeedback: "Great! 'The hospital rooms were quiet during the night' describes medical facility atmosphere.",
             correctFeedbackRu: "Отлично! 'The hospital rooms were quiet during the night' описывает атмосферу медицинского учреждения.",
@@ -3296,7 +3296,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "art", "show", "was", "liked", "by", "many", "visitors"],
+            words: ["The", "art", "show", "was", "liked", "by", "many", "visitors."],
             correctAnswer: "The art show was liked by many visitors.",
             correctFeedback: "Perfect! 'The art show was liked by many visitors' describes cultural appreciation.",
             correctFeedbackRu: "Идеально! 'The art show was liked by many visitors' описывает культурное признание.",
@@ -3306,7 +3306,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "building", "work", "was", "finished", "on", "time"],
+            words: ["The", "building", "work", "was", "finished", "on", "time."],
             correctAnswer: "The building work was finished on time.",
             correctFeedback: "Excellent! 'The building work was finished on time' describes project success.",
             correctFeedbackRu: "Отлично! 'The building work was finished on time' описывает успех проекта.",
@@ -3316,7 +3316,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "end", "of", "year", "party", "was", "enjoyed", "by", "all", "families"],
+            words: ["The", "end", "of", "year", "party", "was", "enjoyed", "by", "all", "families."],
             correctAnswer: "The end of year party was enjoyed by all families.",
             correctFeedback: "Perfect! 'The end of year party was enjoyed by all families' completes page 4 excellently!",
             correctFeedbackRu: "Идеально! 'The end of year party was enjoyed by all families' отлично завершает страницу 4!",
@@ -3335,7 +3335,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["After", "practice,", "she", "could", "dance", "very", "well"],
+            words: ["After", "practice,", "she", "could", "dance", "very", "well."],
             correctAnswer: "After practice, she could dance very well.",
             correctFeedback: "Perfect! 'After practice, she could dance very well' shows skill development.",
             correctFeedbackRu: "Отлично! 'After practice, she could dance very well' показывает развитие навыка.",
@@ -3345,7 +3345,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "visitors", "couldn't", "find", "the", "museum", "without", "a", "map"],
+            words: ["The", "visitors", "couldn't", "find", "the", "museum", "without", "a", "map."],
             correctAnswer: "The visitors couldn't find the museum without a map.",
             correctFeedback: "Excellent! 'The visitors couldn't find the museum without a map' shows navigation difficulty.",
             correctFeedbackRu: "Отлично! 'The visitors couldn't find the museum without a map' показывает трудности с навигацией.",
@@ -3355,7 +3355,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "aunt", "could", "make", "beautiful", "clothes", "for", "the", "family"],
+            words: ["My", "aunt", "could", "make", "beautiful", "clothes", "for", "the", "family."],
             correctAnswer: "My aunt could make beautiful clothes for the family.",
             correctFeedback: "Great! 'My aunt could make beautiful clothes for the family' describes crafting ability.",
             correctFeedbackRu: "Отлично! 'My aunt could make beautiful clothes for the family' описывает способность к рукоделию.",
@@ -3365,7 +3365,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "couldn't", "get", "tickets", "because", "they", "were", "sold", "out"],
+            words: ["We", "couldn't", "get", "tickets", "because", "they", "were", "sold", "out."],
             correctAnswer: "We couldn't get tickets because they were sold out.",
             correctFeedback: "Perfect! 'We couldn't get tickets because they were sold out' explains impossibility due to availability.",
             correctFeedbackRu: "Идеально! 'We couldn't get tickets because they were sold out' объясняет невозможность из-за доступности.",
@@ -3375,7 +3375,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["As", "a", "young", "boy,", "he", "could", "stay", "awake", "very", "late"],
+            words: ["As", "a", "young", "boy,", "he", "could", "stay", "awake", "very", "late."],
             correctAnswer: "As a young boy, he could stay awake very late.",
             correctFeedback: "Excellent! 'As a young boy, he could stay awake very late' expresses past ability.",
             correctFeedbackRu: "Отлично! 'As a young boy, he could stay awake very late' выражает способность в прошлом.",
@@ -3385,7 +3385,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "couldn't", "finish", "the", "work", "because", "of", "bad", "weather"],
+            words: ["They", "couldn't", "finish", "the", "work", "because", "of", "bad", "weather."],
             correctAnswer: "They couldn't finish the work because of bad weather.",
             correctFeedback: "Correct! 'They couldn't finish the work because of bad weather' explains inability due to conditions.",
             correctFeedbackRu: "Правильно! 'They couldn't finish the work because of bad weather' объясняет неспособность из-за условий.",
@@ -3395,7 +3395,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Before", "mobile", "phones,", "people", "could", "find", "places", "using", "paper", "maps"],
+            words: ["Before", "mobile", "phones,", "people", "could", "find", "places", "using", "paper", "maps."],
             correctAnswer: "Before mobile phones, people could find places using paper maps.",
             correctFeedback: "Great! 'Before mobile phones, people could find places using paper maps' describes traditional methods.",
             correctFeedbackRu: "Отлично! 'Before mobile phones, people could find places using paper maps' описывает традиционные методы.",
@@ -3405,7 +3405,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "students", "couldn't", "think", "clearly", "because", "of", "the", "loud", "noise"],
+            words: ["The", "students", "couldn't", "think", "clearly", "because", "of", "the", "loud", "noise."],
             correctAnswer: "The students couldn't think clearly because of the loud noise.",
             correctFeedback: "Perfect! 'The students couldn't think clearly because of the loud noise' shows distraction due to external factors.",
             correctFeedbackRu: "Идеально! 'The students couldn't think clearly because of the loud noise' показывает отвлечение из-за внешних факторов.",
@@ -3415,7 +3415,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["In", "his", "young", "days,", "my", "father", "could", "run", "very", "fast"],
+            words: ["In", "his", "young", "days,", "my", "father", "could", "run", "very", "fast."],
             correctAnswer: "In his young days, my father could run very fast.",
             correctFeedback: "Excellent! 'In his young days, my father could run very fast' expresses past physical ability.",
             correctFeedbackRu: "Отлично! 'In his young days, my father could run very fast' выражает физическую способность в прошлом.",
@@ -3425,7 +3425,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "couldn't", "use", "the", "lift", "because", "it", "was", "broken"],
+            words: ["We", "couldn't", "use", "the", "lift", "because", "it", "was", "broken."],
             correctAnswer: "We couldn't use the lift because it was broken.",
             correctFeedback: "Perfect! 'We couldn't use the lift because it was broken' completes page 5 excellently!",
             correctFeedbackRu: "Идеально! 'We couldn't use the lift because it was broken' отлично завершает страницу 5!",
@@ -3444,7 +3444,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "new", "discoveries", "were", "important,", "but", "people", "couldn't", "read", "about", "them", "quickly"],
+            words: ["The", "new", "discoveries", "were", "important,", "but", "people", "couldn't", "read", "about", "them", "quickly."],
             correctAnswer: "The new discoveries were important, but people couldn't read about them quickly.",
             correctFeedback: "Perfect! This sentence combines past description with limitation using simpler language.",
             correctFeedbackRu: "Отлично! Это предложение сочетает прошлое описание с ограничением, используя простой язык.",
@@ -3454,7 +3454,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Before", "computers,", "children", "couldn't", "play", "games", "online,", "but", "books", "were", "more", "popular"],
+            words: ["Before", "computers,", "children", "couldn't", "play", "games", "online,", "but", "books", "were", "more", "popular."],
             correctAnswer: "Before computers, children couldn't play games online, but books were more popular.",
             correctFeedback: "Excellent! This contrasts past technological limitations with benefits.",
             correctFeedbackRu: "Отлично! Это контрастирует прошлые технологические ограничения с преимуществами.",
@@ -3464,7 +3464,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "old", "town", "was", "beautiful,", "but", "they", "couldn't", "guess", "when", "it", "was", "built"],
+            words: ["The", "old", "town", "was", "beautiful,", "but", "they", "couldn't", "guess", "when", "it", "was", "built."],
             correctAnswer: "The old town was beautiful, but they couldn't guess when it was built.",
             correctFeedback: "Great! This shows contrast between appreciation and uncertainty.",
             correctFeedbackRu: "Отлично! Это показывает контраст между признанием и неопределенностью.",
@@ -3474,7 +3474,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["With", "old", "tools,", "workers", "couldn't", "work", "fast,", "so", "the", "job", "was", "slow"],
+            words: ["With", "old", "tools,", "workers", "couldn't", "work", "fast,", "so", "the", "job", "was", "slow."],
             correctAnswer: "With old tools, workers couldn't work fast, so the job was slow.",
             correctFeedback: "Perfect! This shows cause-and-effect relationship between tools and work speed.",
             correctFeedbackRu: "Идеально! Это показывает причинно-следственную связь между инструментами и скоростью работы.",
@@ -3484,7 +3484,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "shop", "prices", "were", "good,", "so", "people", "could", "buy", "many", "things"],
+            words: ["The", "shop", "prices", "were", "good,", "so", "people", "could", "buy", "many", "things."],
             correctAnswer: "The shop prices were good, so people could buy many things.",
             correctFeedback: "Excellent! This links good prices with shopping abilities.",
             correctFeedbackRu: "Отлично! Это связывает хорошие цены со способностями к покупкам.",
@@ -3494,7 +3494,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "team", "tried", "hard,", "but", "they", "couldn't", "win", "because", "the", "game", "was", "difficult"],
+            words: ["The", "team", "tried", "hard,", "but", "they", "couldn't", "win", "because", "the", "game", "was", "difficult."],
             correctAnswer: "The team tried hard, but they couldn't win because the game was difficult.",
             correctFeedback: "Correct! This sentence shows effort, failure, and reason using simple language.",
             correctFeedbackRu: "Правильно! Это предложение показывает усилие, неудачу и причину, используя простой язык.",
@@ -3504,7 +3504,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "school", "trip", "was", "good", "because", "students", "could", "learn", "new", "things"],
+            words: ["The", "school", "trip", "was", "good", "because", "students", "could", "learn", "new", "things."],
             correctAnswer: "The school trip was good because students could learn new things.",
             correctFeedback: "Great! This explains why something was good by describing learning opportunities.",
             correctFeedbackRu: "Отлично! Это объясняет, почему что-то было хорошим, описывая возможности для обучения.",
@@ -3514,7 +3514,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["With", "good", "teaching,", "children", "could", "read", "well,", "and", "their", "marks", "were", "better"],
+            words: ["With", "good", "teaching,", "children", "could", "read", "well,", "and", "their", "marks", "were", "better."],
             correctAnswer: "With good teaching, children could read well, and their marks were better.",
             correctFeedback: "Perfect! This shows how teaching led to ability and better results.",
             correctFeedbackRu: "Идеально! Это показывает, как обучение привело к способности и лучшим результатам.",
@@ -3524,7 +3524,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "old", "photos", "were", "interesting,", "but", "people", "couldn't", "see", "them", "without", "asking"],
+            words: ["The", "old", "photos", "were", "interesting,", "but", "people", "couldn't", "see", "them", "without", "asking."],
             correctAnswer: "The old photos were interesting, but people couldn't see them without asking.",
             correctFeedback: "Excellent! This contrasts interest with access restrictions.",
             correctFeedbackRu: "Отлично! Это контрастирует интерес с ограничениями доступа.",
@@ -3534,7 +3534,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Even", "with", "new", "tools,", "people", "couldn't", "guess", "the", "weather,", "so", "they", "were", "surprised"],
+            words: ["Even", "with", "new", "tools,", "people", "couldn't", "guess", "the", "weather,", "so", "they", "were", "surprised."],
             correctAnswer: "Even with new tools, people couldn't guess the weather, so they were surprised.",
             correctFeedback: "Perfect! This sentence shows limitation despite tools and resulting surprise. Excellent completion of page 6!",
             correctFeedbackRu: "Идеально! Это предложение показывает ограничение несмотря на инструменты и результирующее удивление. Отличное завершение страницы 6!",
@@ -3553,7 +3553,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "local", "bakery", "was", "famous", "for", "its", "fresh", "bread"],
+            words: ["The", "local", "bakery", "was", "famous", "for", "its", "fresh", "bread."],
             correctAnswer: "The local bakery was famous for its fresh bread.",
             correctFeedback: "Perfect! 'The local bakery was famous for its fresh bread' describes local business reputation.",
             correctFeedbackRu: "Отлично! 'The local bakery was famous for its fresh bread' описывает репутацию местного бизнеса.",
@@ -3563,7 +3563,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "favorite", "jeans", "were", "dirty", "after", "gardening", "yesterday"],
+            words: ["My", "favorite", "jeans", "were", "dirty", "after", "gardening", "yesterday."],
             correctAnswer: "My favorite jeans were dirty after gardening yesterday.",
             correctFeedback: "Excellent! 'My favorite jeans were dirty after gardening yesterday' describes clothing condition after activity.",
             correctFeedbackRu: "Отлично! 'My favorite jeans were dirty after gardening yesterday' описывает состояние одежды после деятельности.",
@@ -3573,7 +3573,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "neighborhood", "park", "was", "peaceful", "in", "the", "early", "morning"],
+            words: ["The", "neighborhood", "park", "was", "peaceful", "in", "the", "early", "morning."],
             correctAnswer: "The neighborhood park was peaceful in the early morning.",
             correctFeedback: "Great! 'The neighborhood park was peaceful in the early morning' describes morning atmosphere.",
             correctFeedbackRu: "Отлично! 'The neighborhood park was peaceful in the early morning' описывает утреннюю атмосферу.",
@@ -3583,7 +3583,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "kitchen", "dishes", "were", "clean", "and", "ready", "for", "dinner"],
+            words: ["The", "kitchen", "dishes", "were", "clean", "and", "ready", "for", "dinner."],
             correctAnswer: "The kitchen dishes were clean and ready for dinner.",
             correctFeedback: "Perfect! 'The kitchen dishes were clean and ready for dinner' describes household preparation.",
             correctFeedbackRu: "Идеально! 'The kitchen dishes were clean and ready for dinner' описывает домашнюю подготовку.",
@@ -3593,7 +3593,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Our", "family", "dog", "was", "playful", "with", "all", "the", "children"],
+            words: ["Our", "family", "dog", "was", "playful", "with", "all", "the", "children."],
             correctAnswer: "Our family dog was playful with all the children.",
             correctFeedback: "Excellent! 'Our family dog was playful with all the children' describes pet behavior with family.",
             correctFeedbackRu: "Отлично! 'Our family dog was playful with all the children' описывает поведение питомца с семьей.",
@@ -3603,7 +3603,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "public", "buses", "were", "reliable", "during", "the", "winter", "months"],
+            words: ["The", "public", "buses", "were", "reliable", "during", "the", "winter", "months."],
             correctAnswer: "The public buses were reliable during the winter months.",
             correctFeedback: "Correct! 'The public buses were reliable during the winter months' describes public transportation quality.",
             correctFeedbackRu: "Правильно! 'The public buses were reliable during the winter months' описывает качество общественного транспорта.",
@@ -3613,7 +3613,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "corner", "pharmacy", "was", "convenient", "for", "our", "medication", "needs"],
+            words: ["The", "corner", "pharmacy", "was", "convenient", "for", "our", "medication", "needs."],
             correctAnswer: "The corner pharmacy was convenient for our medication needs.",
             correctFeedback: "Great! 'The corner pharmacy was convenient for our medication needs' describes local service usefulness.",
             correctFeedbackRu: "Отлично! 'The corner pharmacy was convenient for our medication needs' описывает полезность местного сервиса.",
@@ -3623,7 +3623,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "bedroom", "walls", "were", "painted", "light", "blue", "last", "spring"],
+            words: ["My", "bedroom", "walls", "were", "painted", "light", "blue", "last", "spring."],
             correctAnswer: "My bedroom walls were painted light blue last spring.",
             correctFeedback: "Perfect! 'My bedroom walls were painted light blue last spring' describes home decoration with time reference.",
             correctFeedbackRu: "Идеально! 'My bedroom walls were painted light blue last spring' описывает украшение дома с временной привязкой.",
@@ -3633,7 +3633,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "grocery", "checkout", "lines", "were", "long", "on", "weekend", "mornings"],
+            words: ["The", "grocery", "checkout", "lines", "were", "long", "on", "weekend", "mornings."],
             correctAnswer: "The grocery checkout lines were long on weekend mornings.",
             correctFeedback: "Excellent! 'The grocery checkout lines were long on weekend mornings' describes shopping patterns.",
             correctFeedbackRu: "Отлично! 'The grocery checkout lines were long on weekend mornings' описывает модели покупок.",
@@ -3643,7 +3643,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "apartment", "rent", "was", "affordable", "for", "young", "professionals"],
+            words: ["The", "apartment", "rent", "was", "affordable", "for", "young", "professionals."],
             correctAnswer: "The apartment rent was affordable for young professionals.",
             correctFeedback: "Perfect! 'The apartment rent was affordable for young professionals' completes page 7 excellently!",
             correctFeedbackRu: "Идеально! 'The apartment rent was affordable for young professionals' отлично завершает страницу 7!",
@@ -3662,7 +3662,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "I", "was", "ten,", "I", "could", "skateboard", "around", "the", "neighborhood"],
+            words: ["When", "I", "was", "ten,", "I", "could", "skateboard", "around", "the", "neighborhood."],
             correctAnswer: "When I was ten, I could skateboard around the neighborhood.",
             correctFeedback: "Perfect! 'When I was ten, I could skateboard around the neighborhood' describes childhood recreational ability.",
             correctFeedbackRu: "Отлично! 'When I was ten, I could skateboard around the neighborhood' описывает детскую рекреационную способность.",
@@ -3672,7 +3672,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "little", "sister", "couldn't", "reach", "the", "light", "switch", "yesterday"],
+            words: ["My", "little", "sister", "couldn't", "reach", "the", "light", "switch", "yesterday."],
             correctAnswer: "My little sister couldn't reach the light switch yesterday.",
             correctFeedback: "Excellent! 'My little sister couldn't reach the light switch yesterday' shows physical limitation due to size.",
             correctFeedbackRu: "Отлично! 'My little sister couldn't reach the light switch yesterday' показывает физическое ограничение из-за размера.",
@@ -3682,7 +3682,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Last", "winter,", "she", "could", "ice", "skate", "on", "the", "frozen", "pond"],
+            words: ["Last", "winter,", "she", "could", "ice", "skate", "on", "the", "frozen", "pond."],
             correctAnswer: "Last winter, she could ice skate on the frozen pond.",
             correctFeedback: "Great! 'Last winter, she could ice skate on the frozen pond' describes seasonal recreational activity.",
             correctFeedbackRu: "Отлично! 'Last winter, she could ice skate on the frozen pond' описывает сезонную рекреационную деятельность.",
@@ -3692,7 +3692,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "couldn't", "enter", "the", "museum", "because", "it", "was", "closed"],
+            words: ["We", "couldn't", "enter", "the", "museum", "because", "it", "was", "closed."],
             correctAnswer: "We couldn't enter the museum because it was closed.",
             correctFeedback: "Perfect! 'We couldn't enter the museum because it was closed' explains inability due to closure.",
             correctFeedbackRu: "Идеально! 'We couldn't enter the museum because it was closed' объясняет неспособность из-за закрытия.",
@@ -3702,7 +3702,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["At", "age", "seven,", "he", "could", "tie", "his", "shoelaces", "perfectly"],
+            words: ["At", "age", "seven,", "he", "could", "tie", "his", "shoelaces", "perfectly."],
             correctAnswer: "At age seven, he could tie his shoelaces perfectly.",
             correctFeedback: "Excellent! 'At age seven, he could tie his shoelaces perfectly' describes childhood self-care milestone.",
             correctFeedbackRu: "Отлично! 'At age seven, he could tie his shoelaces perfectly' описывает детский этап самообслуживания.",
@@ -3712,7 +3712,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "baby", "couldn't", "sleep", "because", "of", "the", "loud", "fireworks"],
+            words: ["The", "baby", "couldn't", "sleep", "because", "of", "the", "loud", "fireworks."],
             correctAnswer: "The baby couldn't sleep because of the loud fireworks.",
             correctFeedback: "Correct! 'The baby couldn't sleep because of the loud fireworks' shows disturbance preventing rest.",
             correctFeedbackRu: "Правильно! 'The baby couldn't sleep because of the loud fireworks' показывает помехи, мешающие отдыху.",
@@ -3722,7 +3722,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "grandfather", "could", "tell", "interesting", "stories", "about", "his", "childhood"],
+            words: ["My", "grandfather", "could", "tell", "interesting", "stories", "about", "his", "childhood."],
             correctAnswer: "My grandfather could tell interesting stories about his childhood.",
             correctFeedback: "Great! 'My grandfather could tell interesting stories about his childhood' describes storytelling ability.",
             correctFeedbackRu: "Отлично! 'My grandfather could tell interesting stories about his childhood' описывает способность рассказывать истории.",
@@ -3732,7 +3732,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "couldn't", "hear", "the", "teacher", "from", "the", "back", "row"],
+            words: ["They", "couldn't", "hear", "the", "teacher", "from", "the", "back", "row."],
             correctAnswer: "They couldn't hear the teacher from the back row.",
             correctFeedback: "Perfect! 'They couldn't hear the teacher from the back row' describes classroom acoustics problem.",
             correctFeedbackRu: "Идеально! 'They couldn't hear the teacher from the back row' описывает проблему акустики в классе.",
@@ -3742,7 +3742,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Last", "summer,", "I", "could", "stay", "awake", "until", "very", "late"],
+            words: ["Last", "summer,", "I", "could", "stay", "awake", "until", "very", "late."],
             correctAnswer: "Last summer, I could stay awake until very late.",
             correctFeedback: "Excellent! 'Last summer, I could stay awake until very late' describes vacation sleep freedom.",
             correctFeedbackRu: "Отлично! 'Last summer, I could stay awake until very late' описывает свободу сна на каникулах.",
@@ -3752,7 +3752,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "couldn't", "open", "the", "jar", "without", "help", "from", "her", "brother"],
+            words: ["She", "couldn't", "open", "the", "jar", "without", "help", "from", "her", "brother."],
             correctAnswer: "She couldn't open the jar without help from her brother.",
             correctFeedback: "Perfect! 'She couldn't open the jar without help from her brother' completes page 8 excellently!",
             correctFeedbackRu: "Идеально! 'She couldn't open the jar without help from her brother' отлично завершает страницу 8!",
@@ -3771,7 +3771,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "school", "lunch", "was", "tasty,", "and", "everyone", "could", "enjoy", "it"],
+            words: ["The", "school", "lunch", "was", "tasty,", "and", "everyone", "could", "enjoy", "it."],
             correctAnswer: "The school lunch was tasty, and everyone could enjoy it.",
             correctFeedback: "Perfect! 'The school lunch was tasty, and everyone could enjoy it' combines description with ability.",
             correctFeedbackRu: "Отлично! 'The school lunch was tasty, and everyone could enjoy it' сочетает описание со способностью.",
@@ -3781,7 +3781,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "I", "was", "young,", "I", "could", "climb", "trees,", "but", "now", "I", "can't"],
+            words: ["When", "I", "was", "young,", "I", "could", "climb", "trees,", "but", "now", "I", "can't."],
             correctAnswer: "When I was young, I could climb trees, but now I can't.",
             correctFeedback: "Excellent! This sentence contrasts past ability with present inability using time references.",
             correctFeedbackRu: "Отлично! Это предложение контрастирует прошлую способность с настоящей неспособностью, используя временные ссылки.",
@@ -3791,7 +3791,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "playground", "was", "empty", "because", "children", "couldn't", "come", "during", "rain"],
+            words: ["The", "playground", "was", "empty", "because", "children", "couldn't", "come", "during", "rain."],
             correctAnswer: "The playground was empty because children couldn't come during rain.",
             correctFeedback: "Great! This explains why a place was empty by describing weather-related inability.",
             correctFeedbackRu: "Отлично! Это объясняет, почему место было пустым, описывая неспособность из-за погоды.",
@@ -3801,7 +3801,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "pet", "hamster", "was", "small,", "so", "it", "could", "hide", "in", "tiny", "spaces"],
+            words: ["My", "pet", "hamster", "was", "small,", "so", "it", "could", "hide", "in", "tiny", "spaces."],
             correctAnswer: "My pet hamster was small, so it could hide in tiny spaces.",
             correctFeedback: "Perfect! This links physical characteristic with resulting ability.",
             correctFeedbackRu: "Идеально! Это связывает физическую характеристику с результирующей способностью.",
@@ -3811,7 +3811,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "birthday", "decorations", "were", "colorful,", "and", "guests", "could", "see", "them", "from", "far", "away"],
+            words: ["The", "birthday", "decorations", "were", "colorful,", "and", "guests", "could", "see", "them", "from", "far", "away."],
             correctAnswer: "The birthday decorations were colorful, and guests could see them from far away.",
             correctFeedback: "Excellent! This describes decoration quality and visibility range.",
             correctFeedbackRu: "Отлично! Это описывает качество украшений и дальность видимости.",
@@ -3821,7 +3821,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "library", "was", "quiet,", "so", "students", "could", "concentrate", "on", "their", "homework"],
+            words: ["The", "library", "was", "quiet,", "so", "students", "could", "concentrate", "on", "their", "homework."],
             correctAnswer: "The library was quiet, so students could concentrate on their homework.",
             correctFeedback: "Correct! This shows how environmental conditions enable specific abilities.",
             correctFeedbackRu: "Правильно! Это показывает, как условия окружающей среды способствуют определенным способностям.",
@@ -3831,7 +3831,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "the", "power", "was", "out,", "we", "couldn't", "use", "our", "computers"],
+            words: ["When", "the", "power", "was", "out,", "we", "couldn't", "use", "our", "computers."],
             correctAnswer: "When the power was out, we couldn't use our computers.",
             correctFeedback: "Great! This explains how infrastructure problems affect technology use.",
             correctFeedbackRu: "Отлично! Это объясняет, как проблемы инфраструктуры влияют на использование технологий.",
@@ -3841,7 +3841,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "swimming", "pool", "was", "warm,", "so", "children", "could", "swim", "comfortably"],
+            words: ["The", "swimming", "pool", "was", "warm,", "so", "children", "could", "swim", "comfortably."],
             correctAnswer: "The swimming pool was warm, so children could swim comfortably.",
             correctFeedback: "Perfect! This connects water temperature with comfortable activity.",
             correctFeedbackRu: "Идеально! Это связывает температуру воды с комфортной деятельностью.",
@@ -3851,7 +3851,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "old", "bicycle", "was", "broken,", "but", "I", "could", "walk", "to", "school", "instead"],
+            words: ["My", "old", "bicycle", "was", "broken,", "but", "I", "could", "walk", "to", "school", "instead."],
             correctAnswer: "My old bicycle was broken, but I could walk to school instead.",
             correctFeedback: "Excellent! This shows problem-solving by finding alternative transportation.",
             correctFeedbackRu: "Отлично! Это показывает решение проблем путем поиска альтернативного транспорта.",
@@ -3861,7 +3861,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["As", "a", "child,", "he", "was", "shy,", "but", "he", "could", "sing", "beautifully", "at", "home"],
+            words: ["As", "a", "child,", "he", "was", "shy,", "but", "he", "could", "sing", "beautifully", "at", "home."],
             correctAnswer: "As a child, he was shy, but he could sing beautifully at home.",
             correctFeedback: "Perfect! This contrasts personality trait with hidden talent. Excellent completion of page 9!",
             correctFeedbackRu: "Идеально! Это контрастирует черту характера со скрытым талантом. Отличное завершение страницы 9!",
@@ -3880,7 +3880,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "mountain", "trails", "were", "challenging,", "but", "hikers", "could", "enjoy", "beautiful", "views"],
+            words: ["The", "mountain", "trails", "were", "challenging,", "but", "hikers", "could", "enjoy", "beautiful", "views."],
             correctAnswer: "The mountain trails were challenging, but hikers could enjoy beautiful views.",
             correctFeedback: "Perfect! This sentence balances difficulty with reward, showing complex cause-effect relationships.",
             correctFeedbackRu: "Отлично! Это предложение балансирует трудность с вознаграждением, показывая сложные причинно-следственные связи.",
@@ -3890,7 +3890,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["As", "a", "teenager,", "I", "was", "nervous", "about", "speaking,", "but", "I", "could", "write", "well"],
+            words: ["As", "a", "teenager,", "I", "was", "nervous", "about", "speaking,", "but", "I", "could", "write", "well."],
             correctAnswer: "As a teenager, I was nervous about speaking, but I could write well.",
             correctFeedback: "Excellent! This contrasts personal weakness with strength, showing balanced self-awareness.",
             correctFeedbackRu: "Отлично! Это контрастирует личную слабость с силой, показывая сбалансированное самосознание.",
@@ -3900,7 +3900,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "art", "supplies", "were", "expensive,", "so", "students", "couldn't", "buy", "everything", "they", "needed"],
+            words: ["The", "art", "supplies", "were", "expensive,", "so", "students", "couldn't", "buy", "everything", "they", "needed."],
             correctAnswer: "The art supplies were expensive, so students couldn't buy everything they needed.",
             correctFeedback: "Great! This explains how cost limitations affect educational opportunities.",
             correctFeedbackRu: "Отлично! Это объясняет, как ценовые ограничения влияют на образовательные возможности.",
@@ -3910,7 +3910,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["When", "my", "grandmother", "was", "young,", "she", "could", "sew", "beautiful", "dresses", "by", "hand"],
+            words: ["When", "my", "grandmother", "was", "young,", "she", "could", "sew", "beautiful", "dresses", "by", "hand."],
             correctAnswer: "When my grandmother was young, she could sew beautiful dresses by hand.",
             correctFeedback: "Perfect! This celebrates traditional skills and generational craftsmanship.",
             correctFeedbackRu: "Идеально! Это прославляет традиционные навыки и поколенческое мастерство.",
@@ -3920,7 +3920,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "community", "garden", "was", "successful", "because", "neighbors", "could", "work", "together", "effectively"],
+            words: ["The", "community", "garden", "was", "successful", "because", "neighbors", "could", "work", "together", "effectively."],
             correctAnswer: "The community garden was successful because neighbors could work together effectively.",
             correctFeedback: "Excellent! This shows how cooperation abilities lead to community success.",
             correctFeedbackRu: "Отлично! Это показывает, как способности к сотрудничеству приводят к успеху сообщества.",
@@ -3930,7 +3930,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Before", "modern", "medicine,", "doctors", "couldn't", "treat", "many", "diseases,", "but", "they", "were", "still", "helpful"],
+            words: ["Before", "modern", "medicine,", "doctors", "couldn't", "treat", "many", "diseases,", "but", "they", "were", "still", "helpful."],
             correctAnswer: "Before modern medicine, doctors couldn't treat many diseases, but they were still helpful.",
             correctFeedback: "Correct! This acknowledges historical limitations while recognizing valuable contributions.",
             correctFeedbackRu: "Правильно! Это признает исторические ограничения, признавая ценный вклад.",
@@ -3940,7 +3940,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "local", "theater", "was", "small,", "but", "actors", "could", "create", "intimate", "performances"],
+            words: ["The", "local", "theater", "was", "small,", "but", "actors", "could", "create", "intimate", "performances."],
             correctAnswer: "The local theater was small, but actors could create intimate performances.",
             correctFeedback: "Great! This shows how limitations can become advantages in creative contexts.",
             correctFeedbackRu: "Отлично! Это показывает, как ограничения могут стать преимуществами в творческих контекстах.",
@@ -3950,7 +3950,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["With", "patience", "and", "practice,", "my", "friend", "was", "determined,", "so", "she", "could", "learn", "piano"],
+            words: ["With", "patience", "and", "practice,", "my", "friend", "was", "determined,", "so", "she", "could", "learn", "piano."],
             correctAnswer: "With patience and practice, my friend was determined, so she could learn piano.",
             correctFeedback: "Perfect! This demonstrates how personal qualities combine with effort to enable achievement.",
             correctFeedbackRu: "Идеально! Это демонстрирует, как личные качества сочетаются с усилиями для достижения цели.",
@@ -3960,7 +3960,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "village", "roads", "were", "narrow,", "but", "drivers", "could", "navigate", "them", "with", "care"],
+            words: ["The", "village", "roads", "were", "narrow,", "but", "drivers", "could", "navigate", "them", "with", "care."],
             correctAnswer: "The village roads were narrow, but drivers could navigate them with care.",
             correctFeedback: "Excellent! This shows how careful attention overcomes infrastructure challenges.",
             correctFeedbackRu: "Отлично! Это показывает, как внимательность преодолевает инфраструктурные вызовы.",
@@ -3970,7 +3970,7 @@ window.grammarExercises['past-tenses']['past-to-be-ability-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["After", "years", "of", "experience,", "the", "teacher", "was", "wise,", "and", "students", "could", "learn", "life", "lessons", "from", "her"],
+            words: ["After", "years", "of", "experience,", "the", "teacher", "was", "wise,", "and", "students", "could", "learn", "life", "lessons", "from", "her."],
             correctAnswer: "After years of experience, the teacher was wise, and students could learn life lessons from her.",
             correctFeedback: "Perfect! This celebrates wisdom gained through experience and its impact on learning. Congratulations on completing all 10 Sentence Building pages!",
             correctFeedbackRu: "Идеально! Это прославляет мудрость, приобретенную через опыт, и ее влияние на обучение. Поздравляем с завершением всех 10 страниц Sentence Building!",

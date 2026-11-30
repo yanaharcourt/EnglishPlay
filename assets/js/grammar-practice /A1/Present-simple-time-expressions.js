@@ -2791,7 +2791,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "always", "eat", "breakfast", "at", "home"],
+            words: ["I", "always", "eat", "breakfast", "at", "home."],
             correctAnswer: "I always eat breakfast at home.",
             correctFeedback: "Excellent! 'I always eat breakfast at home' - simple daily routine with 'always'.",
             correctFeedbackRu: "Отлично! 'I always eat breakfast at home' - простая ежедневная рутина с 'always'.",
@@ -2801,7 +2801,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "usually", "walk", "to", "school"],
+            words: ["You", "usually", "walk", "to", "school."],
             correctAnswer: "You usually walk to school.",
             correctFeedback: "Perfect! 'You usually walk to school' - simple transportation routine with 'usually'.",
             correctFeedbackRu: "Идеально! 'You usually walk to school' - простая транспортная рутина с 'usually'.",
@@ -2811,7 +2811,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "often", "play", "games", "together"],
+            words: ["We", "often", "play", "games", "together."],
             correctAnswer: "We often play games together.",
             correctFeedback: "Great job! 'We often play games together' - fun activity with 'often'.",
             correctFeedbackRu: "Отличная работа! 'We often play games together' - веселая активность с 'often'.",
@@ -2821,7 +2821,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "always", "comes", "to", "class", "on", "time"],
+            words: ["She", "always", "comes", "to", "class", "on", "time."],
             correctAnswer: "She always comes to class on time.",
             correctFeedback: "Excellent! 'She always comes to class on time' - good student habit with 'always'.",
             correctFeedbackRu: "Отлично! 'She always comes to class on time' - хорошая студенческая привычка с 'always'.",
@@ -2831,7 +2831,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "usually", "drinks", "milk", "with", "dinner"],
+            words: ["He", "usually", "drinks", "milk", "with", "dinner."],
             correctAnswer: "He usually drinks milk with dinner.",
             correctFeedback: "Perfect! 'He usually drinks milk with dinner' - simple eating habit with 'usually'.",
             correctFeedbackRu: "Идеально! 'He usually drinks milk with dinner' - простая пищевая привычка с 'usually'.",
@@ -2841,7 +2841,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "often", "watch", "TV", "after", "school"],
+            words: ["They", "often", "watch", "TV", "after", "school."],
             correctAnswer: "They often watch TV after school.",
             correctFeedback: "Great! 'They often watch TV after school' - common after-school activity with 'often'.",
             correctFeedbackRu: "Отлично! 'They often watch TV after school' - обычная послешкольная активность с 'often'.",
@@ -2851,7 +2851,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "always", "do", "my", "homework"],
+            words: ["I", "always", "do", "my", "homework."],
             correctAnswer: "I always do my homework.",
             correctFeedback: "Excellent! 'I always do my homework' - responsible student habit with 'always'.",
             correctFeedbackRu: "Отлично! 'I always do my homework' - ответственная студенческая привычка с 'always'.",
@@ -2861,7 +2861,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "often", "help", "your", "mother"],
+            words: ["You", "often", "help", "your", "mother."],
             correctAnswer: "You often help your mother.",
             correctFeedback: "Perfect! 'You often help your mother' - kind family behavior with 'often'.",
             correctFeedbackRu: "Идеально! 'You often help your mother' - доброе семейное поведение с 'often'.",
@@ -2871,7 +2871,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "usually", "eat", "lunch", "at", "twelve"],
+            words: ["We", "usually", "eat", "lunch", "at", "twelve."],
             correctAnswer: "We usually eat lunch at twelve.",
             correctFeedback: "Great job! 'We usually eat lunch at twelve' - regular meal time with 'usually'.",
             correctFeedbackRu: "Отличная работа! 'We usually eat lunch at twelve' - регулярное время еды с 'usually'.",
@@ -2881,7 +2881,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "always", "smiles", "at", "people"],
+            words: ["She", "always", "smiles", "at", "people."],
             correctAnswer: "She always smiles at people.",
             correctFeedback: "Excellent! 'She always smiles at people' - friendly personality with 'always'.",
             correctFeedbackRu: "Отлично! 'She always smiles at people' - дружелюбная личность с 'always'.",
@@ -2899,7 +2899,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "sometimes", "eat", "pizza", "for", "dinner"],
+            words: ["I", "sometimes", "eat", "pizza", "for", "dinner."],
             correctAnswer: "I sometimes eat pizza for dinner.",
             correctFeedback: "Excellent! 'I sometimes eat pizza for dinner' - occasional food choice with 'sometimes'.",
             correctFeedbackRu: "Отлично! 'I sometimes eat pizza for dinner' - иногда выбор еды с 'sometimes'.",
@@ -2909,7 +2909,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "rarely", "get", "angry"],
+            words: ["You", "rarely", "get", "angry."],
             correctAnswer: "You rarely get angry.",
             correctFeedback: "Perfect! 'You rarely get angry' - calm personality with 'rarely'.",
             correctFeedbackRu: "Идеально! 'You rarely get angry' - спокойная личность с 'rarely'.",
@@ -2919,7 +2919,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "never", "go", "to", "bed", "late"],
+            words: ["We", "never", "go", "to", "bed", "late."],
             correctAnswer: "We never go to bed late.",
             correctFeedback: "Great job! 'We never go to bed late' - healthy sleep habit with 'never'.",
             correctFeedbackRu: "Отличная работа! 'We never go to bed late' - здоровая привычка сна с 'never'.",
@@ -2929,7 +2929,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "sometimes", "buys", "new", "books"],
+            words: ["She", "sometimes", "buys", "new", "books."],
             correctAnswer: "She sometimes buys new books.",
             correctFeedback: "Excellent! 'She sometimes buys new books' - reading hobby with 'sometimes'.",
             correctFeedbackRu: "Отлично! 'She sometimes buys new books' - хобби чтения с 'sometimes'.",
@@ -2939,7 +2939,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "rarely", "eats", "candy"],
+            words: ["He", "rarely", "eats", "candy."],
             correctAnswer: "He rarely eats candy.",
             correctFeedback: "Perfect! 'He rarely eats candy' - healthy eating with 'rarely'.",
             correctFeedbackRu: "Идеально! 'He rarely eats candy' - здоровое питание с 'rarely'.",
@@ -2949,7 +2949,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "never", "miss", "school"],
+            words: ["They", "never", "miss", "school."],
             correctAnswer: "They never miss school.",
             correctFeedback: "Great! 'They never miss school' - good attendance with 'never'.",
             correctFeedbackRu: "Отлично! 'They never miss school' - хорошая посещаемость с 'never'.",
@@ -2959,7 +2959,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "sometimes", "play", "soccer", "with", "friends"],
+            words: ["I", "sometimes", "play", "soccer", "with", "friends."],
             correctAnswer: "I sometimes play soccer with friends.",
             correctFeedback: "Excellent! 'I sometimes play soccer with friends' - fun social activity with 'sometimes'.",
             correctFeedbackRu: "Отлично! 'I sometimes play soccer with friends' - веселая социальная активность с 'sometimes'.",
@@ -2969,7 +2969,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "rarely", "watch", "scary", "movies"],
+            words: ["You", "rarely", "watch", "scary", "movies."],
             correctAnswer: "You rarely watch scary movies.",
             correctFeedback: "Perfect! 'You rarely watch scary movies' - movie preference with 'rarely'.",
             correctFeedbackRu: "Идеально! 'You rarely watch scary movies' - предпочтение в фильмах с 'rarely'.",
@@ -2979,7 +2979,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "sometimes", "go", "to", "the", "park"],
+            words: ["We", "sometimes", "go", "to", "the", "park."],
             correctAnswer: "We sometimes go to the park.",
             correctFeedback: "Great job! 'We sometimes go to the park' - outdoor activity with 'sometimes'.",
             correctFeedbackRu: "Отличная работа! 'We sometimes go to the park' - активность на свежем воздухе с 'sometimes'.",
@@ -2989,7 +2989,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "never", "tells", "lies"],
+            words: ["She", "never", "tells", "lies."],
             correctAnswer: "She never tells lies.",
             correctFeedback: "Excellent! 'She never tells lies' - honest character with 'never'.",
             correctFeedbackRu: "Отлично! 'She never tells lies' - честный характер с 'never'.",
@@ -3007,7 +3007,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "drink", "water", "every", "day"],
+            words: ["I", "drink", "water", "every", "day."],
             correctAnswer: "I drink water every day.",
             correctFeedback: "Excellent! 'I drink water every day' - healthy daily habit.",
             correctFeedbackRu: "Отлично! 'I drink water every day' - здоровая ежедневная привычка.",
@@ -3017,7 +3017,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "go", "to", "school", "every", "Monday"],
+            words: ["You", "go", "to", "school", "every", "Monday."],
             correctAnswer: "You go to school every Monday.",
             correctFeedback: "Perfect! 'You go to school every Monday' - weekly school routine.",
             correctFeedbackRu: "Идеально! 'You go to school every Monday' - еженедельная школьная рутина.",
@@ -3027,7 +3027,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "eat", "dinner", "together", "every", "night"],
+            words: ["We", "eat", "dinner", "together", "every", "night."],
             correctAnswer: "We eat dinner together every night.",
             correctFeedback: "Great job! 'We eat dinner together every night' - family routine.",
             correctFeedbackRu: "Отличная работа! 'We eat dinner together every night' - семейная рутина.",
@@ -3037,7 +3037,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "calls", "her", "friend", "every", "week"],
+            words: ["She", "calls", "her", "friend", "every", "week."],
             correctAnswer: "She calls her friend every week.",
             correctFeedback: "Excellent! 'She calls her friend every week' - friendship routine.",
             correctFeedbackRu: "Отлично! 'She calls her friend every week' - дружеская рутина.",
@@ -3047,7 +3047,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "plays", "football", "every", "Saturday"],
+            words: ["He", "plays", "football", "every", "Saturday."],
             correctAnswer: "He plays football every Saturday.",
             correctFeedback: "Perfect! 'He plays football every Saturday' - weekend sports routine.",
             correctFeedbackRu: "Идеально! 'He plays football every Saturday' - выходная спортивная рутина.",
@@ -3057,7 +3057,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "visit", "grandma", "every", "Sunday"],
+            words: ["They", "visit", "grandma", "every", "Sunday."],
             correctAnswer: "They visit grandma every Sunday.",
             correctFeedback: "Great! 'They visit grandma every Sunday' - family visit routine.",
             correctFeedbackRu: "Отлично! 'They visit grandma every Sunday' - рутина семейных визитов.",
@@ -3067,7 +3067,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "read", "books", "every", "evening"],
+            words: ["I", "read", "books", "every", "evening."],
             correctAnswer: "I read books every evening.",
             correctFeedback: "Excellent! 'I read books every evening' - daily reading habit.",
             correctFeedbackRu: "Отлично! 'I read books every evening' - ежедневная привычка чтения.",
@@ -3077,7 +3077,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "clean", "your", "room", "every", "week"],
+            words: ["You", "clean", "your", "room", "every", "week."],
             correctAnswer: "You clean your room every week.",
             correctFeedback: "Perfect! 'You clean your room every week' - weekly cleaning routine.",
             correctFeedbackRu: "Идеально! 'You clean your room every week' - еженедельная рутина уборки.",
@@ -3087,7 +3087,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "watch", "movies", "every", "Friday"],
+            words: ["We", "watch", "movies", "every", "Friday."],
             correctAnswer: "We watch movies every Friday.",
             correctFeedback: "Great job! 'We watch movies every Friday' - weekly entertainment routine.",
             correctFeedbackRu: "Отличная работа! 'We watch movies every Friday' - еженедельная развлекательная рутина.",
@@ -3097,7 +3097,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "walks", "her", "dog", "every", "morning"],
+            words: ["She", "walks", "her", "dog", "every", "morning."],
             correctAnswer: "She walks her dog every morning.",
             correctFeedback: "Excellent! 'She walks her dog every morning' - daily pet care routine.",
             correctFeedbackRu: "Отлично! 'She walks her dog every morning' - ежедневная рутина ухода за питомцем.",
@@ -3115,7 +3115,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "start", "my", "work", "early", "in", "the", "morning"],
+            words: ["I", "start", "my", "work", "early", "in", "the", "morning."],
             correctAnswer: "I start my work early in the morning.",
             correctFeedback: "Excellent! 'I start my work early in the morning' - perfect work schedule expression.",
             correctFeedbackRu: "Отлично! 'I start my work early in the morning' - идеальное выражение рабочего расписания.",
@@ -3125,7 +3125,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "do", "laundry", "on", "Sundays"],
+            words: ["You", "do", "laundry", "on", "Sundays."],
             correctAnswer: "You do laundry on Sundays.",
             correctFeedback: "Perfect! 'You do laundry on Sundays' - simple weekend routine.",
             correctFeedbackRu: "Идеально! 'You do laundry on Sundays' - простая выходная рутина.",
@@ -3135,7 +3135,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "visit", "the", "library", "on", "Wednesday", "afternoons"],
+            words: ["We", "visit", "the", "library", "on", "Wednesday", "afternoons."],
             correctAnswer: "We visit the library on Wednesday afternoons.",
             correctFeedback: "Great job! 'We visit the library on Wednesday afternoons' - regular learning activity.",
             correctFeedbackRu: "Отличная работа! 'We visit the library on Wednesday afternoons' - регулярная учебная активность.",
@@ -3145,7 +3145,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "relaxes", "in", "her", "garden", "in", "the", "evening"],
+            words: ["She", "relaxes", "in", "her", "garden", "in", "the", "evening."],
             correctAnswer: "She relaxes in her garden in the evening.",
             correctFeedback: "Excellent! 'She relaxes in her garden in the evening' - peaceful end-of-day routine.",
             correctFeedbackRu: "Отлично! 'She relaxes in her garden in the evening' - спокойная рутина конца дня.",
@@ -3155,7 +3155,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "plays", "soccer", "with", "friends", "at", "the", "weekend"],
+            words: ["He", "plays", "soccer", "with", "friends", "at", "the", "weekend."],
             correctAnswer: "He plays soccer with friends at the weekend.",
             correctFeedback: "Perfect! 'He plays soccer with friends at the weekend' - fun weekend sports activity.",
             correctFeedbackRu: "Идеально! 'He plays soccer with friends at the weekend' - веселая выходная спортивная активность.",
@@ -3165,7 +3165,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "go", "grocery", "shopping", "on", "Friday", "evenings"],
+            words: ["They", "go", "grocery", "shopping", "on", "Friday", "evenings."],
             correctAnswer: "They go grocery shopping on Friday evenings.",
             correctFeedback: "Great! 'They go grocery shopping on Friday evenings' - practical weekend preparation.",
             correctFeedbackRu: "Отлично! 'They go grocery shopping on Friday evenings' - практичная подготовка к выходным.",
@@ -3175,7 +3175,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "drink", "coffee", "and", "read", "the", "news", "in", "the", "morning"],
+            words: ["I", "drink", "coffee", "and", "read", "the", "news", "in", "the", "morning."],
             correctAnswer: "I drink coffee and read the news in the morning.",
             correctFeedback: "Excellent! 'I drink coffee and read the news in the morning' - pleasant morning routine.",
             correctFeedbackRu: "Отлично! 'I drink coffee and read the news in the morning' - приятная утренняя рутина.",
@@ -3185,7 +3185,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "attend", "yoga", "classes", "on", "Tuesday", "mornings"],
+            words: ["You", "attend", "yoga", "classes", "on", "Tuesday", "mornings."],
             correctAnswer: "You attend yoga classes on Tuesday mornings.",
             correctFeedback: "Perfect! 'You attend yoga classes on Tuesday mornings' - healthy weekly routine.",
             correctFeedbackRu: "Идеально! 'You attend yoga classes on Tuesday mornings' - здоровая еженедельная рутина.",
@@ -3195,7 +3195,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "have", "movie", "nights", "at", "home", "on", "Saturdays"],
+            words: ["We", "have", "movie", "nights", "at", "home", "on", "Saturdays."],
             correctAnswer: "We have movie nights at home on Saturdays.",
             correctFeedback: "Great job! 'We have movie nights at home on Saturdays' - cozy family entertainment.",
             correctFeedbackRu: "Отличная работа! 'We have movie nights at home on Saturdays' - уютное семейное развлечение.",
@@ -3205,7 +3205,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "takes", "long", "walks", "in", "the", "park", "on", "Sundays"],
+            words: ["She", "takes", "long", "walks", "in", "the", "park", "on", "Sundays."],
             correctAnswer: "She takes long walks in the park on Sundays.",
             correctFeedback: "Excellent! 'She takes long walks in the park on Sundays' - peaceful weekend exercise.",
             correctFeedbackRu: "Отлично! 'She takes long walks in the park on Sundays' - спокойные выходные упражнения.",
@@ -3223,7 +3223,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "usually", "go", "to", "bed", "early", "on", "weekdays"],
+            words: ["I", "usually", "go", "to", "bed", "early", "on", "weekdays."],
             correctAnswer: "I usually go to bed early on weekdays.",
             correctFeedback: "Excellent! 'I usually go to bed early on weekdays' - smart sleep schedule with frequency and time.",
             correctFeedbackRu: "Отлично! 'I usually go to bed early on weekdays' - умное расписание сна с частотой и временем.",
@@ -3233,7 +3233,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "often", "meet", "friends", "for", "coffee", "on", "Saturday", "mornings"],
+            words: ["You", "often", "meet", "friends", "for", "coffee", "on", "Saturday", "mornings."],
             correctAnswer: "You often meet friends for coffee on Saturday mornings.",
             correctFeedback: "Perfect! 'You often meet friends for coffee on Saturday mornings' - lovely social routine.",
             correctFeedbackRu: "Идеально! 'You often meet friends for coffee on Saturday mornings' - прекрасная социальная рутина.",
@@ -3243,7 +3243,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "sometimes", "have", "barbecues", "in", "our", "backyard", "during", "summer"],
+            words: ["We", "sometimes", "have", "barbecues", "in", "our", "backyard", "during", "summer."],
             correctAnswer: "We sometimes have barbecues in our backyard during summer.",
             correctFeedback: "Great job! 'We sometimes have barbecues in our backyard during summer' - seasonal family fun.",
             correctFeedbackRu: "Отличная работа! 'We sometimes have barbecues in our backyard during summer' - сезонное семейное веселье.",
@@ -3253,7 +3253,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "rarely", "works", "late", "on", "Friday", "afternoons"],
+            words: ["She", "rarely", "works", "late", "on", "Friday", "afternoons."],
             correctAnswer: "She rarely works late on Friday afternoons.",
             correctFeedback: "Excellent! 'She rarely works late on Friday afternoons' - good work-life balance practice.",
             correctFeedbackRu: "Отлично! 'She rarely works late on Friday afternoons' - хорошая практика баланса работы и жизни.",
@@ -3263,7 +3263,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "always", "checks", "his", "schedule", "every", "Sunday", "evening"],
+            words: ["He", "always", "checks", "his", "schedule", "every", "Sunday", "evening."],
             correctAnswer: "He always checks his schedule every Sunday evening.",
             correctFeedback: "Perfect! 'He always checks his schedule every Sunday evening' - excellent weekly planning habit.",
             correctFeedbackRu: "Идеально! 'He always checks his schedule every Sunday evening' - отличная привычка еженедельного планирования.",
@@ -3273,7 +3273,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "never", "skip", "their", "morning", "exercise", "routine"],
+            words: ["They", "never", "skip", "their", "morning", "exercise", "routine."],
             correctAnswer: "They never skip their morning exercise routine.",
             correctFeedback: "Great! 'They never skip their morning exercise routine' - dedicated fitness commitment.",
             correctFeedbackRu: "Отлично! 'They never skip their morning exercise routine' - преданная фитнес приверженность.",
@@ -3283,7 +3283,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "often", "listen", "to", "music", "while", "cooking", "dinner"],
+            words: ["I", "often", "listen", "to", "music", "while", "cooking", "dinner."],
             correctAnswer: "I often listen to music while cooking dinner.",
             correctFeedback: "Excellent! 'I often listen to music while cooking dinner' - enjoyable evening routine.",
             correctFeedbackRu: "Отлично! 'I often listen to music while cooking dinner' - приятная вечерняя рутина.",
@@ -3293,7 +3293,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "usually", "finish", "homework", "before", "watching", "television"],
+            words: ["You", "usually", "finish", "homework", "before", "watching", "television."],
             correctAnswer: "You usually finish homework before watching television.",
             correctFeedback: "Perfect! 'You usually finish homework before watching television' - responsible study habits.",
             correctFeedbackRu: "Идеально! 'You usually finish homework before watching television' - ответственные учебные привычки.",
@@ -3303,7 +3303,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "sometimes", "order", "pizza", "on", "busy", "weeknight", "evenings"],
+            words: ["We", "sometimes", "order", "pizza", "on", "busy", "weeknight", "evenings."],
             correctAnswer: "We sometimes order pizza on busy weeknight evenings.",
             correctFeedback: "Great job! 'We sometimes order pizza on busy weeknight evenings' - practical family solution.",
             correctFeedbackRu: "Отличная работа! 'We sometimes order pizza on busy weeknight evenings' - практичное семейное решение.",
@@ -3313,7 +3313,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "rarely", "forgets", "to", "call", "her", "grandmother", "every", "week"],
+            words: ["She", "rarely", "forgets", "to", "call", "her", "grandmother", "every", "week."],
             correctAnswer: "She rarely forgets to call her grandmother every week.",
             correctFeedback: "Excellent! 'She rarely forgets to call her grandmother every week' - devoted family connection.",
             correctFeedbackRu: "Отлично! 'She rarely forgets to call her grandmother every week' - преданная семейная связь.",
@@ -3331,7 +3331,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "attend", "team", "meetings", "every", "Tuesday", "at", "nine", "AM"],
+            words: ["I", "attend", "team", "meetings", "every", "Tuesday", "at", "nine", "AM."],
             correctAnswer: "I attend team meetings every Tuesday at nine AM.",
             correctFeedback: "Excellent! 'I attend team meetings every Tuesday at nine AM' - specific work schedule routine.",
             correctFeedbackRu: "Отлично! 'I attend team meetings every Tuesday at nine AM' - конкретная рутина рабочего расписания.",
@@ -3341,7 +3341,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "take", "lunch", "breaks", "at", "the", "same", "time", "every", "day"],
+            words: ["You", "take", "lunch", "breaks", "at", "the", "same", "time", "every", "day."],
             correctAnswer: "You take lunch breaks at the same time every day.",
             correctFeedback: "Perfect! 'You take lunch breaks at the same time every day' - consistent daily routine.",
             correctFeedbackRu: "Идеально! 'You take lunch breaks at the same time every day' - последовательная ежедневная рутина.",
@@ -3351,7 +3351,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "submit", "our", "reports", "before", "five", "PM", "every", "Friday"],
+            words: ["We", "submit", "our", "reports", "before", "five", "PM", "every", "Friday."],
             correctAnswer: "We submit our reports before five PM every Friday.",
             correctFeedback: "Great job! 'We submit our reports before five PM every Friday' - regular work deadline routine.",
             correctFeedbackRu: "Отличная работа! 'We submit our reports before five PM every Friday' - регулярная рутина рабочих дедлайнов.",
@@ -3361,7 +3361,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "answers", "customer", "emails", "first", "thing", "in", "the", "morning"],
+            words: ["She", "answers", "customer", "emails", "first", "thing", "in", "the", "morning."],
             correctAnswer: "She answers customer emails first thing in the morning.",
             correctFeedback: "Excellent! 'She answers customer emails first thing in the morning' - efficient work priority routine.",
             correctFeedbackRu: "Отлично! 'She answers customer emails first thing in the morning' - эффективная рутина рабочих приоритетов.",
@@ -3371,7 +3371,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "reviews", "his", "daily", "tasks", "before", "leaving", "the", "office"],
+            words: ["He", "reviews", "his", "daily", "tasks", "before", "leaving", "the", "office."],
             correctAnswer: "He reviews his daily tasks before leaving the office.",
             correctFeedback: "Perfect! 'He reviews his daily tasks before leaving the office' - organized work completion routine.",
             correctFeedbackRu: "Идеально! 'He reviews his daily tasks before leaving the office' - организованная рутина завершения работы.",
@@ -3381,7 +3381,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "backup", "important", "files", "at", "the", "end", "of", "each", "week"],
+            words: ["They", "backup", "important", "files", "at", "the", "end", "of", "each", "week."],
             correctAnswer: "They backup important files at the end of each week.",
             correctFeedback: "Great! 'They backup important files at the end of each week' - smart data protection routine.",
             correctFeedbackRu: "Отлично! 'They backup important files at the end of each week' - умная рутина защиты данных.",
@@ -3391,7 +3391,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "set", "my", "alarm", "clock", "for", "six", "AM", "every", "weekday"],
+            words: ["I", "set", "my", "alarm", "clock", "for", "six", "AM", "every", "weekday."],
             correctAnswer: "I set my alarm clock for six AM every weekday.",
             correctFeedback: "Excellent! 'I set my alarm clock for six AM every weekday' - consistent morning preparation routine.",
             correctFeedbackRu: "Отлично! 'I set my alarm clock for six AM every weekday' - последовательная рутина утренней подготовки.",
@@ -3401,7 +3401,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "organize", "your", "desk", "at", "the", "beginning", "of", "each", "month"],
+            words: ["You", "organize", "your", "desk", "at", "the", "beginning", "of", "each", "month."],
             correctAnswer: "You organize your desk at the beginning of each month.",
             correctFeedback: "Perfect! 'You organize your desk at the beginning of each month' - regular workspace maintenance.",
             correctFeedbackRu: "Идеально! 'You organize your desk at the beginning of each month' - регулярное обслуживание рабочего места.",
@@ -3411,7 +3411,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "hold", "department", "meetings", "on", "the", "first", "Monday", "of", "every", "month"],
+            words: ["We", "hold", "department", "meetings", "on", "the", "first", "Monday", "of", "every", "month."],
             correctAnswer: "We hold department meetings on the first Monday of every month.",
             correctFeedback: "Great job! 'We hold department meetings on the first Monday of every month' - structured monthly communication.",
             correctFeedbackRu: "Отличная работа! 'We hold department meetings on the first Monday of every month' - структурированная ежемесячная коммуникация.",
@@ -3421,7 +3421,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "updates", "her", "calendar", "every", "Sunday", "night", "for", "the", "week", "ahead"],
+            words: ["She", "updates", "her", "calendar", "every", "Sunday", "night", "for", "the", "week", "ahead."],
             correctAnswer: "She updates her calendar every Sunday night for the week ahead.",
             correctFeedback: "Excellent! 'She updates her calendar every Sunday night for the week ahead' - excellent weekly planning routine.",
             correctFeedbackRu: "Отлично! 'She updates her calendar every Sunday night for the week ahead' - отличная рутина еженедельного планирования.",
@@ -3439,7 +3439,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "wear", "warm", "clothes", "in", "winter"],
+            words: ["I", "wear", "warm", "clothes", "in", "winter."],
             correctAnswer: "I wear warm clothes in winter.",
             correctFeedback: "Excellent! 'I wear warm clothes in winter' - simple seasonal routine.",
             correctFeedbackRu: "Отлично! 'I wear warm clothes in winter' - простая сезонная рутина.",
@@ -3449,7 +3449,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "plant", "flowers", "in", "your", "garden", "every", "spring"],
+            words: ["You", "plant", "flowers", "in", "your", "garden", "every", "spring."],
             correctAnswer: "You plant flowers in your garden every spring.",
             correctFeedback: "Perfect! 'You plant flowers in your garden every spring' - lovely seasonal activity.",
             correctFeedbackRu: "Идеально! 'You plant flowers in your garden every spring' - прекрасная сезонная активность.",
@@ -3459,7 +3459,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "go", "swimming", "at", "the", "beach", "in", "summer"],
+            words: ["We", "go", "swimming", "at", "the", "beach", "in", "summer."],
             correctAnswer: "We go swimming at the beach in summer.",
             correctFeedback: "Great job! 'We go swimming at the beach in summer' - fun summer activity.",
             correctFeedbackRu: "Отличная работа! 'We go swimming at the beach in summer' - веселая летняя активность.",
@@ -3469,7 +3469,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "decorates", "her", "house", "for", "Christmas", "every", "December"],
+            words: ["She", "decorates", "her", "house", "for", "Christmas", "every", "December."],
             correctAnswer: "She decorates her house for Christmas every December.",
             correctFeedback: "Excellent! 'She decorates her house for Christmas every December' - festive holiday tradition.",
             correctFeedbackRu: "Отлично! 'She decorates her house for Christmas every December' - праздничная рождественская традиция.",
@@ -3479,7 +3479,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "rakes", "leaves", "in", "his", "yard", "every", "autumn"],
+            words: ["He", "rakes", "leaves", "in", "his", "yard", "every", "autumn."],
             correctAnswer: "He rakes leaves in his yard every autumn.",
             correctFeedback: "Perfect! 'He rakes leaves in his yard every autumn' - seasonal yard work routine.",
             correctFeedbackRu: "Идеально! 'He rakes leaves in his yard every autumn' - сезонная рутина работы во дворе.",
@@ -3489,7 +3489,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "have", "big", "family", "dinners", "on", "holidays"],
+            words: ["They", "have", "big", "family", "dinners", "on", "holidays."],
             correctAnswer: "They have big family dinners on holidays.",
             correctFeedback: "Great! 'They have big family dinners on holidays' - wonderful family tradition.",
             correctFeedbackRu: "Отлично! 'They have big family dinners on holidays' - замечательная семейная традиция.",
@@ -3499,7 +3499,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "buy", "new", "school", "supplies", "every", "September"],
+            words: ["I", "buy", "new", "school", "supplies", "every", "September."],
             correctAnswer: "I buy new school supplies every September.",
             correctFeedback: "Excellent! 'I buy new school supplies every September' - back-to-school routine.",
             correctFeedbackRu: "Отлично! 'I buy new school supplies every September' - рутина возвращения в школу.",
@@ -3509,7 +3509,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "make", "hot", "chocolate", "on", "cold", "winter", "days"],
+            words: ["You", "make", "hot", "chocolate", "on", "cold", "winter", "days."],
             correctAnswer: "You make hot chocolate on cold winter days.",
             correctFeedback: "Perfect! 'You make hot chocolate on cold winter days' - cozy winter comfort.",
             correctFeedbackRu: "Идеально! 'You make hot chocolate on cold winter days' - уютный зимний комфорт.",
@@ -3519,7 +3519,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "watch", "fireworks", "every", "New", "Year's", "Eve"],
+            words: ["We", "watch", "fireworks", "every", "New", "Year's", "Eve."],
             correctAnswer: "We watch fireworks every New Year's Eve.",
             correctFeedback: "Great job! 'We watch fireworks every New Year's Eve' - exciting holiday celebration.",
             correctFeedbackRu: "Отличная работа! 'We watch fireworks every New Year's Eve' - захватывающее праздничное торжество.",
@@ -3529,7 +3529,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "picks", "apples", "at", "the", "farm", "every", "October"],
+            words: ["She", "picks", "apples", "at", "the", "farm", "every", "October."],
             correctAnswer: "She picks apples at the farm every October.",
             correctFeedback: "Excellent! 'She picks apples at the farm every October' - fun autumn tradition.",
             correctFeedbackRu: "Отлично! 'She picks apples at the farm every October' - веселая осенняя традиция.",
@@ -3547,7 +3547,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "brush", "my", "teeth", "twice", "every", "day"],
+            words: ["I", "brush", "my", "teeth", "twice", "every", "day."],
             correctAnswer: "I brush my teeth twice every day.",
             correctFeedback: "Excellent! 'I brush my teeth twice every day' - good dental health routine.",
             correctFeedbackRu: "Отлично! 'I brush my teeth twice every day' - хорошая рутина здоровья зубов.",
@@ -3557,7 +3557,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "drink", "water", "many", "times", "during", "the", "day"],
+            words: ["You", "drink", "water", "many", "times", "during", "the", "day."],
             correctAnswer: "You drink water many times during the day.",
             correctFeedback: "Perfect! 'You drink water many times during the day' - healthy hydration habit.",
             correctFeedbackRu: "Идеально! 'You drink water many times during the day' - здоровая привычка гидратации.",
@@ -3567,7 +3567,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "walk", "in", "the", "park", "every", "morning"],
+            words: ["We", "walk", "in", "the", "park", "every", "morning."],
             correctAnswer: "We walk in the park every morning.",
             correctFeedback: "Great job! 'We walk in the park every morning' - healthy exercise routine.",
             correctFeedbackRu: "Отличная работа! 'We walk in the park every morning' - здоровая рутина упражнений.",
@@ -3577,7 +3577,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "eats", "fresh", "fruit", "with", "breakfast", "every", "day"],
+            words: ["She", "eats", "fresh", "fruit", "with", "breakfast", "every", "day."],
             correctAnswer: "She eats fresh fruit with breakfast every day.",
             correctFeedback: "Excellent! 'She eats fresh fruit with breakfast every day' - nutritious morning habit.",
             correctFeedbackRu: "Отлично! 'She eats fresh fruit with breakfast every day' - питательная утренняя привычка.",
@@ -3587,7 +3587,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "sleeps", "eight", "hours", "every", "night"],
+            words: ["He", "sleeps", "eight", "hours", "every", "night."],
             correctAnswer: "He sleeps eight hours every night.",
             correctFeedback: "Perfect! 'He sleeps eight hours every night' - healthy sleep schedule.",
             correctFeedbackRu: "Идеально! 'He sleeps eight hours every night' - здоровое расписание сна.",
@@ -3597,7 +3597,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "wash", "their", "hands", "before", "eating", "meals"],
+            words: ["They", "wash", "their", "hands", "before", "eating", "meals."],
             correctAnswer: "They wash their hands before eating meals.",
             correctFeedback: "Great! 'They wash their hands before eating meals' - important hygiene habit.",
             correctFeedbackRu: "Отлично! 'They wash their hands before eating meals' - важная гигиеническая привычка.",
@@ -3607,7 +3607,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "take", "vitamins", "with", "my", "breakfast", "every", "morning"],
+            words: ["I", "take", "vitamins", "with", "my", "breakfast", "every", "morning."],
             correctAnswer: "I take vitamins with my breakfast every morning.",
             correctFeedback: "Excellent! 'I take vitamins with my breakfast every morning' - healthy supplement routine.",
             correctFeedbackRu: "Отлично! 'I take vitamins with my breakfast every morning' - здоровая рутина приема добавок.",
@@ -3617,7 +3617,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "stretch", "your", "muscles", "after", "sitting", "for", "long", "periods"],
+            words: ["You", "stretch", "your", "muscles", "after", "sitting", "for", "long", "periods."],
             correctAnswer: "You stretch your muscles after sitting for long periods.",
             correctFeedback: "Perfect! 'You stretch your muscles after sitting for long periods' - smart body care habit.",
             correctFeedbackRu: "Идеально! 'You stretch your muscles after sitting for long periods' - умная привычка заботы о теле.",
@@ -3627,7 +3627,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "eat", "dinner", "at", "six", "o'clock", "every", "evening"],
+            words: ["We", "eat", "dinner", "at", "six", "o'clock", "every", "evening."],
             correctAnswer: "We eat dinner at six o'clock every evening.",
             correctFeedback: "Great job! 'We eat dinner at six o'clock every evening' - regular meal schedule.",
             correctFeedbackRu: "Отличная работа! 'We eat dinner at six o'clock every evening' - регулярное расписание еды.",
@@ -3637,7 +3637,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "goes", "to", "bed", "early", "on", "school", "nights"],
+            words: ["She", "goes", "to", "bed", "early", "on", "school", "nights."],
             correctAnswer: "She goes to bed early on school nights.",
             correctFeedback: "Excellent! 'She goes to bed early on school nights' - smart sleep routine for students.",
             correctFeedbackRu: "Отлично! 'She goes to bed early on school nights' - умная рутина сна для студентов.",
@@ -3655,7 +3655,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "call", "my", "best", "friend", "every", "week"],
+            words: ["I", "call", "my", "best", "friend", "every", "week."],
             correctAnswer: "I call my best friend every week.",
             correctFeedback: "Excellent! 'I call my best friend every week' - regular friendship connection.",
             correctFeedbackRu: "Отлично! 'I call my best friend every week' - регулярная дружеская связь.",
@@ -3665,7 +3665,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "play", "board", "games", "with", "your", "family", "on", "Sunday", "evenings"],
+            words: ["You", "play", "board", "games", "with", "your", "family", "on", "Sunday", "evenings."],
             correctAnswer: "You play board games with your family on Sunday evenings.",
             correctFeedback: "Perfect! 'You play board games with your family on Sunday evenings' - fun family activity.",
             correctFeedbackRu: "Идеально! 'You play board games with your family on Sunday evenings' - веселая семейная активность.",
@@ -3675,7 +3675,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "have", "coffee", "with", "our", "neighbors", "every", "Saturday", "morning"],
+            words: ["We", "have", "coffee", "with", "our", "neighbors", "every", "Saturday", "morning."],
             correctAnswer: "We have coffee with our neighbors every Saturday morning.",
             correctFeedback: "Great job! 'We have coffee with our neighbors every Saturday morning' - friendly community connection.",
             correctFeedbackRu: "Отличная работа! 'We have coffee with our neighbors every Saturday morning' - дружеская общественная связь.",
@@ -3685,7 +3685,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "visits", "her", "grandparents", "every", "other", "weekend"],
+            words: ["She", "visits", "her", "grandparents", "every", "other", "weekend."],
             correctAnswer: "She visits her grandparents every other weekend.",
             correctFeedback: "Excellent! 'She visits her grandparents every other weekend' - loving family routine.",
             correctFeedbackRu: "Отлично! 'She visits her grandparents every other weekend' - любящая семейная рутина.",
@@ -3695,7 +3695,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "meets", "his", "classmates", "for", "lunch", "on", "Fridays"],
+            words: ["He", "meets", "his", "classmates", "for", "lunch", "on", "Fridays."],
             correctAnswer: "He meets his classmates for lunch on Fridays.",
             correctFeedback: "Perfect! 'He meets his classmates for lunch on Fridays' - regular social meeting.",
             correctFeedbackRu: "Идеально! 'He meets his classmates for lunch on Fridays' - регулярная социальная встреча.",
@@ -3705,7 +3705,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "go", "to", "the", "movies", "once", "a", "month"],
+            words: ["They", "go", "to", "the", "movies", "once", "a", "month."],
             correctAnswer: "They go to the movies once a month.",
             correctFeedback: "Great! 'They go to the movies once a month' - regular entertainment activity.",
             correctFeedbackRu: "Отлично! 'They go to the movies once a month' - регулярная развлекательная активность.",
@@ -3715,7 +3715,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "send", "birthday", "cards", "to", "my", "relatives", "every", "year"],
+            words: ["I", "send", "birthday", "cards", "to", "my", "relatives", "every", "year."],
             correctAnswer: "I send birthday cards to my relatives every year.",
             correctFeedback: "Excellent! 'I send birthday cards to my relatives every year' - thoughtful family tradition.",
             correctFeedbackRu: "Отлично! 'I send birthday cards to my relatives every year' - заботливая семейная традиция.",
@@ -3725,7 +3725,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "organize", "family", "picnics", "in", "the", "summer"],
+            words: ["You", "organize", "family", "picnics", "in", "the", "summer."],
             correctAnswer: "You organize family picnics in the summer.",
             correctFeedback: "Perfect! 'You organize family picnics in the summer' - wonderful seasonal family activity.",
             correctFeedbackRu: "Идеально! 'You organize family picnics in the summer' - замечательная сезонная семейная активность.",
@@ -3735,7 +3735,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "celebrate", "birthdays", "with", "cake", "and", "presents"],
+            words: ["We", "celebrate", "birthdays", "with", "cake", "and", "presents."],
             correctAnswer: "We celebrate birthdays with cake and presents.",
             correctFeedback: "Great job! 'We celebrate birthdays with cake and presents' - happy family celebration tradition.",
             correctFeedbackRu: "Отличная работа! 'We celebrate birthdays with cake and presents' - счастливая семейная праздничная традиция.",
@@ -3745,7 +3745,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "helps", "her", "children", "with", "homework", "every", "evening"],
+            words: ["She", "helps", "her", "children", "with", "homework", "every", "evening."],
             correctAnswer: "She helps her children with homework every evening.",
             correctFeedback: "Excellent! 'She helps her children with homework every evening' - caring parent routine.",
             correctFeedbackRu: "Отлично! 'She helps her children with homework every evening' - заботливая родительская рутина.",
@@ -3763,7 +3763,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "always", "say", "good", "morning", "to", "my", "family"],
+            words: ["I", "always", "say", "good", "morning", "to", "my", "family."],
             correctAnswer: "I always say good morning to my family.",
             correctFeedback: "Excellent! 'I always say good morning to my family' - polite family greeting habit.",
             correctFeedbackRu: "Отлично! 'I always say good morning to my family' - вежливая привычка семейных приветствий.",
@@ -3773,7 +3773,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "sometimes", "eat", "ice", "cream", "after", "dinner"],
+            words: ["You", "sometimes", "eat", "ice", "cream", "after", "dinner."],
             correctAnswer: "You sometimes eat ice cream after dinner.",
             correctFeedback: "Perfect! 'You sometimes eat ice cream after dinner' - occasional sweet treat habit.",
             correctFeedbackRu: "Идеально! 'You sometimes eat ice cream after dinner' - иногда сладкое лакомство после ужина.",
@@ -3783,7 +3783,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "clean", "our", "car", "every", "two", "weeks"],
+            words: ["We", "clean", "our", "car", "every", "two", "weeks."],
             correctAnswer: "We clean our car every two weeks.",
             correctFeedback: "Great job! 'We clean our car every two weeks' - regular car maintenance routine.",
             correctFeedbackRu: "Отличная работа! 'We clean our car every two weeks' - регулярная рутина ухода за машиной.",
@@ -3793,7 +3793,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "never", "forgets", "to", "lock", "the", "door"],
+            words: ["She", "never", "forgets", "to", "lock", "the", "door."],
             correctAnswer: "She never forgets to lock the door.",
             correctFeedback: "Excellent! 'She never forgets to lock the door' - important safety habit.",
             correctFeedbackRu: "Отлично! 'She never forgets to lock the door' - важная привычка безопасности.",
@@ -3803,7 +3803,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "feeds", "his", "cat", "twice", "every", "day"],
+            words: ["He", "feeds", "his", "cat", "twice", "every", "day."],
             correctAnswer: "He feeds his cat twice every day.",
             correctFeedback: "Perfect! 'He feeds his cat twice every day' - responsible pet care routine.",
             correctFeedbackRu: "Идеально! 'He feeds his cat twice every day' - ответственная рутина ухода за питомцем.",
@@ -3813,7 +3813,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["They", "often", "ride", "their", "bikes", "to", "school"],
+            words: ["They", "often", "ride", "their", "bikes", "to", "school."],
             correctAnswer: "They often ride their bikes to school.",
             correctFeedback: "Great! 'They often ride their bikes to school' - eco-friendly transportation habit.",
             correctFeedbackRu: "Отлично! 'They often ride their bikes to school' - экологичная транспортная привычка.",
@@ -3823,7 +3823,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "check", "the", "time", "on", "my", "phone", "every", "hour"],
+            words: ["I", "check", "the", "time", "on", "my", "phone", "every", "hour."],
             correctAnswer: "I check the time on my phone every hour.",
             correctFeedback: "Excellent! 'I check the time on my phone every hour' - modern time-checking habit.",
             correctFeedbackRu: "Отлично! 'I check the time on my phone every hour' - современная привычка проверки времени.",
@@ -3833,7 +3833,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["You", "rarely", "watch", "TV", "in", "the", "morning"],
+            words: ["You", "rarely", "watch", "TV", "in", "the", "morning."],
             correctAnswer: "You rarely watch TV in the morning.",
             correctFeedback: "Perfect! 'You rarely watch TV in the morning' - typical morning routine priority.",
             correctFeedbackRu: "Идеально! 'You rarely watch TV in the morning' - типичный приоритет утренней рутины.",
@@ -3843,7 +3843,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "buy", "fresh", "bread", "from", "the", "bakery", "every", "morning"],
+            words: ["We", "buy", "fresh", "bread", "from", "the", "bakery", "every", "morning."],
             correctAnswer: "We buy fresh bread from the bakery every morning.",
             correctFeedback: "Great job! 'We buy fresh bread from the bakery every morning' - daily fresh food routine.",
             correctFeedbackRu: "Отличная работа! 'We buy fresh bread from the bakery every morning' - ежедневная рутина свежей еды.",
@@ -3853,7 +3853,7 @@ window.grammarExercises['tenses']['present-simple-time-expressions-sentence-page
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "usually", "wears", "comfortable", "shoes", "to", "work"],
+            words: ["She", "usually", "wears", "comfortable", "shoes", "to", "work."],
             correctAnswer: "She usually wears comfortable shoes to work.",
             correctFeedback: "Excellent! 'She usually wears comfortable shoes to work' - practical work clothing choice. You've completed all 10 pages of Sentence Building!",
             correctFeedbackRu: "Отлично! 'She usually wears comfortable shoes to work' - практичный выбор рабочей одежды. Вы завершили все 10 страниц Sentence Building!",

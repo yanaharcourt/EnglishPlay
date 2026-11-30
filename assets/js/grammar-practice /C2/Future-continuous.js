@@ -2456,7 +2456,7 @@ window.grammarExercises['future-tenses']['future-continuous-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["delegates", "at the summit", "be addressing", "the ecological", "crisis.", "The ministerial", "will", "all week"],
+            words: ["delegates", "at the summit", "be addressing", "the ecological", "crisis", "The ministerial", "will", "all week."],
             correctAnswer: "The ministerial delegates will be addressing the ecological crisis at the summit all week.",
             correctFeedback: "Correct. Using Future Continuous with 'all week' highlights the uninterrupted nature of a high-level diplomatic event.",
             correctFeedbackRu: "Правильно. Использование Future Continuous с 'all week' подчеркивает непрерывный характер дипломатического мероприятия высокого уровня.",
@@ -2476,7 +2476,7 @@ window.grammarExercises['future-tenses']['future-continuous-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["will", "the legal team", "be drafted?", "At what", "stage", "the provisional", "injunction", "precisely"],
+            words: ["At", "what", "stage", "precisely", "will", "the", "legal", "team", "be", "drafting", "the", "provisional", "injunction?"],
             correctAnswer: "At what stage precisely will the legal team be drafting the provisional injunction?",
             correctFeedback: "Spot on. In advanced interrogatives, splitting 'will' and 'be drafting' with the subject 'the legal team' is syntactically mandatory.",
             correctFeedbackRu: "Точно. В сложных вопросительных предложениях разделение 'will' и 'be drafting' подлежащим 'the legal team' является синтаксически обязательным.",
@@ -2575,7 +2575,7 @@ window.grammarExercises['future-tenses']['future-continuous-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The seasons", "will", "be changing", "imperceptibly", "as the", "planetary", "shift", "progresses.", "alignment"],
+            words: ["The", "seasons", "will", "be", "changing", "imperceptibly", "as", "the", "planetary", "alignment", "progresses."],
             correctAnswer: "The seasons will be changing imperceptibly as the planetary alignment progresses.",
             correctFeedback: "Perfect. The continuous aspect emphasizes the gradual, automatic evolution of natural laws unfolding without intervention.",
             correctFeedbackRu: "Прекрасно. Длительный вид подчеркивает постепенную, автоматическую эволюцию законов природы, разворачивающуюся без постороннего вмешательства.",
@@ -2843,7 +2843,7 @@ window.grammarExercises['future-tenses']['future-continuous-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["be hosting", "the scientific", "panel", "the symposium", "on campus?", "Will", "the research"],
+            words: ["Will", "the", "scientific", "panel", "be", "hosting", "the", "research", "symposium", "on", "campus?"],
             correctAnswer: "Will the scientific panel be hosting the research symposium on campus?",
             correctFeedback: "Exactly. The distribution of the continuous future interrogative smoothly incorporates complex nouns and local prepositional modifiers.",
             correctFeedbackRu: "Именно так. Распределение вопросительного будущего длительного времени плавно включает в себя сложные существительные и локальные предложные модификаторы.",
@@ -3406,7 +3406,7 @@ window.grammarExercises['future-tenses']['future-continuous-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["No research", "units", "will", "not", "be operating", "the array", "without explicit", "clearance.", "radar"],
+            words: ["No", "research", "units", "will", "be", "operating", "the", "radar", "array", "without", "explicit", "clearance."],
             correctAnswer: "No research units will be operating the radar array without explicit clearance.",
             correctFeedback: "Excellent. (Note: The word 'not' from the mixed bank was redundant due to the double-negative protection rule triggered by 'No research units'.) The structure delivers a flawless administrative prohibition.",
             correctFeedbackRu: "Отлично. (Примечание: Слово 'not' из банка слов было избыточным из-за правила защиты от двойного отрицания, запущенного 'No research units'.) Структура обеспечивает безупречный административный запрет.",

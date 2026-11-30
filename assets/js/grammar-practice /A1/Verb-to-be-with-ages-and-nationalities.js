@@ -2863,7 +2863,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your sister's age:",
             questionRu: "Составьте предложение о возрасте вашей сестры:",
-            words: ["My", "sister", "is", "20", "years", "old"],
+            words: ["My", "sister", "is", "20", "years", "old."],
             correctAnswer: "My sister is 20 years old.",
             correctFeedback: "Excellent! 'My sister is 20 years old' correctly describes her age.",
             correctFeedbackRu: "Отлично! 'My sister is 20 years old' правильно описывает её возраст.",
@@ -2873,7 +2873,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your brother:",
             questionRu: "Составьте предложение о вашем брате:",
-            words: ["My", "brother", "is", "15", "years", "old"],
+            words: ["My", "brother", "is", "15", "years", "old."],
             correctAnswer: "My brother is 15 years old.",
             correctFeedback: "Perfect! 'My brother is 15 years old' is the correct way to state his age.",
             correctFeedbackRu: "Идеально! 'My brother is 15 years old' - правильный способ указать его возраст.",
@@ -2883,7 +2883,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your age today:",
             questionRu: "Составьте предложение о своем возрасте сегодня:",
-            words: ["I", "am", "18", "years", "old", "today"],
+            words: ["I", "am", "18", "years", "old", "today."],
             correctAnswer: "I am 18 years old today.",
             correctFeedback: "Great! 'I am 18 years old today' shows it's your birthday or current age.",
             correctFeedbackRu: "Отлично! 'I am 18 years old today' показывает, что сегодня ваш день рождения или текущий возраст.",
@@ -2893,7 +2893,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your friend's age:",
             questionRu: "Составьте предложение о возрасте вашего друга:",
-            words: ["My", "friend", "is", "23", "years", "old"],
+            words: ["My", "friend", "is", "23", "years", "old."],
             correctAnswer: "My friend is 23 years old.",
             correctFeedback: "Excellent! 'My friend is 23 years old' correctly states their age.",
             correctFeedbackRu: "Отлично! 'My friend is 23 years old' правильно указывает их возраст.",
@@ -2903,7 +2903,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your parents' age:",
             questionRu: "Составьте предложение о возрасте ваших родителей:",
-            words: ["My", "parents", "are", "45", "years", "old"],
+            words: ["My", "parents", "are", "45", "years", "old."],
             correctAnswer: "My parents are 45 years old.",
             correctFeedback: "Perfect! 'My parents are 45 years old' uses 'are' for plural subjects.",
             correctFeedbackRu: "Идеально! 'My parents are 45 years old' использует 'are' для подлежащих во множественном числе.",
@@ -2913,7 +2913,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your teacher:",
             questionRu: "Составьте предложение о вашем учителе:",
-            words: ["My", "teacher", "is", "35", "years", "old"],
+            words: ["My", "teacher", "is", "35", "years", "old."],
             correctAnswer: "My teacher is 35 years old.",
             correctFeedback: "Great! 'My teacher is 35 years old' correctly describes their age.",
             correctFeedbackRu: "Отлично! 'My teacher is 35 years old' правильно описывает их возраст.",
@@ -2923,7 +2923,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your grandmother:",
             questionRu: "Составьте предложение о вашей бабушке:",
-            words: ["My", "grandmother", "is", "70", "years", "old"],
+            words: ["My", "grandmother", "is", "70", "years", "old."],
             correctAnswer: "My grandmother is 70 years old.",
             correctFeedback: "Excellent! 'My grandmother is 70 years old' properly states her age.",
             correctFeedbackRu: "Отлично! 'My grandmother is 70 years old' правильно указывает её возраст.",
@@ -2933,7 +2933,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your classmates:",
             questionRu: "Составьте предложение о ваших одноклассниках:",
-            words: ["My", "classmates", "are", "17", "years", "old"],
+            words: ["My", "classmates", "are", "17", "years", "old."],
             correctAnswer: "My classmates are 17 years old.",
             correctFeedback: "Perfect! 'My classmates are 17 years old' uses 'are' for multiple people.",
             correctFeedbackRu: "Идеально! 'My classmates are 17 years old' использует 'are' для нескольких людей.",
@@ -2943,7 +2943,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your cousin:",
             questionRu: "Составьте предложение о вашем двоюродном брате/сестре:",
-            words: ["My", "cousin", "is", "12", "years", "old"],
+            words: ["My", "cousin", "is", "12", "years", "old."],
             correctAnswer: "My cousin is 12 years old.",
             correctFeedback: "Great! 'My cousin is 12 years old' correctly expresses their age.",
             correctFeedbackRu: "Отлично! 'My cousin is 12 years old' правильно выражает их возраст.",
@@ -2953,7 +2953,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your neighbors:",
             questionRu: "Составьте предложение о ваших соседях:",
-            words: ["My", "neighbors", "are", "50", "years", "old"],
+            words: ["My", "neighbors", "are", "50", "years", "old."],
             correctAnswer: "My neighbors are 50 years old.",
             correctFeedback: "Excellent! 'My neighbors are 50 years old' uses 'are' for plural subjects.",
             correctFeedbackRu: "Отлично! 'My neighbors are 50 years old' использует 'are' для подлежащих во множественном числе.",
@@ -2972,7 +2972,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your nationality:",
             questionRu: "Составьте предложение о вашей национальности:",
-            words: ["I", "am", "Chinese"],
+            words: ["I", "am", "Chinese."],
             correctAnswer: "I am Chinese.",
             correctFeedback: "Perfect! 'I am Chinese' correctly states your nationality.",
             correctFeedbackRu: "Идеально! 'I am Chinese' правильно указывает вашу национальность.",
@@ -2982,7 +2982,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your friend's nationality:",
             questionRu: "Составьте предложение о национальности вашего друга:",
-            words: ["My", "friend", "is", "Russian"],
+            words: ["My", "friend", "is", "Russian."],
             correctAnswer: "My friend is Russian.",
             correctFeedback: "Excellent! 'My friend is Russian' properly describes their nationality.",
             correctFeedbackRu: "Отлично! 'My friend is Russian' правильно описывает их национальность.",
@@ -2992,7 +2992,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your teacher's origin:",
             questionRu: "Составьте предложение о происхождении вашего учителя:",
-            words: ["My", "teacher", "is", "from", "England"],
+            words: ["My", "teacher", "is", "from", "England."],
             correctAnswer: "My teacher is from England.",
             correctFeedback: "Great! 'My teacher is from England' shows where they come from.",
             correctFeedbackRu: "Отлично! 'My teacher is from England' показывает откуда они родом.",
@@ -3002,7 +3002,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your origin:",
             questionRu: "Составьте предложение о вашем происхождении:",
-            words: ["I", "am", "from", "Mexico"],
+            words: ["I", "am", "from", "Mexico."],
             correctAnswer: "I am from Mexico.",
             correctFeedback: "Perfect! 'I am from Mexico' correctly states where you're from.",
             correctFeedbackRu: "Идеально! 'I am from Mexico' правильно указывает откуда вы родом.",
@@ -3012,7 +3012,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your sister's nationality:",
             questionRu: "Составьте предложение о национальности вашей сестры:",
-            words: ["My", "sister", "is", "Indian"],
+            words: ["My", "sister", "is", "Indian."],
             correctAnswer: "My sister is Indian.",
             correctFeedback: "Excellent! 'My sister is Indian' properly states her nationality.",
             correctFeedbackRu: "Отлично! 'My sister is Indian' правильно указывает её национальность.",
@@ -3022,7 +3022,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your parents' origin:",
             questionRu: "Составьте предложение о происхождении ваших родителей:",
-            words: ["My", "parents", "are", "from", "Korea"],
+            words: ["My", "parents", "are", "from", "Korea."],
             correctAnswer: "My parents are from Korea.",
             correctFeedback: "Great! 'My parents are from Korea' uses 'are' for plural subjects.",
             correctFeedbackRu: "Отлично! 'My parents are from Korea' использует 'are' для подлежащих во множественном числе.",
@@ -3032,7 +3032,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your brother's nationality:",
             questionRu: "Составьте предложение о национальности вашего брата:",
-            words: ["My", "brother", "is", "German"],
+            words: ["My", "brother", "is", "German."],
             correctAnswer: "My brother is German.",
             correctFeedback: "Perfect! 'My brother is German' correctly describes his nationality.",
             correctFeedbackRu: "Идеально! 'My brother is German' правильно описывает его национальность.",
@@ -3042,7 +3042,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your classmates' origin:",
             questionRu: "Составьте предложение о происхождении ваших одноклассников:",
-            words: ["My", "classmates", "are", "from", "different", "countries"],
+            words: ["My", "classmates", "are", "from", "different", "countries."],
             correctAnswer: "My classmates are from different countries.",
             correctFeedback: "Excellent! 'My classmates are from different countries' shows diversity.",
             correctFeedbackRu: "Отлично! 'My classmates are from different countries' показывает разнообразие.",
@@ -3052,7 +3052,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your grandmother's origin:",
             questionRu: "Составьте предложение о происхождении вашей бабушки:",
-            words: ["My", "grandmother", "is", "from", "Italy"],
+            words: ["My", "grandmother", "is", "from", "Italy."],
             correctAnswer: "My grandmother is from Italy.",
             correctFeedback: "Great! 'My grandmother is from Italy' properly states her origin.",
             correctFeedbackRu: "Отлично! 'My grandmother is from Italy' правильно указывает её происхождение.",
@@ -3062,7 +3062,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your family's nationality:",
             questionRu: "Составьте предложение о национальности вашей семьи:",
-            words: ["We", "are", "all", "Brazilian"],
+            words: ["We", "are", "all", "Brazilian."],
             correctAnswer: "We are all Brazilian.",
             correctFeedback: "Perfect! 'We are all Brazilian' shows the family's shared nationality.",
             correctFeedbackRu: "Идеально! 'We are all Brazilian' показывает общую национальность семьи.",
@@ -3081,7 +3081,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence with age and nationality about yourself:",
             questionRu: "Составьте предложение с возрастом и национальностью о себе:",
-            words: ["I", "am", "19", "and", "I", "am", "Canadian"],
+            words: ["I", "am", "19", "and", "I", "am", "Canadian."],
             correctAnswer: "I am 19 and I am Canadian.",
             correctFeedback: "Excellent! 'I am 19 and I am Canadian' combines both pieces of information.",
             correctFeedbackRu: "Отлично! 'I am 19 and I am Canadian' объединяет обе части информации.",
@@ -3091,7 +3091,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your friend with age and origin:",
             questionRu: "Составьте предложение о вашем друге с возрастом и происхождением:",
-            words: ["My", "friend", "is", "22", "and", "she", "is", "from", "Japan"],
+            words: ["My", "friend", "is", "22", "and", "she", "is", "from", "Japan."],
             correctAnswer: "My friend is 22 and she is from Japan.",
             correctFeedback: "Perfect! This sentence gives complete information about your friend.",
             correctFeedbackRu: "Идеально! Это предложение дает полную информацию о вашем друге.",
@@ -3101,7 +3101,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your brother with age and nationality:",
             questionRu: "Составьте предложение о вашем брате с возрастом и национальностью:",
-            words: ["My", "brother", "is", "16", "and", "he", "is", "Australian"],
+            words: ["My", "brother", "is", "16", "and", "he", "is", "Australian."],
             correctAnswer: "My brother is 16 and he is Australian.",
             correctFeedback: "Great! This combines age and nationality information perfectly.",
             correctFeedbackRu: "Отлично! Это идеально сочетает информацию о возрасте и национальности.",
@@ -3111,7 +3111,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your sister with age and origin:",
             questionRu: "Составьте предложение о вашей сестре с возрастом и происхождением:",
-            words: ["My", "sister", "is", "25", "and", "she", "is", "from", "France"],
+            words: ["My", "sister", "is", "25", "and", "she", "is", "from", "France."],
             correctAnswer: "My sister is 25 and she is from France.",
             correctFeedback: "Excellent! This provides complete information about your sister.",
             correctFeedbackRu: "Отлично! Это предоставляет полную информацию о вашей сестре.",
@@ -3121,7 +3121,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your parents with age and nationality:",
             questionRu: "Составьте предложение о ваших родителях с возрастом и национальностью:",
-            words: ["My", "parents", "are", "48", "and", "they", "are", "Turkish"],
+            words: ["My", "parents", "are", "48", "and", "they", "are", "Turkish."],
             correctAnswer: "My parents are 48 and they are Turkish.",
             correctFeedback: "Perfect! This sentence correctly uses 'are' for plural subjects.",
             correctFeedbackRu: "Идеально! Это предложение правильно использует 'are' для подлежащих во множественном числе.",
@@ -3131,7 +3131,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your teacher with age and origin:",
             questionRu: "Составьте предложение о вашем учителе с возрастом и происхождением:",
-            words: ["My", "teacher", "is", "33", "and", "she", "is", "from", "Spain"],
+            words: ["My", "teacher", "is", "33", "and", "she", "is", "from", "Spain."],
             correctAnswer: "My teacher is 33 and she is from Spain.",
             correctFeedback: "Great! This gives complete information about your teacher.",
             correctFeedbackRu: "Отлично! Это дает полную информацию о вашем учителе.",
@@ -3141,7 +3141,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your cousin with age and nationality:",
             questionRu: "Составьте предложение о вашем двоюродном брате/сестре с возрастом и национальностью:",
-            words: ["My", "cousin", "is", "14", "and", "he", "is", "Greek"],
+            words: ["My", "cousin", "is", "14", "and", "he", "is", "Greek."],
             correctAnswer: "My cousin is 14 and he is Greek.",
             correctFeedback: "Excellent! This combines age and nationality information well.",
             correctFeedbackRu: "Отлично! Это хорошо сочетает информацию о возрасте и национальности.",
@@ -3151,7 +3151,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your grandparents with age and origin:",
             questionRu: "Составьте предложение о ваших дедушке и бабушке с возрастом и происхождением:",
-            words: ["My", "grandparents", "are", "75", "and", "they", "are", "from", "Poland"],
+            words: ["My", "grandparents", "are", "75", "and", "they", "are", "from", "Poland."],
             correctAnswer: "My grandparents are 75 and they are from Poland.",
             correctFeedback: "Perfect! This uses 'are' correctly for plural subjects.",
             correctFeedbackRu: "Идеально! Это правильно использует 'are' для подлежащих во множественном числе.",
@@ -3161,7 +3161,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your neighbor with age and nationality:",
             questionRu: "Составьте предложение о вашем соседе с возрастом и национальностью:",
-            words: ["My", "neighbor", "is", "41", "and", "he", "is", "Egyptian"],
+            words: ["My", "neighbor", "is", "41", "and", "he", "is", "Egyptian."],
             correctAnswer: "My neighbor is 41 and he is Egyptian.",
             correctFeedback: "Great! This provides complete information about your neighbor.",
             correctFeedbackRu: "Отлично! Это предоставляет полную информацию о вашем соседе.",
@@ -3171,7 +3171,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about yourself with detailed information:",
             questionRu: "Составьте предложение о себе с подробной информацией:",
-            words: ["I", "am", "21", "years", "old", "and", "I", "am", "from", "Thailand"],
+            words: ["I", "am", "21", "years", "old", "and", "I", "am", "from", "Thailand."],
             correctAnswer: "I am 21 years old and I am from Thailand.",
             correctFeedback: "Excellent! This is a complete self-introduction with age and origin.",
             correctFeedbackRu: "Отлично! Это полное самопредставление с возрастом и происхождением.",
@@ -3190,7 +3190,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a question about someone's age:",
             questionRu: "Составьте вопрос о чьем-то возрасте:",
-            words: ["How", "old", "are", "you"],
+            words: ["How", "old", "are", "you?"],
             correctAnswer: "How old are you?",
             correctFeedback: "Perfect! 'How old are you?' is the standard way to ask about age.",
             correctFeedbackRu: "Идеально! 'How old are you?' - стандартный способ спросить о возрасте.",
@@ -3200,7 +3200,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a question about nationality:",
             questionRu: "Составьте вопрос о национальности:",
-            words: ["Are", "you", "Korean"],
+            words: ["Are", "you", "Korean?"],
             correctAnswer: "Are you Korean?",
             correctFeedback: "Excellent! 'Are you Korean?' is a proper yes/no question about nationality.",
             correctFeedbackRu: "Отлично! 'Are you Korean?' - правильный вопрос да/нет о национальности.",
@@ -3210,7 +3210,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a negative sentence about age:",
             questionRu: "Составьте отрицательное предложение о возрасте:",
-            words: ["I", "am", "not", "30", "years", "old"],
+            words: ["I", "am", "not", "30", "years", "old."],
             correctAnswer: "I am not 30 years old.",
             correctFeedback: "Great! 'I am not 30 years old' correctly negates the age statement.",
             correctFeedbackRu: "Отлично! 'I am not 30 years old' правильно отрицает утверждение о возрасте.",
@@ -3220,7 +3220,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a question about origin:",
             questionRu: "Составьте вопрос о происхождении:",
-            words: ["Is", "she", "from", "Brazil"],
+            words: ["Is", "she", "from", "Brazil?"],
             correctAnswer: "Is she from Brazil?",
             correctFeedback: "Perfect! 'Is she from Brazil?' asks about someone's country of origin.",
             correctFeedbackRu: "Идеально! 'Is she from Brazil?' спрашивает о стране происхождения.",
@@ -3230,7 +3230,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a negative sentence about nationality:",
             questionRu: "Составьте отрицательное предложение о национальности:",
-            words: ["He", "is", "not", "American"],
+            words: ["He", "is", "not", "American."],
             correctAnswer: "He is not American.",
             correctFeedback: "Excellent! 'He is not American' correctly negates nationality.",
             correctFeedbackRu: "Отлично! 'He is not American' правильно отрицает национальность.",
@@ -3240,7 +3240,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a question about someone's age:",
             questionRu: "Составьте вопрос о чьем-то возрасте:",
-            words: ["Is", "your", "sister", "18", "years", "old"],
+            words: ["Is", "your", "sister", "18", "years", "old?"],
             correctAnswer: "Is your sister 18 years old?",
             correctFeedback: "Great! This asks about a specific person's specific age.",
             correctFeedbackRu: "Отлично! Это спрашивает о конкретном возрасте конкретного человека.",
@@ -3250,7 +3250,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a negative sentence about origin:",
             questionRu: "Составьте отрицательное предложение о происхождении:",
-            words: ["We", "are", "not", "from", "China"],
+            words: ["We", "are", "not", "from", "China."],
             correctAnswer: "We are not from China.",
             correctFeedback: "Perfect! 'We are not from China' negates the origin statement.",
             correctFeedbackRu: "Идеально! 'We are not from China' отрицает утверждение о происхождении.",
@@ -3260,7 +3260,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a question about multiple people:",
             questionRu: "Составьте вопрос о нескольких людях:",
-            words: ["Are", "they", "from", "the", "same", "country"],
+            words: ["Are", "they", "from", "the", "same", "country?"],
             correctAnswer: "Are they from the same country?",
             correctFeedback: "Excellent! This asks about the origin of multiple people.",
             correctFeedbackRu: "Отлично! Это спрашивает о происхождении нескольких людей.",
@@ -3270,7 +3270,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a negative sentence with contractions:",
             questionRu: "Составьте отрицательное предложение с сокращениями:",
-            words: ["She", "isn't", "25", "years", "old"],
+            words: ["She", "isn't", "25", "years", "old."],
             correctAnswer: "She isn't 25 years old.",
             correctFeedback: "Great! 'She isn't 25 years old' uses the contraction form.",
             correctFeedbackRu: "Отлично! 'She isn't 25 years old' использует сокращенную форму.",
@@ -3280,7 +3280,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a question about age range:",
             questionRu: "Составьте вопрос о возрастном диапазоне:",
-            words: ["Are", "you", "both", "teenagers"],
+            words: ["Are", "you", "both", "teenagers?"],
             correctAnswer: "Are you both teenagers?",
             correctFeedback: "Perfect! This asks about the age group of two people.",
             correctFeedbackRu: "Идеально! Это спрашивает о возрастной группе двух людей.",
@@ -3299,7 +3299,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your uncle:",
             questionRu: "Составьте предложение о вашем дяде:",
-            words: ["My", "uncle", "is", "42", "and", "very", "kind"],
+            words: ["My", "uncle", "is", "42", "and", "very", "kind."],
             correctAnswer: "My uncle is 42 and very kind.",
             correctFeedback: "Excellent! This combines age with a personality description.",
             correctFeedbackRu: "Отлично! Это сочетает возраст с описанием личности.",
@@ -3309,7 +3309,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your aunt and nationality:",
             questionRu: "Составьте предложение о вашей тете и национальности:",
-            words: ["My", "aunt", "is", "Swedish", "and", "35", "years", "old"],
+            words: ["My", "aunt", "is", "Swedish", "and", "35", "years", "old."],
             correctAnswer: "My aunt is Swedish and 35 years old.",
             correctFeedback: "Perfect! This combines nationality and age information.",
             correctFeedbackRu: "Идеально! Это сочетает информацию о национальности и возрасте.",
@@ -3319,7 +3319,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your cousins:",
             questionRu: "Составьте предложение о ваших двоюродных братьях/сестрах:",
-            words: ["My", "cousins", "are", "twins", "and", "they", "are", "20"],
+            words: ["My", "cousins", "are", "twins", "and", "they", "are", "20."],
             correctAnswer: "My cousins are twins and they are 20.",
             correctFeedback: "Great! This describes both the relationship and age.",
             correctFeedbackRu: "Отлично! Это описывает и отношения, и возраст.",
@@ -3329,7 +3329,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your nephew:",
             questionRu: "Составьте предложение о вашем племяннике:",
-            words: ["My", "nephew", "is", "only", "5", "years", "old"],
+            words: ["My", "nephew", "is", "only", "5", "years", "old."],
             correctAnswer: "My nephew is only 5 years old.",
             correctFeedback: "Excellent! 'Only' emphasizes how young he is.",
             correctFeedbackRu: "Отлично! 'Only' подчеркивает, как он мал.",
@@ -3339,7 +3339,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your niece and origin:",
             questionRu: "Составьте предложение о вашей племяннице и происхождении:",
-            words: ["My", "niece", "is", "from", "Canada", "and", "she", "is", "8"],
+            words: ["My", "niece", "is", "from", "Canada", "and", "she", "is", "8."],
             correctAnswer: "My niece is from Canada and she is 8.",
             correctFeedback: "Perfect! This gives both origin and age information.",
             correctFeedbackRu: "Идеально! Это дает информацию и о происхождении, и о возрасте.",
@@ -3349,7 +3349,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your grandfather:",
             questionRu: "Составьте предложение о вашем дедушке:",
-            words: ["My", "grandfather", "is", "78", "and", "still", "active"],
+            words: ["My", "grandfather", "is", "78", "and", "still", "active."],
             correctAnswer: "My grandfather is 78 and still active.",
             correctFeedback: "Great! This shows age with a positive characteristic.",
             correctFeedbackRu: "Отлично! Это показывает возраст с положительной характеристикой.",
@@ -3359,7 +3359,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your stepmother:",
             questionRu: "Составьте предложение о вашей мачехе:",
-            words: ["My", "stepmother", "is", "Irish", "and", "very", "friendly"],
+            words: ["My", "stepmother", "is", "Irish", "and", "very", "friendly."],
             correctAnswer: "My stepmother is Irish and very friendly.",
             correctFeedback: "Excellent! This combines nationality with personality.",
             correctFeedbackRu: "Отлично! Это сочетает национальность с личностными качествами.",
@@ -3369,7 +3369,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your siblings:",
             questionRu: "Составьте предложение о ваших братьях и сестрах:",
-            words: ["My", "siblings", "are", "all", "adults", "now"],
+            words: ["My", "siblings", "are", "all", "adults", "now."],
             correctAnswer: "My siblings are all adults now.",
             correctFeedback: "Perfect! This describes the life stage of multiple family members.",
             correctFeedbackRu: "Идеально! Это описывает жизненный этап нескольких членов семьи.",
@@ -3379,7 +3379,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your in-laws:",
             questionRu: "Составьте предложение о ваших родственниках со стороны супруга:",
-            words: ["My", "in-laws", "are", "from", "different", "backgrounds"],
+            words: ["My", "in-laws", "are", "from", "different", "backgrounds."],
             correctAnswer: "My in-laws are from different backgrounds.",
             correctFeedback: "Great! This describes diversity in extended family.",
             correctFeedbackRu: "Отлично! Это описывает разнообразие в расширенной семье.",
@@ -3389,7 +3389,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age comparison in family:",
             questionRu: "Составьте предложение о сравнении возраста в семье:",
-            words: ["I", "am", "older", "than", "my", "sister"],
+            words: ["I", "am", "older", "than", "my", "sister."],
             correctAnswer: "I am older than my sister.",
             correctFeedback: "Excellent! This compares ages within the family.",
             correctFeedbackRu: "Отлично! Это сравнивает возраста в семье.",
@@ -3408,7 +3408,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your boss:",
             questionRu: "Составьте предложение о вашем начальнике:",
-            words: ["My", "boss", "is", "45", "and", "very", "experienced"],
+            words: ["My", "boss", "is", "45", "and", "very", "experienced."],
             correctAnswer: "My boss is 45 and very experienced.",
             correctFeedback: "Excellent! This combines age with professional qualities.",
             correctFeedbackRu: "Отлично! Это сочетает возраст с профессиональными качествами.",
@@ -3418,7 +3418,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your colleagues:",
             questionRu: "Составьте предложение о ваших коллегах:",
-            words: ["My", "colleagues", "are", "from", "many", "different", "countries"],
+            words: ["My", "colleagues", "are", "from", "many", "different", "countries."],
             correctAnswer: "My colleagues are from many different countries.",
             correctFeedback: "Perfect! This describes workplace diversity.",
             correctFeedbackRu: "Идеально! Это описывает разнообразие на рабочем месте.",
@@ -3428,7 +3428,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your manager and nationality:",
             questionRu: "Составьте предложение о вашем менеджере и национальности:",
-            words: ["Our", "manager", "is", "Indian", "and", "speaks", "three", "languages"],
+            words: ["Our", "manager", "is", "Indian", "and", "speaks", "three", "languages."],
             correctAnswer: "Our manager is Indian and speaks three languages.",
             correctFeedback: "Great! This combines nationality with language skills.",
             correctFeedbackRu: "Отлично! Это сочетает национальность с языковыми навыками.",
@@ -3438,7 +3438,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your professor:",
             questionRu: "Составьте предложение о вашем профессоре:",
-            words: ["My", "professor", "is", "60", "and", "still", "teaching"],
+            words: ["My", "professor", "is", "60", "and", "still", "teaching."],
             correctAnswer: "My professor is 60 and still teaching.",
             correctFeedback: "Excellent! This shows continued professional activity with age.",
             correctFeedbackRu: "Отлично! Это показывает продолжающуюся профессиональную деятельность с возрастом.",
@@ -3448,7 +3448,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your study group:",
             questionRu: "Составьте предложение о вашей учебной группе:",
-            words: ["Our", "study", "group", "members", "are", "all", "international", "students"],
+            words: ["Our", "study", "group", "members", "are", "all", "international", "students."],
             correctAnswer: "Our study group members are all international students.",
             correctFeedback: "Perfect! This describes the composition of your study group.",
             correctFeedbackRu: "Идеально! Это описывает состав вашей учебной группы.",
@@ -3458,7 +3458,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your supervisor and origin:",
             questionRu: "Составьте предложение о вашем руководителе и происхождении:",
-            words: ["My", "supervisor", "is", "from", "Germany", "and", "very", "organized"],
+            words: ["My", "supervisor", "is", "from", "Germany", "and", "very", "organized."],
             correctAnswer: "My supervisor is from Germany and very organized.",
             correctFeedback: "Great! This combines origin with work characteristics.",
             correctFeedbackRu: "Отлично! Это сочетает происхождение с рабочими характеристиками.",
@@ -3468,7 +3468,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your department:",
             questionRu: "Составьте предложение о вашем отделе:",
-            words: ["The", "people", "in", "my", "department", "are", "mostly", "young", "professionals"],
+            words: ["The", "people", "in", "my", "department", "are", "mostly", "young", "professionals."],
             correctAnswer: "The people in my department are mostly young professionals.",
             correctFeedback: "Excellent! This describes the age and professional status of your colleagues.",
             correctFeedbackRu: "Отлично! Это описывает возраст и профессиональный статус ваших коллег.",
@@ -3478,7 +3478,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your client:",
             questionRu: "Составьте предложение о вашем клиенте:",
-            words: ["Our", "main", "client", "is", "Japanese", "and", "very", "punctual"],
+            words: ["Our", "main", "client", "is", "Japanese", "and", "very", "punctual."],
             correctAnswer: "Our main client is Japanese and very punctual.",
             correctFeedback: "Perfect! This links nationality with business characteristics.",
             correctFeedbackRu: "Идеально! Это связывает национальность с деловыми характеристиками.",
@@ -3488,7 +3488,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about your team:",
             questionRu: "Составьте предложение о вашей команде:",
-            words: ["Our", "team", "is", "small", "but", "very", "efficient"],
+            words: ["Our", "team", "is", "small", "but", "very", "efficient."],
             correctAnswer: "Our team is small but very efficient.",
             correctFeedback: "Great! This contrasts size with performance quality.",
             correctFeedbackRu: "Отлично! Это противопоставляет размер с качеством работы.",
@@ -3498,7 +3498,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about your workplace diversity:",
             questionRu: "Составьте предложение о разнообразии на вашем рабочем месте:",
-            words: ["We", "are", "all", "from", "different", "cultural", "backgrounds"],
+            words: ["We", "are", "all", "from", "different", "cultural", "backgrounds."],
             correctAnswer: "We are all from different cultural backgrounds.",
             correctFeedback: "Excellent! This emphasizes workplace cultural diversity.",
             correctFeedbackRu: "Отлично! Это подчеркивает культурное разнообразие на рабочем месте.",
@@ -3517,7 +3517,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about being in your twenties:",
             questionRu: "Составьте предложение о том, что вам двадцать с чем-то лет:",
-            words: ["I", "am", "in", "my", "mid-twenties"],
+            words: ["I", "am", "in", "my", "mid-twenties."],
             correctAnswer: "I am in my mid-twenties.",
             correctFeedback: "Excellent! 'I am in my mid-twenties' describes your age range perfectly.",
             correctFeedbackRu: "Отлично! 'I am in my mid-twenties' отлично описывает ваш возрастной диапазон.",
@@ -3527,7 +3527,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about someone being young:",
             questionRu: "Составьте предложение о том, что кто-то молод:",
-            words: ["She", "is", "too", "young", "to", "drive"],
+            words: ["She", "is", "too", "young", "to", "drive."],
             correctAnswer: "She is too young to drive.",
             correctFeedback: "Perfect! This connects age with capability restrictions.",
             correctFeedbackRu: "Идеально! Это связывает возраст с ограничениями способностей.",
@@ -3537,7 +3537,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about elderly people:",
             questionRu: "Составьте предложение о пожилых людях:",
-            words: ["My", "grandparents", "are", "in", "their", "eighties"],
+            words: ["My", "grandparents", "are", "in", "their", "eighties."],
             correctAnswer: "My grandparents are in their eighties.",
             correctFeedback: "Great! This describes elderly people using decade references.",
             correctFeedbackRu: "Отлично! Это описывает пожилых людей, используя ссылки на десятилетия.",
@@ -3547,7 +3547,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about being old enough:",
             questionRu: "Составьте предложение о том, что достаточно взрослый:",
-            words: ["He", "is", "old", "enough", "to", "vote"],
+            words: ["He", "is", "old", "enough", "to", "vote."],
             correctAnswer: "He is old enough to vote.",
             correctFeedback: "Excellent! This shows age-related rights and responsibilities.",
             correctFeedbackRu: "Отлично! Это показывает права и обязанности, связанные с возрастом.",
@@ -3557,7 +3557,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about approximate age:",
             questionRu: "Составьте предложение о приблизительном возрасте:",
-            words: ["She", "is", "around", "50", "years", "old"],
+            words: ["She", "is", "around", "50", "years", "old."],
             correctAnswer: "She is around 50 years old.",
             correctFeedback: "Perfect! 'Around' shows you're giving an approximate age.",
             correctFeedbackRu: "Идеально! 'Around' показывает, что вы даете приблизительный возраст.",
@@ -3567,7 +3567,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about being the same age:",
             questionRu: "Составьте предложение об одинаковом возрасте:",
-            words: ["We", "are", "the", "same", "age"],
+            words: ["We", "are", "the", "same", "age."],
             correctAnswer: "We are the same age.",
             correctFeedback: "Great! This compares ages showing they are equal.",
             correctFeedbackRu: "Отлично! Это сравнивает возраста, показывая, что они равны.",
@@ -3577,7 +3577,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about being middle-aged:",
             questionRu: "Составьте предложение о среднем возрасте:",
-            words: ["My", "parents", "are", "middle-aged", "but", "very", "active"],
+            words: ["My", "parents", "are", "middle-aged", "but", "very", "active."],
             correctAnswer: "My parents are middle-aged but very active.",
             correctFeedback: "Excellent! This contrasts age category with energy level.",
             correctFeedbackRu: "Отлично! Это противопоставляет возрастную категорию с уровнем энергии.",
@@ -3587,7 +3587,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age difference:",
             questionRu: "Составьте предложение о разнице в возрасте:",
-            words: ["I", "am", "three", "years", "younger", "than", "him"],
+            words: ["I", "am", "three", "years", "younger", "than", "him."],
             correctAnswer: "I am three years younger than him.",
             correctFeedback: "Perfect! This gives a specific age difference comparison.",
             correctFeedbackRu: "Идеально! Это дает конкретное сравнение разности возрастов.",
@@ -3597,7 +3597,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about retirement age:",
             questionRu: "Составьте предложение о пенсионном возрасте:",
-            words: ["He", "is", "close", "to", "retirement", "age"],
+            words: ["He", "is", "close", "to", "retirement", "age."],
             correctAnswer: "He is close to retirement age.",
             correctFeedback: "Great! This describes approaching a life milestone.",
             correctFeedbackRu: "Отлично! Это описывает приближение к жизненной вехе.",
@@ -3607,7 +3607,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about teenage years:",
             questionRu: "Составьте предложение о подростковых годах:",
-            words: ["They", "are", "both", "still", "in", "their", "teens"],
+            words: ["They", "are", "both", "still", "in", "their", "teens."],
             correctAnswer: "They are both still in their teens.",
             correctFeedback: "Excellent! This describes the teenage life stage for multiple people.",
             correctFeedbackRu: "Отлично! Это описывает подростковый этап жизни для нескольких людей.",
@@ -3626,7 +3626,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about mixed heritage:",
             questionRu: "Составьте предложение о смешанном происхождении:",
-            words: ["I", "am", "half", "Chinese", "and", "half", "British"],
+            words: ["I", "am", "half", "Chinese", "and", "half", "British."],
             correctAnswer: "I am half Chinese and half British.",
             correctFeedback: "Excellent! This describes dual heritage perfectly.",
             correctFeedbackRu: "Отлично! Это прекрасно описывает двойное происхождение.",
@@ -3636,7 +3636,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about original nationality:",
             questionRu: "Составьте предложение об изначальной национальности:",
-            words: ["She", "is", "originally", "from", "Vietnam", "but", "now", "American"],
+            words: ["She", "is", "originally", "from", "Vietnam", "but", "now", "American."],
             correctAnswer: "She is originally from Vietnam but now American.",
             correctFeedback: "Perfect! This shows nationality change over time.",
             correctFeedbackRu: "Идеально! Это показывает изменение национальности со временем.",
@@ -3646,7 +3646,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about cultural identity:",
             questionRu: "Составьте предложение о культурной идентичности:",
-            words: ["We", "are", "culturally", "diverse", "but", "united"],
+            words: ["We", "are", "culturally", "diverse", "but", "united."],
             correctAnswer: "We are culturally diverse but united.",
             correctFeedback: "Great! This contrasts diversity with unity.",
             correctFeedbackRu: "Отлично! Это противопоставляет разнообразие с единством.",
@@ -3656,7 +3656,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about being multicultural:",
             questionRu: "Составьте предложение о мультикультурности:",
-            words: ["My", "family", "is", "very", "multicultural", "and", "international"],
+            words: ["My", "family", "is", "very", "multicultural", "and", "international."],
             correctAnswer: "My family is very multicultural and international.",
             correctFeedback: "Excellent! This emphasizes cultural diversity within family.",
             correctFeedbackRu: "Отлично! Это подчеркивает культурное разнообразие в семье.",
@@ -3666,7 +3666,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about ethnic background:",
             questionRu: "Составьте предложение об этническом происхождении:",
-            words: ["He", "is", "ethnically", "Korean", "but", "born", "in", "Australia"],
+            words: ["He", "is", "ethnically", "Korean", "but", "born", "in", "Australia."],
             correctAnswer: "He is ethnically Korean but born in Australia.",
             correctFeedback: "Perfect! This distinguishes ethnic heritage from birthplace.",
             correctFeedbackRu: "Идеально! Это различает этническое происхождение от места рождения.",
@@ -3676,7 +3676,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about language heritage:",
             questionRu: "Составьте предложение о языковом наследии:",
-            words: ["She", "is", "bilingual", "and", "proud", "of", "both", "cultures"],
+            words: ["She", "is", "bilingual", "and", "proud", "of", "both", "cultures."],
             correctAnswer: "She is bilingual and proud of both cultures.",
             correctFeedback: "Great! This connects language ability with cultural pride.",
             correctFeedbackRu: "Отлично! Это связывает языковые способности с культурной гордостью.",
@@ -3686,7 +3686,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about citizenship:",
             questionRu: "Составьте предложение о гражданстве:",
-            words: ["I", "am", "a", "dual", "citizen", "of", "Canada", "and", "Ireland"],
+            words: ["I", "am", "a", "dual", "citizen", "of", "Canada", "and", "Ireland."],
             correctAnswer: "I am a dual citizen of Canada and Ireland.",
             correctFeedback: "Excellent! This describes legal nationality status.",
             correctFeedbackRu: "Отлично! Это описывает правовой статус гражданства.",
@@ -3696,7 +3696,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about international background:",
             questionRu: "Составьте предложение о международном происхождении:",
-            words: ["Our", "children", "are", "truly", "global", "citizens"],
+            words: ["Our", "children", "are", "truly", "global", "citizens."],
             correctAnswer: "Our children are truly global citizens.",
             correctFeedback: "Perfect! This describes modern international identity.",
             correctFeedbackRu: "Идеально! Это описывает современную международную идентичность.",
@@ -3706,7 +3706,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about cultural connection:",
             questionRu: "Составьте предложение о культурной связи:",
-            words: ["We", "are", "still", "connected", "to", "our", "roots"],
+            words: ["We", "are", "still", "connected", "to", "our", "roots."],
             correctAnswer: "We are still connected to our roots.",
             correctFeedback: "Great! This shows maintaining cultural heritage.",
             correctFeedbackRu: "Отлично! Это показывает сохранение культурного наследия.",
@@ -3716,7 +3716,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about immigration background:",
             questionRu: "Составьте предложение об иммиграционном происхождении:",
-            words: ["My", "parents", "are", "first-generation", "immigrants", "from", "Pakistan"],
+            words: ["My", "parents", "are", "first-generation", "immigrants", "from", "Pakistan."],
             correctAnswer: "My parents are first-generation immigrants from Pakistan.",
             correctFeedback: "Excellent! This describes immigration generation and origin.",
             correctFeedbackRu: "Отлично! Это описывает поколение иммигрантов и происхождение.",
@@ -3735,7 +3735,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about generation differences:",
             questionRu: "Составьте предложение о различиях поколений:",
-            words: ["We", "are", "from", "different", "generations", "but", "understand", "each", "other"],
+            words: ["We", "are", "from", "different", "generations", "but", "understand", "each", "other."],
             correctAnswer: "We are from different generations but understand each other.",
             correctFeedback: "Excellent! This bridges generational gaps with understanding.",
             correctFeedbackRu: "Отлично! Это преодолевает разрыв поколений через понимание.",
@@ -3745,7 +3745,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age and wisdom:",
             questionRu: "Составьте предложение о возрасте и мудрости:",
-            words: ["He", "is", "young", "but", "very", "wise", "for", "his", "age"],
+            words: ["He", "is", "young", "but", "very", "wise", "for", "his", "age."],
             correctAnswer: "He is young but very wise for his age.",
             correctFeedback: "Perfect! This contrasts chronological age with maturity.",
             correctFeedbackRu: "Идеально! Это противопоставляет хронологический возраст с зрелостью.",
@@ -3755,7 +3755,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about community diversity:",
             questionRu: "Составьте предложение о разнообразии сообщества:",
-            words: ["Our", "neighborhood", "is", "home", "to", "people", "from", "many", "nations"],
+            words: ["Our", "neighborhood", "is", "home", "to", "people", "from", "many", "nations."],
             correctAnswer: "Our neighborhood is home to people from many nations.",
             correctFeedback: "Great! This describes multicultural community composition.",
             correctFeedbackRu: "Отлично! Это описывает состав мультикультурного сообщества.",
@@ -3765,7 +3765,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age and technology:",
             questionRu: "Составьте предложение о возрасте и технологиях:",
-            words: ["She", "is", "70", "but", "very", "good", "with", "technology"],
+            words: ["She", "is", "70", "but", "very", "good", "with", "technology."],
             correctAnswer: "She is 70 but very good with technology.",
             correctFeedback: "Excellent! This challenges age stereotypes about technology.",
             correctFeedbackRu: "Отлично! Это бросает вызов возрастным стереотипам о технологиях.",
@@ -3775,7 +3775,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about educational background:",
             questionRu: "Составьте предложение об образовательном происхождении:",
-            words: ["The", "students", "are", "from", "different", "educational", "systems"],
+            words: ["The", "students", "are", "from", "different", "educational", "systems."],
             correctAnswer: "The students are from different educational systems.",
             correctFeedback: "Perfect! This describes educational diversity in a group.",
             correctFeedbackRu: "Идеально! Это описывает образовательное разнообразие в группе.",
@@ -3785,7 +3785,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age and career:",
             questionRu: "Составьте предложение о возрасте и карьере:",
-            words: ["I", "am", "35", "and", "starting", "a", "new", "career"],
+            words: ["I", "am", "35", "and", "starting", "a", "new", "career."],
             correctAnswer: "I am 35 and starting a new career.",
             correctFeedback: "Great! This shows career changes are possible at any age.",
             correctFeedbackRu: "Отлично! Это показывает, что смена карьеры возможна в любом возрасте.",
@@ -3795,7 +3795,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about social inclusion:",
             questionRu: "Составьте предложение о социальной интеграции:",
-            words: ["Everyone", "is", "welcome", "here", "regardless", "of", "age", "or", "background"],
+            words: ["Everyone", "is", "welcome", "here", "regardless", "of", "age", "or", "background."],
             correctAnswer: "Everyone is welcome here regardless of age or background.",
             correctFeedback: "Excellent! 'Everyone is welcome here regardless of age or background.' is correct. Remember: 'everyone' is singular and always takes 'is'.",
             correctFeedbackRu: "Отлично! 'Everyone is welcome here regardless of age or background.' верно. Помните: 'everyone' — единственное число, всегда используется с 'is'.",
@@ -3805,7 +3805,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about cultural adaptation:",
             questionRu: "Составьте предложение о культурной адаптации:",
-            words: ["We", "are", "slowly", "adapting", "to", "the", "local", "culture"],
+            words: ["We", "are", "slowly", "adapting", "to", "the", "local", "culture."],
             correctAnswer: "We are slowly adapting to the local culture.",
             correctFeedback: "Perfect! This describes the gradual process of cultural integration.",
             correctFeedbackRu: "Идеально! Это описывает постепенный процесс культурной интеграции.",
@@ -3815,7 +3815,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about age and learning:",
             questionRu: "Составьте предложение о возрасте и обучении:",
-            words: ["They", "are", "never", "too", "old", "to", "learn", "something", "new"],
+            words: ["They", "are", "never", "too", "old", "to", "learn", "something", "new."],
             correctAnswer: "They are never too old to learn something new.",
             correctFeedback: "Great! This promotes lifelong learning regardless of age.",
             correctFeedbackRu: "Отлично! Это продвигает обучение на протяжении всей жизни независимо от возраста.",
@@ -3825,7 +3825,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about global connections:",
             questionRu: "Составьте предложение о глобальных связях:",
-            words: ["We", "are", "all", "connected", "in", "this", "global", "world"],
+            words: ["We", "are", "all", "connected", "in", "this", "global", "world."],
             correctAnswer: "We are all connected in this global world.",
             correctFeedback: "Excellent! This emphasizes global unity and interconnectedness.",
             correctFeedbackRu: "Отлично! Это подчеркивает глобальное единство и взаимосвязанность.",
@@ -3844,7 +3844,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a complete self-introduction with all details:",
             questionRu: "Составьте полное самопредставление со всеми деталями:",
-            words: ["Hello", "I", "am", "Maria", "I", "am", "28", "and", "I", "am", "from", "Argentina"],
+            words: ["Hello,", "I", "am", "Maria,", "I", "am", "28", "and", "I", "am", "from", "Argentina."],
             correctAnswer: "Hello, I am Maria, I am 28 and I am from Argentina.",
             correctFeedback: "Excellent! This is a perfect complete introduction with name, age, and origin.",
             correctFeedbackRu: "Отлично! Это идеальное полное представление с именем, возрастом и происхождением.",
@@ -3854,7 +3854,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence introducing someone else completely:",
             questionRu: "Составьте предложение, полностью представляющее кого-то другого:",
-            words: ["This", "is", "my", "friend", "Alex", "he", "is", "31", "and", "very", "talented"],
+            words: ["This", "is", "my", "friend", "Alex,", "he", "is", "31", "and", "very", "talented."],
             correctAnswer: "This is my friend Alex, he is 31 and very talented.",
             correctFeedback: "Perfect! 'This is my friend Alex, he is 31 and very talented' introduces someone with their relationship, name, age, and a quality — all using 'is' for singular subjects.",
             correctFeedbackRu: "Идеально! Это представляет кого-то с отношением, именем, возрастом и качествами.",
@@ -3864,7 +3864,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about family diversity:",
             questionRu: "Составьте предложение о семейном разнообразии:",
-            words: ["We", "are", "a", "family", "of", "four", "from", "three", "different", "countries"],
+            words: ["We", "are", "a", "family", "of", "four", "from", "three", "different", "countries."],
             correctAnswer: "We are a family of four from three different countries.",
             correctFeedback: "Great! This describes complex modern family composition.",
             correctFeedbackRu: "Отлично! Это описывает сложный состав современной семьи.",
@@ -3874,7 +3874,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about workplace introduction:",
             questionRu: "Составьте предложение о представлении на рабочем месте:",
-            words: ["I", "am", "the", "new", "manager", "and", "I", "am", "excited", "to", "work", "here"],
+            words: ["I", "am", "the", "new", "manager", "and", "I", "am", "excited", "to", "work", "here."],
             correctAnswer: "I am the new manager and I am excited to work here.",
             correctFeedback: "Excellent! This combines professional role with personal feelings.",
             correctFeedbackRu: "Отлично! Это сочетает профессиональную роль с личными чувствами.",
@@ -3884,7 +3884,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about international friendship:",
             questionRu: "Составьте предложение о международной дружбе:",
-            words: ["My", "best", "friends", "are", "from", "five", "different", "continents"],
+            words: ["My", "best", "friends", "are", "from", "five", "different", "continents."],
             correctAnswer: "My best friends are from five different continents.",
             correctFeedback: "Perfect! This shows global connections and friendships.",
             correctFeedbackRu: "Идеально! Это показывает глобальные связи и дружбу.",
@@ -3894,7 +3894,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age and aspirations:",
             questionRu: "Составьте предложение о возрасте и стремлениях:",
-            words: ["At", "22", "I", "am", "ready", "to", "change", "the", "world"],
+            words: ["At", "22,", "I", "am", "ready", "to", "change", "the", "world."],
             correctAnswer: "At 22, I am ready to change the world.",
             correctFeedback: "Great! This connects age with ambitious goals.",
             correctFeedbackRu: "Отлично! Это связывает возраст с амбициозными целями.",
@@ -3904,7 +3904,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about community belonging:",
             questionRu: "Составьте предложение о принадлежности к сообществу:",
-            words: ["We", "are", "proud", "members", "of", "this", "diverse", "community"],
+            words: ["We", "are", "proud", "members", "of", "this", "diverse", "community."],
             correctAnswer: "We are proud members of this diverse community.",
             correctFeedback: "Excellent! This expresses community pride and belonging.",
             correctFeedbackRu: "Отлично! Это выражает гордость за сообщество и принадлежность к нему.",
@@ -3914,7 +3914,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a sentence about age and experience:",
             questionRu: "Составьте предложение о возрасте и опыте:",
-            words: ["She", "is", "only", "25", "but", "already", "very", "experienced"],
+            words: ["She", "is", "only", "25", "but", "already", "very", "experienced."],
             correctAnswer: "She is only 25 but already very experienced.",
             correctFeedback: "Perfect! This contrasts young age with advanced experience.",
             correctFeedbackRu: "Идеально! Это противопоставляет молодой возраст с богатым опытом.",
@@ -3924,7 +3924,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Form a sentence about universal human connection:",
             questionRu: "Составьте предложение о всеобщей человеческой связи:",
-            words: ["Despite", "our", "differences", "we", "are", "all", "human", "beings"],
+            words: ["Despite", "our", "differences,", "we", "are", "all", "human", "beings."],
             correctAnswer: "Despite our differences, we are all human beings.",
             correctFeedback: "Great! This emphasizes unity despite diversity.",
             correctFeedbackRu: "Отлично! Это подчеркивает единство несмотря на разнообразие.",
@@ -3934,7 +3934,7 @@ window.grammarExercises['to-be']['to-be-with-ages-and-nationalities-sentence-pag
         {
             question: "Create a final sentence celebrating diversity and unity:",
             questionRu: "Составьте финальное предложение, празднующее разнообразие и единство:",
-            words: ["Together", "we", "are", "stronger", "regardless", "of", "our", "ages", "or", "origins"],
+            words: ["Together,", "we", "are", "stronger", "regardless", "of", "our", "ages", "or", "origins."],
             correctAnswer: "Together, we are stronger regardless of our ages or origins.",
             correctFeedback: "Excellent! This is a perfect conclusion celebrating unity in diversity.",
             correctFeedbackRu: "Отлично! Это идеальное заключение, празднующее единство в разнообразии.",

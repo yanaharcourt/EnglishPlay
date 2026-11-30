@@ -3695,7 +3695,7 @@ window.grammarExercises['adjectives']['complex-descriptions-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["materials", "essential", "project", "delayed.", "were", "customs", "for", "the", "by", "The"],
+            words: ["materials", "essential", "project", "delayed", "were", "customs.", "for", "the", "by", "The"],
             correctAnswer: "The materials essential for the project were delayed by customs.",
             correctFeedback: "Correct! 'Essential for the project' acts as a complex post-modifier. 'Were delayed by customs' forms the passive predicate with the agent introduced by 'by'.",
             correctFeedbackRu: "Верно! Блок 'Essential for the project' выступает сложным пост-модификатором подлежащего. За ним следует пассивное сказуемое с агентом 'by customs'.",

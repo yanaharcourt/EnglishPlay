@@ -2829,7 +2829,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["I", "am", "not", "happy"],
+            words: ["I", "am", "not", "happy."],
             correctAnswer: "I am not happy.",
             correctFeedback: "Excellent! 'I am not happy' is correct. Use 'am not' with the subject 'I' for negative sentences.",
             correctFeedbackRu: "Отлично! 'I am not happy' верно. Используйте 'am not' с подлежащим 'I' для отрицательных предложений.",
@@ -2839,7 +2839,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["student", "am", "not", "I", "a"],
+            words: ["student.", "am", "not", "I", "a"],
             correctAnswer: "I am not a student.",
             correctFeedback: "Perfect! 'I am not a student' is correct. Remember that 'I' always comes first in negative statements.",
             correctFeedbackRu: "Идеально! 'I am not a student' верно. Помните, что 'I' всегда стоит первым в отрицательных утверждениях.",
@@ -2849,7 +2849,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tired", "I", "am", "not"],
+            words: ["tired.", "I", "am", "not"],
             correctAnswer: "I am not tired.",
             correctFeedback: "Great job! 'I am not tired' is correct. Use 'am not' when making negative statements about feelings.",
             correctFeedbackRu: "Отличная работа! 'I am not tired' верно. Используйте 'am not' при отрицательных утверждениях о чувствах.",
@@ -2859,7 +2859,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["home", "I", "not", "am", "at"],
+            words: ["home.", "I", "not", "am", "at"],
             correctAnswer: "I am not at home.",
             correctFeedback: "Excellent! 'I am not at home' is correct. Use 'am not' for negative location statements with 'I'.",
             correctFeedbackRu: "Отлично! 'I am not at home' верно. Используйте 'am not' для отрицательных утверждений о местоположении с 'I'.",
@@ -2869,7 +2869,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["I", "ready", "am", "not"],
+            words: ["I", "ready.", "am", "not"],
             correctAnswer: "I am not ready.",
             correctFeedback: "Well done! 'I am not ready' is correct. Perfect negative sentence structure with 'I'.",
             correctFeedbackRu: "Отлично сделано! 'I am not ready' верно. Идеальная структура отрицательного предложения с 'I'.",
@@ -2879,7 +2879,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["busy", "I", "am", "not"],
+            words: ["busy.", "I", "am", "not"],
             correctAnswer: "I am not busy.",
             correctFeedback: "Great! 'I am not busy' is correct. You're learning negative forms well!",
             correctFeedbackRu: "Отлично! 'I am not busy' верно. Вы хорошо изучаете отрицательные формы!",
@@ -2889,7 +2889,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["afraid", "am", "I", "not"],
+            words: ["afraid.", "am", "I", "not"],
             correctAnswer: "I am not afraid.",
             correctFeedback: "Perfect! 'I am not afraid' is correct. Great job with negative emotions!",
             correctFeedbackRu: "Идеально! 'I am not afraid' верно. Отличная работа с отрицательными эмоциями!",
@@ -2899,7 +2899,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["hungry", "am", "I", "not"],
+            words: ["hungry.", "am", "I", "not"],
             correctAnswer: "I am not hungry.",
             correctFeedback: "Excellent! 'I am not hungry' is correct. Perfect use of 'am not' with physical states!",
             correctFeedbackRu: "Отлично! 'I am not hungry' верно. Отличное использование 'am not' с физическими состояниями!",
@@ -2909,7 +2909,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["from", "London", "I", "am", "not"],
+            words: ["from", "London.", "I", "am", "not"],
             correctAnswer: "I am not from London.",
             correctFeedback: "Great job! 'I am not from London' is correct. Excellent negative statement about origin!",
             correctFeedbackRu: "Отличная работа! 'I am not from London' верно. Отличное отрицательное утверждение о происхождении!",
@@ -2919,7 +2919,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page1'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["I", "am", "interested", "not", "in", "football"],
+            words: ["I", "am", "interested", "not", "in", "football."],
             correctAnswer: "I am not interested in football.",
             correctFeedback: "Perfect! 'I am not interested in football' is correct. You've mastered negative statements with 'I'!",
             correctFeedbackRu: "Идеально! 'I am not interested in football' верно. Вы освоили отрицательные утверждения с 'I'!",
@@ -2937,7 +2937,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["She", "is", "not", "happy"],
+            words: ["She", "is", "not", "happy."],
             correctAnswer: "She is not happy.",
             correctFeedback: "Excellent! 'She is not happy' is correct. Use 'is not' with 'she' for negative sentences.",
             correctFeedbackRu: "Отлично! 'She is not happy' верно. Используйте 'is not' с 'she' для отрицательных предложений.",
@@ -2947,7 +2947,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["teacher", "is", "not", "He", "a"],
+            words: ["teacher.", "is", "not", "He", "a"],
             correctAnswer: "He is not a teacher.",
             correctFeedback: "Perfect! 'He is not a teacher' is correct. Use 'is not' with 'he' for negative profession statements.",
             correctFeedbackRu: "Идеально! 'He is not a teacher' верно. Используйте 'is not' с 'he' для отрицательных утверждений о профессии.",
@@ -2957,7 +2957,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tall", "She", "is", "not"],
+            words: ["tall.", "She", "is", "not"],
             correctAnswer: "She is not tall.",
             correctFeedback: "Great job! 'She is not tall' is correct. Perfect negative description with 'she'.",
             correctFeedbackRu: "Отличная работа! 'She is not tall' верно. Идеальное отрицательное описание с 'she'.",
@@ -2967,7 +2967,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["school", "He", "not", "is", "at"],
+            words: ["school.", "He", "not", "is", "at"],
             correctAnswer: "He is not at school.",
             correctFeedback: "Excellent! 'He is not at school' is correct. Great negative location statement!",
             correctFeedbackRu: "Отлично! 'He is not at school' верно. Отличное отрицательное утверждение о местоположении!",
@@ -2977,7 +2977,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["She", "ready", "is", "not"],
+            words: ["She", "ready.", "is", "not"],
             correctAnswer: "She is not ready.",
             correctFeedback: "Well done! 'She is not ready' is correct. Excellent negative sentence with 'she'!",
             correctFeedbackRu: "Отлично сделано! 'She is not ready' верно. Отличное отрицательное предложение с 'she'!",
@@ -2987,7 +2987,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["angry", "He", "is", "not"],
+            words: ["angry.", "He", "is", "not"],
             correctAnswer: "He is not angry.",
             correctFeedback: "Great! 'He is not angry' is correct. Perfect negative emotion statement!",
             correctFeedbackRu: "Отлично! 'He is not angry' верно. Идеальное отрицательное утверждение об эмоции!",
@@ -2997,7 +2997,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["from", "She", "Spain", "is", "not"],
+            words: ["from", "She", "Spain.", "is", "not"],
             correctAnswer: "She is not from Spain.",
             correctFeedback: "Perfect! 'She is not from Spain' is correct. Great negative origin statement!",
             correctFeedbackRu: "Идеально! 'She is not from Spain' верно. Отличное отрицательное утверждение о происхождении!",
@@ -3007,7 +3007,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["doctor", "is", "He", "not", "a"],
+            words: ["doctor.", "is", "He", "not", "a"],
             correctAnswer: "He is not a doctor.",
             correctFeedback: "Excellent! 'He is not a doctor' is correct. Perfect negative profession statement!",
             correctFeedbackRu: "Отлично! 'He is not a doctor' верно. Идеальное отрицательное утверждение о профессии!",
@@ -3017,7 +3017,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tired", "is", "She", "not"],
+            words: ["tired.", "is", "She", "not"],
             correctAnswer: "She is not tired.",
             correctFeedback: "Great job! 'She is not tired' is correct. Excellent work with negative physical states!",
             correctFeedbackRu: "Отличная работа! 'She is not tired' верно. Отличная работа с отрицательными физическими состояниями!",
@@ -3027,7 +3027,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page2'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["He", "is", "interested", "not", "in", "music"],
+            words: ["He", "is", "interested", "not", "in", "music."],
             correctAnswer: "He is not interested in music.",
             correctFeedback: "Perfect! 'He is not interested in music' is correct. You've mastered negative statements with third person!",
             correctFeedbackRu: "Идеально! 'He is not interested in music' верно. Вы освоили отрицательные утверждения с третьим лицом!",
@@ -3045,7 +3045,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["We", "are", "not", "happy"],
+            words: ["We", "are", "not", "happy."],
             correctAnswer: "We are not happy.",
             correctFeedback: "Excellent! 'We are not happy' is correct. Use 'are not' with 'we' for negative sentences.",
             correctFeedbackRu: "Отлично! 'We are not happy' верно. Используйте 'are not' с 'we' для отрицательных предложений.",
@@ -3055,7 +3055,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["students", "are", "not", "You"],
+            words: ["students.", "are", "not", "You"],
             correctAnswer: "You are not students.",
             correctFeedback: "Perfect! 'You are not students' is correct. Use 'are not' with 'you' for negative statements.",
             correctFeedbackRu: "Идеально! 'You are not students' верно. Используйте 'are not' с 'you' для отрицательных утверждений.",
@@ -3065,7 +3065,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tired", "They", "are", "not"],
+            words: ["tired.", "They", "are", "not"],
             correctAnswer: "They are not tired.",
             correctFeedback: "Great job! 'They are not tired' is correct. Perfect negative statement with 'they'.",
             correctFeedbackRu: "Отличная работа! 'They are not tired' верно. Идеальное отрицательное утверждение с 'they'.",
@@ -3075,7 +3075,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["home", "We", "not", "are", "at"],
+            words: ["home.", "We", "not", "are", "at"],
             correctAnswer: "We are not at home.",
             correctFeedback: "Excellent! 'We are not at home' is correct. Great negative location statement!",
             correctFeedbackRu: "Отлично! 'We are not at home' верно. Отличное отрицательное утверждение о местоположении!",
@@ -3085,7 +3085,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["You", "ready", "are", "not"],
+            words: ["You", "ready.", "are", "not"],
             correctAnswer: "You are not ready.",
             correctFeedback: "Well done! 'You are not ready' is correct. Excellent negative sentence with 'you'!",
             correctFeedbackRu: "Отлично сделано! 'You are not ready' верно. Отличное отрицательное предложение с 'you'!",
@@ -3095,7 +3095,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["busy", "They", "are", "not"],
+            words: ["busy.", "They", "are", "not"],
             correctAnswer: "They are not busy.",
             correctFeedback: "Great! 'They are not busy' is correct. Perfect negative statement about being busy!",
             correctFeedbackRu: "Отлично! 'They are not busy' верно. Идеальное отрицательное утверждение о занятости!",
@@ -3105,7 +3105,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["from", "We", "Italy", "are", "not"],
+            words: ["from", "We", "Italy.", "are", "not"],
             correctAnswer: "We are not from Italy.",
             correctFeedback: "Perfect! 'We are not from Italy' is correct. Great negative origin statement!",
             correctFeedbackRu: "Идеально! 'We are not from Italy' верно. Отличное отрицательное утверждение о происхождении!",
@@ -3115,7 +3115,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["teachers", "are", "You", "not"],
+            words: ["teachers.", "are", "You", "not"],
             correctAnswer: "You are not teachers.",
             correctFeedback: "Excellent! 'You are not teachers' is correct. Perfect negative profession statement!",
             correctFeedbackRu: "Отлично! 'You are not teachers' верно. Идеальное отрицательное утверждение о профессии!",
@@ -3125,7 +3125,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["angry", "are", "They", "not"],
+            words: ["angry.", "are", "They", "not"],
             correctAnswer: "They are not angry.",
             correctFeedback: "Great job! 'They are not angry' is correct. Excellent work with negative emotions!",
             correctFeedbackRu: "Отличная работа! 'They are not angry' верно. Отличная работа с отрицательными эмоциями!",
@@ -3135,7 +3135,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page3'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["We", "are", "interested", "not", "in", "sports"],
+            words: ["We", "are", "interested", "not", "in", "sports."],
             correctAnswer: "We are not interested in sports.",
             correctFeedback: "Perfect! 'We are not interested in sports' is correct. You've mastered negative statements with plural subjects!",
             correctFeedbackRu: "Идеально! 'We are not interested in sports' верно. Вы освоили отрицательные утверждения с подлежащими во множественном числе!",
@@ -3153,7 +3153,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["She", "isn't", "happy"],
+            words: ["She", "isn't", "happy."],
             correctAnswer: "She isn't happy.",
             correctFeedback: "Excellent! 'She isn't happy' is correct. 'Isn't' is the contraction of 'is not'.",
             correctFeedbackRu: "Отлично! 'She isn't happy' верно. 'Isn't' - это сокращение от 'is not'.",
@@ -3163,7 +3163,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["aren't", "We", "ready"],
+            words: ["aren't", "We", "ready."],
             correctAnswer: "We aren't ready.",
             correctFeedback: "Perfect! 'We aren't ready' is correct. 'Aren't' is the contraction of 'are not'.",
             correctFeedbackRu: "Идеально! 'We aren't ready' верно. 'Aren't' - это сокращение от 'are not'.",
@@ -3173,7 +3173,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tall", "He", "isn't"],
+            words: ["tall.", "He", "isn't"],
             correctAnswer: "He isn't tall.",
             correctFeedback: "Great job! 'He isn't tall' is correct. Perfect use of contraction with 'he'.",
             correctFeedbackRu: "Отличная работа! 'He isn't tall' верно. Идеальное использование сокращения с 'he'.",
@@ -3183,7 +3183,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["late", "You", "aren't"],
+            words: ["late.", "You", "aren't"],
             correctAnswer: "You aren't late.",
             correctFeedback: "Excellent! 'You aren't late' is correct. Great contracted negative with 'you'!",
             correctFeedbackRu: "Отлично! 'You aren't late' верно. Отличное сокращенное отрицание с 'you'!",
@@ -3193,7 +3193,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["It", "raining", "isn't"],
+            words: ["It", "raining.", "isn't"],
             correctAnswer: "It isn't raining.",
             correctFeedback: "Well done! 'It isn't raining' is correct. Perfect weather statement with contraction!",
             correctFeedbackRu: "Отлично сделано! 'It isn't raining' верно. Идеальное утверждение о погоде с сокращением!",
@@ -3203,7 +3203,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["from", "They", "Brazil", "aren't"],
+            words: ["from", "They", "Brazil.", "aren't"],
             correctAnswer: "They aren't from Brazil.",
             correctFeedback: "Great! 'They aren't from Brazil' is correct. Excellent contracted negative about origin!",
             correctFeedbackRu: "Отлично! 'They aren't from Brazil' верно. Отличное сокращенное отрицание о происхождении!",
@@ -3213,7 +3213,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["teacher", "isn't", "a", "She"],
+            words: ["teacher.", "isn't", "a", "She"],
             correctAnswer: "She isn't a teacher.",
             correctFeedback: "Perfect! 'She isn't a teacher' is correct. Great contracted profession statement!",
             correctFeedbackRu: "Идеально! 'She isn't a teacher' верно. Отличное сокращенное утверждение о профессии!",
@@ -3223,7 +3223,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["I", "am", "not", "sure"],
+            words: ["I", "am", "not", "sure."],
             correctAnswer: "I am not sure.",
             correctFeedback: "Excellent! 'I am not sure' is correct. Note: 'I am not' cannot be contracted.",
             correctFeedbackRu: "Отлично! 'I am not sure' верно. Примечание: 'I am not' нельзя сократить.",
@@ -3233,7 +3233,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["cold", "isn't", "It"],
+            words: ["cold.", "isn't", "It"],
             correctAnswer: "It isn't cold.",
             correctFeedback: "Great job! 'It isn't cold' is correct. Perfect temperature statement with contraction!",
             correctFeedbackRu: "Отличная работа! 'It isn't cold' верно. Идеальное утверждение о температуре с сокращением!",
@@ -3243,7 +3243,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page4'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["expensive", "aren't", "These", "shoes"],
+            words: ["expensive.", "aren't", "These", "shoes"],
             correctAnswer: "These shoes aren't expensive.",
             correctFeedback: "Perfect! 'These shoes aren't expensive' is correct. Excellent contracted statement about price!",
             correctFeedbackRu: "Идеально! 'These shoes aren't expensive' верно. Отличное сокращенное утверждение о цене!",
@@ -3261,7 +3261,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["My", "mother", "is", "not", "a", "doctor"],
+            words: ["My", "mother", "is", "not", "a", "doctor."],
             correctAnswer: "My mother is not a doctor.",
             correctFeedback: "Excellent! 'My mother is not a doctor' is correct. Perfect negative with family member!",
             correctFeedbackRu: "Отлично! 'My mother is not a doctor' верно. Идеальное отрицание с членом семьи!",
@@ -3271,7 +3271,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["teachers", "are", "not", "My", "parents"],
+            words: ["teachers.", "are", "not", "My", "parents"],
             correctAnswer: "My parents are not teachers.",
             correctFeedback: "Perfect! 'My parents are not teachers' is correct. Great plural family negative!",
             correctFeedbackRu: "Идеально! 'My parents are not teachers' верно. Отличное отрицание с семьей во множественном числе!",
@@ -3281,7 +3281,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["university", "Your", "brother", "is", "not", "at"],
+            words: ["university.", "Your", "brother", "is", "not", "at"],
             correctAnswer: "Your brother is not at university.",
             correctFeedback: "Great job! 'Your brother is not at university' is correct. Perfect location negative!",
             correctFeedbackRu: "Отличная работа! 'Your brother is not at university' верно. Идеальное отрицание местоположения!",
@@ -3291,7 +3291,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["here", "Our", "friends", "are", "not"],
+            words: ["here.", "Our", "friends", "are", "not"],
             correctAnswer: "Our friends are not here.",
             correctFeedback: "Excellent! 'Our friends are not here' is correct. Great negative location with friends!",
             correctFeedbackRu: "Отлично! 'Our friends are not here' верно. Отличное отрицательное местоположение с друзьями!",
@@ -3301,7 +3301,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["His", "sister", "is", "not", "a", "student"],
+            words: ["His", "sister", "is", "not", "a", "student."],
             correctAnswer: "His sister is not a student.",
             correctFeedback: "Well done! 'His sister is not a student' is correct. Perfect negative with possessive!",
             correctFeedbackRu: "Отлично сделано! 'His sister is not a student' верно. Идеальное отрицание с притяжательным!",
@@ -3311,7 +3311,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["in", "class", "The", "students", "are", "not"],
+            words: ["in", "class.", "The", "students", "are", "not"],
             correctAnswer: "The students are not in class.",
             correctFeedback: "Great! 'The students are not in class' is correct. Excellent plural subject negative!",
             correctFeedbackRu: "Отлично! 'The students are not in class' верно. Отличное отрицание с подлежащим во множественном числе!",
@@ -3321,7 +3321,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["The", "teacher", "is", "not", "in", "the", "classroom"],
+            words: ["The", "teacher", "is", "not", "in", "the", "classroom."],
             correctAnswer: "The teacher is not in the classroom.",
             correctFeedback: "Perfect! 'The teacher is not in the classroom' is correct. Great workplace negative!",
             correctFeedbackRu: "Идеально! 'The teacher is not in the classroom' верно. Отличное отрицание рабочего места!",
@@ -3331,7 +3331,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["friendly", "My", "colleagues", "are", "not"],
+            words: ["friendly.", "My", "colleagues", "are", "not"],
             correctAnswer: "My colleagues are not friendly.",
             correctFeedback: "Excellent! 'My colleagues are not friendly' is correct. Perfect workplace description!",
             correctFeedbackRu: "Отлично! 'My colleagues are not friendly' верно. Идеальное описание рабочего места!",
@@ -3341,7 +3341,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["Her", "father", "is", "not", "a", "businessman"],
+            words: ["Her", "father", "is", "not", "a", "businessman."],
             correctAnswer: "Her father is not a businessman.",
             correctFeedback: "Great job! 'Her father is not a businessman' is correct. Excellent family profession negative!",
             correctFeedbackRu: "Отличная работа! 'Her father is not a businessman' верно. Отличное отрицание профессии в семье!",
@@ -3351,7 +3351,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page5'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["asleep", "The", "children", "are", "not"],
+            words: ["asleep.", "The", "children", "are", "not"],
             correctAnswer: "The children are not asleep.",
             correctFeedback: "Perfect! 'The children are not asleep' is correct. Great negative state with children!",
             correctFeedbackRu: "Идеально! 'The children are not asleep' верно. Отличное отрицательное состояние с детьми!",
@@ -3369,7 +3369,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["The", "office", "is", "not", "open", "today"],
+            words: ["The", "office", "is", "not", "open", "today."],
             correctAnswer: "The office is not open today.",
             correctFeedback: "Excellent! 'The office is not open today' is correct. Perfect workplace negative!",
             correctFeedbackRu: "Отлично! 'The office is not open today' верно. Идеальное отрицание рабочего места!",
@@ -3379,7 +3379,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["at", "work", "The", "employees", "are", "not"],
+            words: ["at", "work.", "The", "employees", "are", "not"],
             correctAnswer: "The employees are not at work.",
             correctFeedback: "Perfect! 'The employees are not at work' is correct. Great workplace location negative!",
             correctFeedbackRu: "Идеально! 'The employees are not at work' верно. Отличное отрицание местоположения на работе!",
@@ -3389,7 +3389,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["available", "The", "meeting", "room", "is", "not"],
+            words: ["available.", "The", "meeting", "room", "is", "not"],
             correctAnswer: "The meeting room is not available.",
             correctFeedback: "Great job! 'The meeting room is not available' is correct. Perfect facility negative!",
             correctFeedbackRu: "Отличная работа! 'The meeting room is not available' верно. Идеальное отрицание удобства!",
@@ -3399,7 +3399,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["working", "The", "computers", "are", "not"],
+            words: ["working.", "The", "computers", "are", "not"],
             correctAnswer: "The computers are not working.",
             correctFeedback: "Excellent! 'The computers are not working' is correct. Great equipment negative!",
             correctFeedbackRu: "Отлично! 'The computers are not working' верно. Отличное отрицание оборудования!",
@@ -3409,7 +3409,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["noisy", "The", "workplace", "is", "not"],
+            words: ["noisy.", "The", "workplace", "is", "not"],
             correctAnswer: "The workplace is not noisy.",
             correctFeedback: "Well done! 'The workplace is not noisy' is correct. Perfect work environment negative!",
             correctFeedbackRu: "Отлично сделано! 'The workplace is not noisy' верно. Идеальное отрицание рабочей среды!",
@@ -3419,7 +3419,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["modern", "The", "facilities", "are", "not"],
+            words: ["modern.", "The", "facilities", "are", "not"],
             correctAnswer: "The facilities are not modern.",
             correctFeedback: "Great! 'The facilities are not modern' is correct. Excellent facility description negative!",
             correctFeedbackRu: "Отлично! 'The facilities are not modern' верно. Отличное отрицательное описание удобств!",
@@ -3429,7 +3429,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["on", "this", "floor", "The", "cafeteria", "is", "not"],
+            words: ["on", "this", "floor.", "The", "cafeteria", "is", "not"],
             correctAnswer: "The cafeteria is not on this floor.",
             correctFeedback: "Perfect! 'The cafeteria is not on this floor' is correct. Great location negative!",
             correctFeedbackRu: "Идеально! 'The cafeteria is not on this floor' верно. Отличное отрицание местоположения!",
@@ -3439,7 +3439,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["flexible", "The", "working", "hours", "are", "not"],
+            words: ["flexible.", "The", "working", "hours", "are", "not"],
             correctAnswer: "The working hours are not flexible.",
             correctFeedback: "Excellent! 'The working hours are not flexible' is correct. Perfect work schedule negative!",
             correctFeedbackRu: "Отлично! 'The working hours are not flexible' верно. Идеальное отрицание рабочего графика!",
@@ -3449,7 +3449,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["very", "tall", "The", "building", "is", "not"],
+            words: ["very", "tall.", "The", "building", "is", "not"],
             correctAnswer: "The building is not very tall.",
             correctFeedback: "Great job! 'The building is not very tall' is correct. Excellent building description negative!",
             correctFeedbackRu: "Отличная работа! 'The building is not very tall' верно. Отличное отрицательное описание здания!",
@@ -3459,7 +3459,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page6'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["good", "The", "benefits", "are", "not"],
+            words: ["good.", "The", "benefits", "are", "not"],
             correctAnswer: "The benefits are not good.",
             correctFeedback: "Perfect! 'The benefits are not good' is correct. Great workplace benefits negative!",
             correctFeedbackRu: "Идеально! 'The benefits are not good' верно. Отличное отрицание льгот на работе!",
@@ -3477,7 +3477,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["I", "am", "not", "sad", "about", "the", "news"],
+            words: ["I", "am", "not", "sad", "about", "the", "news."],
             correctAnswer: "I am not sad about the news.",
             correctFeedback: "Excellent! 'I am not sad about the news' is correct. Perfect negative emotion with reason!",
             correctFeedbackRu: "Отлично! 'I am not sad about the news' верно. Идеальная отрицательная эмоция с причиной!",
@@ -3487,7 +3487,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["angry", "She", "is", "not"],
+            words: ["angry.", "She", "is", "not"],
             correctAnswer: "She is not angry.",
             correctFeedback: "Perfect! 'She is not angry' is correct. Great negative emotion statement!",
             correctFeedbackRu: "Идеально! 'She is not angry' верно. Отличное отрицательное утверждение об эмоции!",
@@ -3497,7 +3497,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["excited", "about", "the", "trip", "They", "are", "not"],
+            words: ["excited", "about", "the", "trip.", "They", "are", "not"],
             correctAnswer: "They are not excited about the trip.",
             correctFeedback: "Great job! 'They are not excited about the trip' is correct. Perfect complex emotion negative!",
             correctFeedbackRu: "Отличная работа! 'They are not excited about the trip' верно. Идеальное сложное отрицание эмоции!",
@@ -3507,7 +3507,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["worried", "He", "is", "not"],
+            words: ["worried.", "He", "is", "not"],
             correctAnswer: "He is not worried.",
             correctFeedback: "Excellent! 'He is not worried' is correct. Great negative worry statement!",
             correctFeedbackRu: "Отлично! 'He is not worried' верно. Отличное отрицательное утверждение о беспокойстве!",
@@ -3517,7 +3517,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["happy", "with", "the", "results", "We", "are", "not"],
+            words: ["happy", "with", "the", "results.", "We", "are", "not"],
             correctAnswer: "We are not happy with the results.",
             correctFeedback: "Well done! 'We are not happy with the results' is correct. Perfect negative satisfaction!",
             correctFeedbackRu: "Отлично сделано! 'We are not happy with the results' верно. Идеальное отрицательное удовлетворение!",
@@ -3527,7 +3527,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["afraid", "You", "are", "not"],
+            words: ["afraid.", "You", "are", "not"],
             correctAnswer: "You are not afraid.",
             correctFeedback: "Great! 'You are not afraid' is correct. Excellent reassuring negative statement!",
             correctFeedbackRu: "Отлично! 'You are not afraid' верно. Отличное успокаивающее отрицательное утверждение!",
@@ -3537,7 +3537,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["surprised", "by", "this", "I", "am", "not"],
+            words: ["surprised", "by", "this.", "I", "am", "not"],
             correctAnswer: "I am not surprised by this.",
             correctFeedback: "Perfect! 'I am not surprised by this' is correct. Great negative surprise statement!",
             correctFeedbackRu: "Идеально! 'I am not surprised by this' верно. Отличное отрицательное утверждение об удивлении!",
@@ -3547,7 +3547,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tired", "She", "is", "not"],
+            words: ["tired.", "She", "is", "not"],
             correctAnswer: "She is not tired.",
             correctFeedback: "Excellent! 'She is not tired' is correct. Perfect negative physical state!",
             correctFeedbackRu: "Отлично! 'She is not tired' верно. Идеальное отрицательное физическое состояние!",
@@ -3557,7 +3557,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["confused", "about", "the", "instructions", "They", "are", "not"],
+            words: ["confused", "about", "the", "instructions.", "They", "are", "not"],
             correctAnswer: "They are not confused about the instructions.",
             correctFeedback: "Great job! 'They are not confused about the instructions' is correct. Excellent clarity negative!",
             correctFeedbackRu: "Отличная работа! 'They are not confused about the instructions' верно. Отличное отрицание путаницы!",
@@ -3567,7 +3567,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page7'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["satisfied", "He", "is", "not"],
+            words: ["satisfied.", "He", "is", "not"],
             correctAnswer: "He is not satisfied.",
             correctFeedback: "Perfect! 'He is not satisfied' is correct. Great negative satisfaction statement!",
             correctFeedbackRu: "Идеально! 'He is not satisfied' верно. Отличное отрицательное утверждение об удовлетворении!",
@@ -3585,7 +3585,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["tall", "She", "is", "not"],
+            words: ["tall.", "She", "is", "not"],
             correctAnswer: "She is not tall.",
             correctFeedback: "Excellent! 'She is not tall' is correct. Perfect negative physical description!",
             correctFeedbackRu: "Отлично! 'She is not tall' верно. Идеальное отрицательное физическое описание!",
@@ -3595,7 +3595,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["big", "The", "room", "is", "not"],
+            words: ["big.", "The", "room", "is", "not"],
             correctAnswer: "The room is not big.",
             correctFeedback: "Perfect! 'The room is not big' is correct. Great negative size description!",
             correctFeedbackRu: "Идеально! 'The room is not big' верно. Отличное отрицательное описание размера!",
@@ -3605,7 +3605,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["young", "He", "is", "not"],
+            words: ["young.", "He", "is", "not"],
             correctAnswer: "He is not young.",
             correctFeedback: "Great job! 'He is not young' is correct. Perfect negative age description!",
             correctFeedbackRu: "Отличная работа! 'He is not young' верно. Идеальное отрицательное описание возраста!",
@@ -3615,7 +3615,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["red", "The", "cars", "are", "not"],
+            words: ["red.", "The", "cars", "are", "not"],
             correctAnswer: "The cars are not red.",
             correctFeedback: "Excellent! 'The cars are not red' is correct. Great negative color description!",
             correctFeedbackRu: "Отлично! 'The cars are not red' верно. Отличное отрицательное описание цвета!",
@@ -3625,7 +3625,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["heavy", "I", "am", "not"],
+            words: ["heavy.", "I", "am", "not"],
             correctAnswer: "I am not heavy.",
             correctFeedback: "Well done! 'I am not heavy' is correct. Perfect negative weight description!",
             correctFeedbackRu: "Отлично сделано! 'I am not heavy' верно. Идеальное отрицательное описание веса!",
@@ -3635,7 +3635,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["hot", "The", "weather", "is", "not"],
+            words: ["hot.", "The", "weather", "is", "not"],
             correctAnswer: "The weather is not hot.",
             correctFeedback: "Great! 'The weather is not hot' is correct. Excellent negative weather description!",
             correctFeedbackRu: "Отлично! 'The weather is not hot' верно. Отличное отрицательное описание погоды!",
@@ -3645,7 +3645,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["soft", "The", "fabric", "is", "not"],
+            words: ["soft.", "The", "fabric", "is", "not"],
             correctAnswer: "The fabric is not soft.",
             correctFeedback: "Perfect! 'The fabric is not soft' is correct. Great negative texture description!",
             correctFeedbackRu: "Идеально! 'The fabric is not soft' верно. Отличное отрицательное описание текстуры!",
@@ -3655,7 +3655,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["clean", "The", "dishes", "are", "not"],
+            words: ["clean.", "The", "dishes", "are", "not"],
             correctAnswer: "The dishes are not clean.",
             correctFeedback: "Excellent! 'The dishes are not clean' is correct. Perfect negative cleanliness description!",
             correctFeedbackRu: "Отлично! 'The dishes are not clean' верно. Идеальное отрицательное описание чистоты!",
@@ -3665,7 +3665,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["long", "Your", "hair", "is", "not"],
+            words: ["long.", "Your", "hair", "is", "not"],
             correctAnswer: "Your hair is not long.",
             correctFeedback: "Great job! 'Your hair is not long' is correct. Excellent negative length description!",
             correctFeedbackRu: "Отличная работа! 'Your hair is not long' верно. Отличное отрицательное описание длины!",
@@ -3675,7 +3675,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page8'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["expensive", "These", "shoes", "are", "not"],
+            words: ["expensive.", "These", "shoes", "are", "not"],
             correctAnswer: "These shoes are not expensive.",
             correctFeedback: "Perfect! 'These shoes are not expensive' is correct. Great negative price description!",
             correctFeedbackRu: "Идеально! 'These shoes are not expensive' верно. Отличное отрицательное описание цены!",
@@ -3693,7 +3693,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["available", "this", "weekend", "I", "am", "not"],
+            words: ["available", "this", "weekend.", "I", "am", "not"],
             correctAnswer: "I am not available this weekend.",
             correctFeedback: "Excellent! 'I am not available this weekend' is correct. Perfect negative availability statement!",
             correctFeedbackRu: "Отлично! 'I am not available this weekend' верно. Идеальное отрицательное утверждение о доступности!",
@@ -3703,7 +3703,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["serious", "The", "problem", "is", "not"],
+            words: ["serious.", "The", "problem", "is", "not"],
             correctAnswer: "The problem is not serious.",
             correctFeedback: "Perfect! 'The problem is not serious' is correct. Great reassuring negative statement!",
             correctFeedbackRu: "Идеально! 'The problem is not serious' верно. Отличное успокаивающее отрицательное утверждение!",
@@ -3713,7 +3713,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["difficult", "Learning", "English", "is", "not"],
+            words: ["difficult.", "Learning", "English", "is", "not"],
             correctAnswer: "Learning English is not difficult.",
             correctFeedback: "Great job! 'Learning English is not difficult' is correct. Perfect encouraging statement!",
             correctFeedbackRu: "Отличная работа! 'Learning English is not difficult' верно. Идеальное ободряющее утверждение!",
@@ -3723,7 +3723,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["good", "at", "sports", "We", "are", "not"],
+            words: ["good", "at", "sports.", "We", "are", "not"],
             correctAnswer: "We are not good at sports.",
             correctFeedback: "Excellent! 'We are not good at sports' is correct. Great negative ability statement!",
             correctFeedbackRu: "Отлично! 'We are not good at sports' верно. Отличное отрицательное утверждение о способности!",
@@ -3733,7 +3733,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["late", "yet", "It", "is", "not"],
+            words: ["late", "yet.", "It", "is", "not"],
             correctAnswer: "It is not late yet.",
             correctFeedback: "Well done! 'It is not late yet' is correct. Perfect negative time statement!",
             correctFeedbackRu: "Отлично сделано! 'It is not late yet' верно. Идеальное отрицательное утверждение о времени!",
@@ -3743,7 +3743,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["important", "These", "details", "are", "not"],
+            words: ["important.", "These", "details", "are", "not"],
             correctAnswer: "These details are not important.",
             correctFeedback: "Great! 'These details are not important' is correct. Excellent negative importance statement!",
             correctFeedbackRu: "Отлично! 'These details are not important' верно. Отличное отрицательное утверждение о важности!",
@@ -3753,7 +3753,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["possible", "That", "is", "not"],
+            words: ["possible.", "That", "is", "not"],
             correctAnswer: "That is not possible.",
             correctFeedback: "Perfect! 'That is not possible' is correct. Great negative possibility statement!",
             correctFeedbackRu: "Идеально! 'That is not possible' верно. Отличное отрицательное утверждение о возможности!",
@@ -3763,7 +3763,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["correct", "Your", "assumptions", "are", "not"],
+            words: ["correct.", "Your", "assumptions", "are", "not"],
             correctAnswer: "Your assumptions are not correct.",
             correctFeedback: "Excellent! 'Your assumptions are not correct' is correct. Perfect negative truth statement!",
             correctFeedbackRu: "Отлично! 'Your assumptions are not correct' верно. Идеальное отрицательное утверждение об истине!",
@@ -3773,7 +3773,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["necessary", "This", "is", "not"],
+            words: ["necessary.", "This", "is", "not"],
             correctAnswer: "This is not necessary.",
             correctFeedback: "Great job! 'This is not necessary' is correct. Excellent negative necessity statement!",
             correctFeedbackRu: "Отличная работа! 'This is not necessary' верно. Отличное отрицательное утверждение о необходимости!",
@@ -3783,7 +3783,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page9'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["finished", "The", "tasks", "are", "not"],
+            words: ["finished.", "The", "tasks", "are", "not"],
             correctAnswer: "The tasks are not finished.",
             correctFeedback: "Perfect! 'The tasks are not finished' is correct. Great negative completion statement!",
             correctFeedbackRu: "Идеально! 'The tasks are not finished' верно. Отличное отрицательное утверждение о завершении!",
@@ -3801,7 +3801,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["satisfied", "with", "the", "service", "We", "are", "not"],
+            words: ["satisfied", "with", "the", "service.", "We", "are", "not"],
             correctAnswer: "We are not satisfied with the service.",
             correctFeedback: "Excellent! 'We are not satisfied with the service' is correct. Perfect complex negative satisfaction statement!",
             correctFeedbackRu: "Отлично! 'We are not satisfied with the service' верно. Идеальное сложное отрицательное утверждение об удовлетворении!",
@@ -3811,7 +3811,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["nice", "today", "The", "weather", "is", "not"],
+            words: ["nice", "today.", "The", "weather", "is", "not"],
             correctAnswer: "The weather is not nice today.",
             correctFeedback: "Perfect! 'The weather is not nice today' is correct. Great negative weather statement with time!",
             correctFeedbackRu: "Идеально! 'The weather is not nice today' верно. Отличное отрицательное утверждение о погоде со временем!",
@@ -3821,7 +3821,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["alone", "in", "this", "You", "are", "not"],
+            words: ["alone", "in", "this.", "You", "are", "not"],
             correctAnswer: "You are not alone in this.",
             correctFeedback: "Great job! 'You are not alone in this' is correct. Perfect supportive negative statement!",
             correctFeedbackRu: "Отличная работа! 'You are not alone in this' верно. Идеальное поддерживающее отрицательное утверждение!",
@@ -3831,7 +3831,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["clear", "The", "instructions", "are", "not"],
+            words: ["clear.", "The", "instructions", "are", "not"],
             correctAnswer: "The instructions are not clear.",
             correctFeedback: "Excellent! 'The instructions are not clear' is correct. Great negative clarity statement!",
             correctFeedbackRu: "Отлично! 'The instructions are not clear' верно. Отличное отрицательное утверждение о ясности!",
@@ -3841,7 +3841,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["the", "right", "person", "for", "this", "job", "He", "is", "not"],
+            words: ["the", "right", "person", "for", "this", "job.", "He", "is", "not"],
             correctAnswer: "He is not the right person for this job.",
             correctFeedback: "Well done! 'He is not the right person for this job' is correct. Perfect complex professional negative!",
             correctFeedbackRu: "Отлично сделано! 'He is not the right person for this job' верно. Идеальное сложное профессиональное отрицание!",
@@ -3851,7 +3851,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["final", "yet", "My", "plans", "are", "not"],
+            words: ["final", "yet.", "My", "plans", "are", "not"],
             correctAnswer: "My plans are not final yet.",
             correctFeedback: "Great! 'My plans are not final yet' is correct. Excellent negative statement about planning!",
             correctFeedbackRu: "Отлично! 'My plans are not final yet' верно. Отличное отрицательное утверждение о планировании!",
@@ -3861,7 +3861,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["hopeless", "The", "situation", "is", "not"],
+            words: ["hopeless.", "The", "situation", "is", "not"],
             correctAnswer: "The situation is not hopeless.",
             correctFeedback: "Perfect! 'The situation is not hopeless' is correct. Great encouraging negative statement!",
             correctFeedbackRu: "Идеально! 'The situation is not hopeless' верно. Отличное ободряющее отрицательное утверждение!",
@@ -3871,7 +3871,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["responsible", "for", "this", "mistake", "They", "are", "not"],
+            words: ["responsible", "for", "this", "mistake.", "They", "are", "not"],
             correctAnswer: "They are not responsible for this mistake.",
             correctFeedback: "Excellent! 'They are not responsible for this mistake' is correct. Perfect negative responsibility statement!",
             correctFeedbackRu: "Отлично! 'They are not responsible for this mistake' верно. Идеальное отрицательное утверждение об ответственности!",
@@ -3881,7 +3881,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["interesting", "The", "movie", "is", "not"],
+            words: ["interesting.", "The", "movie", "is", "not"],
             correctAnswer: "The movie is not interesting.",
             correctFeedback: "Great job! 'The movie is not interesting' is correct. Perfect negative entertainment opinion!",
             correctFeedbackRu: "Отличная работа! 'The movie is not interesting' верно. Идеальное отрицательное мнение о развлечении!",
@@ -3891,7 +3891,7 @@ window.grammarExercises['to-be']['negatives-with-to-be-sentence-page10'] = {
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["obvious", "The", "solution", "is", "not"],
+            words: ["obvious.", "The", "solution", "is", "not"],
             correctAnswer: "The solution is not obvious.",
             correctFeedback: "Perfect! 'The solution is not obvious' is correct. Excellent final negative statement! You've mastered all negative forms with 'to be'!",
             correctFeedbackRu: "Идеально! 'The solution is not obvious' верно. Отличное финальное отрицательное утверждение! Вы освоили все отрицательные формы с 'to be'!",

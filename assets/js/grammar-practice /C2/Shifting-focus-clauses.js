@@ -2972,7 +2972,7 @@ window.grammarExercises['adjectives']['shifting-focus-clauses-sentence-page6'] =
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["So", "entrenched", "was", "the", "culture", "of", "impunity", "that", "even", "senior", "officials", "felt", "untouchable."],
-            correctAnswer: "So entrenched was the culture of impunity that the even senior officials felt untouchable.",
+            correctAnswer: "So entrenched was the culture of impunity that even senior officials felt untouchable.",
             correctFeedback: "Excellent! 'So + adjective + was + subject + that + result clause' is a result inversion structure. The fronted 'So entrenched' intensifies the adjective to such a degree that it triggers inversion and introduces a consequence.",
             correctFeedbackRu: "Отлично! 'So + прилагательное + was + подлежащее + that + придаточное следствия' — структура инверсии результата. Вынесенное 'So entrenched' усиливает прилагательное до степени, вызывающей инверсию и введение следствия.",
             incorrectFeedback: "Try again. So + [adjective] + was + [subject] + that + [result clause].",

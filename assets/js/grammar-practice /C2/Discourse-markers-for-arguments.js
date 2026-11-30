@@ -2688,8 +2688,8 @@ window.grammarExercises['cohesion']['discourse-markers-arguments-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "clause", "is", "legally", "'void", "ab", "initio'", "-", "that", "is", "to", "say,", "it", "is", "treated", "as", "if", "it", "had", "never", "existed", "at", "all."],
-            correctAnswer: "The clause is legally 'void ab initio' - that is to say, it is treated as if it had never existed at all.",
+            words: ["The", "clause", "is", "legally", "'void", "ab", "initio'", "that", "is", "to", "say,", "it", "is", "treated", "as", "if", "it", "had", "never", "existed", "at", "all.", "—"],
+            correctAnswer: "The clause is legally 'void ab initio' — that is to say, it is treated as if it had never existed at all.",
             correctFeedback: "Correct! 'That is to say' restates the technical Latin term in plain language, clarifying what it means rather than giving an example of it.",
             correctFeedbackRu: "Правильно! 'That is to say' переформулирует технический латинский термин простыми словами, поясняя его значение, а не приводя пример этого понятия.",
             incorrectFeedback: "Not quite. 'The clause is legally 'void ab initio' - that is to say,' comes first, then 'it is treated as if it had never existed at all.'",
@@ -2698,8 +2698,8 @@ window.grammarExercises['cohesion']['discourse-markers-arguments-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "minister", "described", "the", "measure", "as", "'a", "temporary", "adjustment'", "-", "in", "other", "words,", "a", "tax", "increase."],
-            correctAnswer: "The minister described the measure as 'a temporary adjustment' - in other words, a tax increase.",
+            words: ["The", "minister", "described", "the", "measure", "as", "'a", "temporary", "adjustment'", "in", "other", "words,", "a", "tax", "increase.", "—"],
+            correctAnswer: "The minister described the measure as 'a temporary adjustment' — in other words, a tax increase.",
             correctFeedback: "Correct! 'In other words' translates the minister's euphemistic phrase into plain, blunt terms, restating the same single measure.",
             correctFeedbackRu: "Правильно! 'In other words' переводит эвфемизм министра в прямые, простые слова, переформулируя ту же самую меру.",
             incorrectFeedback: "Not quite. 'The minister described the measure as 'a temporary adjustment' - in other words,' comes first, then 'a tax increase.'",
@@ -2758,8 +2758,8 @@ window.grammarExercises['cohesion']['discourse-markers-arguments-sentence-page4'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "term", "'stakeholder", "capitalism'", "-", "that", "is", "to", "say,", "running", "a", "company", "for", "more", "than", "just", "its", "shareholders", "-", "has", "become", "a", "boardroom", "buzzword."],
-            correctAnswer: "The term 'stakeholder capitalism' - that is to say, running a company for more than just its shareholders - has become a boardroom buzzword.",
+            words: ["The", "term", "'stakeholder", "capitalism'", "that", "is", "to", "say,", "running", "a", "company", "for", "more", "than", "just", "its", "shareholders", "has", "become", "a", "boardroom", "buzzword.", "—", "—"],
+            correctAnswer: "The term 'stakeholder capitalism' — that is to say, running a company for more than just its shareholders — has become a boardroom buzzword.",
             correctFeedback: "Correct! 'That is to say' unpacks the abstract term 'stakeholder capitalism' by explaining what it means in plain terms, restating the same concept.",
             correctFeedbackRu: "Правильно! 'That is to say' раскрывает абстрактный термин 'stakeholder capitalism', объясняя, что он означает простыми словами, переформулируя то же самое понятие.",
             incorrectFeedback: "Not quite. 'The term 'stakeholder capitalism' - that is to say,' comes first, then 'running a company for more than just its shareholders - has become a boardroom buzzword.'",
@@ -3126,8 +3126,8 @@ window.grammarExercises['cohesion']['discourse-markers-arguments-sentence-page8'
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Three", "of", "the", "five", "board", "members", "have", "no", "background", "in", "healthcare", "at", "all", "-", "indeed,", "one", "made", "his", "fortune", "in", "commercial", "real", "estate."],
-            correctAnswer: "Three of the five board members have no background in healthcare at all - indeed, one made his fortune in commercial real estate.",
+            words: ["Three", "of", "the", "five", "board", "members", "have", "no", "background", "in", "healthcare", "at", "all", "indeed,", "one", "made", "his", "fortune", "in", "commercial", "real", "estate.", "—"],
+            correctAnswer: "Three of the five board members have no background in healthcare at all — indeed, one made his fortune in commercial real estate.",
             correctFeedback: "Correct! 'Indeed' reinforces the claim about the board's lack of healthcare background by giving a striking, confirming detail about one specific member.",
             correctFeedbackRu: "Правильно! 'Indeed' усиливает утверждение об отсутствии у совета директоров опыта в здравоохранении, приводя яркую, подтверждающую деталь об одном конкретном члене.",
             incorrectFeedback: "Not quite. 'Three of the five board members have no background in healthcare at all - indeed,' comes first, then 'one made his fortune in commercial real estate.'",

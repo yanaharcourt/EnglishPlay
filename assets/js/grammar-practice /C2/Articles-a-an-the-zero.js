@@ -3193,7 +3193,7 @@ window.grammarExercises['articles']['articles-a-an-the-zero-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "macro-economist", "argued", "that", "the", "gold", "standard", "is", "an", "obsolete", "anchor", "for", "modern", "fluctuating", "currencies."],
+            words: ["The", "macro-economist", "argued", "that", "the", "gold", "standard", "is", "an", "obsolete", "anchor", "for", "modern", "fluctuating", "fiat", "currencies."],
             correctAnswer: "The macro-economist argued that the gold standard is an obsolete anchor for modern fluctuating fiat currencies.",
             correctFeedback: "Wonderful completion of Page 3. Specific absolute economic frameworks and monetary systems treated as a single historical standard ('the gold standard') require 'the'.",
             correctFeedbackRu: "Прекрасное завершение третьей страницы. Специфические абсолютные экономические структуры и валютные системы, рассматриваемые как единый исторический стандарт ('the gold standard'), требуют 'the'.",

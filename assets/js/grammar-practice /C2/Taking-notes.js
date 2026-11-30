@@ -840,7 +840,7 @@ window.grammarExercises['cohesion']['taking-notes-page8'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The board will meet next Thursday to discuss the budget.'",
             options: [
-                "Board meets next Thu - discuss budget.",
+                "Board meets next Thu — discuss budget.",
                 "Board met next Thu - discussed budget.",
                 "Board meets Thu - discuss taxes.",
                 "Meets Thursday."
@@ -888,7 +888,7 @@ window.grammarExercises['cohesion']['taking-notes-page8'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'Researchers found that the new drug reduces symptoms in most, but not all, patients.'",
             options: [
-                "New drug ↓ symptoms - most patients, not all.",
+                "New drug ↓ symptoms — most patients, not all.",
                 "New drug ↓ symptoms in all patients.",
                 "New drug ↑ symptoms - most patients.",
                 "Drug found, symptoms reduced."
@@ -920,7 +920,7 @@ window.grammarExercises['cohesion']['taking-notes-page8'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The survey, conducted online, received over 2,000 responses within a week.'",
             options: [
-                "Online survey - 2,000+ responses in 1 week.",
+                "Online survey — 2,000+ responses in 1 week.",
                 "Survey (paper-based) - 2,000 responses, one month.",
                 "Online survey - under 2,000 responses.",
                 "Survey conducted - responses pending."
@@ -968,7 +968,7 @@ window.grammarExercises['cohesion']['taking-notes-page8'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The bridge, built in 1920, is scheduled for demolition next year.'",
             options: [
-                "Bridge (built 1920) - demolition scheduled next year.",
+                "Bridge (built 1920) — demolition scheduled next year.",
                 "Bridge (built 1920) - renovation scheduled next year.",
                 "New bridge - demolition next year.",
                 "Bridge demolished 1920."
@@ -1040,7 +1040,7 @@ window.grammarExercises['cohesion']['taking-notes-page9'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The negotiations, which lasted three days, ended without agreement.'",
             options: [
-                "Negotiations (3 days) - no agreement.",
+                "Negotiations (3 days) — no agreement.",
                 "Negotiations (3 hours) - agreement reached.",
                 "Negotiations (3 days) - agreement reached.",
                 "No negotiations took place."
@@ -1104,7 +1104,7 @@ window.grammarExercises['cohesion']['taking-notes-page9'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The report was published anonymously to protect the authors' identities.'",
             options: [
-                "Report published anonymously - protects authors' identity.",
+                "Report published anonymously — protects authors' identity.",
                 "Report published with full author names.",
                 "Report withheld from publication.",
                 "Report published - authors' identity irrelevant."
@@ -1120,7 +1120,7 @@ window.grammarExercises['cohesion']['taking-notes-page9'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The company's profits doubled last year, largely due to overseas expansion.'",
             options: [
-                "Profits doubled last year - mainly overseas expansion.",
+                "Profits doubled last year — mainly overseas expansion.",
                 "Profits halved last year - domestic decline.",
                 "Profits doubled - unrelated to overseas expansion.",
                 "Overseas expansion halted; profits fell."
@@ -1264,7 +1264,7 @@ window.grammarExercises['cohesion']['taking-notes-page10'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'The city council postponed the vote until more data was available.'",
             options: [
-                "Council postponed vote - awaiting more data.",
+                "Council postponed vote — awaiting more data.",
                 "Council approved vote immediately.",
                 "Council postponed vote - data sufficient already.",
                 "Vote cancelled permanently."
@@ -1280,7 +1280,7 @@ window.grammarExercises['cohesion']['taking-notes-page10'] = {
             questionRu: "Какая запись правильно и полностью сжимает предложение ниже?",
             sentence: "Full sentence: 'Despite budget cuts, the department managed to complete the project on time.'",
             options: [
-                "Budget cuts - but project completed on time.",
+                "Budget cuts — but project completed on time.",
                 "No budget cuts - project delayed.",
                 "Budget cuts - project delayed.",
                 "Budget increased - project completed early."
@@ -2528,8 +2528,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page1'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Bring", "safety", "gear", "-", "gloves,", "masks,", "etc."],
-            correctAnswer: "Bring safety gear - gloves, masks, etc.",
+            words: ["Bring", "safety", "gear", "gloves,", "masks,", "etc.", "—"],
+            correctAnswer: "Bring safety gear — gloves, masks, etc.",
             correctFeedback: "Correct! 'etc.' signals that this open-ended list of gear continues.",
             correctFeedbackRu: "Правильно! 'etc.' указывает, что этот открытый список снаряжения продолжается.",
             incorrectFeedback: "Not quite. 'Bring safety gear' is followed by a dash introducing examples, ending with 'etc.' to show the list continues.",
@@ -2596,7 +2596,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["High", "rates", "→", "lower", "spending."],
+            words: ["High", "rates", "lower", "spending.", "→"],
             correctAnswer: "High rates → lower spending.",
             correctFeedback: "Correct! '→' shows that high rates lead to lower spending.",
             correctFeedbackRu: "Правильно! '→' показывает, что высокие ставки приводят к снижению расходов.",
@@ -2606,7 +2606,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Demand", "fell", "∴", "prices", "dropped."],
+            words: ["Demand", "fell", "prices", "dropped.", "∴"],
             correctAnswer: "Demand fell ∴ prices dropped.",
             correctFeedback: "Correct! '∴' introduces the result that followed from the fall in demand.",
             correctFeedbackRu: "Правильно! '∴' вводит результат, последовавший за падением спроса.",
@@ -2616,7 +2616,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Prices", "dropped", "∵", "demand", "fell."],
+            words: ["Prices", "dropped", "demand", "fell.", "∵"],
             correctAnswer: "Prices dropped ∵ demand fell.",
             correctFeedback: "Correct! '∵' introduces the reason for the price drop.",
             correctFeedbackRu: "Правильно! '∵' вводит причину падения цен.",
@@ -2626,7 +2626,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Unemployment", "↑", "3%", "last", "quarter."],
+            words: ["Unemployment", "3%", "last", "quarter.", "↑"],
             correctAnswer: "Unemployment ↑ 3% last quarter.",
             correctFeedback: "Correct! '↑' shows unemployment increased by 3%.",
             correctFeedbackRu: "Правильно! '↑' показывает, что безработица выросла на 3%.",
@@ -2636,7 +2636,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Exports", "↓", "after", "the", "tariff."],
+            words: ["Exports", "after", "the", "tariff.", "↓"],
             correctAnswer: "Exports ↓ after the tariff.",
             correctFeedback: "Correct! '↓' shows exports decreased after the tariff.",
             correctFeedbackRu: "Правильно! '↓' показывает, что экспорт снизился после введения тарифа.",
@@ -2646,7 +2646,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["GDP", "growth", "=", "key", "indicator."],
+            words: ["GDP", "growth", "key", "indicator.", "="],
             correctAnswer: "GDP growth = key indicator.",
             correctFeedback: "Correct! '=' links the term to its description, meaning 'is'.",
             correctFeedbackRu: "Правильно! '=' связывает термин с его описанием, означая 'является'.",
@@ -2656,7 +2656,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Correlation", "≠", "causation."],
+            words: ["Correlation", "causation.", "≠"],
             correctAnswer: "Correlation ≠ causation.",
             correctFeedback: "Correct! '≠' distinguishes two commonly confused concepts.",
             correctFeedbackRu: "Правильно! '≠' разграничивает два часто путаемых понятия.",
@@ -2666,7 +2666,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Funding", "+", "shortages", "delayed", "it."],
+            words: ["Funding", "shortages", "delayed", "it.", "+"],
             correctAnswer: "Funding + shortages delayed it.",
             correctFeedback: "Correct! '+' joins funding and shortages as two combined causes of the delay.",
             correctFeedbackRu: "Правильно! '+' объединяет финансирование и нехватку кадров как две совместные причины задержки.",
@@ -2686,7 +2686,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page2'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Sales", "↑", "12%", "∴", "profits", "rose."],
+            words: ["Sales", "12%", "profits", "rose.", "↑", "∴"],
             correctAnswer: "Sales ↑ 12% ∴ profits rose.",
             correctFeedback: "Correct! '↑' shows the sales increase and '∴' introduces the resulting rise in profits.",
             correctFeedbackRu: "Правильно! '↑' показывает рост продаж, а '∴' вводит последовавший рост прибыли.",
@@ -2704,7 +2704,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page3'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Sales", "dropped", "20%", "∴", "stores", "closed."],
+            words: ["Sales", "dropped", "20%", "stores", "closed.", "∴"],
             correctAnswer: "Sales dropped 20% ∴ stores closed.",
             correctFeedback: "Correct! The sales drop is the cause and the closures are the result, so '∴' fits.",
             correctFeedbackRu: "Правильно! Падение продаж - причина, а закрытие - результат, поэтому подходит '∴'.",
@@ -2714,7 +2714,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page3'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Stores", "closed", "∵", "sales", "dropped."],
+            words: ["Stores", "closed", "sales", "dropped.", "∵"],
             correctAnswer: "Stores closed ∵ sales dropped.",
             correctFeedback: "Correct! Here the reason follows the result, so '∵' fits.",
             correctFeedbackRu: "Правильно! Здесь причина следует за результатом, поэтому подходит '∵'.",
@@ -2794,7 +2794,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page3'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Rising", "costs", "+", "falling", "demand", "squeezed", "margins."],
+            words: ["Rising", "costs", "falling", "demand", "squeezed", "margins.", "+"],
             correctAnswer: "Rising costs + falling demand squeezed margins.",
             correctFeedback: "Correct! '+' joins the two combined causes of the squeeze.",
             correctFeedbackRu: "Правильно! '+' объединяет две совместные причины сжатия маржи.",
@@ -2940,7 +2940,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page5'] = {
         {
             question: "Form a correctly punctuated note using these words:",
             questionRu: "Составьте правильно оформленную пунктуацией запись, используя эти слова:",
-            words: ["Meeting", "postponed", "—", "not", "cancelled."],
+            words: ["Meeting", "postponed", "not", "cancelled.", "—"],
             correctAnswer: "Meeting postponed — not cancelled.",
             correctFeedback: "Correct! The dash introduces a brief clarifying afterthought.",
             correctFeedbackRu: "Правильно! Тире вводит краткое уточняющее замечание.",
@@ -2960,7 +2960,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page5'] = {
         {
             question: "Form a correctly punctuated note using these words:",
             questionRu: "Составьте правильно оформленную пунктуацией запись, используя эти слова:",
-            words: ["He", "refused", "the", "offer", "—", "a", "surprising", "decision."],
+            words: ["He", "refused", "the", "offer", "a", "surprising", "decision.", "—"],
             correctAnswer: "He refused the offer — a surprising decision.",
             correctFeedback: "Correct! The dash introduces a brief evaluative comment.",
             correctFeedbackRu: "Правильно! Тире вводит краткое оценочное замечание.",
@@ -2980,7 +2980,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page5'] = {
         {
             question: "Form a correctly punctuated note using these words:",
             questionRu: "Составьте правильно оформленную пунктуацией запись, используя эти слова:",
-            words: ["Sales", "rose", "20%", "—", "a", "welcome", "result."],
+            words: ["Sales", "rose", "20%", "a", "welcome", "result.", "—"],
             correctAnswer: "Sales rose 20% — a welcome result.",
             correctFeedback: "Correct! The dash introduces a brief evaluative comment reacting to the fact stated.",
             correctFeedbackRu: "Правильно! Тире вводит краткое оценочное замечание, реагирующее на факт.",
@@ -3000,7 +3000,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page5'] = {
         {
             question: "Form a correctly punctuated note using these words:",
             questionRu: "Составьте правильно оформленную пунктуацией запись, используя эти слова:",
-            words: ["The", "witness", "changed", "her", "story", "—", "hardly", "reassuring."],
+            words: ["The", "witness", "changed", "her", "story", "hardly", "reassuring.", "—"],
             correctAnswer: "The witness changed her story — hardly reassuring.",
             correctFeedback: "Correct! The dash introduces a brief ironic/evaluative comment.",
             correctFeedbackRu: "Правильно! Тире вводит краткое ироничное/оценочное замечание.",
@@ -3244,8 +3244,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Board", "meets", "next", "Thu", "-", "discuss", "budget."],
-            correctAnswer: "Board meets next Thu - discuss budget.",
+            words: ["Board", "meets", "next", "Thu", "discuss", "budget.", "—"],
+            correctAnswer: "Board meets next Thu — discuss budget.",
             correctFeedback: "Correct! This note preserves who, when, and why, in the present tense typical of notes.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет кто, когда и зачем, в настоящем времени, типичном для конспектов.",
             incorrectFeedback: "Not quite. 'Board meets next Thu' comes first, then the dash introduces the purpose 'discuss budget.'",
@@ -3254,7 +3254,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Sales", "↑", "but", "profits", "↓", "(rising", "costs)."],
+            words: ["Sales", "but", "profits", "(rising", "costs).", "↑", "↓"],
             correctAnswer: "Sales ↑ but profits ↓ (rising costs).",
             correctFeedback: "Correct! This note preserves the contrast, both directions of change, and the stated cause.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет контраст, оба направления изменений и указанную причину.",
@@ -3274,8 +3274,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["New", "drug", "↓", "symptoms", "-", "most", "patients,", "not", "all."],
-            correctAnswer: "New drug ↓ symptoms - most patients, not all.",
+            words: ["New", "drug", "symptoms", "most", "patients,", "not", "all.", "↓", "—"],
+            correctAnswer: "New drug ↓ symptoms — most patients, not all.",
             correctFeedback: "Correct! This note keeps the direction of the effect and the crucial 'most, but not all' qualifier.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет направление эффекта и важное уточнение 'most, but not all'.",
             incorrectFeedback: "Not quite. 'New drug ↓ symptoms' comes first, then the dash introduces the qualifier 'most patients, not all.'",
@@ -3284,7 +3284,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["No", "extension", "→", "project", "fails."],
+            words: ["No", "extension", "project", "fails.", "→"],
             correctAnswer: "No extension → project fails.",
             correctFeedback: "Correct! This note correctly preserves that failure follows from the absence of an extension.",
             correctFeedbackRu: "Правильно! Эта запись верно сохраняет, что провал следует из отсутствия продления.",
@@ -3294,8 +3294,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Online", "survey", "-", "2,000+", "responses", "in", "1", "week."],
-            correctAnswer: "Online survey - 2,000+ responses in 1 week.",
+            words: ["Online", "survey", "2,000+", "responses", "in", "1", "week.", "—"],
+            correctAnswer: "Online survey — 2,000+ responses in 1 week.",
             correctFeedback: "Correct! This note preserves the method, exact scale, and exact timeframe.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет метод, точный масштаб и точные сроки.",
             incorrectFeedback: "Not quite. 'Online survey' comes first, then the dash introduces the details '2,000+ responses in 1 week.'",
@@ -3304,7 +3304,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Criticism", "↑", "but", "CEO:", "no", "apology."],
+            words: ["Criticism", "but", "CEO:", "no", "apology.", "↑"],
             correctAnswer: "Criticism ↑ but CEO: no apology.",
             correctFeedback: "Correct! This note preserves the contrast: despite the criticism, the CEO still refused to apologise.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет контраст: несмотря на критику, CEO всё равно отказался извиняться.",
@@ -3324,8 +3324,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Bridge", "(built", "1920)", "-", "demolition", "scheduled", "next", "year."],
-            correctAnswer: "Bridge (built 1920) - demolition scheduled next year.",
+            words: ["Bridge", "(built", "1920)", "demolition", "scheduled", "next", "year.", "—"],
+            correctAnswer: "Bridge (built 1920) — demolition scheduled next year.",
             correctFeedback: "Correct! This note preserves the construction date, the planned action, and the correct timeframe.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет дату постройки, запланированное действие и правильные сроки.",
             incorrectFeedback: "Not quite. 'Bridge (built 1920)' comes first, then the dash introduces 'demolition scheduled next year.'",
@@ -3334,7 +3334,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page8'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Theory:", "widely", "accepted,", "but", "recent", "evidence", "→", "doubts."],
+            words: ["Theory:", "widely", "accepted,", "but", "recent", "evidence", "doubts.", "→"],
             correctAnswer: "Theory: widely accepted, but recent evidence → doubts.",
             correctFeedback: "Correct! This note preserves both the theory's current acceptance and the doubts raised by evidence.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет и текущую принятость теории, и сомнения, вызванные доказательствами.",
@@ -3352,7 +3352,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Plagiarism", "(even", "unintentional)", "→", "automatic", "fail."],
+            words: ["Plagiarism", "(even", "unintentional)", "automatic", "fail.", "→"],
             correctAnswer: "Plagiarism (even unintentional) → automatic fail.",
             correctFeedback: "Correct! This note preserves that even unintentional plagiarism leads to automatic failure.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет, что даже непреднамеренный плагиат ведёт к автоматическому провалу.",
@@ -3372,8 +3372,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Negotiations", "(3", "days)", "-", "no", "agreement."],
-            correctAnswer: "Negotiations (3 days) - no agreement.",
+            words: ["Negotiations", "(3", "days)", "no", "agreement.", "—"],
+            correctAnswer: "Negotiations (3 days) — no agreement.",
             correctFeedback: "Correct! This note preserves both the exact duration and the outcome.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет и точную продолжительность, и результат.",
             incorrectFeedback: "Not quite. 'Negotiations (3 days)' comes first, then the dash introduces the outcome 'no agreement.'",
@@ -3382,7 +3382,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Policy:", "benefits", "large", "corps", ">", "small", "businesses", "(critics'", "view)."],
+            words: ["Policy:", "benefits", "large", "corps", "small", "businesses", "(critics'", "view).", ">"],
             correctAnswer: "Policy: benefits large corps > small businesses (critics' view).",
             correctFeedback: "Correct! This note preserves the comparative claim and correctly attributes it to critics.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет сравнительное утверждение и верно приписывает его критикам.",
@@ -3412,8 +3412,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Report", "published", "anonymously", "-", "protects", "authors'", "identity."],
-            correctAnswer: "Report published anonymously - protects authors' identity.",
+            words: ["Report", "published", "anonymously", "protects", "authors'", "identity.", "—"],
+            correctAnswer: "Report published anonymously — protects authors' identity.",
             correctFeedback: "Correct! This note preserves both the fact of anonymous publication and the stated reason.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет и факт анонимной публикации, и указанную причину.",
             incorrectFeedback: "Not quite. 'Report published anonymously' comes first, then the dash introduces the reason.",
@@ -3422,8 +3422,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Profits", "doubled", "last", "year", "-", "mainly", "overseas", "expansion."],
-            correctAnswer: "Profits doubled last year - mainly overseas expansion.",
+            words: ["Profits", "doubled", "last", "year", "mainly", "overseas", "expansion.", "—"],
+            correctAnswer: "Profits doubled last year — mainly overseas expansion.",
             correctFeedback: "Correct! This note preserves the exact change and the stated main cause.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет точное изменение и указанную главную причину.",
             incorrectFeedback: "Not quite. 'Profits doubled last year' comes first, then the dash introduces the cause.",
@@ -3442,7 +3442,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page9'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Small", "fraction", "of", "funding", "→", "spent", "on", "research."],
+            words: ["Small", "fraction", "of", "funding", "spent", "on", "research.", "→"],
             correctAnswer: "Small fraction of funding → spent on research.",
             correctFeedback: "Correct! This note preserves the exact scale stated - only a small fraction.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет точный указанный масштаб - только небольшую долю.",
@@ -3480,7 +3480,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page10'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Costs", "↑", "8%", "after", "new", "tax."],
+            words: ["Costs", "8%", "after", "new", "tax.", "↑"],
             correctAnswer: "Costs ↑ 8% after new tax.",
             correctFeedback: "Correct! '↑' shows costs increased by 8% after the tax.",
             correctFeedbackRu: "Правильно! '↑' показывает, что издержки выросли на 8% после введения налога.",
@@ -3490,7 +3490,7 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page10'] = {
         {
             question: "Form a correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Output", "stayed", "flat", "∵", "demand", "unchanged."],
+            words: ["Output", "stayed", "flat", "demand", "unchanged.", "∵"],
             correctAnswer: "Output stayed flat ∵ demand unchanged.",
             correctFeedback: "Correct! '∵' introduces the reason output stayed flat.",
             correctFeedbackRu: "Правильно! '∵' вводит причину, почему выпуск оставался стабильным.",
@@ -3540,8 +3540,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page10'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Council", "postponed", "vote", "-", "awaiting", "more", "data."],
-            correctAnswer: "Council postponed vote - awaiting more data.",
+            words: ["Council", "postponed", "vote", "awaiting", "more", "data.", "—"],
+            correctAnswer: "Council postponed vote — awaiting more data.",
             correctFeedback: "Correct! This note preserves the postponement and the stated reason for it.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет отсрочку и указанную причину.",
             incorrectFeedback: "Not quite. 'Council postponed vote' comes first, then the dash introduces the reason 'awaiting more data.'",
@@ -3550,8 +3550,8 @@ window.grammarExercises['cohesion']['taking-notes-sentence-page10'] = {
         {
             question: "Form the correctly compressed note using these words:",
             questionRu: "Составьте правильно сжатую запись, используя эти слова:",
-            words: ["Budget", "cuts", "-", "but", "project", "completed", "on", "time."],
-            correctAnswer: "Budget cuts - but project completed on time.",
+            words: ["Budget", "cuts", "but", "project", "completed", "on", "time.", "—"],
+            correctAnswer: "Budget cuts — but project completed on time.",
             correctFeedback: "Correct! This note preserves both the budget cuts and the successful, on-time completion despite them.",
             correctFeedbackRu: "Правильно! Эта запись сохраняет и сокращение бюджета, и успешное завершение в срок, несмотря на это.",
             incorrectFeedback: "Not quite. 'Budget cuts' comes first, then the dash introduces the contrast 'but project completed on time.'",

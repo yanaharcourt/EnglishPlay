@@ -3224,8 +3224,8 @@ window.grammarExercises['verb-patterns']['advanced-causative-forms-sentence-page
         {
             question: "Put the words in the correct order to form a sentence:",
             questionRu: "Расставьте слова в правильном порядке, чтобы составить предложение:",
-            words: ["Leave", "it", "to", "me", "-", "I'll", "see", "to", "it", "that", "everyone", "is", "informed."],
-            correctAnswer: "Leave it to me - I'll see to it that everyone is informed.",
+            words: ["Leave", "it", "to", "me", "I'll", "see", "to", "it", "that", "everyone", "is", "informed.", "—"],
+            correctAnswer: "Leave it to me — I'll see to it that everyone is informed.",
             correctFeedback: "Correct! 'See to it that...' is the fixed idiom for personally guaranteeing an outcome.",
             correctFeedbackRu: "Правильно! 'See to it that...' - устойчивая идиома для личной гарантии результата.",
             incorrectFeedback: "Not quite. The phrase 'Leave it to me' opens the sentence, followed by 'I'll see to it that everyone is informed'.",

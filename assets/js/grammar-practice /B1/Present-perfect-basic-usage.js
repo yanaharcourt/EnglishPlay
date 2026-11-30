@@ -2916,7 +2916,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "explored", "remote", "mountain", "villages", "in", "Nepal"],
+            words: ["I", "have", "explored", "remote", "mountain", "villages", "in", "Nepal."],
             correctAnswer: "I have explored remote mountain villages in Nepal.",
             correctFeedback: "Excellent! 'I have explored remote mountain villages in Nepal' is correct. Amazing adventure experience!",
             correctFeedbackRu: "Отлично! 'I have explored remote mountain villages in Nepal' верно. Удивительный опыт приключений!",
@@ -2926,7 +2926,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "backpacked", "through", "South", "America", "solo"],
+            words: ["She", "has", "backpacked", "through", "South", "America", "solo."],
             correctAnswer: "She has backpacked through South America solo.",
             correctFeedback: "Perfect! 'She has backpacked through South America solo' is correct. Brave solo adventure!",
             correctFeedbackRu: "Идеально! 'She has backpacked through South America solo' верно. Смелое сольное приключение!",
@@ -2936,7 +2936,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "discovered", "hidden", "waterfalls", "during", "our", "hikes"],
+            words: ["We", "have", "discovered", "hidden", "waterfalls", "during", "our", "hikes."],
             correctAnswer: "We have discovered hidden waterfalls during our hikes.",
             correctFeedback: "Great job! 'We have discovered hidden waterfalls during our hikes' is correct. Perfect nature exploration!",
             correctFeedbackRu: "Отличная работа! 'We have discovered hidden waterfalls during our hikes' верно. Идеальное исследование природы!",
@@ -2946,7 +2946,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "sailed", "across", "the", "Mediterranean", "Sea"],
+            words: ["They", "have", "sailed", "across", "the", "Mediterranean", "Sea."],
             correctAnswer: "They have sailed across the Mediterranean Sea.",
             correctFeedback: "Excellent! 'They have sailed across the Mediterranean Sea' is correct. Epic maritime journey!",
             correctFeedbackRu: "Отлично! 'They have sailed across the Mediterranean Sea' верно. Эпическое морское путешествие!",
@@ -2956,7 +2956,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "climbed", "three", "of", "the", "world's", "highest", "peaks"],
+            words: ["He", "has", "climbed", "three", "of", "the", "world's", "highest", "peaks."],
             correctAnswer: "He has climbed three of the world's highest peaks.",
             correctFeedback: "Perfect! 'He has climbed three of the world's highest peaks' is correct. Incredible mountaineering achievement!",
             correctFeedbackRu: "Идеально! 'He has climbed three of the world's highest peaks' верно. Невероятное альпинистское достижение!",
@@ -2966,7 +2966,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "photographed", "wildlife", "in", "African", "safaris"],
+            words: ["You", "have", "photographed", "wildlife", "in", "African", "safaris."],
             correctAnswer: "You have photographed wildlife in African safaris.",
             correctFeedback: "Great! 'You have photographed wildlife in African safaris' is correct. Amazing wildlife documentation!",
             correctFeedbackRu: "Отлично! 'You have photographed wildlife in African safaris' верно. Удивительная документация дикой природы!",
@@ -2976,7 +2976,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "experienced", "northern", "lights", "in", "Iceland"],
+            words: ["I", "have", "experienced", "northern", "lights", "in", "Iceland."],
             correctAnswer: "I have experienced northern lights in Iceland.",
             correctFeedback: "Excellent! 'I have experienced northern lights in Iceland' is correct. Magical natural phenomenon!",
             correctFeedbackRu: "Отлично! 'I have experienced northern lights in Iceland' верно. Волшебное природное явление!",
@@ -2986,7 +2986,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "trekked", "through", "Amazon", "rainforests", "with", "guides"],
+            words: ["She", "has", "trekked", "through", "Amazon", "rainforests", "with", "guides."],
             correctAnswer: "She has trekked through Amazon rainforests with guides.",
             correctFeedback: "Perfect! 'She has trekked through Amazon rainforests with guides' is correct. Incredible jungle expedition!",
             correctFeedbackRu: "Идеально! 'She has trekked through Amazon rainforests with guides' верно. Невероятная экспедиция в джунгли!",
@@ -2996,7 +2996,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "camped", "under", "starry", "desert", "skies"],
+            words: ["We", "have", "camped", "under", "starry", "desert", "skies."],
             correctAnswer: "We have camped under starry desert skies.",
             correctFeedback: "Great job! 'We have camped under starry desert skies' is correct. Unforgettable desert experience!",
             correctFeedbackRu: "Отличная работа! 'We have camped under starry desert skies' верно. Незабываемый опыт в пустыне!",
@@ -3006,7 +3006,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page1'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "surfed", "giant", "waves", "in", "Hawaii"],
+            words: ["They", "have", "surfed", "giant", "waves", "in", "Hawaii."],
             correctAnswer: "They have surfed giant waves in Hawaii.",
             correctFeedback: "Excellent! 'They have surfed giant waves in Hawaii' is correct. Epic surfing adventure!",
             correctFeedbackRu: "Отлично! 'They have surfed giant waves in Hawaii' верно. Эпическое приключение серфинга!",
@@ -3025,7 +3025,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "worked", "at", "this", "company", "for", "three", "years"],
+            words: ["I", "have", "worked", "at", "this", "company", "for", "three", "years."],
             correctAnswer: "I have worked at this company for three years.",
             correctFeedback: "Excellent! 'I have worked at this company for three years' is correct. Great job stability!",
             correctFeedbackRu: "Отлично! 'I have worked at this company for three years' верно. Отличная стабильность на работе!",
@@ -3035,7 +3035,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "helped", "new", "employees", "learn", "their", "jobs"],
+            words: ["She", "has", "helped", "new", "employees", "learn", "their", "jobs."],
             correctAnswer: "She has helped new employees learn their jobs.",
             correctFeedback: "Perfect! 'She has helped new employees learn their jobs' is correct. Kind and helpful colleague!",
             correctFeedbackRu: "Идеально! 'She has helped new employees learn their jobs' верно. Добрая и отзывчивая коллега!",
@@ -3045,7 +3045,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "solved", "several", "problems", "at", "work", "together"],
+            words: ["We", "have", "solved", "several", "problems", "at", "work", "together."],
             correctAnswer: "We have solved several problems at work together.",
             correctFeedback: "Great job! 'We have solved several problems at work together' is correct. Nice teamwork!",
             correctFeedbackRu: "Отличная работа! 'We have solved several problems at work together' верно. Хорошая командная работа!",
@@ -3055,7 +3055,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "signed", "a", "deal", "with", "a", "new", "supplier"],
+            words: ["They", "have", "signed", "a", "deal", "with", "a", "new", "supplier."],
             correctAnswer: "They have signed a deal with a new supplier.",
             correctFeedback: "Excellent! 'They have signed a deal with a new supplier' is correct. Good business news!",
             correctFeedbackRu: "Отлично! 'They have signed a deal with a new supplier' верно. Хорошие новости для бизнеса!",
@@ -3065,7 +3065,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "studied", "computer", "skills", "in", "evening", "classes"],
+            words: ["He", "has", "studied", "computer", "skills", "in", "evening", "classes."],
             correctAnswer: "He has studied computer skills in evening classes.",
             correctFeedback: "Perfect! 'He has studied computer skills in evening classes' is correct. Great effort to learn!",
             correctFeedbackRu: "Идеально! 'He has studied computer skills in evening classes' верно. Отличное старание в учёбе!",
@@ -3075,7 +3075,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "changed", "your", "daily", "tasks", "at", "work"],
+            words: ["You", "have", "changed", "your", "daily", "tasks", "at", "work."],
             correctAnswer: "You have changed your daily tasks at work.",
             correctFeedback: "Great! 'You have changed your daily tasks at work' is correct. Nice flexibility!",
             correctFeedbackRu: "Отлично! 'You have changed your daily tasks at work' верно. Хорошая гибкость!",
@@ -3085,7 +3085,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "talked", "to", "colleagues", "in", "other", "countries"],
+            words: ["I", "have", "talked", "to", "colleagues", "in", "other", "countries."],
             correctAnswer: "I have talked to colleagues in other countries.",
             correctFeedback: "Excellent! 'I have talked to colleagues in other countries' is correct. Great international contact!",
             correctFeedbackRu: "Отлично! 'I have talked to colleagues in other countries' верно. Отличный международный контакт!",
@@ -3095,7 +3095,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "started", "a", "new", "project", "at", "her", "job"],
+            words: ["She", "has", "started", "a", "new", "project", "at", "her", "job."],
             correctAnswer: "She has started a new project at her job.",
             correctFeedback: "Perfect! 'She has started a new project at her job' is correct. Exciting new challenge!",
             correctFeedbackRu: "Идеально! 'She has started a new project at her job' верно. Интересная новая задача!",
@@ -3105,7 +3105,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "made", "an", "agreement", "with", "a", "local", "shop"],
+            words: ["We", "have", "made", "an", "agreement", "with", "a", "local", "shop."],
             correctAnswer: "We have made an agreement with a local shop.",
             correctFeedback: "Great job! 'We have made an agreement with a local shop' is correct. Good local partnership!",
             correctFeedbackRu: "Отличная работа! 'We have made an agreement with a local shop' верно. Хорошее партнёрство с местным магазином!",
@@ -3115,7 +3115,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page2'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "improved", "customer", "service", "by", "answering", "emails", "faster"],
+            words: ["They", "have", "improved", "customer", "service", "by", "answering", "emails", "faster."],
             correctAnswer: "They have improved customer service by answering emails faster.",
             correctFeedback: "Excellent! 'They have improved customer service by answering emails faster' is correct. Better and faster service!",
             correctFeedbackRu: "Отлично! 'They have improved customer service by answering emails faster' верно. Более быстрое и качественное обслуживание!",
@@ -3134,7 +3134,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "become", "calmer", "through", "daily", "yoga", "practice"],
+            words: ["I", "have", "become", "calmer", "through", "daily", "yoga", "practice."],
             correctAnswer: "I have become calmer through daily yoga practice.",
             correctFeedback: "Excellent! 'I have become calmer through daily yoga practice' is correct. Beautiful personal growth!",
             correctFeedbackRu: "Отлично! 'I have become calmer through daily yoga practice' верно. Прекрасный личный рост!",
@@ -3144,7 +3144,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "overcome", "her", "fear", "of", "speaking", "in", "public"],
+            words: ["She", "has", "overcome", "her", "fear", "of", "speaking", "in", "public."],
             correctAnswer: "She has overcome her fear of speaking in public.",
             correctFeedback: "Perfect! 'She has overcome her fear of speaking in public' is correct. Inspiring personal triumph!",
             correctFeedbackRu: "Идеально! 'She has overcome her fear of speaking in public' верно. Вдохновляющий личный триумф!",
@@ -3154,7 +3154,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "become", "closer", "to", "our", "family", "members"],
+            words: ["We", "have", "become", "closer", "to", "our", "family", "members."],
             correctAnswer: "We have become closer to our family members.",
             correctFeedback: "Great job! 'We have become closer to our family members' is correct. Wonderful family bonding!",
             correctFeedbackRu: "Отличная работа! 'We have become closer to our family members' верно. Замечательная семейная связь!",
@@ -3164,7 +3164,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "chosen", "to", "own", "fewer", "things", "this", "year"],
+            words: ["They", "have", "chosen", "to", "own", "fewer", "things", "this", "year."],
             correctAnswer: "They have chosen to own fewer things this year.",
             correctFeedback: "Excellent! 'They have chosen to own fewer things this year' is correct. Thoughtful choice!",
             correctFeedbackRu: "Отлично! 'They have chosen to own fewer things this year' верно. Продуманное решение!",
@@ -3174,7 +3174,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "discovered", "a", "passion", "for", "writing", "stories"],
+            words: ["He", "has", "discovered", "a", "passion", "for", "writing", "stories."],
             correctAnswer: "He has discovered a passion for writing stories.",
             correctFeedback: "Perfect! 'He has discovered a passion for writing stories' is correct. Exciting new hobby!",
             correctFeedbackRu: "Идеально! 'He has discovered a passion for writing stories' верно. Интересное новое увлечение!",
@@ -3184,7 +3184,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "become", "stronger", "after", "some", "difficult", "months"],
+            words: ["You", "have", "become", "stronger", "after", "some", "difficult", "months."],
             correctAnswer: "You have become stronger after some difficult months.",
             correctFeedback: "Great! 'You have become stronger after some difficult months' is correct. Powerful personal growth!",
             correctFeedbackRu: "Отлично! 'You have become stronger after some difficult months' верно. Мощный личный рост!",
@@ -3194,7 +3194,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "started", "new", "habits", "to", "protect", "the", "environment"],
+            words: ["I", "have", "started", "new", "habits", "to", "protect", "the", "environment."],
             correctAnswer: "I have started new habits to protect the environment.",
             correctFeedback: "Excellent! 'I have started new habits to protect the environment' is correct. Admirable commitment!",
             correctFeedbackRu: "Отлично! 'I have started new habits to protect the environment' верно. Восхитительная приверженность!",
@@ -3204,7 +3204,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "learned", "to", "solve", "arguments", "more", "calmly"],
+            words: ["She", "has", "learned", "to", "solve", "arguments", "more", "calmly."],
             correctAnswer: "She has learned to solve arguments more calmly.",
             correctFeedback: "Perfect! 'She has learned to solve arguments more calmly' is correct. Valuable life skill!",
             correctFeedbackRu: "Идеально! 'She has learned to solve arguments more calmly' верно. Ценный жизненный навык!",
@@ -3214,7 +3214,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "added", "healthy", "habits", "to", "our", "daily", "routine"],
+            words: ["We", "have", "added", "healthy", "habits", "to", "our", "daily", "routine."],
             correctAnswer: "We have added healthy habits to our daily routine.",
             correctFeedback: "Great job! 'We have added healthy habits to our daily routine' is correct. Excellent health approach!",
             correctFeedbackRu: "Отличная работа! 'We have added healthy habits to our daily routine' верно. Отличный подход к здоровью!",
@@ -3224,7 +3224,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page3'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "changed", "negative", "thoughts", "into", "positive", "ones"],
+            words: ["They", "have", "changed", "negative", "thoughts", "into", "positive", "ones."],
             correctAnswer: "They have changed negative thoughts into positive ones.",
             correctFeedback: "Excellent! 'They have changed negative thoughts into positive ones' is correct. Wonderful mindset change!",
             correctFeedbackRu: "Отлично! 'They have changed negative thoughts into positive ones' верно. Прекрасное изменение мышления!",
@@ -3243,7 +3243,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "written", "a", "few", "songs", "for", "my", "guitar"],
+            words: ["I", "have", "written", "a", "few", "songs", "for", "my", "guitar."],
             correctAnswer: "I have written a few songs for my guitar.",
             correctFeedback: "Excellent! 'I have written a few songs for my guitar' is correct. Nice creative hobby!",
             correctFeedbackRu: "Отлично! 'I have written a few songs for my guitar' верно. Приятное творческое хобби!",
@@ -3253,7 +3253,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "shown", "her", "paintings", "at", "the", "local", "gallery"],
+            words: ["She", "has", "shown", "her", "paintings", "at", "the", "local", "gallery."],
             correctAnswer: "She has shown her paintings at the local gallery.",
             correctFeedback: "Perfect! 'She has shown her paintings at the local gallery' is correct. Outstanding hobby achievement!",
             correctFeedbackRu: "Идеально! 'She has shown her paintings at the local gallery' верно. Отличное достижение в хобби!",
@@ -3263,7 +3263,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "danced", "at", "several", "family", "weddings"],
+            words: ["We", "have", "danced", "at", "several", "family", "weddings."],
             correctAnswer: "We have danced at several family weddings.",
             correctFeedback: "Great job! 'We have danced at several family weddings' is correct. Beautiful family memories!",
             correctFeedbackRu: "Отличная работа! 'We have danced at several family weddings' верно. Прекрасные семейные воспоминания!",
@@ -3273,7 +3273,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "made", "short", "videos", "about", "their", "trips"],
+            words: ["They", "have", "made", "short", "videos", "about", "their", "trips."],
             correctAnswer: "They have made short videos about their trips.",
             correctFeedback: "Excellent! 'They have made short videos about their trips' is correct. Fun way to remember travels!",
             correctFeedbackRu: "Отлично! 'They have made short videos about their trips' верно. Весёлый способ вспомнить путешествия!",
@@ -3283,7 +3283,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "made", "small", "statues", "from", "old", "wood"],
+            words: ["He", "has", "made", "small", "statues", "from", "old", "wood."],
             correctAnswer: "He has made small statues from old wood.",
             correctFeedback: "Perfect! 'He has made small statues from old wood' is correct. Creative and eco-friendly hobby!",
             correctFeedbackRu: "Идеально! 'He has made small statues from old wood' верно. Творческое и экологичное хобби!",
@@ -3293,7 +3293,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "written", "poems", "about", "the", "beauty", "of", "nature"],
+            words: ["You", "have", "written", "poems", "about", "the", "beauty", "of", "nature."],
             correctAnswer: "You have written poems about the beauty of nature.",
             correctFeedback: "Great! 'You have written poems about the beauty of nature' is correct. Lovely connection with nature!",
             correctFeedbackRu: "Отлично! 'You have written poems about the beauty of nature' верно. Прекрасная связь с природой!",
@@ -3303,7 +3303,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "learned", "some", "drawing", "tips", "from", "an", "online", "video"],
+            words: ["I", "have", "learned", "some", "drawing", "tips", "from", "an", "online", "video."],
             correctAnswer: "I have learned some drawing tips from an online video.",
             correctFeedback: "Excellent! 'I have learned some drawing tips from an online video' is correct. Nice new skill!",
             correctFeedbackRu: "Отлично! 'I have learned some drawing tips from an online video' верно. Приятный новый навык!",
@@ -3313,7 +3313,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "directed", "a", "small", "play", "at", "school"],
+            words: ["She", "has", "directed", "a", "small", "play", "at", "school."],
             correctAnswer: "She has directed a small play at school.",
             correctFeedback: "Perfect! 'She has directed a small play at school' is correct. Impressive achievement!",
             correctFeedbackRu: "Идеально! 'She has directed a small play at school' верно. Впечатляющее достижение!",
@@ -3323,7 +3323,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "organized", "a", "small", "festival", "in", "our", "street"],
+            words: ["We", "have", "organized", "a", "small", "festival", "in", "our", "street."],
             correctAnswer: "We have organized a small festival in our street.",
             correctFeedback: "Great job! 'We have organized a small festival in our street' is correct. Wonderful community fun!",
             correctFeedbackRu: "Отличная работа! 'We have organized a small festival in our street' верно. Замечательное веселье для района!",
@@ -3333,7 +3333,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page4'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "recorded", "old", "family", "stories", "on", "video"],
+            words: ["They", "have", "recorded", "old", "family", "stories", "on", "video."],
             correctAnswer: "They have recorded old family stories on video.",
             correctFeedback: "Excellent! 'They have recorded old family stories on video' is correct. Wonderful family memory! You've completed page 4 of Present Perfect Sentence Building!",
             correctFeedbackRu: "Отлично! 'They have recorded old family stories on video' верно. Замечательная семейная память! Вы завершили страницу 4 Present Perfect Sentence Building!",
@@ -3352,7 +3352,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "bought", "a", "new", "phone", "for", "my", "family"],
+            words: ["I", "have", "bought", "a", "new", "phone", "for", "my", "family."],
             correctAnswer: "I have bought a new phone for my family.",
             correctFeedback: "Excellent! 'I have bought a new phone for my family' is correct. Great shopping choice!",
             correctFeedbackRu: "Отлично! 'I have bought a new phone for my family' верно. Отличный выбор покупки!",
@@ -3362,7 +3362,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "set", "up", "a", "smart", "speaker", "in", "her", "kitchen"],
+            words: ["She", "has", "set", "up", "a", "smart", "speaker", "in", "her", "kitchen."],
             correctAnswer: "She has set up a smart speaker in her kitchen.",
             correctFeedback: "Perfect! 'She has set up a smart speaker in her kitchen' is correct. Handy home upgrade!",
             correctFeedbackRu: "Идеально! 'She has set up a smart speaker in her kitchen' верно. Полезное обновление дома!",
@@ -3372,7 +3372,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "found", "a", "safe", "app", "for", "online", "payments"],
+            words: ["We", "have", "found", "a", "safe", "app", "for", "online", "payments."],
             correctAnswer: "We have found a safe app for online payments.",
             correctFeedback: "Great job! 'We have found a safe app for online payments' is correct. Smart and safe choice!",
             correctFeedbackRu: "Отличная работа! 'We have found a safe app for online payments' верно. Умный и безопасный выбор!",
@@ -3382,7 +3382,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "opened", "a", "new", "app", "for", "booking", "taxis"],
+            words: ["They", "have", "opened", "a", "new", "app", "for", "booking", "taxis."],
             correctAnswer: "They have opened a new app for booking taxis.",
             correctFeedback: "Excellent! 'They have opened a new app for booking taxis' is correct. Useful new service!",
             correctFeedbackRu: "Отлично! 'They have opened a new app for booking taxis' верно. Полезный новый сервис!",
@@ -3392,7 +3392,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "made", "a", "video", "lesson", "for", "his", "students"],
+            words: ["He", "has", "made", "a", "video", "lesson", "for", "his", "students."],
             correctAnswer: "He has made a video lesson for his students.",
             correctFeedback: "Perfect! 'He has made a video lesson for his students' is correct. Helpful teaching tool!",
             correctFeedbackRu: "Идеально! 'He has made a video lesson for his students' верно. Полезный учебный инструмент!",
@@ -3402,7 +3402,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "saved", "money", "on", "electricity", "with", "new", "light", "bulbs"],
+            words: ["You", "have", "saved", "money", "on", "electricity", "with", "new", "light", "bulbs."],
             correctAnswer: "You have saved money on electricity with new light bulbs.",
             correctFeedback: "Great! 'You have saved money on electricity with new light bulbs' is correct. Smart money-saving idea!",
             correctFeedbackRu: "Отлично! 'You have saved money on electricity with new light bulbs' верно. Умная идея для экономии денег!",
@@ -3412,7 +3412,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "organized", "my", "photos", "on", "my", "computer"],
+            words: ["I", "have", "organized", "my", "photos", "on", "my", "computer."],
             correctAnswer: "I have organized my photos on my computer.",
             correctFeedback: "Excellent! 'I have organized my photos on my computer' is correct. Efficient and tidy work!",
             correctFeedbackRu: "Отлично! 'I have organized my photos on my computer' верно. Аккуратная и эффективная работа!",
@@ -3422,7 +3422,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "printed", "a", "toy", "for", "her", "little", "brother"],
+            words: ["She", "has", "printed", "a", "toy", "for", "her", "little", "brother."],
             correctAnswer: "She has printed a toy for her little brother.",
             correctFeedback: "Perfect! 'She has printed a toy for her little brother' is correct. Sweet family gift!",
             correctFeedbackRu: "Идеально! 'She has printed a toy for her little brother' верно. Милый подарок для семьи!",
@@ -3432,7 +3432,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "put", "cameras", "outside", "our", "house", "for", "safety"],
+            words: ["We", "have", "put", "cameras", "outside", "our", "house", "for", "safety."],
             correctAnswer: "We have put cameras outside our house for safety.",
             correctFeedback: "Great job! 'We have put cameras outside our house for safety' is correct. Sensible safety choice!",
             correctFeedbackRu: "Отличная работа! 'We have put cameras outside our house for safety' верно. Разумный выбор безопасности!",
@@ -3442,7 +3442,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page5'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "changed", "online", "learning", "with", "a", "helpful", "app"],
+            words: ["They", "have", "changed", "online", "learning", "with", "a", "helpful", "app."],
             correctAnswer: "They have changed online learning with a helpful app.",
             correctFeedback: "Excellent! 'They have changed online learning with a helpful app' is correct. Useful new tool for students!",
             correctFeedbackRu: "Отлично! 'They have changed online learning with a helpful app' верно. Полезный новый инструмент для студентов!",
@@ -3461,7 +3461,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "helped", "at", "the", "food", "bank", "every", "weekend"],
+            words: ["I", "have", "helped", "at", "the", "food", "bank", "every", "weekend."],
             correctAnswer: "I have helped at the food bank every weekend.",
             correctFeedback: "Excellent! 'I have helped at the food bank every weekend' is correct. Kind community service!",
             correctFeedbackRu: "Отлично! 'I have helped at the food bank every weekend' верно. Доброе служение сообществу!",
@@ -3471,7 +3471,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "organized", "a", "few", "events", "for", "local", "charities"],
+            words: ["She", "has", "organized", "a", "few", "events", "for", "local", "charities."],
             correctAnswer: "She has organized a few events for local charities.",
             correctFeedback: "Perfect! 'She has organized a few events for local charities' is correct. Inspiring leadership!",
             correctFeedbackRu: "Идеально! 'She has organized a few events for local charities' верно. Вдохновляющее лидерство!",
@@ -3481,7 +3481,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "started", "a", "small", "club", "for", "young", "people"],
+            words: ["We", "have", "started", "a", "small", "club", "for", "young", "people."],
             correctAnswer: "We have started a small club for young people.",
             correctFeedback: "Great job! 'We have started a small club for young people' is correct. Wonderful youth support!",
             correctFeedbackRu: "Отличная работа! 'We have started a small club for young people' верно. Замечательная поддержка молодёжи!",
@@ -3491,7 +3491,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "given", "free", "meals", "to", "elderly", "neighbors"],
+            words: ["They", "have", "given", "free", "meals", "to", "elderly", "neighbors."],
             correctAnswer: "They have given free meals to elderly neighbors.",
             correctFeedback: "Excellent! 'They have given free meals to elderly neighbors' is correct. Caring support for neighbors!",
             correctFeedbackRu: "Отлично! 'They have given free meals to elderly neighbors' верно. Заботливая поддержка соседей!",
@@ -3501,7 +3501,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "taught", "reading", "classes", "at", "the", "local", "library"],
+            words: ["He", "has", "taught", "reading", "classes", "at", "the", "local", "library."],
             correctAnswer: "He has taught reading classes at the local library.",
             correctFeedback: "Perfect! 'He has taught reading classes at the local library' is correct. Helpful teaching work!",
             correctFeedbackRu: "Идеально! 'He has taught reading classes at the local library' верно. Полезная преподавательская работа!",
@@ -3511,7 +3511,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "organized", "help", "for", "families", "after", "the", "storm"],
+            words: ["You", "have", "organized", "help", "for", "families", "after", "the", "storm."],
             correctAnswer: "You have organized help for families after the storm.",
             correctFeedback: "Great! 'You have organized help for families after the storm' is correct. Important emergency support!",
             correctFeedbackRu: "Отлично! 'You have organized help for families after the storm' верно. Важная помощь в чрезвычайной ситуации!",
@@ -3521,7 +3521,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "asked", "the", "city", "for", "cleaner", "parks"],
+            words: ["I", "have", "asked", "the", "city", "for", "cleaner", "parks."],
             correctAnswer: "I have asked the city for cleaner parks.",
             correctFeedback: "Excellent! 'I have asked the city for cleaner parks' is correct. Great local action!",
             correctFeedbackRu: "Отлично! 'I have asked the city for cleaner parks' верно. Отличное местное действие!",
@@ -3531,7 +3531,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "supported", "families", "through", "difficult", "times"],
+            words: ["She", "has", "supported", "families", "through", "difficult", "times."],
             correctAnswer: "She has supported families through difficult times.",
             correctFeedback: "Perfect! 'She has supported families through difficult times' is correct. Compassionate support!",
             correctFeedbackRu: "Идеально! 'She has supported families through difficult times' верно. Сострадательная поддержка!",
@@ -3541,7 +3541,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "built", "a", "new", "playground", "for", "the", "children"],
+            words: ["We", "have", "built", "a", "new", "playground", "for", "the", "children."],
             correctAnswer: "We have built a new playground for the children.",
             correctFeedback: "Great job! 'We have built a new playground for the children' is correct. Wonderful community project!",
             correctFeedbackRu: "Отличная работа! 'We have built a new playground for the children' верно. Замечательный проект для района!",
@@ -3551,7 +3551,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page6'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "started", "a", "garden", "in", "our", "neighborhood"],
+            words: ["They", "have", "started", "a", "garden", "in", "our", "neighborhood."],
             correctAnswer: "They have started a garden in our neighborhood.",
             correctFeedback: "Excellent! 'They have started a garden in our neighborhood' is correct. Nice green project!",
             correctFeedbackRu: "Отлично! 'They have started a garden in our neighborhood' верно. Приятный зелёный проект!",
@@ -3570,7 +3570,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "gone", "to", "the", "gym", "three", "times", "this", "week"],
+            words: ["I", "have", "gone", "to", "the", "gym", "three", "times", "this", "week."],
             correctAnswer: "I have gone to the gym three times this week.",
             correctFeedback: "Excellent! 'I have gone to the gym three times this week' is correct. Consistent fitness habit!",
             correctFeedbackRu: "Отлично! 'I have gone to the gym three times this week' верно. Последовательная привычка к фитнесу!",
@@ -3580,7 +3580,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "run", "in", "races", "in", "two", "different", "cities"],
+            words: ["She", "has", "run", "in", "races", "in", "two", "different", "cities."],
             correctAnswer: "She has run in races in two different cities.",
             correctFeedback: "Perfect! 'She has run in races in two different cities' is correct. Great running achievement!",
             correctFeedbackRu: "Идеально! 'She has run in races in two different cities' верно. Отличное беговое достижение!",
@@ -3590,7 +3590,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "practiced", "yoga", "together", "every", "morning", "this", "month"],
+            words: ["We", "have", "practiced", "yoga", "together", "every", "morning", "this", "month."],
             correctAnswer: "We have practiced yoga together every morning this month.",
             correctFeedback: "Great job! 'We have practiced yoga together every morning this month' is correct. Nice shared habit!",
             correctFeedbackRu: "Отличная работа! 'We have practiced yoga together every morning this month' верно. Приятная общая привычка!",
@@ -3600,7 +3600,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "stopped", "eating", "fast", "food", "this", "year"],
+            words: ["They", "have", "stopped", "eating", "fast", "food", "this", "year."],
             correctAnswer: "They have stopped eating fast food this year.",
             correctFeedback: "Excellent! 'They have stopped eating fast food this year' is correct. Healthy food choice!",
             correctFeedbackRu: "Отлично! 'They have stopped eating fast food this year' верно. Здоровый выбор питания!",
@@ -3610,7 +3610,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "felt", "better", "after", "talking", "to", "a", "doctor"],
+            words: ["He", "has", "felt", "better", "after", "talking", "to", "a", "doctor."],
             correctAnswer: "He has felt better after talking to a doctor.",
             correctFeedback: "Perfect! 'He has felt better after talking to a doctor' is correct. Great step for his health!",
             correctFeedbackRu: "Идеально! 'He has felt better after talking to a doctor' верно. Отличный шаг для здоровья!",
@@ -3620,7 +3620,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "found", "more", "free", "time", "for", "your", "family"],
+            words: ["You", "have", "found", "more", "free", "time", "for", "your", "family."],
             correctAnswer: "You have found more free time for your family.",
             correctFeedback: "Great! 'You have found more free time for your family' is correct. Wise use of time!",
             correctFeedbackRu: "Отлично! 'You have found more free time for your family' верно. Мудрое использование времени!",
@@ -3630,7 +3630,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "felt", "less", "stressed", "this", "semester"],
+            words: ["I", "have", "felt", "less", "stressed", "this", "semester."],
             correctAnswer: "I have felt less stressed this semester.",
             correctFeedback: "Excellent! 'I have felt less stressed this semester' is correct. Effective stress management!",
             correctFeedbackRu: "Отлично! 'I have felt less stressed this semester' верно. Эффективное управление стрессом!",
@@ -3640,7 +3640,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "recovered", "well", "after", "her", "knee", "injury"],
+            words: ["She", "has", "recovered", "well", "after", "her", "knee", "injury."],
             correctAnswer: "She has recovered well after her knee injury.",
             correctFeedback: "Perfect! 'She has recovered well after her knee injury' is correct. Inspiring recovery!",
             correctFeedbackRu: "Идеально! 'She has recovered well after her knee injury' верно. Вдохновляющее выздоровление!",
@@ -3650,7 +3650,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "started", "going", "to", "bed", "earlier", "recently"],
+            words: ["We", "have", "started", "going", "to", "bed", "earlier", "recently."],
             correctAnswer: "We have started going to bed earlier recently.",
             correctFeedback: "Great job! 'We have started going to bed earlier recently' is correct. Important healthy habit!",
             correctFeedbackRu: "Отличная работа! 'We have started going to bed earlier recently' верно. Важная здоровая привычка!",
@@ -3660,7 +3660,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page7'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "added", "short", "walks", "to", "their", "work", "day"],
+            words: ["They", "have", "added", "short", "walks", "to", "their", "work", "day."],
             correctAnswer: "They have added short walks to their work day.",
             correctFeedback: "Excellent! 'They have added short walks to their work day' is correct. Healthy new habit! You've completed page 7 of Present Perfect Sentence Building!",
             correctFeedbackRu: "Отлично! 'They have added short walks to their work day' верно. Здоровая новая привычка! Вы завершили страницу 7 Present Perfect Sentence Building!",
@@ -3679,7 +3679,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "planted", "trees", "in", "our", "local", "park"],
+            words: ["I", "have", "planted", "trees", "in", "our", "local", "park."],
             correctAnswer: "I have planted trees in our local park.",
             correctFeedback: "Excellent! 'I have planted trees in our local park' is correct. Nice contribution to nature!",
             correctFeedbackRu: "Отлично! 'I have planted trees in our local park' верно. Приятный вклад в природу!",
@@ -3689,7 +3689,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "put", "solar", "panels", "on", "her", "roof"],
+            words: ["She", "has", "put", "solar", "panels", "on", "her", "roof."],
             correctAnswer: "She has put solar panels on her roof.",
             correctFeedback: "Perfect! 'She has put solar panels on her roof' is correct. Smart energy choice!",
             correctFeedbackRu: "Идеально! 'She has put solar panels on her roof' верно. Умный выбор энергии!",
@@ -3699,7 +3699,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "stopped", "using", "plastic", "bags", "at", "the", "office"],
+            words: ["We", "have", "stopped", "using", "plastic", "bags", "at", "the", "office."],
             correctAnswer: "We have stopped using plastic bags at the office.",
             correctFeedback: "Great job! 'We have stopped using plastic bags at the office' is correct. Good workplace habit!",
             correctFeedbackRu: "Отличная работа! 'We have stopped using plastic bags at the office' верно. Хорошая привычка на работе!",
@@ -3709,7 +3709,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "started", "recycling", "rules", "in", "their", "restaurant"],
+            words: ["They", "have", "started", "recycling", "rules", "in", "their", "restaurant."],
             correctAnswer: "They have started recycling rules in their restaurant.",
             correctFeedback: "Excellent! 'They have started recycling rules in their restaurant' is correct. Responsible business choice!",
             correctFeedbackRu: "Отлично! 'They have started recycling rules in their restaurant' верно. Ответственный выбор для бизнеса!",
@@ -3719,7 +3719,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "cleaned", "the", "river", "near", "his", "town"],
+            words: ["He", "has", "cleaned", "the", "river", "near", "his", "town."],
             correctAnswer: "He has cleaned the river near his town.",
             correctFeedback: "Perfect! 'He has cleaned the river near his town' is correct. Great local action!",
             correctFeedbackRu: "Идеально! 'He has cleaned the river near his town' верно. Отличное местное действие!",
@@ -3729,7 +3729,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "ridden", "your", "bike", "to", "work", "this", "week"],
+            words: ["You", "have", "ridden", "your", "bike", "to", "work", "this", "week."],
             correctAnswer: "You have ridden your bike to work this week.",
             correctFeedback: "Great! 'You have ridden your bike to work this week' is correct. Healthy and green choice!",
             correctFeedbackRu: "Отлично! 'You have ridden your bike to work this week' верно. Здоровый и экологичный выбор!",
@@ -3739,7 +3739,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "used", "less", "plastic", "this", "month"],
+            words: ["I", "have", "used", "less", "plastic", "this", "month."],
             correctAnswer: "I have used less plastic this month.",
             correctFeedback: "Excellent! 'I have used less plastic this month' is correct. Simple everyday action!",
             correctFeedbackRu: "Отлично! 'I have used less plastic this month' верно. Простое повседневное действие!",
@@ -3749,7 +3749,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "taught", "children", "about", "keeping", "the", "beach", "clean"],
+            words: ["She", "has", "taught", "children", "about", "keeping", "the", "beach", "clean."],
             correctAnswer: "She has taught children about keeping the beach clean.",
             correctFeedback: "Perfect! 'She has taught children about keeping the beach clean' is correct. Great awareness building!",
             correctFeedbackRu: "Идеально! 'She has taught children about keeping the beach clean' верно. Отличное повышение осведомлённости!",
@@ -3759,7 +3759,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "organized", "cleanup", "days", "at", "the", "beach"],
+            words: ["We", "have", "organized", "cleanup", "days", "at", "the", "beach."],
             correctAnswer: "We have organized cleanup days at the beach.",
             correctFeedback: "Great job! 'We have organized cleanup days at the beach' is correct. Direct environmental action!",
             correctFeedbackRu: "Отличная работа! 'We have organized cleanup days at the beach' верно. Прямое экологическое действие!",
@@ -3769,7 +3769,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page8'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "grown", "vegetables", "without", "chemicals", "on", "their", "farm"],
+            words: ["They", "have", "grown", "vegetables", "without", "chemicals", "on", "their", "farm."],
             correctAnswer: "They have grown vegetables without chemicals on their farm.",
             correctFeedback: "Excellent! 'They have grown vegetables without chemicals on their farm' is correct. Healthy farming choice!",
             correctFeedbackRu: "Отлично! 'They have grown vegetables without chemicals on their farm' верно. Здоровый выбор для фермы!",
@@ -3788,7 +3788,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "hosted", "foreign", "students", "at", "my", "house"],
+            words: ["I", "have", "hosted", "foreign", "students", "at", "my", "house."],
             correctAnswer: "I have hosted foreign students at my house.",
             correctFeedback: "Excellent! 'I have hosted foreign students at my house' is correct. Great hospitality!",
             correctFeedbackRu: "Отлично! 'I have hosted foreign students at my house' верно. Отличное гостеприимство!",
@@ -3798,7 +3798,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "translated", "a", "book", "into", "two", "languages"],
+            words: ["She", "has", "translated", "a", "book", "into", "two", "languages."],
             correctAnswer: "She has translated a book into two languages.",
             correctFeedback: "Perfect! 'She has translated a book into two languages' is correct. Impressive language skill!",
             correctFeedbackRu: "Идеально! 'She has translated a book into two languages' верно. Впечатляющий языковой навык!",
@@ -3808,7 +3808,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "celebrated", "different", "festivals", "together", "this", "year"],
+            words: ["We", "have", "celebrated", "different", "festivals", "together", "this", "year."],
             correctAnswer: "We have celebrated different festivals together this year.",
             correctFeedback: "Great job! 'We have celebrated different festivals together this year' is correct. Beautiful shared moments!",
             correctFeedbackRu: "Отличная работа! 'We have celebrated different festivals together this year' верно. Прекрасные общие моменты!",
@@ -3818,7 +3818,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "become", "friends", "with", "our", "town", "abroad"],
+            words: ["They", "have", "become", "friends", "with", "our", "town", "abroad."],
             correctAnswer: "They have become friends with our town abroad.",
             correctFeedback: "Excellent! 'They have become friends with our town abroad' is correct. Nice international friendship!",
             correctFeedbackRu: "Отлично! 'They have become friends with our town abroad' верно. Приятная международная дружба!",
@@ -3828,7 +3828,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "taken", "photos", "of", "old", "traditions", "in", "his", "village"],
+            words: ["He", "has", "taken", "photos", "of", "old", "traditions", "in", "his", "village."],
             correctAnswer: "He has taken photos of old traditions in his village.",
             correctFeedback: "Perfect! 'He has taken photos of old traditions in his village' is correct. Wonderful way to remember the past!",
             correctFeedbackRu: "Идеально! 'He has taken photos of old traditions in his village' верно. Прекрасный способ помнить прошлое!",
@@ -3838,7 +3838,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "made", "friends", "with", "people", "from", "other", "countries"],
+            words: ["You", "have", "made", "friends", "with", "people", "from", "other", "countries."],
             correctAnswer: "You have made friends with people from other countries.",
             correctFeedback: "Great! 'You have made friends with people from other countries' is correct. Great new friendships!",
             correctFeedbackRu: "Отлично! 'You have made friends with people from other countries' верно. Отличные новые дружеские связи!",
@@ -3848,7 +3848,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "taken", "part", "in", "a", "language", "exchange", "abroad"],
+            words: ["I", "have", "taken", "part", "in", "a", "language", "exchange", "abroad."],
             correctAnswer: "I have taken part in a language exchange abroad.",
             correctFeedback: "Excellent! 'I have taken part in a language exchange abroad' is correct. Great way to learn!",
             correctFeedbackRu: "Отлично! 'I have taken part in a language exchange abroad' верно. Отличный способ учиться!",
@@ -3858,7 +3858,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "organized", "talks", "between", "different", "groups", "regularly"],
+            words: ["She", "has", "organized", "talks", "between", "different", "groups", "regularly."],
             correctAnswer: "She has organized talks between different groups regularly.",
             correctFeedback: "Perfect! 'She has organized talks between different groups regularly' is correct. Helpful bridge-building work!",
             correctFeedbackRu: "Идеально! 'She has organized talks between different groups regularly' верно. Полезная работа по объединению людей!",
@@ -3868,7 +3868,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "shared", "family", "recipes", "with", "friends", "abroad"],
+            words: ["We", "have", "shared", "family", "recipes", "with", "friends", "abroad."],
             correctAnswer: "We have shared family recipes with friends abroad.",
             correctFeedback: "Great job! 'We have shared family recipes with friends abroad' is correct. Nice food exchange!",
             correctFeedbackRu: "Отличная работа! 'We have shared family recipes with friends abroad' верно. Приятный обмен рецептами!",
@@ -3878,7 +3878,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page9'] 
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "written", "down", "stories", "from", "their", "grandparents"],
+            words: ["They", "have", "written", "down", "stories", "from", "their", "grandparents."],
             correctAnswer: "They have written down stories from their grandparents.",
             correctFeedback: "Excellent! 'They have written down stories from their grandparents' is correct. Wonderful family memory!",
             correctFeedbackRu: "Отлично! 'They have written down stories from their grandparents' верно. Замечательная семейная память!",
@@ -3897,7 +3897,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "helped", "many", "friends", "during", "my", "life"],
+            words: ["I", "have", "helped", "many", "friends", "during", "my", "life."],
             correctAnswer: "I have helped many friends during my life.",
             correctFeedback: "Excellent! 'I have helped many friends during my life' is correct. Kind and caring person!",
             correctFeedbackRu: "Отлично! 'I have helped many friends during my life' верно. Добрый и заботливый человек!",
@@ -3907,7 +3907,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "made", "big", "changes", "at", "her", "school"],
+            words: ["She", "has", "made", "big", "changes", "at", "her", "school."],
             correctAnswer: "She has made big changes at her school.",
             correctFeedback: "Perfect! 'She has made big changes at her school' is correct. Impressive achievement!",
             correctFeedbackRu: "Идеально! 'She has made big changes at her school' верно. Впечатляющее достижение!",
@@ -3917,7 +3917,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "brought", "two", "families", "closer", "together"],
+            words: ["We", "have", "brought", "two", "families", "closer", "together."],
             correctAnswer: "We have brought two families closer together.",
             correctFeedback: "Great job! 'We have brought two families closer together' is correct. Wonderful family work!",
             correctFeedbackRu: "Отличная работа! 'We have brought two families closer together' верно. Замечательная семейная работа!",
@@ -3927,7 +3927,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "helped", "younger", "students", "with", "their", "homework"],
+            words: ["They", "have", "helped", "younger", "students", "with", "their", "homework."],
             correctAnswer: "They have helped younger students with their homework.",
             correctFeedback: "Excellent! 'They have helped younger students with their homework' is correct. Kind support for students!",
             correctFeedbackRu: "Отлично! 'They have helped younger students with their homework' верно. Добрая поддержка для студентов!",
@@ -3937,7 +3937,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["He", "has", "given", "his", "time", "to", "help", "his", "neighbors"],
+            words: ["He", "has", "given", "his", "time", "to", "help", "his", "neighbors."],
             correctAnswer: "He has given his time to help his neighbors.",
             correctFeedback: "Perfect! 'He has given his time to help his neighbors' is correct. Noble and kind action!",
             correctFeedbackRu: "Идеально! 'He has given his time to help his neighbors' верно. Благородное и доброе действие!",
@@ -3947,7 +3947,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["You", "have", "left", "a", "good", "impression", "everywhere", "you've", "been"],
+            words: ["You", "have", "left", "a", "good", "impression", "everywhere", "you've", "been."],
             correctAnswer: "You have left a good impression everywhere you've been.",
             correctFeedback: "Great! 'You have left a good impression everywhere you've been' is correct. Beautiful impact on people!",
             correctFeedbackRu: "Отлично! 'You have left a good impression everywhere you've been' верно. Прекрасное влияние на людей!",
@@ -3957,7 +3957,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["I", "have", "shared", "my", "knowledge", "with", "my", "team"],
+            words: ["I", "have", "shared", "my", "knowledge", "with", "my", "team."],
             correctAnswer: "I have shared my knowledge with my team.",
             correctFeedback: "Excellent! 'I have shared my knowledge with my team' is correct. Helpful team spirit!",
             correctFeedbackRu: "Отлично! 'I have shared my knowledge with my team' верно. Полезный командный дух!",
@@ -3967,7 +3967,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["She", "has", "given", "hope", "to", "people", "in", "hard", "times"],
+            words: ["She", "has", "given", "hope", "to", "people", "in", "hard", "times."],
             correctAnswer: "She has given hope to people in hard times.",
             correctFeedback: "Perfect! 'She has given hope to people in hard times' is correct. Warm and kind inspiration!",
             correctFeedbackRu: "Идеально! 'She has given hope to people in hard times' верно. Тёплое и доброе вдохновение!",
@@ -3977,7 +3977,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["We", "have", "shown", "that", "teamwork", "is", "possible", "together"],
+            words: ["We", "have", "shown", "that", "teamwork", "is", "possible", "together."],
             correctAnswer: "We have shown that teamwork is possible together.",
             correctFeedback: "Great job! 'We have shown that teamwork is possible together' is correct. Wonderful proof of teamwork!",
             correctFeedbackRu: "Отличная работа! 'We have shown that teamwork is possible together' верно. Прекрасное доказательство командной работы!",
@@ -3987,7 +3987,7 @@ window.grammarExercises['tenses']['present-perfect-basic-usage-sentence-page10']
         {
             question: "Form a correct Present Perfect sentence using these words:",
             questionRu: "Составьте правильное предложение в Present Perfect, используя эти слова:",
-            words: ["They", "have", "changed", "their", "street", "through", "small", "daily", "actions"],
+            words: ["They", "have", "changed", "their", "street", "through", "small", "daily", "actions."],
             correctAnswer: "They have changed their street through small daily actions.",
             correctFeedback: "Excellent! 'They have changed their street through small daily actions' is correct. Nice everyday impact! You've completed all 10 pages of Present Perfect Sentence Building!",
             correctFeedbackRu: "Отлично! 'They have changed their street through small daily actions' верно. Приятное повседневное влияние! Вы завершили все 10 страниц Present Perfect Sentence Building!",

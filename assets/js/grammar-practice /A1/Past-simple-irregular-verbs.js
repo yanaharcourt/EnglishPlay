@@ -2898,7 +2898,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["yesterday", "I", "went", "to", "the", "library"],
+            words: ["yesterday.", "I", "went", "to", "the", "library"],
             correctAnswer: "I went to the library yesterday.",
             correctFeedback: "Perfect! 'I went to the library yesterday' is correct. Great use of 'went'!",
             correctFeedbackRu: "Отлично! 'I went to the library yesterday' верно. Прекрасное использование 'went'!",
@@ -2908,7 +2908,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "choir", "sang", "beautifully", "at", "the", "concert"],
+            words: ["the", "choir", "sang", "beautifully", "at", "the", "concert."],
             correctAnswer: "The choir sang beautifully at the concert.",
             correctFeedback: "Excellent! 'The choir sang beautifully at the concert' is correct. Perfect past tense usage!",
             correctFeedbackRu: "Отлично! 'The choir sang beautifully at the concert' верно. Идеальное использование прошедшего времени!",
@@ -2918,7 +2918,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "saw", "a", "rainbow", "after", "the", "storm"],
+            words: ["we", "saw", "a", "rainbow", "after", "the", "storm."],
             correctAnswer: "We saw a rainbow after the storm.",
             correctFeedback: "Great! 'We saw a rainbow after the storm' is correct. Beautiful imagery!",
             correctFeedbackRu: "Отлично! 'We saw a rainbow after the storm' верно. Красивая картинка!",
@@ -2928,7 +2928,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "did", "her", "best", "on", "the", "exam"],
+            words: ["she", "did", "her", "best", "on", "the", "exam."],
             correctAnswer: "She did her best on the exam.",
             correctFeedback: "Perfect! 'She did her best on the exam' is correct. Great effort description!",
             correctFeedbackRu: "Отлично! 'She did her best on the exam' верно. Отличное описание усилий!",
@@ -2938,7 +2938,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "had", "a", "wonderful", "vacation", "in", "Spain"],
+            words: ["they", "had", "a", "wonderful", "vacation", "in", "Spain."],
             correctAnswer: "They had a wonderful vacation in Spain.",
             correctFeedback: "Excellent! 'They had a wonderful vacation in Spain' is correct. Sounds amazing!",
             correctFeedbackRu: "Отлично! 'They had a wonderful vacation in Spain' верно. Звучит потрясающе!",
@@ -2948,7 +2948,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "put", "his", "jacket", "on", "the", "chair"],
+            words: ["he", "put", "his", "jacket", "on", "the", "chair."],
             correctAnswer: "He put his jacket on the chair.",
             correctFeedback: "Great! 'He put his jacket on the chair' is correct. Clear action!",
             correctFeedbackRu: "Отлично! 'He put his jacket on the chair' верно. Четкое действие!",
@@ -2958,7 +2958,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "grandmother", "told", "us", "fascinating", "stories"],
+            words: ["my", "grandmother", "told", "us", "fascinating", "stories."],
             correctAnswer: "My grandmother told us fascinating stories.",
             correctFeedback: "Perfect! 'My grandmother told us fascinating stories' is correct. How lovely!",
             correctFeedbackRu: "Отлично! 'My grandmother told us fascinating stories' верно. Как мило!",
@@ -2968,7 +2968,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "students", "learnt", "Portuguese", "last", "semester"],
+            words: ["the", "students", "learnt", "Portuguese", "last", "semester."],
             correctAnswer: "The students learnt Portuguese last semester.",
             correctFeedback: "Excellent! 'The students learnt Portuguese last semester' is correct. Great language learning!",
             correctFeedbackRu: "Отлично! 'The students learnt Portuguese last semester' верно. Отличное изучение языка!",
@@ -2978,7 +2978,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["last", "weekend", "we", "rode", "bikes", "in", "the", "park"],
+            words: ["last", "weekend", "we", "rode", "bikes", "in", "the", "park."],
             correctAnswer: "Last weekend we rode bikes in the park.",
             correctFeedback: "Great! 'Last weekend we rode bikes in the park' is correct. Fun activity!",
             correctFeedbackRu: "Отлично! 'Last weekend we rode bikes in the park' верно. Веселая активность!",
@@ -2988,7 +2988,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "wrote", "a", "thank", "you", "note", "yesterday"],
+            words: ["she", "wrote", "a", "thank", "you", "note", "yesterday."],
             correctAnswer: "She wrote a thank you note yesterday.",
             correctFeedback: "Perfect! 'She wrote a thank you note yesterday' is correct. Very thoughtful!",
             correctFeedbackRu: "Отлично! 'She wrote a thank you note yesterday' верно. Очень внимательно!",
@@ -3007,7 +3007,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "marathon", "runners", "ran", "for", "hours"],
+            words: ["the", "marathon", "runners", "ran", "for", "hours."],
             correctAnswer: "The marathon runners ran for hours.",
             correctFeedback: "Perfect! 'The marathon runners ran for hours' is correct. What endurance!",
             correctFeedbackRu: "Отлично! 'The marathon runners ran for hours' верно. Какая выносливость!",
@@ -3017,7 +3017,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "dancer", "leapt", "gracefully", "across", "the", "stage"],
+            words: ["the", "dancer", "leapt", "gracefully", "across", "the", "stage."],
             correctAnswer: "The dancer leapt gracefully across the stage.",
             correctFeedback: "Excellent! 'The dancer leapt gracefully across the stage' is correct. Beautiful movement!",
             correctFeedbackRu: "Отлично! 'The dancer leapt gracefully across the stage' верно. Красивое движение!",
@@ -3027,7 +3027,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["unexpected", "visitors", "came", "to", "our", "house"],
+            words: ["unexpected", "visitors", "came", "to", "our", "house."],
             correctAnswer: "Unexpected visitors came to our house.",
             correctFeedback: "Great! 'Unexpected visitors came to our house' is correct. What a surprise!",
             correctFeedbackRu: "Отлично! 'Unexpected visitors came to our house' верно. Какой сюрприз!",
@@ -3037,7 +3037,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "threw", "the", "frisbee", "to", "his", "dog"],
+            words: ["he", "threw", "the", "frisbee", "to", "his", "dog."],
             correctAnswer: "He threw the frisbee to his dog.",
             correctFeedback: "Perfect! 'He threw the frisbee to his dog' is correct. Fun playtime!",
             correctFeedbackRu: "Отлично! 'He threw the frisbee to his dog' верно. Веселая игра!",
@@ -3047,7 +3047,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "museum", "shut", "its", "doors", "at", "five"],
+            words: ["the", "museum", "shut", "its", "doors", "at", "five."],
             correctAnswer: "The museum shut its doors at five.",
             correctFeedback: "Excellent! 'The museum shut its doors at five' is correct. Closing time!",
             correctFeedbackRu: "Отлично! 'The museum shut its doors at five' верно. Время закрытия!",
@@ -3057,7 +3057,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "sat", "by", "the", "fireplace", "all", "evening"],
+            words: ["we", "sat", "by", "the", "fireplace", "all", "evening."],
             correctAnswer: "We sat by the fireplace all evening.",
             correctFeedback: "Great! 'We sat by the fireplace all evening' is correct. So cozy!",
             correctFeedbackRu: "Отлично! 'We sat by the fireplace all evening' верно. Так уютно!",
@@ -3067,7 +3067,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "got", "promoted", "at", "work", "yesterday"],
+            words: ["she", "got", "promoted", "at", "work", "yesterday."],
             correctAnswer: "She got promoted at work yesterday.",
             correctFeedback: "Perfect! 'She got promoted at work yesterday' is correct. Congratulations to her!",
             correctFeedbackRu: "Отлично! 'She got promoted at work yesterday' верно. Поздравляем ее!",
@@ -3077,7 +3077,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "lake", "froze", "completely", "last", "winter"],
+            words: ["the", "lake", "froze", "completely", "last", "winter."],
             correctAnswer: "The lake froze completely last winter.",
             correctFeedback: "Excellent! 'The lake froze completely last winter' is correct. That was cold!",
             correctFeedbackRu: "Отлично! 'The lake froze completely last winter' верно. Было холодно!",
@@ -3087,7 +3087,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "baby", "brother", "slept", "through", "the", "night"],
+            words: ["my", "baby", "brother", "slept", "through", "the", "night."],
             correctAnswer: "My baby brother slept through the night.",
             correctFeedback: "Great! 'My baby brother slept through the night' is correct. What a relief!",
             correctFeedbackRu: "Отлично! 'My baby brother slept through the night' верно. Какое облегчение!",
@@ -3097,7 +3097,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "woke", "up", "feeling", "refreshed", "this", "morning"],
+            words: ["I", "woke", "up", "feeling", "refreshed", "this", "morning."],
             correctAnswer: "I woke up feeling refreshed this morning.",
             correctFeedback: "Perfect! 'I woke up feeling refreshed this morning' is correct. Great start to the day!",
             correctFeedbackRu: "Отлично! 'I woke up feeling refreshed this morning' верно. Отличное начало дня!",
@@ -3116,7 +3116,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "thought", "about", "my", "future", "career", "goals"],
+            words: ["I", "thought", "about", "my", "future", "career", "goals."],
             correctAnswer: "I thought about my future career goals.",
             correctFeedback: "Perfect! 'I thought about my future career goals' is correct. Important reflection!",
             correctFeedbackRu: "Отлично! 'I thought about my future career goals' верно. Важные размышления!",
@@ -3126,7 +3126,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "children", "understood", "the", "lesson", "perfectly"],
+            words: ["the", "children", "understood", "the", "lesson", "perfectly."],
             correctAnswer: "The children understood the lesson perfectly.",
             correctFeedback: "Excellent! 'The children understood the lesson perfectly' is correct. Great learning!",
             correctFeedbackRu: "Отлично! 'The children understood the lesson perfectly' верно. Отличное обучение!",
@@ -3136,7 +3136,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "told", "his", "friends", "about", "the", "adventure"],
+            words: ["he", "told", "his", "friends", "about", "the", "adventure."],
             correctAnswer: "He told his friends about the adventure.",
             correctFeedback: "Great! 'He told his friends about the adventure' is correct. Exciting story sharing!",
             correctFeedbackRu: "Отлично! 'He told his friends about the adventure' верно. Захватывающий рассказ!",
@@ -3146,7 +3146,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "heard", "wonderful", "music", "from", "the", "street"],
+            words: ["we", "heard", "wonderful", "music", "from", "the", "street."],
             correctAnswer: "We heard wonderful music from the street.",
             correctFeedback: "Perfect! 'We heard wonderful music from the street' is correct. How delightful!",
             correctFeedbackRu: "Отлично! 'We heard wonderful music from the street' верно. Как восхитительно!",
@@ -3156,7 +3156,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "gave", "excellent", "advice", "to", "her", "colleague"],
+            words: ["she", "gave", "excellent", "advice", "to", "her", "colleague."],
             correctAnswer: "She gave excellent advice to her colleague.",
             correctFeedback: "Excellent! 'She gave excellent advice to her colleague' is correct. Very helpful!",
             correctFeedbackRu: "Отлично! 'She gave excellent advice to her colleague' верно. Очень полезно!",
@@ -3166,7 +3166,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "knew", "the", "secret", "all", "along"],
+            words: ["they", "knew", "the", "secret", "all", "along."],
             correctAnswer: "They knew the secret all along.",
             correctFeedback: "Great! 'They knew the secret all along' is correct. Mystery revealed!",
             correctFeedbackRu: "Отлично! 'They knew the secret all along' верно. Тайна раскрыта!",
@@ -3176,7 +3176,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "sister", "read", "three", "books", "last", "month"],
+            words: ["my", "sister", "read", "three", "books", "last", "month."],
             correctAnswer: "My sister read three books last month.",
             correctFeedback: "Perfect! 'My sister read three books last month' is correct. Impressive reading!",
             correctFeedbackRu: "Отлично! 'My sister read three books last month' верно. Впечатляющее чтение!",
@@ -3186,7 +3186,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "forgot", "to", "send", "the", "important", "email"],
+            words: ["he", "forgot", "to", "send", "the", "important", "email."],
             correctAnswer: "He forgot to send the important email.",
             correctFeedback: "Excellent! 'He forgot to send the important email' is correct. Oops, happens to everyone!",
             correctFeedbackRu: "Отлично! 'He forgot to send the important email' верно. Упс, со всеми бывает!",
@@ -3196,7 +3196,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "made", "a", "difficult", "decision", "together"],
+            words: ["we", "made", "a", "difficult", "decision", "together."],
             correctAnswer: "We made a difficult decision together.",
             correctFeedback: "Great! 'We made a difficult decision together' is correct. Teamwork is important!",
             correctFeedbackRu: "Отлично! 'We made a difficult decision together' верно. Командная работа важна!",
@@ -3206,7 +3206,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "chose", "the", "perfect", "gift", "for", "him"],
+            words: ["she", "chose", "the", "perfect", "gift", "for", "him."],
             correctAnswer: "She chose the perfect gift for him.",
             correctFeedback: "Perfect! 'She chose the perfect gift for him' is correct. How thoughtful!",
             correctFeedbackRu: "Отлично! 'She chose the perfect gift for him' верно. Как внимательно!",
@@ -3225,7 +3225,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "family", "ate", "dinner", "together", "every", "Sunday"],
+            words: ["my", "family", "ate", "dinner", "together", "every", "Sunday."],
             correctAnswer: "My family ate dinner together every Sunday.",
             correctFeedback: "Perfect! 'My family ate dinner together every Sunday' is correct. Beautiful family tradition!",
             correctFeedbackRu: "Отлично! 'My family ate dinner together every Sunday' верно. Прекрасная семейная традиция!",
@@ -3235,7 +3235,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "drank", "hot", "chocolate", "by", "the", "window"],
+            words: ["she", "drank", "hot", "chocolate", "by", "the", "window."],
             correctAnswer: "She drank hot chocolate by the window.",
             correctFeedback: "Excellent! 'She drank hot chocolate by the window' is correct. So cozy!",
             correctFeedbackRu: "Отлично! 'She drank hot chocolate by the window' верно. Так уютно!",
@@ -3245,7 +3245,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "tired", "workers", "slept", "deeply", "after", "work"],
+            words: ["the", "tired", "workers", "slept", "deeply", "after", "work."],
             correctAnswer: "The tired workers slept deeply after work.",
             correctFeedback: "Great! 'The tired workers slept deeply after work' is correct. Well-deserved rest!",
             correctFeedbackRu: "Отлично! 'The tired workers slept deeply after work' верно. Заслуженный отдых!",
@@ -3255,7 +3255,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "woke", "up", "early", "to", "exercise"],
+            words: ["he", "woke", "up", "early", "to", "exercise."],
             correctAnswer: "He woke up early to exercise.",
             correctFeedback: "Perfect! 'He woke up early to exercise' is correct. Healthy lifestyle!",
             correctFeedbackRu: "Отлично! 'He woke up early to exercise' верно. Здоровый образ жизни!",
@@ -3265,7 +3265,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "bought", "fresh", "vegetables", "at", "the", "market"],
+            words: ["we", "bought", "fresh", "vegetables", "at", "the", "market."],
             correctAnswer: "We bought fresh vegetables at the market.",
             correctFeedback: "Excellent! 'We bought fresh vegetables at the market' is correct. Healthy shopping!",
             correctFeedbackRu: "Отлично! 'We bought fresh vegetables at the market' верно. Здоровые покупки!",
@@ -3275,7 +3275,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "sold", "her", "homemade", "cookies", "successfully"],
+            words: ["she", "sold", "her", "homemade", "cookies", "successfully."],
             correctAnswer: "She sold her homemade cookies successfully.",
             correctFeedback: "Great! 'She sold her homemade cookies successfully' is correct. Entrepreneurial spirit!",
             correctFeedbackRu: "Отлично! 'She sold her homemade cookies successfully' верно. Предпринимательский дух!",
@@ -3285,7 +3285,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "left", "the", "restaurant", "satisfied", "and", "happy"],
+            words: ["they", "left", "the", "restaurant", "satisfied", "and", "happy."],
             correctAnswer: "They left the restaurant satisfied and happy.",
             correctFeedback: "Perfect! 'They left the restaurant satisfied and happy' is correct. Great dining experience!",
             correctFeedbackRu: "Отлично! 'They left the restaurant satisfied and happy' верно. Отличный ужин!",
@@ -3295,7 +3295,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "lost", "my", "appetite", "during", "the", "illness"],
+            words: ["I", "lost", "my", "appetite", "during", "the", "illness."],
             correctAnswer: "I lost my appetite during the illness.",
             correctFeedback: "Excellent! 'I lost my appetite during the illness' is correct. Hope you feel better!",
             correctFeedbackRu: "Отлично! 'I lost my appetite during the illness' верно. Надеюсь, вы поправились!",
@@ -3305,7 +3305,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["my", "mother", "found", "her", "favorite", "recipe", "book"],
+            words: ["my", "mother", "found", "her", "favorite", "recipe", "book."],
             correctAnswer: "My mother found her favorite recipe book.",
             correctFeedback: "Great! 'My mother found her favorite recipe book' is correct. Time to cook!",
             correctFeedbackRu: "Отлично! 'My mother found her favorite recipe book' верно. Время готовить!",
@@ -3315,7 +3315,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "family", "left", "for", "vacation", "this", "morning"],
+            words: ["the", "family", "left", "for", "vacation", "this", "morning."],
             correctAnswer: "The family left for vacation this morning.",
             correctFeedback: "Perfect! 'The family left for vacation this morning' is correct. Have a great trip!",
             correctFeedbackRu: "Отлично! 'The family left for vacation this morning' верно. Хорошего отпуска!",
@@ -3334,7 +3334,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "airplane", "flew", "above", "the", "clouds"],
+            words: ["the", "airplane", "flew", "above", "the", "clouds."],
             correctAnswer: "The airplane flew above the clouds.",
             correctFeedback: "Perfect! 'The airplane flew above the clouds' is correct. What a view!",
             correctFeedbackRu: "Отлично! 'The airplane flew above the clouds' верно. Какой вид!",
@@ -3344,7 +3344,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "took", "many", "photos", "during", "our", "trip"],
+            words: ["we", "took", "many", "photos", "during", "our", "trip."],
             correctAnswer: "We took many photos during our trip.",
             correctFeedback: "Excellent! 'We took many photos during our trip' is correct. Great memories!",
             correctFeedbackRu: "Отлично! 'We took many photos during our trip' верно. Отличные воспоминания!",
@@ -3354,7 +3354,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "drove", "through", "the", "scenic", "mountain", "roads"],
+            words: ["he", "drove", "through", "the", "scenic", "mountain", "roads."],
             correctAnswer: "He drove through the scenic mountain roads.",
             correctFeedback: "Great! 'He drove through the scenic mountain roads' is correct. Beautiful journey!",
             correctFeedbackRu: "Отлично! 'He drove through the scenic mountain roads' верно. Красивое путешествие!",
@@ -3364,7 +3364,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "tourists", "dwelt", "in", "a", "charming", "village"],
+            words: ["the", "tourists", "dwelt", "in", "a", "charming", "village."],
             correctAnswer: "The tourists dwelt in a charming village.",
             correctFeedback: "Perfect! 'The tourists dwelt in a charming village' is correct. Authentic experience!",
             correctFeedbackRu: "Отлично! 'The tourists dwelt in a charming village' верно. Подлинный опыт!",
@@ -3374,7 +3374,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "met", "interesting", "people", "from", "different", "countries"],
+            words: ["I", "met", "interesting", "people", "from", "different", "countries."],
             correctAnswer: "I met interesting people from different countries.",
             correctFeedback: "Excellent! 'I met interesting people from different countries' is correct. Cultural exchange!",
             correctFeedbackRu: "Отлично! 'I met interesting people from different countries' верно. Культурный обмен!",
@@ -3384,7 +3384,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "spoke", "with", "locals", "in", "their", "language"],
+            words: ["she", "spoke", "with", "locals", "in", "their", "language."],
             correctAnswer: "She spoke with locals in their language.",
             correctFeedback: "Great! 'She spoke with locals in their language' is correct. Impressive language skills!",
             correctFeedbackRu: "Отлично! 'She spoke with locals in their language' верно. Впечатляющие языковые навыки!",
@@ -3394,7 +3394,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "took", "a", "boat", "to", "the", "island"],
+            words: ["they", "took", "a", "boat", "to", "the", "island."],
             correctAnswer: "They took a boat to the island.",
             correctFeedback: "Perfect! 'They took a boat to the island' is correct. Adventure awaits!",
             correctFeedbackRu: "Отлично! 'They took a boat to the island' верно. Приключения ждут!",
@@ -3404,7 +3404,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "guide", "brought", "us", "to", "hidden", "waterfalls"],
+            words: ["the", "guide", "brought", "us", "to", "hidden", "waterfalls."],
             correctAnswer: "The guide brought us to hidden waterfalls.",
             correctFeedback: "Excellent! 'The guide brought us to hidden waterfalls' is correct. What a discovery!",
             correctFeedbackRu: "Отлично! 'The guide brought us to hidden waterfalls' верно. Какое открытие!",
@@ -3414,7 +3414,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "came", "back", "with", "unforgettable", "memories"],
+            words: ["we", "came", "back", "with", "unforgettable", "memories."],
             correctAnswer: "We came back with unforgettable memories.",
             correctFeedback: "Great! 'We came back with unforgettable memories' is correct. The best souvenirs!",
             correctFeedbackRu: "Отлично! 'We came back with unforgettable memories' верно. Лучшие сувениры!",
@@ -3424,7 +3424,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "brought", "souvenirs", "for", "his", "family"],
+            words: ["he", "brought", "souvenirs", "for", "his", "family."],
             correctAnswer: "He brought souvenirs for his family.",
             correctFeedback: "Perfect! 'He brought souvenirs for his family' is correct. Thoughtful traveler!",
             correctFeedbackRu: "Отлично! 'He brought souvenirs for his family' верно. Внимательный путешественник!",
@@ -3443,7 +3443,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "flowers", "grew", "beautifully", "in", "spring"],
+            words: ["the", "flowers", "grew", "beautifully", "in", "spring."],
             correctAnswer: "The flowers grew beautifully in spring.",
             correctFeedback: "Perfect! 'The flowers grew beautifully in spring' is correct. Nature's magic!",
             correctFeedbackRu: "Отлично! 'The flowers grew beautifully in spring' верно. Магия природы!",
@@ -3453,7 +3453,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "learnt", "to", "play", "piano", "last", "year"],
+            words: ["she", "learnt", "to", "play", "piano", "last", "year."],
             correctAnswer: "She learnt to play piano last year.",
             correctFeedback: "Excellent! 'She learnt to play piano last year' is correct. Musical talent developing!",
             correctFeedbackRu: "Отлично! 'She learnt to play piano last year' верно. Развивается музыкальный талант!",
@@ -3463,7 +3463,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "experienced", "teacher", "taught", "with", "patience"],
+            words: ["the", "experienced", "teacher", "taught", "with", "patience."],
             correctAnswer: "The experienced teacher taught with patience.",
             correctFeedback: "Great! 'The experienced teacher taught with patience' is correct. Quality education!",
             correctFeedbackRu: "Отлично! 'The experienced teacher taught with patience' верно. Качественное образование!",
@@ -3473,7 +3473,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "began", "our", "journey", "of", "self", "discovery"],
+            words: ["we", "began", "our", "journey", "of", "self", "discovery."],
             correctAnswer: "We began our journey of self discovery.",
             correctFeedback: "Perfect! 'We began our journey of self discovery' is correct. Personal growth!",
             correctFeedbackRu: "Отлично! 'We began our journey of self discovery' верно. Личностный рост!",
@@ -3483,7 +3483,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "saw", "my", "potential", "for", "the", "first", "time"],
+            words: ["I", "saw", "my", "potential", "for", "the", "first", "time."],
             correctAnswer: "I saw my potential for the first time.",
             correctFeedback: "Excellent! 'I saw my potential for the first time' is correct. Self-awareness moment!",
             correctFeedbackRu: "Отлично! 'I saw my potential for the first time' верно. Момент самосознания!",
@@ -3493,7 +3493,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "got", "better", "grades", "through", "hard", "work"],
+            words: ["she", "got", "better", "grades", "through", "hard", "work."],
             correctAnswer: "She got better grades through hard work.",
             correctFeedback: "Great! 'She got better grades through hard work' is correct. Effort pays off!",
             correctFeedbackRu: "Отлично! 'She got better grades through hard work' верно. Усилия окупаются!",
@@ -3503,7 +3503,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "taught", "himself", "computer", "programming", "skills"],
+            words: ["he", "taught", "himself", "computer", "programming", "skills."],
             correctAnswer: "He taught himself computer programming skills.",
             correctFeedback: "Perfect! 'He taught himself computer programming skills' is correct. Self-directed learning!",
             correctFeedbackRu: "Отлично! 'He taught himself computer programming skills' верно. Самостоятельное обучение!",
@@ -3513,7 +3513,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "found", "their", "passion", "in", "art", "class"],
+            words: ["they", "found", "their", "passion", "in", "art", "class."],
             correctAnswer: "They found their passion in art class.",
             correctFeedback: "Excellent! 'They found their passion in art class' is correct. Creative awakening!",
             correctFeedbackRu: "Отлично! 'They found their passion in art class' верно. Творческое пробуждение!",
@@ -3523,7 +3523,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "students", "made", "remarkable", "progress", "this", "semester"],
+            words: ["the", "students", "made", "remarkable", "progress", "this", "semester."],
             correctAnswer: "The students made remarkable progress this semester.",
             correctFeedback: "Great! 'The students made remarkable progress this semester' is correct. Academic success!",
             correctFeedbackRu: "Отлично! 'The students made remarkable progress this semester' верно. Академический успех!",
@@ -3533,7 +3533,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "chose", "to", "pursue", "my", "dreams", "finally"],
+            words: ["I", "chose", "to", "pursue", "my", "dreams", "finally."],
             correctAnswer: "I chose to pursue my dreams finally.",
             correctFeedback: "Perfect! 'I chose to pursue my dreams finally' is correct. Follow your heart!",
             correctFeedbackRu: "Отлично! 'I chose to pursue my dreams finally' верно. Следуйте своему сердцу!",
@@ -3552,7 +3552,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "company", "made", "record", "profits", "this", "quarter"],
+            words: ["the", "company", "made", "record", "profits", "this", "quarter."],
             correctAnswer: "The company made record profits this quarter.",
             correctFeedback: "Perfect! 'The company made record profits this quarter' is correct. Business success!",
             correctFeedbackRu: "Отлично! 'The company made record profits this quarter' верно. Успех в бизнесе!",
@@ -3562,7 +3562,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "felt", "nervous", "before", "the", "important", "presentation"],
+            words: ["she", "felt", "nervous", "before", "the", "important", "presentation."],
             correctAnswer: "She felt nervous before the important presentation.",
             correctFeedback: "Excellent! 'She felt nervous before the important presentation' is correct. Natural reaction!",
             correctFeedbackRu: "Отлично! 'She felt nervous before the important presentation' верно. Естественная реакция!",
@@ -3572,7 +3572,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "negotiators", "struck", "a", "beneficial", "deal", "yesterday"],
+            words: ["the", "negotiators", "struck", "a", "beneficial", "deal", "yesterday."],
             correctAnswer: "The negotiators struck a beneficial deal yesterday.",
             correctFeedback: "Great! 'The negotiators struck a beneficial deal yesterday' is correct. Successful negotiations!",
             correctFeedbackRu: "Отлично! 'The negotiators struck a beneficial deal yesterday' верно. Успешные переговоры!",
@@ -3582,7 +3582,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "found", "a", "great", "investment", "opportunity"],
+            words: ["he", "found", "a", "great", "investment", "opportunity."],
             correctAnswer: "He found a great investment opportunity.",
             correctFeedback: "Perfect! 'He found a great investment opportunity' is correct. Smart investor!",
             correctFeedbackRu: "Отлично! 'He found a great investment opportunity' верно. Умный инвестор!",
@@ -3592,7 +3592,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "entrepreneur", "lost", "money", "in", "the", "first", "year"],
+            words: ["the", "entrepreneur", "lost", "money", "in", "the", "first", "year."],
             correctAnswer: "The entrepreneur lost money in the first year.",
             correctFeedback: "Excellent! 'The entrepreneur lost money in the first year' is correct. Learning experience!",
             correctFeedbackRu: "Отлично! 'The entrepreneur lost money in the first year' верно. Обучающий опыт!",
@@ -3602,7 +3602,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "spent", "our", "budget", "on", "digital", "marketing"],
+            words: ["we", "spent", "our", "budget", "on", "digital", "marketing."],
             correctAnswer: "We spent our budget on digital marketing.",
             correctFeedback: "Great! 'We spent our budget on digital marketing' is correct. Modern approach!",
             correctFeedbackRu: "Отлично! 'We spent our budget on digital marketing' верно. Современный подход!",
@@ -3612,7 +3612,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "built", "her", "business", "from", "scratch"],
+            words: ["she", "built", "her", "business", "from", "scratch."],
             correctAnswer: "She built her business from scratch.",
             correctFeedback: "Perfect! 'She built her business from scratch' is correct. Entrepreneurial spirit!",
             correctFeedbackRu: "Отлично! 'She built her business from scratch' верно. Предпринимательский дух!",
@@ -3622,7 +3622,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["stock", "prices", "fell", "sharply", "after", "the", "announcement"],
+            words: ["stock", "prices", "fell", "sharply", "after", "the", "announcement."],
             correctAnswer: "Stock prices fell sharply after the announcement.",
             correctFeedback: "Excellent! 'Stock prices fell sharply after the announcement' is correct. Market reaction!",
             correctFeedbackRu: "Отлично! 'Stock prices fell sharply after the announcement' верно. Реакция рынка!",
@@ -3632,7 +3632,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "startup", "valuation", "rose", "to", "one", "billion"],
+            words: ["the", "startup", "valuation", "rose", "to", "one", "billion."],
             correctAnswer: "The startup valuation rose to one billion.",
             correctFeedback: "Great! 'The startup valuation rose to one billion' is correct. Unicorn status!",
             correctFeedbackRu: "Отлично! 'The startup valuation rose to one billion' верно. Статус единорога!",
@@ -3642,7 +3642,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "found", "success", "through", "persistence", "and", "hard", "work"],
+            words: ["he", "found", "success", "through", "persistence", "and", "hard", "work."],
             correctAnswer: "He found success through persistence and hard work.",
             correctFeedback: "Perfect! 'He found success through persistence and hard work' is correct. Well deserved!",
             correctFeedbackRu: "Отлично! 'He found success through persistence and hard work' верно. Заслуженно!",
@@ -3661,7 +3661,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "moon", "shone", "brightly", "over", "the", "lake"],
+            words: ["the", "moon", "shone", "brightly", "over", "the", "lake."],
             correctAnswer: "The moon shone brightly over the lake.",
             correctFeedback: "Perfect! 'The moon shone brightly over the lake' is correct. Romantic scene!",
             correctFeedbackRu: "Отлично! 'The moon shone brightly over the lake' верно. Романтическая сцена!",
@@ -3671,7 +3671,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["strong", "winds", "blew", "across", "the", "open", "field"],
+            words: ["strong", "winds", "blew", "across", "the", "open", "field."],
             correctAnswer: "Strong winds blew across the open field.",
             correctFeedback: "Excellent! 'Strong winds blew across the open field' is correct. Nature's power!",
             correctFeedbackRu: "Отлично! 'Strong winds blew across the open field' верно. Сила природы!",
@@ -3681,7 +3681,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["autumn", "leaves", "fell", "gently", "to", "the", "ground"],
+            words: ["autumn", "leaves", "fell", "gently", "to", "the", "ground."],
             correctAnswer: "Autumn leaves fell gently to the ground.",
             correctFeedback: "Great! 'Autumn leaves fell gently to the ground' is correct. Peaceful scene!",
             correctFeedbackRu: "Отлично! 'Autumn leaves fell gently to the ground' верно. Мирная сцена!",
@@ -3691,7 +3691,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "oak", "tree", "grew", "tall", "and", "strong"],
+            words: ["the", "oak", "tree", "grew", "tall", "and", "strong."],
             correctAnswer: "The oak tree grew tall and strong.",
             correctFeedback: "Perfect! 'The oak tree grew tall and strong' is correct. Majestic growth!",
             correctFeedbackRu: "Отлично! 'The oak tree grew tall and strong' верно. Величественный рост!",
@@ -3701,7 +3701,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "river", "froze", "during", "the", "cold", "snap"],
+            words: ["the", "river", "froze", "during", "the", "cold", "snap."],
             correctAnswer: "The river froze during the cold snap.",
             correctFeedback: "Excellent! 'The river froze during the cold snap' is correct. Winter's grip!",
             correctFeedbackRu: "Отлично! 'The river froze during the cold snap' верно. Зимняя хватка!",
@@ -3711,7 +3711,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["eagles", "flew", "majestically", "above", "the", "mountains"],
+            words: ["eagles", "flew", "majestically", "above", "the", "mountains."],
             correctAnswer: "Eagles flew majestically above the mountains.",
             correctFeedback: "Great! 'Eagles flew majestically above the mountains' is correct. Wild beauty!",
             correctFeedbackRu: "Отлично! 'Eagles flew majestically above the mountains' верно. Дикая красота!",
@@ -3721,7 +3721,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "storm", "brought", "heavy", "rain", "and", "hail"],
+            words: ["the", "storm", "brought", "heavy", "rain", "and", "hail."],
             correctAnswer: "The storm brought heavy rain and hail.",
             correctFeedback: "Perfect! 'The storm brought heavy rain and hail' is correct. Fierce weather!",
             correctFeedbackRu: "Отлично! 'The storm brought heavy rain and hail' верно. Свирепая погода!",
@@ -3731,7 +3731,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["lightning", "struck", "the", "tallest", "tree", "in", "the", "forest"],
+            words: ["lightning", "struck", "the", "tallest", "tree", "in", "the", "forest."],
             correctAnswer: "Lightning struck the tallest tree in the forest.",
             correctFeedback: "Excellent! 'Lightning struck the tallest tree in the forest' is correct. Nature's drama!",
             correctFeedbackRu: "Отлично! 'Lightning struck the tallest tree in the forest' верно. Драма природы!",
@@ -3741,7 +3741,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "old", "boat", "sank", "in", "the", "rough", "seas"],
+            words: ["the", "old", "boat", "sank", "in", "the", "rough", "seas."],
             correctAnswer: "The old boat sank in the rough seas.",
             correctFeedback: "Great! 'The old boat sank in the rough seas' is correct. Maritime tragedy!",
             correctFeedbackRu: "Отлично! 'The old boat sank in the rough seas' верно. Морская трагедия!",
@@ -3751,7 +3751,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["fog", "rose", "slowly", "from", "the", "valley", "floor"],
+            words: ["fog", "rose", "slowly", "from", "the", "valley", "floor."],
             correctAnswer: "Fog rose slowly from the valley floor.",
             correctFeedback: "Perfect! 'Fog rose slowly from the valley floor' is correct. Mystical atmosphere!",
             correctFeedbackRu: "Отлично! 'Fog rose slowly from the valley floor' верно. Мистическая атмосфера!",
@@ -3770,7 +3770,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "felt", "grateful", "for", "my", "family's", "support"],
+            words: ["I", "felt", "grateful", "for", "my", "family's", "support."],
             correctAnswer: "I felt grateful for my family's support.",
             correctFeedback: "Perfect! 'I felt grateful for my family's support' is correct. Heartwarming!",
             correctFeedbackRu: "Отлично! 'I felt grateful for my family's support' верно. Трогательно!",
@@ -3780,7 +3780,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "fell", "deeply", "in", "love", "with", "literature"],
+            words: ["she", "fell", "deeply", "in", "love", "with", "literature."],
             correctAnswer: "She fell deeply in love with literature.",
             correctFeedback: "Excellent! 'She fell deeply in love with literature' is correct. Passionate reader!",
             correctFeedbackRu: "Отлично! 'She fell deeply in love with literature' верно. Страстный читатель!",
@@ -3790,7 +3790,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "wept", "tears", "of", "happiness", "at", "the", "wedding"],
+            words: ["we", "wept", "tears", "of", "happiness", "at", "the", "wedding."],
             correctAnswer: "We wept tears of happiness at the wedding.",
             correctFeedback: "Great! 'We wept tears of happiness at the wedding' is correct. Joyful celebration!",
             correctFeedbackRu: "Отлично! 'We wept tears of happiness at the wedding' верно. Радостное торжество!",
@@ -3800,7 +3800,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "thought", "carefully", "about", "his", "friend's", "advice"],
+            words: ["he", "thought", "carefully", "about", "his", "friend's", "advice."],
             correctAnswer: "He thought carefully about his friend's advice.",
             correctFeedback: "Perfect! 'He thought carefully about his friend's advice' is correct. Wise consideration!",
             correctFeedbackRu: "Отлично! 'He thought carefully about his friend's advice' верно. Мудрое размышление!",
@@ -3810,7 +3810,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "were", "excited", "about", "their", "upcoming", "adventure"],
+            words: ["they", "were", "excited", "about", "their", "upcoming", "adventure."],
             correctAnswer: "They were excited about their upcoming adventure.",
             correctFeedback: "Excellent! 'They were excited about their upcoming adventure' is correct. Anticipation!",
             correctFeedbackRu: "Отлично! 'They were excited about their upcoming adventure' верно. Предвкушение!",
@@ -3820,7 +3820,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "was", "amazed", "by", "the", "beautiful", "sunset"],
+            words: ["I", "was", "amazed", "by", "the", "beautiful", "sunset."],
             correctAnswer: "I was amazed by the beautiful sunset.",
             correctFeedback: "Great! 'I was amazed by the beautiful sunset' is correct. Nature's wonder!",
             correctFeedbackRu: "Отлично! 'I was amazed by the beautiful sunset' верно. Чудо природы!",
@@ -3830,7 +3830,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "kept", "her", "emotions", "private", "and", "personal"],
+            words: ["she", "kept", "her", "emotions", "private", "and", "personal."],
             correctAnswer: "She kept her emotions private and personal.",
             correctFeedback: "Perfect! 'She kept her emotions private and personal' is correct. Personal boundaries!",
             correctFeedbackRu: "Отлично! 'She kept her emotions private and personal' верно. Личные границы!",
@@ -3840,7 +3840,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "lost", "his", "confidence", "after", "the", "failure"],
+            words: ["he", "lost", "his", "confidence", "after", "the", "failure."],
             correctAnswer: "He lost his confidence after the failure.",
             correctFeedback: "Excellent! 'He lost his confidence after the failure' is correct. Temporary setback!",
             correctFeedbackRu: "Отлично! 'He lost his confidence after the failure' верно. Временная неудача!",
@@ -3850,7 +3850,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "felt", "proud", "of", "our", "team's", "achievement"],
+            words: ["we", "felt", "proud", "of", "our", "team's", "achievement."],
             correctAnswer: "We felt proud of our team's achievement.",
             correctFeedback: "Great! 'We felt proud of our team's achievement' is correct. Team spirit!",
             correctFeedbackRu: "Отлично! 'We felt proud of our team's achievement' верно. Командный дух!",
@@ -3860,7 +3860,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "found", "comfort", "in", "my", "friend's", "words"],
+            words: ["I", "found", "comfort", "in", "my", "friend's", "words."],
             correctAnswer: "I found comfort in my friend's words.",
             correctFeedback: "Perfect! 'I found comfort in my friend's words' is correct. True friendship!",
             correctFeedbackRu: "Отлично! 'I found comfort in my friend's words' верно. Настоящая дружба!",
@@ -3879,7 +3879,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "brave", "soldier", "stood", "guard", "all", "night"],
+            words: ["the", "brave", "soldier", "stood", "guard", "all", "night."],
             correctAnswer: "The brave soldier stood guard all night.",
             correctFeedback: "Perfect! 'The brave soldier stood guard all night' is correct. Dedication to duty!",
             correctFeedbackRu: "Отлично! 'The brave soldier stood guard all night' верно. Преданность долгу!",
@@ -3889,7 +3889,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "saw", "potential", "in", "every", "student"],
+            words: ["she", "saw", "potential", "in", "every", "student."],
             correctAnswer: "She saw potential in every student.",
             correctFeedback: "Excellent! 'She saw potential in every student' is correct. Inspirational teacher!",
             correctFeedbackRu: "Отлично! 'She saw potential in every student' верно. Вдохновляющий учитель!",
@@ -3899,7 +3899,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "detective", "caught", "the", "thief", "in", "the", "act"],
+            words: ["the", "detective", "caught", "the", "thief", "in", "the", "act."],
             correctAnswer: "The detective caught the thief in the act.",
             correctFeedback: "Great! 'The detective caught the thief in the act' is correct. Justice served!",
             correctFeedbackRu: "Отлично! 'The detective caught the thief in the act' верно. Справедливость восторжествовала!",
@@ -3909,7 +3909,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["we", "won", "the", "championship", "against", "all", "odds"],
+            words: ["we", "won", "the", "championship", "against", "all", "odds."],
             correctAnswer: "We won the championship against all odds.",
             correctFeedback: "Perfect! 'We won the championship against all odds' is correct. Incredible victory!",
             correctFeedbackRu: "Отлично! 'We won the championship against all odds' верно. Невероятная победа!",
@@ -3919,7 +3919,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "hid", "the", "treasure", "in", "a", "secret", "cave"],
+            words: ["they", "hid", "the", "treasure", "in", "a", "secret", "cave."],
             correctAnswer: "They hid the treasure in a secret cave.",
             correctFeedback: "Excellent! 'They hid the treasure in a secret cave' is correct. Mystery adventure!",
             correctFeedbackRu: "Отлично! 'They hid the treasure in a secret cave' верно. Таинственное приключение!",
@@ -3929,7 +3929,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["he", "drove", "through", "the", "storm", "without", "hesitation"],
+            words: ["he", "drove", "through", "the", "storm", "without", "hesitation."],
             correctAnswer: "He drove through the storm without hesitation.",
             correctFeedback: "Great! 'He drove through the storm without hesitation' is correct. Brave move!",
             correctFeedbackRu: "Отлично! 'He drove through the storm without hesitation' верно. Смелый поступок!",
@@ -3939,7 +3939,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["she", "took", "the", "wrong", "train", "by", "mistake"],
+            words: ["she", "took", "the", "wrong", "train", "by", "mistake."],
             correctAnswer: "She took the wrong train by mistake.",
             correctFeedback: "Correct! 'She took the wrong train by mistake' is spot on. Easy to do!",
             correctFeedbackRu: "Верно! 'She took the wrong train by mistake' — всё правильно. Легко ошибиться!",
@@ -3949,7 +3949,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["they", "broke", "the", "record", "after", "months", "of", "training"],
+            words: ["they", "broke", "the", "record", "after", "months", "of", "training."],
             correctAnswer: "They broke the record after months of training.",
             correctFeedback: "Excellent! 'They broke the record after months of training' is correct. Hard work pays off!",
             correctFeedbackRu: "Отлично! 'They broke the record after months of training' верно. Усилия оправдались!",
@@ -3959,7 +3959,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["the", "child", "fell", "asleep", "during", "the", "long", "journey"],
+            words: ["the", "child", "fell", "asleep", "during", "the", "long", "journey."],
             correctAnswer: "The child fell asleep during the long journey.",
             correctFeedback: "Perfect! 'The child fell asleep during the long journey' is correct. Peaceful moment!",
             correctFeedbackRu: "Отлично! 'The child fell asleep during the long journey' верно. Мирный момент!",
@@ -3969,7 +3969,7 @@ window.grammarExercises['past-tenses']['past-simple-irregular-verbs-sentence-pag
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "forgave", "him", "after", "he", "apologized", "sincerely"],
+            words: ["I", "forgave", "him", "after", "he", "apologized", "sincerely."],
             correctAnswer: "I forgave him after he apologized sincerely.",
             correctFeedback: "Great! 'I forgave him after he apologized sincerely' is correct. Kindness wins!",
             correctFeedbackRu: "Отлично! 'I forgave him after he apologized sincerely' верно. Доброта побеждает!",

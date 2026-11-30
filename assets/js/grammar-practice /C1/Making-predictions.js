@@ -2413,7 +2413,7 @@ window.grammarExercises['modals']['making-predictions-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["volatility", "could", "regulatory", "conceivably", "deepen", "the", "intervention.", "Abrupt"],
+            words: ["volatility.", "could", "regulatory", "conceivably", "deepen", "the", "intervention", "Abrupt"],
             correctAnswer: "Abrupt regulatory intervention could conceivably deepen the volatility.",
             correctFeedback: "Perfect! 'Could conceivably' combines the modal 'could' with the adverb 'conceivably' to express a theoretically possible future prediction.",
             correctFeedbackRu: "Отлично! 'Could conceivably' сочетает модальный глагол 'could' с наречием 'conceivably' для выражения теоретически возможного прогноза.",

@@ -3677,20 +3677,20 @@ window.grammarExercises['passive']['future-passive-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "old", "factory", "will", "not", "be", "destroyed", "—", "it", "will", "become", "a", "museum."],
-            correctAnswer: "The old factory will not be destroyed — it will become a museum.",
-            correctFeedback: "Excellent! 'The old factory will not be destroyed — it will become a museum.' 'Destroy' → 'destroyed'.",
-            correctFeedbackRu: "Отлично! 'The old factory will not be destroyed — it will become a museum.' 'Destroy' → 'destroyed'.",
+            words: ["The", "old", "factory", "will", "not", "be", "destroyed;", "it", "will", "become", "a", "museum."],
+            correctAnswer: "The old factory will not be destroyed; it will become a museum.",
+            correctFeedback: "Excellent! 'The old factory will not be destroyed; it will become a museum.' 'Destroy' → 'destroyed'.",
+            correctFeedbackRu: "Отлично! 'The old factory will not be destroyed; it will become a museum.' 'Destroy' → 'destroyed'.",
             incorrectFeedback: "Try again. The structure is: The old factory + will + not + be + destroyed.",
             incorrectFeedbackRu: "Попробуйте снова. Структура: The old factory + will + not + be + destroyed."
         },
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["The", "match", "will", "not", "be", "postponed", "—", "the", "pitch", "is", "in", "perfect", "condition."],
-            correctAnswer: "The match will not be postponed — the pitch is in perfect condition.",
-            correctFeedback: "Great! 'The match will not be postponed — the pitch is in perfect condition.' Negative Future Passive.",
-            correctFeedbackRu: "Отлично! 'The match will not be postponed — the pitch is in perfect condition.' Отрицательный Future Passive.",
+            words: ["The", "match", "will", "not", "be", "postponed;", "the", "pitch", "is", "in", "perfect", "condition."],
+            correctAnswer: "The match will not be postponed; the pitch is in perfect condition.",
+            correctFeedback: "Great! 'The match will not be postponed; the pitch is in perfect condition.' Negative Future Passive.",
+            correctFeedbackRu: "Отлично! 'The match will not be postponed; the pitch is in perfect condition.' Отрицательный Future Passive.",
             incorrectFeedback: "Try again. The structure is: The match + will + not + be + postponed.",
             incorrectFeedbackRu: "Попробуйте снова. Структура: The match + will + not + be + postponed."
         },

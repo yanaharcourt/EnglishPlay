@@ -2916,7 +2916,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "love", "listening", "to", "music"],
+            words: ["I", "love", "listening", "to", "music."],
             correctAnswer: "I love listening to music.",
             correctFeedback: "Perfect! 'I love listening to music.' is correct. Great use of zero article with music!",
             correctFeedbackRu: "Отлично! 'I love listening to music.' верно. Прекрасное использование нулевого артикля с music!",
@@ -2926,7 +2926,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "lives", "in", "London"],
+            words: ["She", "lives", "in", "London."],
             correctAnswer: "She lives in London.",
             correctFeedback: "Excellent! 'She lives in London.' is correct. City names don't use articles!",
             correctFeedbackRu: "Отлично! 'She lives in London.' верно. Названия городов не используются с артиклями!",
@@ -2936,7 +2936,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "brother", "plays", "football", "every", "weekend"],
+            words: ["My", "brother", "plays", "football", "every", "weekend."],
             correctAnswer: "My brother plays football every weekend.",
             correctFeedback: "Great! 'My brother plays football every weekend.' is correct. Sports don't use articles when playing them!",
             correctFeedbackRu: "Отлично! 'My brother plays football every weekend.' верно. Виды спорта не используются с артиклями при игре в них!",
@@ -2946,7 +2946,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "study", "history", "at", "university"],
+            words: ["Students", "study", "history", "at", "university."],
             correctAnswer: "Students study history at university.",
             correctFeedback: "Perfect! 'Students study history at university.' is correct. Academic subjects don't use articles!",
             correctFeedbackRu: "Отлично! 'Students study history at university.' верно. Академические предметы не используются с артиклями!",
@@ -2956,7 +2956,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "have", "lunch", "at", "noon"],
+            words: ["We", "have", "lunch", "at", "noon."],
             correctAnswer: "We have lunch at noon.",
             correctFeedback: "Excellent! 'We have lunch at noon.' is correct. Meal names don't use articles!",
             correctFeedbackRu: "Отлично! 'We have lunch at noon.' верно. Названия приёмов пищи не используются с артиклями!",
@@ -2966,7 +2966,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "don't", "like", "coffee", "very", "much"],
+            words: ["I", "don't", "like", "coffee", "very", "much."],
             correctAnswer: "I don't like coffee very much.",
             correctFeedback: "Great! 'I don't like coffee very much.' is correct. Beverages in general don't use articles!",
             correctFeedbackRu: "Отлично! 'I don't like coffee very much.' верно. Напитки в общем не используются с артиклями!",
@@ -2976,7 +2976,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "go", "to", "school", "every", "day"],
+            words: ["Children", "go", "to", "school", "every", "day."],
             correctAnswer: "Children go to school every day.",
             correctFeedback: "Perfect! 'Children go to school every day.' is correct. Institutions don't use articles when referring to their purpose!",
             correctFeedbackRu: "Отлично! 'Children go to school every day.' верно. Учреждения не используются с артиклями, когда говорим об их назначении!",
@@ -2986,7 +2986,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "travels", "by", "car", "to", "work"],
+            words: ["He", "travels", "by", "car", "to", "work."],
             correctAnswer: "He travels by car to work.",
             correctFeedback: "Excellent! 'He travels by car to work.' is correct. Transportation methods after 'by' don't use articles!",
             correctFeedbackRu: "Отлично! 'He travels by car to work.' верно. Виды транспорта после 'by' не используются с артиклями!",
@@ -2996,7 +2996,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "need", "water", "to", "survive"],
+            words: ["People", "need", "water", "to", "survive."],
             correctAnswer: "People need water to survive.",
             correctFeedback: "Great! 'People need water to survive.' is correct. Uncountable nouns don't use articles in general statements!",
             correctFeedbackRu: "Отлично! 'People need water to survive.' верно. Неисчисляемые существительные не используются с артиклями в общих утверждениях!",
@@ -3006,7 +3006,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "family", "watches", "television", "after", "dinner"],
+            words: ["My", "family", "watches", "television", "after", "dinner."],
             correctAnswer: "My family watches television after dinner.",
             correctFeedback: "Perfect! 'My family watches television after dinner.' is correct. 'Watch television' doesn't use articles!",
             correctFeedbackRu: "Отлично! 'My family watches television after dinner.' верно. 'Watch television' не используется с артиклями!",
@@ -3025,7 +3025,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "speaks", "English", "very", "well"],
+            words: ["She", "speaks", "English", "very", "well."],
             correctAnswer: "She speaks English very well.",
             correctFeedback: "Perfect! 'She speaks English very well.' is correct. Languages don't use articles!",
             correctFeedbackRu: "Отлично! 'She speaks English very well.' верно. Языки не используются с артиклями!",
@@ -3035,7 +3035,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "family", "is", "from", "Italy"],
+            words: ["My", "family", "is", "from", "Italy."],
             correctAnswer: "My family is from Italy.",
             correctFeedback: "Excellent! 'My family is from Italy.' is correct. Country names don't use articles!",
             correctFeedbackRu: "Отлично! 'My family is from Italy.' верно. Названия стран не используются с артиклями!",
@@ -3045,7 +3045,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Love", "is", "the", "most", "important", "thing"],
+            words: ["Love", "is", "the", "most", "important", "thing."],
             correctAnswer: "Love is the most important thing.",
             correctFeedback: "Great! 'Love is the most important thing.' is correct. Abstract concepts like love don't use articles!",
             correctFeedbackRu: "Отлично! 'Love is the most important thing.' верно. Абстрактные понятия, такие как love, не используются с артиклями!",
@@ -3055,7 +3055,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "need", "to", "buy", "bread", "today"],
+            words: ["I", "need", "to", "buy", "bread", "today."],
             correctAnswer: "I need to buy bread today.",
             correctFeedback: "Perfect! 'I need to buy bread today.' is correct. Uncountable food items don't use articles!",
             correctFeedbackRu: "Отлично! 'I need to buy bread today.' верно. Неисчисляемые продукты питания не используются с артиклями!",
@@ -3065,7 +3065,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Time", "passes", "quickly", "when", "having", "fun"],
+            words: ["Time", "passes", "quickly", "when", "having", "fun."],
             correctAnswer: "Time passes quickly when having fun.",
             correctFeedback: "Excellent! 'Time passes quickly when having fun.' is correct. Time as an abstract concept doesn't use articles!",
             correctFeedbackRu: "Отлично! 'Time passes quickly when having fun.' верно. Time как абстрактное понятие не используется с артиклями!",
@@ -3075,7 +3075,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "friends", "study", "economics", "at", "college"],
+            words: ["My", "friends", "study", "economics", "at", "college."],
             correctAnswer: "My friends study economics at college.",
             correctFeedback: "Great! 'My friends study economics at college.' is correct. Academic subjects ending in -ics don't use articles!",
             correctFeedbackRu: "Отлично! 'My friends study economics at college.' верно. Академические предметы, заканчивающиеся на -ics, не используются с артиклями!",
@@ -3085,7 +3085,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "need", "money", "to", "buy", "things"],
+            words: ["We", "need", "money", "to", "buy", "things."],
             correctAnswer: "We need money to buy things.",
             correctFeedback: "Perfect! 'We need money to buy things.' is correct. Money is uncountable and doesn't use articles!",
             correctFeedbackRu: "Отлично! 'We need money to buy things.' верно. Money - неисчисляемое и не используется с артиклями!",
@@ -3095,7 +3095,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Life", "in", "the", "countryside", "is", "peaceful"],
+            words: ["Life", "in", "the", "countryside", "is", "peaceful."],
             correctAnswer: "Life in the countryside is peaceful.",
             correctFeedback: "Excellent! 'Life in the countryside is peaceful.' is correct. Life as a general concept doesn't use articles!",
             correctFeedbackRu: "Отлично! 'Life in the countryside is peaceful.' верно. Life как общее понятие не используется с артиклями!",
@@ -3105,7 +3105,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "in", "Japan", "are", "very", "polite"],
+            words: ["People", "in", "Japan", "are", "very", "polite."],
             correctAnswer: "People in Japan are very polite.",
             correctFeedback: "Great! 'People in Japan are very polite.' is correct. Country names like Japan don't use articles!",
             correctFeedbackRu: "Отлично! 'People in Japan are very polite.' верно. Названия стран, такие как Japan, не используются с артиклями!",
@@ -3115,7 +3115,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Education", "is", "important", "for", "everyone"],
+            words: ["Education", "is", "important", "for", "everyone."],
             correctAnswer: "Education is important for everyone.",
             correctFeedback: "Perfect! 'Education is important for everyone.' is correct. Abstract concepts like education don't use articles!",
             correctFeedbackRu: "Отлично! 'Education is important for everyone.' верно. Абстрактные понятия, такие как education, не используются с артиклями!",
@@ -3134,7 +3134,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "like", "wearing", "black", "clothes"],
+            words: ["I", "like", "wearing", "black", "clothes."],
             correctAnswer: "I like wearing black clothes.",
             correctFeedback: "Perfect! 'I like wearing black clothes.' is correct. Color names don't use articles!",
             correctFeedbackRu: "Отлично! 'I like wearing black clothes.' верно. Названия цветов не используются с артиклями!",
@@ -3144,7 +3144,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["This", "table", "is", "made", "of", "wood"],
+            words: ["This", "table", "is", "made", "of", "wood."],
             correctAnswer: "This table is made of wood.",
             correctFeedback: "Excellent! 'This table is made of wood.' is correct. Materials don't use articles when describing composition!",
             correctFeedbackRu: "Отлично! 'This table is made of wood.' верно. Материалы не используются с артиклями при описании состава!",
@@ -3154,7 +3154,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "mother", "goes", "to", "work", "early"],
+            words: ["My", "mother", "goes", "to", "work", "early."],
             correctAnswer: "My mother goes to work early.",
             correctFeedback: "Great! 'My mother goes to work early.' is correct. 'Go to work' doesn't use articles!",
             correctFeedbackRu: "Отлично! 'My mother goes to work early.' верно. 'Go to work' не используется с артиклями!",
@@ -3164,7 +3164,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Nature", "is", "beautiful", "in", "spring"],
+            words: ["Nature", "is", "beautiful", "in", "spring."],
             correctAnswer: "Nature is beautiful in spring.",
             correctFeedback: "Perfect! 'Nature is beautiful in spring.' is correct. Abstract concepts like nature don't use articles!",
             correctFeedbackRu: "Отлично! 'Nature is beautiful in spring.' верно. Абстрактные понятия, такие как nature, не используются с артиклями!",
@@ -3174,7 +3174,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "drinks", "milk", "every", "morning"],
+            words: ["She", "drinks", "milk", "every", "morning."],
             correctAnswer: "She drinks milk every morning.",
             correctFeedback: "Excellent! 'She drinks milk every morning.' is correct. Uncountable beverages don't use articles!",
             correctFeedbackRu: "Отлично! 'She drinks milk every morning.' верно. Неисчисляемые напитки не используются с артиклями!",
@@ -3184,7 +3184,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "study", "chemistry", "at", "school"],
+            words: ["I", "study", "chemistry", "at", "school."],
             correctAnswer: "I study chemistry at school.",
             correctFeedback: "Great! 'I study chemistry at school.' is correct. Science subjects don't use articles!",
             correctFeedbackRu: "Отлично! 'I study chemistry at school.' верно. Научные предметы не используются с артиклями!",
@@ -3194,7 +3194,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "eat", "dinner", "at", "seven", "o'clock"],
+            words: ["We", "eat", "dinner", "at", "seven", "o'clock."],
             correctAnswer: "We eat dinner at seven o'clock.",
             correctFeedback: "Perfect! 'We eat dinner at seven o'clock.' is correct. Meal names don't use articles!",
             correctFeedbackRu: "Отлично! 'We eat dinner at seven o'clock.' верно. Названия приёмов пищи не используются с артиклями!",
@@ -3204,7 +3204,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "wants", "to", "learn", "Chinese", "next", "year"],
+            words: ["He", "wants", "to", "learn", "Chinese", "next", "year."],
             correctAnswer: "He wants to learn Chinese next year.",
             correctFeedback: "Excellent! 'He wants to learn Chinese next year.' is correct. Languages don't use articles!",
             correctFeedbackRu: "Отлично! 'He wants to learn Chinese next year.' верно. Языки не используются с артиклями!",
@@ -3214,7 +3214,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["This", "ring", "is", "made", "of", "gold"],
+            words: ["This", "ring", "is", "made", "of", "gold."],
             correctAnswer: "This ring is made of gold.",
             correctFeedback: "Great! 'This ring is made of gold.' is correct. Precious metals don't use articles when describing materials!",
             correctFeedbackRu: "Отлично! 'This ring is made of gold.' верно. Драгоценные металлы не используются с артиклями при описании материалов!",
@@ -3224,7 +3224,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page3'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "need", "sleep", "to", "grow", "properly"],
+            words: ["Children", "need", "sleep", "to", "grow", "properly."],
             correctAnswer: "Children need sleep to grow properly.",
             correctFeedback: "Perfect! 'Children need sleep to grow properly.' is correct. Sleep as an abstract concept doesn't use articles!",
             correctFeedbackRu: "Отлично! 'Children need sleep to grow properly.' верно. Sleep как абстрактное понятие не используется с артиклями!",
@@ -3243,7 +3243,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "love", "summer", "because", "it's", "warm"],
+            words: ["I", "love", "summer", "because", "it's", "warm."],
             correctAnswer: "I love summer because it's warm.",
             correctFeedback: "Perfect! 'I love summer because it's warm.' is correct. Seasons don't use articles in general statements!",
             correctFeedbackRu: "Отлично! 'I love summer because it's warm.' верно. Времена года не используются с артиклями в общих утверждениях!",
@@ -3253,7 +3253,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "don't", "work", "on", "Sunday"],
+            words: ["We", "don't", "work", "on", "Sunday."],
             correctAnswer: "We don't work on Sunday.",
             correctFeedback: "Excellent! 'We don't work on Sunday.' is correct. Days of the week don't use articles!",
             correctFeedbackRu: "Отлично! 'We don't work on Sunday.' верно. Дни недели не используются с артиклями!",
@@ -3263,7 +3263,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "sister", "plays", "the", "piano", "beautifully"],
+            words: ["My", "sister", "plays", "the", "piano", "beautifully."],
             correctAnswer: "My sister plays the piano beautifully.",
             correctFeedback: "Great! 'My sister plays the piano beautifully.' is correct. Musical instruments use 'the' when playing them!",
             correctFeedbackRu: "Отлично! 'My sister plays the piano beautifully.' верно. Музыкальные инструменты используются с 'the' при игре на них!",
@@ -3273,7 +3273,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Winter", "is", "very", "cold", "here"],
+            words: ["Winter", "is", "very", "cold", "here."],
             correctAnswer: "Winter is very cold here.",
             correctFeedback: "Perfect! 'Winter is very cold here.' is correct. Seasons don't use articles when making general statements!",
             correctFeedbackRu: "Отлично! 'Winter is very cold here.' верно. Времена года не используются с артиклями при общих утверждениях!",
@@ -3283,7 +3283,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "goes", "shopping", "on", "Saturday"],
+            words: ["She", "goes", "shopping", "on", "Saturday."],
             correctAnswer: "She goes shopping on Saturday.",
             correctFeedback: "Excellent! 'She goes shopping on Saturday.' is correct. Days with 'on' don't use articles!",
             correctFeedbackRu: "Отлично! 'She goes shopping on Saturday.' верно. Дни с 'on' не используются с артиклями!",
@@ -3293,7 +3293,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "want", "to", "learn", "cooking", "this", "year"],
+            words: ["I", "want", "to", "learn", "cooking", "this", "year."],
             correctAnswer: "I want to learn cooking this year.",
             correctFeedback: "Great! 'I want to learn cooking this year.' is correct. Activities ending in -ing don't use articles!",
             correctFeedbackRu: "Отлично! 'I want to learn cooking this year.' верно. Активности, заканчивающиеся на -ing, не используются с артиклями!",
@@ -3303,7 +3303,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "celebrate", "Christmas", "in", "December"],
+            words: ["People", "celebrate", "Christmas", "in", "December."],
             correctAnswer: "People celebrate Christmas in December.",
             correctFeedback: "Perfect! 'People celebrate Christmas in December.' is correct. Holiday names don't use articles!",
             correctFeedbackRu: "Отлично! 'People celebrate Christmas in December.' верно. Названия праздников не используются с артиклями!",
@@ -3313,7 +3313,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Autumn", "leaves", "are", "very", "colorful"],
+            words: ["Autumn", "leaves", "are", "very", "colorful."],
             correctAnswer: "Autumn leaves are very colorful.",
             correctFeedback: "Excellent! 'Autumn leaves are very colorful.' is correct. Seasons used as adjectives don't use articles!",
             correctFeedbackRu: "Отлично! 'Autumn leaves are very colorful.' верно. Времена года, используемые как прилагательные, не используются с артиклями!",
@@ -3323,7 +3323,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "like", "doing", "yoga", "in", "the", "morning"],
+            words: ["I", "like", "doing", "yoga", "in", "the", "morning."],
             correctAnswer: "I like doing yoga in the morning.",
             correctFeedback: "Great! 'I like doing yoga in the morning.' is correct. Exercise activities don't use articles!",
             correctFeedbackRu: "Отлично! 'I like doing yoga in the morning.' верно. Физические упражнения не используются с артиклями!",
@@ -3333,7 +3333,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page4'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "family", "celebrates", "New", "Year", "together"],
+            words: ["My", "family", "celebrates", "New", "Year", "together."],
             correctAnswer: "My family celebrates New Year together.",
             correctFeedback: "Perfect! 'My family celebrates New Year together.' is correct. Holiday names don't use articles!",
             correctFeedbackRu: "Отлично! 'My family celebrates New Year together.' верно. Названия праздников не используются с артиклями!",
@@ -3352,7 +3352,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "father", "works", "as", "a", "teacher"],
+            words: ["My", "father", "works", "as", "a", "teacher."],
             correctAnswer: "My father works as a teacher.",
             correctFeedback: "Perfect! 'My father works as a teacher.' is correct. Professions use 'a/an' when talking about jobs!",
             correctFeedbackRu: "Отлично! 'My father works as a teacher.' верно. Профессии используются с 'a/an', когда говорим о работе!",
@@ -3362,7 +3362,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "is", "sick", "with", "flu", "this", "week"],
+            words: ["She", "is", "sick", "with", "flu", "this", "week."],
             correctAnswer: "She is sick with flu this week.",
             correctFeedback: "Excellent! 'She is sick with flu this week.' is correct. Illness names like flu don't use articles!",
             correctFeedbackRu: "Отлично! 'She is sick with flu this week.' верно. Названия болезней, такие как flu, не используются с артиклями!",
@@ -3372,7 +3372,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "enjoy", "reading", "books", "in", "my", "free", "time"],
+            words: ["I", "enjoy", "reading", "books", "in", "my", "free", "time."],
             correctAnswer: "I enjoy reading books in my free time.",
             correctFeedback: "Great! 'I enjoy reading books in my free time.' is correct. Plural nouns in general don't use articles!",
             correctFeedbackRu: "Отлично! 'I enjoy reading books in my free time.' верно. Существительные во множественном числе в общем не используются с артиклями!",
@@ -3382,7 +3382,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "go", "to", "bed", "early", "tonight"],
+            words: ["Children", "go", "to", "bed", "early", "tonight."],
             correctAnswer: "Children go to bed early tonight.",
             correctFeedback: "Perfect! 'Children go to bed early tonight.' is correct. 'Go to bed' is a fixed expression without articles!",
             correctFeedbackRu: "Отлично! 'Children go to bed early tonight.' верно. 'Go to bed' - устойчивое выражение без артиклей!",
@@ -3392,7 +3392,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "learn", "about", "space", "in", "science", "class"],
+            words: ["We", "learn", "about", "space", "in", "science", "class."],
             correctAnswer: "We learn about space in science class.",
             correctFeedback: "Excellent! 'We learn about space in science class.' is correct. Space as universe doesn't use articles!",
             correctFeedbackRu: "Отлично! 'We learn about space in science class.' верно. Space как вселенная не используется с артиклями!",
@@ -3402,7 +3402,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "grandmother", "loves", "growing", "flowers"],
+            words: ["My", "grandmother", "loves", "growing", "flowers."],
             correctAnswer: "My grandmother loves growing flowers.",
             correctFeedback: "Great! 'My grandmother loves growing flowers.' is correct. Plural general categories don't use articles!",
             correctFeedbackRu: "Отлично! 'My grandmother loves growing flowers.' верно. Общие категории во множественном числе не используются с артиклями!",
@@ -3412,7 +3412,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["He", "has", "problems", "with", "math", "at", "school"],
+            words: ["He", "has", "problems", "with", "math", "at", "school."],
             correctAnswer: "He has problems with math at school.",
             correctFeedback: "Perfect! 'He has problems with math at school.' is correct. School subjects don't use articles!",
             correctFeedbackRu: "Отлично! 'He has problems with math at school.' верно. Школьные предметы не используются с артиклями!",
@@ -3422,7 +3422,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "need", "exercise", "to", "stay", "healthy"],
+            words: ["People", "need", "exercise", "to", "stay", "healthy."],
             correctAnswer: "People need exercise to stay healthy.",
             correctFeedback: "Excellent! 'People need exercise to stay healthy.' is correct. Exercise as a general concept doesn't use articles!",
             correctFeedbackRu: "Отлично! 'People need exercise to stay healthy.' верно. Exercise как общее понятие не используется с артиклями!",
@@ -3432,7 +3432,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "likes", "listening", "to", "the", "radio"],
+            words: ["She", "likes", "listening", "to", "the", "radio."],
             correctAnswer: "She likes listening to the radio.",
             correctFeedback: "Great! 'She likes listening to the radio.' is correct. Radio as a medium uses 'the'!",
             correctFeedbackRu: "Отлично! 'She likes listening to the radio.' верно. Radio как средство коммуникации использует 'the'!",
@@ -3442,7 +3442,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page5'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["I", "want", "to", "study", "medicine", "at", "university"],
+            words: ["I", "want", "to", "study", "medicine", "at", "university."],
             correctAnswer: "I want to study medicine at university.",
             correctFeedback: "Perfect! 'I want to study medicine at university.' is correct. Academic fields don't use articles!",
             correctFeedbackRu: "Отлично! 'I want to study medicine at university.' верно. Академические области не используются с артиклями!",
@@ -3461,7 +3461,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Young", "people", "spend", "time", "on", "social", "media"],
+            words: ["Young", "people", "spend", "time", "on", "social", "media."],
             correctAnswer: "Young people spend time on social media.",
             correctFeedback: "Perfect! 'Young people spend time on social media.' is correct. Technology terms don't use articles!",
             correctFeedbackRu: "Отлично! 'Young people spend time on social media.' верно. Технологические термины не используются с артиклями!",
@@ -3471,7 +3471,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Happiness", "is", "more", "important", "than", "money"],
+            words: ["Happiness", "is", "more", "important", "than", "money."],
             correctAnswer: "Happiness is more important than money.",
             correctFeedback: "Excellent! 'Happiness is more important than money.' is correct. Emotions and feelings don't use articles!",
             correctFeedbackRu: "Отлично! 'Happiness is more important than money.' верно. Эмоции и чувства не используются с артиклями!",
@@ -3481,7 +3481,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "brother", "travels", "by", "bicycle", "every", "day"],
+            words: ["My", "brother", "travels", "by", "bicycle", "every", "day."],
             correctAnswer: "My brother travels by bicycle every day.",
             correctFeedback: "Great! 'My brother travels by bicycle every day.' is correct. Transportation after 'by' doesn't use articles!",
             correctFeedbackRu: "Отлично! 'My brother travels by bicycle every day.' верно. Транспорт после 'by' не используется с артиклями!",
@@ -3491,7 +3491,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "use", "computers", "for", "their", "homework"],
+            words: ["Students", "use", "computers", "for", "their", "homework."],
             correctAnswer: "Students use computers for their homework.",
             correctFeedback: "Perfect! 'Students use computers for their homework.' is correct. Plural general categories don't use articles!",
             correctFeedbackRu: "Отлично! 'Students use computers for their homework.' верно. Общие категории во множественном числе не используются с артиклями!",
@@ -3501,7 +3501,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["She", "feels", "stress", "before", "important", "exams"],
+            words: ["She", "feels", "stress", "before", "important", "exams."],
             correctAnswer: "She feels stress before important exams.",
             correctFeedback: "Excellent! 'She feels stress before important exams.' is correct. Emotional states don't use articles!",
             correctFeedbackRu: "Отлично! 'She feels stress before important exams.' верно. Эмоциональные состояния не используются с артиклями!",
@@ -3511,7 +3511,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "watch", "movies", "on", "weekends"],
+            words: ["We", "watch", "movies", "on", "weekends."],
             correctAnswer: "We watch movies on weekends.",
             correctFeedback: "Great! 'We watch movies on weekends.' is correct. Entertainment activities in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'We watch movies on weekends.' верно. Развлекательные активности во множественном числе не используются с артиклями!",
@@ -3521,7 +3521,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Technology", "changes", "our", "lives", "every", "day"],
+            words: ["Technology", "changes", "our", "lives", "every", "day."],
             correctAnswer: "Technology changes our lives every day.",
             correctFeedback: "Perfect! 'Technology changes our lives every day.' is correct. Abstract concepts don't use articles!",
             correctFeedbackRu: "Отлично! 'Technology changes our lives every day.' верно. Абстрактные понятия не используются с артиклями!",
@@ -3531,7 +3531,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "sister", "practices", "dancing", "every", "evening"],
+            words: ["My", "sister", "practices", "dancing", "every", "evening."],
             correctAnswer: "My sister practices dancing every evening.",
             correctFeedback: "Excellent! 'My sister practices dancing every evening.' is correct. Activities ending in -ing don't use articles!",
             correctFeedbackRu: "Отлично! 'My sister practices dancing every evening.' верно. Активности, заканчивающиеся на -ing, не используются с артиклями!",
@@ -3541,7 +3541,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "need", "peace", "to", "live", "happily"],
+            words: ["People", "need", "peace", "to", "live", "happily."],
             correctAnswer: "People need peace to live happily.",
             correctFeedback: "Great! 'People need peace to live happily.' is correct. Abstract concepts like peace don't use articles!",
             correctFeedbackRu: "Отлично! 'People need peace to live happily.' верно. Абстрактные понятия, такие как peace, не используются с артиклями!",
@@ -3551,7 +3551,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page6'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "learn", "responsibility", "by", "helping", "at", "home"],
+            words: ["Children", "learn", "responsibility", "by", "helping", "at", "home."],
             correctAnswer: "Children learn responsibility by helping at home.",
             correctFeedback: "Perfect! 'Children learn responsibility by helping at home.' is correct. Abstract qualities don't use articles!",
             correctFeedbackRu: "Отлично! 'Children learn responsibility by helping at home.' верно. Абстрактные качества не используются с артиклями!",
@@ -3570,7 +3570,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["We", "travel", "to", "Europe", "every", "summer"],
+            words: ["We", "travel", "to", "Europe", "every", "summer."],
             correctAnswer: "We travel to Europe every summer.",
             correctFeedback: "Perfect! 'We travel to Europe every summer.' is correct. Continent names don't use articles!",
             correctFeedbackRu: "Отлично! 'We travel to Europe every summer.' верно. Названия континентов не используются с артиклями!",
@@ -3580,7 +3580,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Doctors", "recommend", "eating", "vegetables", "for", "good", "health"],
+            words: ["Doctors", "recommend", "eating", "vegetables", "for", "good", "health."],
             correctAnswer: "Doctors recommend eating vegetables for good health.",
             correctFeedback: "Excellent! 'Doctors recommend eating vegetables for good health.' is correct. Food categories in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Doctors recommend eating vegetables for good health.' верно. Категории продуктов во множественном числе не используются с артиклями!",
@@ -3590,7 +3590,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "cousin", "lives", "in", "Australia", "with", "her", "family"],
+            words: ["My", "cousin", "lives", "in", "Australia", "with", "her", "family."],
             correctAnswer: "My cousin lives in Australia with her family.",
             correctFeedback: "Great! 'My cousin lives in Australia with her family.' is correct. Country names don't use articles!",
             correctFeedbackRu: "Отлично! 'My cousin lives in Australia with her family.' верно. Названия стран не используются с артиклями!",
@@ -3600,7 +3600,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "often", "feel", "loneliness", "in", "big", "cities"],
+            words: ["People", "often", "feel", "loneliness", "in", "big", "cities."],
             correctAnswer: "People often feel loneliness in big cities.",
             correctFeedback: "Perfect! 'People often feel loneliness in big cities.' is correct. Emotional states don't use articles!",
             correctFeedbackRu: "Отлично! 'People often feel loneliness in big cities.' верно. Эмоциональные состояния не используются с артиклями!",
@@ -3610,7 +3610,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "learn", "geography", "in", "middle", "school"],
+            words: ["Students", "learn", "geography", "in", "middle", "school."],
             correctAnswer: "Students learn geography in middle school.",
             correctFeedback: "Excellent! 'Students learn geography in middle school.' is correct. School subjects don't use articles!",
             correctFeedbackRu: "Отлично! 'Students learn geography in middle school.' верно. Школьные предметы не используются с артиклями!",
@@ -3620,7 +3620,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Families", "gather", "for", "Thanksgiving", "every", "year"],
+            words: ["Families", "gather", "for", "Thanksgiving", "every", "year."],
             correctAnswer: "Families gather for Thanksgiving every year.",
             correctFeedback: "Great! 'Families gather for Thanksgiving every year.' is correct. Holiday names don't use articles!",
             correctFeedbackRu: "Отлично! 'Families gather for Thanksgiving every year.' верно. Названия праздников не используются с артиклями!",
@@ -3630,7 +3630,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Many", "people", "suffer", "from", "headaches", "due", "to", "stress"],
+            words: ["Many", "people", "suffer", "from", "headaches", "due", "to", "stress."],
             correctAnswer: "Many people suffer from headaches due to stress.",
             correctFeedback: "Perfect! 'Many people suffer from headaches due to stress.' is correct. Health problems in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Many people suffer from headaches due to stress.' верно. Проблемы со здоровьем во множественном числе не используются с артиклями!",
@@ -3640,7 +3640,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "friend", "comes", "from", "South", "America"],
+            words: ["My", "friend", "comes", "from", "South", "America."],
             correctAnswer: "My friend comes from South America.",
             correctFeedback: "Excellent! 'My friend comes from South America.' is correct. Continent names with directions don't use articles!",
             correctFeedbackRu: "Отлично! 'My friend comes from South America.' верно. Названия континентов с направлениями не используются с артиклями!",
@@ -3650,7 +3650,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Teenagers", "spend", "hours", "playing", "video", "games"],
+            words: ["Teenagers", "spend", "hours", "playing", "video", "games."],
             correctAnswer: "Teenagers spend hours playing video games.",
             correctFeedback: "Great! 'Teenagers spend hours playing video games.' is correct. Entertainment activities in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Teenagers spend hours playing video games.' верно. Развлекательные активности во множественном числе не используются с артиклями!",
@@ -3660,7 +3660,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page7'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Friendship", "is", "one", "of", "life's", "greatest", "gifts"],
+            words: ["Friendship", "is", "one", "of", "life's", "greatest", "gifts."],
             correctAnswer: "Friendship is one of life's greatest gifts.",
             correctFeedback: "Perfect! 'Friendship is one of life's greatest gifts.' is correct. Abstract concepts like friendship don't use articles!",
             correctFeedbackRu: "Отлично! 'Friendship is one of life's greatest gifts.' верно. Абстрактные понятия, такие как friendship, не используются с артиклями!",
@@ -3679,7 +3679,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Rain", "is", "good", "for", "plants", "and", "gardens"],
+            words: ["Rain", "is", "good", "for", "plants", "and", "gardens."],
             correctAnswer: "Rain is good for plants and gardens.",
             correctFeedback: "Perfect! 'Rain is good for plants and gardens.' is correct. Weather phenomena don't use articles in general statements!",
             correctFeedbackRu: "Отлично! 'Rain is good for plants and gardens.' верно. Погодные явления не используются с артиклями в общих утверждениях!",
@@ -3689,7 +3689,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "enjoy", "playing", "hide-and-seek", "in", "the", "park"],
+            words: ["Children", "enjoy", "playing", "hide-and-seek", "in", "the", "park."],
             correctAnswer: "Children enjoy playing hide-and-seek in the park.",
             correctFeedback: "Excellent! 'Children enjoy playing hide-and-seek in the park.' is correct. Game names don't use articles!",
             correctFeedbackRu: "Отлично! 'Children enjoy playing hide-and-seek in the park.' верно. Названия игр не используются с артиклями!",
@@ -3699,7 +3699,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Athletes", "train", "hard", "to", "improve", "their", "performance"],
+            words: ["Athletes", "train", "hard", "to", "improve", "their", "performance."],
             correctAnswer: "Athletes train hard to improve their performance.",
             correctFeedback: "Great! 'Athletes train hard to improve their performance.' is correct. Abstract concepts like performance don't use articles!",
             correctFeedbackRu: "Отлично! 'Athletes train hard to improve their performance.' верно. Абстрактные понятия, такие как performance, не используются с артиклями!",
@@ -3709,7 +3709,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "grandmother", "loves", "knitting", "sweaters", "for", "the", "family"],
+            words: ["My", "grandmother", "loves", "knitting", "sweaters", "for", "the", "family."],
             correctAnswer: "My grandmother loves knitting sweaters for the family.",
             correctFeedback: "Perfect! 'My grandmother loves knitting sweaters for the family.' is correct. Clothing items in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'My grandmother loves knitting sweaters for the family.' верно. Предметы одежды во множественном числе не используются с артиклями!",
@@ -3719,7 +3719,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Snow", "makes", "winter", "sports", "possible"],
+            words: ["Snow", "makes", "winter", "sports", "possible."],
             correctAnswer: "Snow makes winter sports possible.",
             correctFeedback: "Excellent! 'Snow makes winter sports possible.' is correct. Weather elements don't use articles in general statements!",
             correctFeedbackRu: "Отлично! 'Snow makes winter sports possible.' верно. Погодные элементы не используются с артиклями в общих утверждениях!",
@@ -3729,7 +3729,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Young", "athletes", "practice", "swimming", "to", "stay", "fit"],
+            words: ["Young", "athletes", "practice", "swimming", "to", "stay", "fit."],
             correctAnswer: "Young athletes practice swimming to stay fit.",
             correctFeedback: "Great! 'Young athletes practice swimming to stay fit.' is correct. Sports activities ending in -ing don't use articles!",
             correctFeedbackRu: "Отлично! 'Young athletes practice swimming to stay fit.' верно. Спортивные активности, заканчивающиеся на -ing, не используются с артиклями!",
@@ -3739,7 +3739,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Reading", "develops", "imagination", "in", "children"],
+            words: ["Reading", "develops", "imagination", "in", "children."],
             correctAnswer: "Reading develops imagination in children.",
             correctFeedback: "Perfect! 'Reading develops imagination in children.' is correct. Mental abilities like imagination don't use articles!",
             correctFeedbackRu: "Отлично! 'Reading develops imagination in children.' верно. Умственные способности, такие как imagination, не используются с артиклями!",
@@ -3749,7 +3749,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Wind", "can", "be", "very", "strong", "during", "storms"],
+            words: ["Wind", "can", "be", "very", "strong", "during", "storms."],
             correctAnswer: "Wind can be very strong during storms.",
             correctFeedback: "Excellent! 'Wind can be very strong during storms.' is correct. Natural forces like wind don't use articles!",
             correctFeedbackRu: "Отлично! 'Wind can be very strong during storms.' верно. Природные силы, такие как wind, не используются с артиклями!",
@@ -3759,7 +3759,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Success", "requires", "patience", "and", "hard", "work"],
+            words: ["Success", "requires", "patience", "and", "hard", "work."],
             correctAnswer: "Success requires patience and hard work.",
             correctFeedback: "Great! 'Success requires patience and hard work.' is correct. Personal qualities like patience don't use articles!",
             correctFeedbackRu: "Отлично! 'Success requires patience and hard work.' верно. Личные качества, такие как patience, не используются с артиклями!",
@@ -3769,7 +3769,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page8'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Farmers", "grow", "crops", "to", "feed", "the", "population"],
+            words: ["Farmers", "grow", "crops", "to", "feed", "the", "population."],
             correctAnswer: "Farmers grow crops to feed the population.",
             correctFeedback: "Perfect! 'Farmers grow crops to feed the population.' is correct. Agricultural products in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Farmers grow crops to feed the population.' верно. Сельскохозяйственная продукция во множественном числе не используется с артиклями!",
@@ -3788,7 +3788,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "parents", "send", "emails", "using", "English", "at", "work"],
+            words: ["My", "parents", "send", "emails", "using", "English", "at", "work."],
             correctAnswer: "My parents send emails using English at work.",
             correctFeedback: "Perfect! 'My parents send emails using English at work.' is correct. Languages don't use articles when used for communication!",
             correctFeedbackRu: "Отлично! 'My parents send emails using English at work.' верно. Языки не используются с артиклями при использовании для общения!",
@@ -3798,7 +3798,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Families", "often", "eat", "rice", "with", "their", "dinner"],
+            words: ["Families", "often", "eat", "rice", "with", "their", "dinner."],
             correctAnswer: "Families often eat rice with their dinner.",
             correctFeedback: "Excellent! 'Families often eat rice with their dinner.' is correct. Uncountable food items don't use articles!",
             correctFeedbackRu: "Отлично! 'Families often eat rice with their dinner.' верно. Неисчисляемые продукты питания не используются с артиклями!",
@@ -3808,7 +3808,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "practice", "writing", "essays", "in", "literature", "class"],
+            words: ["Students", "practice", "writing", "essays", "in", "literature", "class."],
             correctAnswer: "Students practice writing essays in literature class.",
             correctFeedback: "Great! 'Students practice writing essays in literature class.' is correct. Academic work in plural doesn't use articles!",
             correctFeedbackRu: "Отлично! 'Students practice writing essays in literature class.' верно. Академическая работа во множественном числе не используется с артиклями!",
@@ -3818,7 +3818,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Communication", "is", "important", "in", "relationships"],
+            words: ["Communication", "is", "important", "in", "relationships."],
             correctAnswer: "Communication is important in relationships.",
             correctFeedback: "Perfect! 'Communication is important in relationships.' is correct. Abstract skills like communication don't use articles!",
             correctFeedbackRu: "Отлично! 'Communication is important in relationships.' верно. Абстрактные навыки, такие как communication, не используются с артиклями!",
@@ -3828,7 +3828,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "learn", "manners", "from", "their", "parents"],
+            words: ["Children", "learn", "manners", "from", "their", "parents."],
             correctAnswer: "Children learn manners from their parents.",
             correctFeedback: "Excellent! 'Children learn manners from their parents.' is correct. Social behaviors in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Children learn manners from their parents.' верно. Социальное поведение во множественном числе не используется с артиклями!",
@@ -3838,7 +3838,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["My", "sister", "enjoys", "making", "pottery", "in", "art", "class"],
+            words: ["My", "sister", "enjoys", "making", "pottery", "in", "art", "class."],
             correctAnswer: "My sister enjoys making pottery in art class.",
             correctFeedback: "Great! 'My sister enjoys making pottery in art class.' is correct. Creative activities don't use articles!",
             correctFeedbackRu: "Отлично! 'My sister enjoys making pottery in art class.' верно. Творческие активности не используются с артиклями!",
@@ -3848,7 +3848,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "use", "smartphones", "to", "stay", "connected"],
+            words: ["People", "use", "smartphones", "to", "stay", "connected."],
             correctAnswer: "People use smartphones to stay connected.",
             correctFeedback: "Perfect! 'People use smartphones to stay connected.' is correct. Technology devices in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'People use smartphones to stay connected.' верно. Технологические устройства во множественном числе не используются с артиклями!",
@@ -3858,7 +3858,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Knowledge", "helps", "people", "make", "better", "decisions"],
+            words: ["Knowledge", "helps", "people", "make", "better", "decisions."],
             correctAnswer: "Knowledge helps people make better decisions.",
             correctFeedback: "Excellent! 'Knowledge helps people make better decisions.' is correct. Abstract concepts like knowledge don't use articles!",
             correctFeedbackRu: "Отлично! 'Knowledge helps people make better decisions.' верно. Абстрактные понятия, такие как knowledge, не используются с артиклями!",
@@ -3868,7 +3868,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Teenagers", "often", "discuss", "future", "plans", "with", "friends"],
+            words: ["Teenagers", "often", "discuss", "future", "plans", "with", "friends."],
             correctAnswer: "Teenagers often discuss future plans with friends.",
             correctFeedback: "Great! 'Teenagers often discuss future plans with friends.' is correct. Life concepts in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Teenagers often discuss future plans with friends.' верно. Жизненные понятия во множественном числе не используются с артиклями!",
@@ -3878,7 +3878,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page9'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Children", "need", "encouragement", "to", "build", "confidence"],
+            words: ["Children", "need", "encouragement", "to", "build", "confidence."],
             correctAnswer: "Children need encouragement to build confidence.",
             correctFeedback: "Perfect! 'Children need encouragement to build confidence.' is correct. Emotional support concepts don't use articles!",
             correctFeedbackRu: "Отлично! 'Children need encouragement to build confidence.' верно. Понятия эмоциональной поддержки не используются с артиклями!",
@@ -3897,7 +3897,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Adults", "often", "work", "overtime", "to", "meet", "deadlines"],
+            words: ["Adults", "often", "work", "overtime", "to", "meet", "deadlines."],
             correctAnswer: "Adults often work overtime to meet deadlines.",
             correctFeedback: "Perfect! 'Adults often work overtime to meet deadlines.' is correct. Work concepts like overtime don't use articles!",
             correctFeedbackRu: "Отлично! 'Adults often work overtime to meet deadlines.' верно. Рабочие понятия, такие как overtime, не используются с артиклями!",
@@ -3907,7 +3907,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["People", "collect", "stamps", "as", "a", "hobby"],
+            words: ["People", "collect", "stamps", "as", "a", "hobby."],
             correctAnswer: "People collect stamps as a hobby.",
             correctFeedback: "Excellent! 'People collect stamps as a hobby.' is correct. Collectible items in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'People collect stamps as a hobby.' верно. Коллекционные предметы во множественном числе не используются с артиклями!",
@@ -3917,7 +3917,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Teamwork", "is", "essential", "in", "modern", "workplaces"],
+            words: ["Teamwork", "is", "essential", "in", "modern", "workplaces."],
             correctAnswer: "Teamwork is essential in modern workplaces.",
             correctFeedback: "Great! 'Teamwork is essential in modern workplaces.' is correct. Work skills like teamwork don't use articles!",
             correctFeedbackRu: "Отлично! 'Teamwork is essential in modern workplaces.' верно. Рабочие навыки, такие как teamwork, не используются с артиклями!",
@@ -3927,7 +3927,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Students", "practice", "pronunciation", "in", "language", "classes"],
+            words: ["Students", "practice", "pronunciation", "in", "language", "classes."],
             correctAnswer: "Students practice pronunciation in language classes.",
             correctFeedback: "Perfect! 'Students practice pronunciation in language classes.' is correct. Language skills don't use articles!",
             correctFeedbackRu: "Отлично! 'Students practice pronunciation in language classes.' верно. Языковые навыки не используются с артиклями!",
@@ -3937,7 +3937,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Many", "people", "enjoy", "listening", "to", "podcasts", "during", "commutes"],
+            words: ["Many", "people", "enjoy", "listening", "to", "podcasts", "during", "commutes."],
             correctAnswer: "Many people enjoy listening to podcasts during commutes.",
             correctFeedback: "Excellent! 'Many people enjoy listening to podcasts during commutes.' is correct. Media content in plural doesn't use articles!",
             correctFeedbackRu: "Отлично! 'Many people enjoy listening to podcasts during commutes.' верно. Медиа-контент во множественном числе не используется с артиклями!",
@@ -3947,7 +3947,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Creativity", "helps", "solve", "problems", "at", "work"],
+            words: ["Creativity", "helps", "solve", "problems", "at", "work."],
             correctAnswer: "Creativity helps solve problems at work.",
             correctFeedback: "Great! 'Creativity helps solve problems at work.' is correct. Mental abilities like creativity don't use articles!",
             correctFeedbackRu: "Отлично! 'Creativity helps solve problems at work.' верно. Умственные способности, такие как creativity, не используются с артиклями!",
@@ -3957,7 +3957,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Families", "plan", "vacations", "together", "each", "year"],
+            words: ["Families", "plan", "vacations", "together", "each", "year."],
             correctAnswer: "Families plan vacations together each year.",
             correctFeedback: "Perfect! 'Families plan vacations together each year.' is correct. Life activities in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Families plan vacations together each year.' верно. Жизненные активности во множественном числе не используются с артиклями!",
@@ -3967,7 +3967,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Young", "adults", "learn", "independence", "when", "they", "move", "out"],
+            words: ["Young", "adults", "learn", "independence", "when", "they", "move", "out."],
             correctAnswer: "Young adults learn independence when they move out.",
             correctFeedback: "Excellent! 'Young adults learn independence when they move out.' is correct. Life qualities like independence don't use articles!",
             correctFeedbackRu: "Отлично! 'Young adults learn independence when they move out.' верно. Жизненные качества, такие как independence, не используются с артиклями!",
@@ -3977,7 +3977,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Workers", "attend", "meetings", "to", "discuss", "projects"],
+            words: ["Workers", "attend", "meetings", "to", "discuss", "projects."],
             correctAnswer: "Workers attend meetings to discuss projects.",
             correctFeedback: "Great! 'Workers attend meetings to discuss projects.' is correct. Work activities in plural don't use articles!",
             correctFeedbackRu: "Отлично! 'Workers attend meetings to discuss projects.' верно. Рабочие активности во множественном числе не используются с артиклями!",
@@ -3987,7 +3987,7 @@ window.grammarExercises['articles']['zero-article-basics-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["Discipline", "is", "important", "for", "achieving", "goals"],
+            words: ["Discipline", "is", "important", "for", "achieving", "goals."],
             correctAnswer: "Discipline is important for achieving goals.",
             correctFeedback: "Perfect! 'Discipline is important for achieving goals.' is correct. Personal qualities like discipline don't use articles! You've completed all 10 pages of Zero Article Sentence Building exercises!",
             correctFeedbackRu: "Отлично! 'Discipline is important for achieving goals.' верно. Личные качества, такие как discipline, не используются с артиклями! Вы завершили все 10 страниц упражнений Sentence Building на Zero Article!",

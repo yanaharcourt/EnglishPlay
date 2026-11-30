@@ -2898,7 +2898,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Form a correct 'going to' sentence using these words:",
             questionRu: "Составьте правильное предложение с 'going to', используя эти слова:",
-            words: ["I", "am", "going", "to", "visit", "my", "cousin", "next", "weekend"],
+            words: ["I", "am", "going", "to", "visit", "my", "cousin", "next", "weekend."],
             correctAnswer: "I am going to visit my cousin next weekend.",
             correctFeedback: "Perfect! 'I am going to visit my cousin next weekend.' shows personal plans.",
             correctFeedbackRu: "Отлично! 'I am going to visit my cousin next weekend.' показывает личные планы.",
@@ -2908,7 +2908,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Build a sentence about future educational plans:",
             questionRu: "Постройте предложение о будущих образовательных планах:",
-            words: ["She", "is", "going", "to", "study", "medicine", "at", "university"],
+            words: ["She", "is", "going", "to", "study", "medicine", "at", "university."],
             correctAnswer: "She is going to study medicine at university.",
             correctFeedback: "Excellent! 'She is going to study medicine at university.' expresses career goals.",
             correctFeedbackRu: "Отлично! 'She is going to study medicine at university.' выражает карьерные цели.",
@@ -2918,7 +2918,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Arrange these words to make a group plan:",
             questionRu: "Расположите эти слова, чтобы сделать групповой план:",
-            words: ["We", "are", "going", "to", "watch", "a", "movie", "tonight"],
+            words: ["We", "are", "going", "to", "watch", "a", "movie", "tonight."],
             correctAnswer: "We are going to watch a movie tonight.",
             correctFeedback: "Great! 'We are going to watch a movie tonight.' shows group entertainment plans.",
             correctFeedbackRu: "Отлично! 'We are going to watch a movie tonight.' показывает групповые планы развлечений.",
@@ -2928,7 +2928,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Create a sentence about business intentions:",
             questionRu: "Создайте предложение о деловых намерениях:",
-            words: ["They", "are", "going", "to", "open", "a", "new", "restaurant"],
+            words: ["They", "are", "going", "to", "open", "a", "new", "restaurant."],
             correctAnswer: "They are going to open a new restaurant.",
             correctFeedback: "Correct! 'They are going to open a new restaurant.' indicates business plans.",
             correctFeedbackRu: "Правильно! 'They are going to open a new restaurant.' указывает на деловые планы.",
@@ -2938,7 +2938,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Form a sentence about learning plans:",
             questionRu: "Сформируйте предложение о планах обучения:",
-            words: ["My", "brother", "is", "going", "to", "learn", "Spanish", "this", "year"],
+            words: ["My", "brother", "is", "going", "to", "learn", "Spanish", "this", "year."],
             correctAnswer: "My brother is going to learn Spanish this year.",
             correctFeedback: "Perfect! 'My brother is going to learn Spanish this year.' shows learning goals.",
             correctFeedbackRu: "Отлично! 'My brother is going to learn Spanish this year.' показывает цели обучения.",
@@ -2948,7 +2948,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Build a sentence about future activities:",
             questionRu: "Постройте предложение о будущих действиях:",
-            words: ["You", "are", "going", "to", "enjoy", "this", "new", "book"],
+            words: ["You", "are", "going", "to", "enjoy", "this", "new", "book."],
             correctAnswer: "You are going to enjoy this new book.",
             correctFeedback: "Excellent! 'You are going to enjoy this new book.' makes a positive prediction.",
             correctFeedbackRu: "Отлично! 'You are going to enjoy this new book.' делает положительное предсказание.",
@@ -2958,7 +2958,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Arrange words for a children's activity plan:",
             questionRu: "Расположите слова для плана детской деятельности:",
-            words: ["The", "children", "are", "going", "to", "play", "in", "the", "garden"],
+            words: ["The", "children", "are", "going", "to", "play", "in", "the", "garden."],
             correctAnswer: "The children are going to play in the garden.",
             correctFeedback: "Great! 'The children are going to play in the garden.' shows planned activities.",
             correctFeedbackRu: "Отлично! 'The children are going to play in the garden.' показывает запланированные действия.",
@@ -2968,7 +2968,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Create a sentence about career aspirations:",
             questionRu: "Создайте предложение о карьерных стремлениях:",
-            words: ["My", "sister", "is", "going", "to", "become", "a", "teacher"],
+            words: ["My", "sister", "is", "going", "to", "become", "a", "teacher."],
             correctAnswer: "My sister is going to become a teacher.",
             correctFeedback: "Perfect! 'My sister is going to become a teacher.' expresses career plans.",
             correctFeedbackRu: "Отлично! 'My sister is going to become a teacher.' выражает карьерные планы.",
@@ -2978,7 +2978,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Form a sentence about family plans:",
             questionRu: "Сформируйте предложение о семейных планах:",
-            words: ["Our", "family", "is", "going", "to", "travel", "to", "Italy"],
+            words: ["Our", "family", "is", "going", "to", "travel", "to", "Italy."],
             correctAnswer: "Our family is going to travel to Italy.",
             correctFeedback: "Correct! 'Our family is going to travel to Italy.' shows vacation plans.",
             correctFeedbackRu: "Правильно! 'Our family is going to travel to Italy.' показывает планы отпуска.",
@@ -2988,7 +2988,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page1'] = {
         {
             question: "Build a sentence about academic events:",
             questionRu: "Постройте предложение об академических событиях:",
-            words: ["The", "students", "are", "going", "to", "take", "exams", "next", "month"],
+            words: ["The", "students", "are", "going", "to", "take", "exams", "next", "month."],
             correctAnswer: "The students are going to take exams next month.",
             correctFeedback: "Excellent! 'The students are going to take exams next month.' indicates scheduled events.",
             correctFeedbackRu: "Отлично! 'The students are going to take exams next month.' указывает на запланированные события.",
@@ -3007,7 +3007,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Form a weather prediction sentence:",
             questionRu: "Сформируйте предложение-предсказание о погоде:",
-            words: ["It", "is", "going", "to", "rain", "soon", "today"],
+            words: ["It", "is", "going", "to", "rain", "soon", "today."],
             correctAnswer: "It is going to rain soon today.",
             correctFeedback: "Perfect! 'It is going to rain soon today.' predicts weather based on evidence.",
             correctFeedbackRu: "Отлично! 'It is going to rain soon today.' предсказывает погоду на основе доказательств.",
@@ -3017,7 +3017,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Build a sentence about someone looking tired:",
             questionRu: "Постройте предложение о том, что кто-то выглядит уставшим:",
-            words: ["She", "is", "going", "to", "fall", "asleep", "during", "the", "movie"],
+            words: ["She", "is", "going", "to", "fall", "asleep", "during", "the", "movie."],
             correctAnswer: "She is going to fall asleep during the movie.",
             correctFeedback: "Excellent! 'She is going to fall asleep during the movie.' predicts based on appearance.",
             correctFeedbackRu: "Отлично! 'She is going to fall asleep during the movie.' предсказывает на основе внешнего вида.",
@@ -3027,7 +3027,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Create a sentence about a crying baby:",
             questionRu: "Создайте предложение о плачущем ребенке:",
-            words: ["The", "baby", "is", "going", "to", "wake", "the", "neighbors"],
+            words: ["The", "baby", "is", "going", "to", "wake", "the", "neighbors."],
             correctAnswer: "The baby is going to wake the neighbors.",
             correctFeedback: "Great! 'The baby is going to wake the neighbors.' shows prediction based on noise.",
             correctFeedbackRu: "Отлично! 'The baby is going to wake the neighbors.' показывает предсказание на основе шума.",
@@ -3037,7 +3037,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Arrange words for an urgent warning:",
             questionRu: "Расположите слова для срочного предупреждения:",
-            words: ["You", "are", "going", "to", "spill", "your", "coffee"],
+            words: ["You", "are", "going", "to", "spill", "your", "coffee."],
             correctAnswer: "You are going to spill your coffee.",
             correctFeedback: "Perfect! 'You are going to spill your coffee.' warns about immediate danger.",
             correctFeedbackRu: "Отлично! 'You are going to spill your coffee.' предупреждает о немедленной опасности.",
@@ -3047,7 +3047,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Form a sentence about device problems:",
             questionRu: "Сформируйте предложение о проблемах с устройством:",
-            words: ["My", "phone", "is", "going", "to", "stop", "working"],
+            words: ["My", "phone", "is", "going", "to", "stop", "working."],
             correctAnswer: "My phone is going to stop working.",
             correctFeedback: "Correct! 'My phone is going to stop working.' predicts technical failure.",
             correctFeedbackRu: "Правильно! 'My phone is going to stop working.' предсказывает техническую неисправность.",
@@ -3057,7 +3057,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Build a sentence about traffic consequences:",
             questionRu: "Постройте предложение о последствиях дорожного движения:",
-            words: ["Those", "students", "are", "going", "to", "be", "late"],
+            words: ["Those", "students", "are", "going", "to", "be", "late."],
             correctAnswer: "Those students are going to be late.",
             correctFeedback: "Excellent! 'Those students are going to be late.' predicts based on circumstances.",
             correctFeedbackRu: "Отлично! 'Those students are going to be late.' предсказывает на основе обстоятельств.",
@@ -3067,7 +3067,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Create a safety warning sentence:",
             questionRu: "Создайте предложение-предупреждение о безопасности:",
-            words: ["That", "ladder", "is", "going", "to", "fall", "down"],
+            words: ["That", "ladder", "is", "going", "to", "fall", "down."],
             correctAnswer: "That ladder is going to fall down.",
             correctFeedback: "Great! 'That ladder is going to fall down.' warns about visible danger.",
             correctFeedbackRu: "Отлично! 'That ladder is going to fall down.' предупреждает о видимой опасности.",
@@ -3077,7 +3077,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Arrange words about plant care:",
             questionRu: "Расположите слова об уходе за растениями:",
-            words: ["The", "flowers", "are", "going", "to", "die", "without", "water"],
+            words: ["The", "flowers", "are", "going", "to", "die", "without", "water."],
             correctAnswer: "The flowers are going to die without water.",
             correctFeedback: "Perfect! 'The flowers are going to die without water.' shows consequence prediction.",
             correctFeedbackRu: "Отлично! 'The flowers are going to die without water.' показывает предсказание последствий.",
@@ -3087,7 +3087,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Form a sentence about feeling unwell:",
             questionRu: "Сформируйте предложение о плохом самочувствии:",
-            words: ["I", "am", "going", "to", "stay", "home", "today"],
+            words: ["I", "am", "going", "to", "stay", "home", "today."],
             correctAnswer: "I am going to stay home today.",
             correctFeedback: "Correct! 'I am going to stay home today.' shows decision based on feeling.",
             correctFeedbackRu: "Правильно! 'I am going to stay home today.' показывает решение на основе самочувствия.",
@@ -3097,7 +3097,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page2'] = {
         {
             question: "Build a sentence about natural processes:",
             questionRu: "Постройте предложение о естественных процессах:",
-            words: ["The", "ice", "is", "going", "to", "melt", "quickly"],
+            words: ["The", "ice", "is", "going", "to", "melt", "quickly."],
             correctAnswer: "The ice is going to melt quickly.",
             correctFeedback: "Excellent! 'The ice is going to melt quickly.' predicts natural process.",
             correctFeedbackRu: "Отлично! 'The ice is going to melt quickly.' предсказывает естественный процесс.",
@@ -3136,7 +3136,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page3'] = {
         {
             question: "Create a negative sentence about buying:",
             questionRu: "Создайте отрицательное предложение о покупке:",
-            words: ["I", "am", "not", "going", "to", "buy", "that", "car"],
+            words: ["I", "am", "not", "going", "to", "buy", "that", "car."],
             correctAnswer: "I am not going to buy that car.",
             correctFeedback: "Great! 'I am not going to buy that car.' is correct negative form.",
             correctFeedbackRu: "Отлично! 'I am not going to buy that car.' - правильная отрицательная форма.",
@@ -3146,7 +3146,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page3'] = {
         {
             question: "Arrange words for a negative group decision:",
             questionRu: "Расположите слова для отрицательного группового решения:",
-            words: ["They", "are", "not", "going", "to", "come", "to", "the", "party"],
+            words: ["They", "are", "not", "going", "to", "come", "to", "the", "party."],
             correctAnswer: "They are not going to come to the party.",
             correctFeedback: "Perfect! 'They are not going to come to the party.' shows negative group plan.",
             correctFeedbackRu: "Отлично! 'They are not going to come to the party.' показывает отрицательный групповой план.",
@@ -3166,7 +3166,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page3'] = {
         {
             question: "Build a negative weather prediction:",
             questionRu: "Постройте отрицательное предсказание погоды:",
-            words: ["The", "weather", "is", "not", "going", "to", "be", "nice"],
+            words: ["The", "weather", "is", "not", "going", "to", "be", "nice."],
             correctAnswer: "The weather is not going to be nice.",
             correctFeedback: "Excellent! 'The weather is not going to be nice.' is negative prediction.",
             correctFeedbackRu: "Отлично! 'The weather is not going to be nice.' - отрицательное предсказание.",
@@ -3186,7 +3186,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page3'] = {
         {
             question: "Arrange words for negative family plan:",
             questionRu: "Расположите слова для отрицательного семейного плана:",
-            words: ["My", "brother", "is", "not", "going", "to", "join", "us"],
+            words: ["My", "brother", "is", "not", "going", "to", "join", "us."],
             correctAnswer: "My brother is not going to join us.",
             correctFeedback: "Perfect! 'My brother is not going to join us.' shows negative family decision.",
             correctFeedbackRu: "Отлично! 'My brother is not going to join us.' показывает отрицательное семейное решение.",
@@ -3206,7 +3206,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page3'] = {
         {
             question: "Build a negative consequence prediction:",
             questionRu: "Постройте отрицательное предсказание последствий:",
-            words: ["You", "are", "not", "going", "to", "pass", "the", "test"],
+            words: ["You", "are", "not", "going", "to", "pass", "the", "test."],
             correctAnswer: "You are not going to pass the test.",
             correctFeedback: "Excellent! 'You are not going to pass the test.' warns about consequences.",
             correctFeedbackRu: "Отлично! 'You are not going to pass the test.' предупреждает о последствиях.",
@@ -3225,7 +3225,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Form a sentence about a scheduled meeting:",
             questionRu: "Сформируйте предложение о запланированной встрече:",
-            words: ["We", "are", "going", "to", "have", "a", "meeting", "next", "Tuesday"],
+            words: ["We", "are", "going", "to", "have", "a", "meeting", "next", "Tuesday."],
             correctAnswer: "We are going to have a meeting next Tuesday.",
             correctFeedback: "Perfect! 'We are going to have a meeting next Tuesday.' shows scheduled events.",
             correctFeedbackRu: "Отлично! 'We are going to have a meeting next Tuesday.' показывает запланированные события.",
@@ -3235,7 +3235,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Build a sentence about store hours:",
             questionRu: "Постройте предложение о часах работы магазина:",
-            words: ["The", "shop", "is", "going", "to", "close", "at", "6", "PM"],
+            words: ["The", "shop", "is", "going", "to", "close", "at", "6", "PM."],
             correctAnswer: "The shop is going to close at 6 PM.",
             correctFeedback: "Excellent! 'The shop is going to close at 6 PM.' indicates business schedules.",
             correctFeedbackRu: "Отлично! 'The shop is going to close at 6 PM.' указывает на деловые расписания.",
@@ -3245,7 +3245,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Create a sentence about medical appointments:",
             questionRu: "Создайте предложение о медицинских назначениях:",
-            words: ["I", "am", "going", "to", "see", "the", "doctor", "tomorrow"],
+            words: ["I", "am", "going", "to", "see", "the", "doctor", "tomorrow."],
             correctAnswer: "I am going to see the doctor tomorrow.",
             correctFeedback: "Great! 'I am going to see the doctor tomorrow.' expresses personal appointments.",
             correctFeedbackRu: "Отлично! 'I am going to see the doctor tomorrow.' выражает личные назначения.",
@@ -3255,7 +3255,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Arrange words about school schedules:",
             questionRu: "Расположите слова о школьных расписаниях:",
-            words: ["The", "students", "are", "going", "to", "start", "classes", "in", "September"],
+            words: ["The", "students", "are", "going", "to", "start", "classes", "in", "September."],
             correctAnswer: "The students are going to start classes in September.",
             correctFeedback: "Perfect! 'The students are going to start classes in September.' shows academic schedules.",
             correctFeedbackRu: "Отлично! 'The students are going to start classes in September.' показывает академические расписания.",
@@ -3265,7 +3265,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Form a sentence about vacation plans:",
             questionRu: "Сформируйте предложение о планах отпуска:",
-            words: ["My", "family", "is", "going", "to", "visit", "France", "this", "summer"],
+            words: ["My", "family", "is", "going", "to", "visit", "France", "this", "summer."],
             correctAnswer: "My family is going to visit France this summer.",
             correctFeedback: "Correct! 'My family is going to visit France this summer.' shows holiday plans.",
             correctFeedbackRu: "Правильно! 'My family is going to visit France this summer.' показывает планы отпуска.",
@@ -3275,7 +3275,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Build a sentence about graduation:",
             questionRu: "Постройте предложение о выпуске:",
-            words: ["You", "are", "going", "to", "graduate", "from", "university", "next", "year"],
+            words: ["You", "are", "going", "to", "graduate", "from", "university", "next", "year."],
             correctAnswer: "You are going to graduate from university next year.",
             correctFeedback: "Excellent! 'You are going to graduate from university next year.' expresses achievement timing.",
             correctFeedbackRu: "Отлично! 'You are going to graduate from university next year.' выражает время достижения.",
@@ -3285,7 +3285,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Create a sentence about transport schedules:",
             questionRu: "Создайте предложение о расписаниях транспорта:",
-            words: ["The", "train", "is", "going", "to", "arrive", "at", "3", "PM"],
+            words: ["The", "train", "is", "going", "to", "arrive", "at", "3", "PM."],
             correctAnswer: "The train is going to arrive at 3 PM.",
             correctFeedback: "Great! 'The train is going to arrive at 3 PM.' shows transport timetables.",
             correctFeedbackRu: "Отлично! 'The train is going to arrive at 3 PM.' показывает расписания транспорта.",
@@ -3295,7 +3295,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Arrange words about work events:",
             questionRu: "Расположите слова о рабочих событиях:",
-            words: ["My", "colleagues", "are", "going", "to", "attend", "the", "conference"],
+            words: ["My", "colleagues", "are", "going", "to", "attend", "the", "conference."],
             correctAnswer: "My colleagues are going to attend the conference.",
             correctFeedback: "Perfect! 'My colleagues are going to attend the conference.' indicates professional events.",
             correctFeedbackRu: "Отлично! 'My colleagues are going to attend the conference.' указывает на профессиональные события.",
@@ -3305,7 +3305,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Form a sentence about library hours:",
             questionRu: "Сформируйте предложение о часах работы библиотеки:",
-            words: ["The", "library", "is", "going", "to", "open", "late", "tonight"],
+            words: ["The", "library", "is", "going", "to", "open", "late", "tonight."],
             correctAnswer: "The library is going to open late tonight.",
             correctFeedback: "Correct! 'The library is going to open late tonight.' shows public service schedules.",
             correctFeedbackRu: "Правильно! 'The library is going to open late tonight.' показывает расписания общественных услуг.",
@@ -3315,7 +3315,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page4'] = {
         {
             question: "Build a sentence about anniversary celebrations:",
             questionRu: "Постройте предложение о праздновании годовщины:",
-            words: ["We", "are", "going", "to", "celebrate", "our", "anniversary", "in", "December"],
+            words: ["We", "are", "going", "to", "celebrate", "our", "anniversary", "in", "December."],
             correctAnswer: "We are going to celebrate our anniversary in December.",
             correctFeedback: "Excellent! 'We are going to celebrate our anniversary in December.' expresses special occasions.",
             correctFeedbackRu: "Отлично! 'We are going to celebrate our anniversary in December.' выражает особые случаи.",
@@ -3334,7 +3334,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Form a sentence about animal behavior:",
             questionRu: "Сформируйте предложение о поведении животных:",
-            words: ["The", "cat", "is", "going", "to", "jump", "on", "the", "table"],
+            words: ["The", "cat", "is", "going", "to", "jump", "on", "the", "table."],
             correctAnswer: "The cat is going to jump on the table.",
             correctFeedback: "Perfect! 'The cat is going to jump on the table.' predicts immediate animal action.",
             correctFeedbackRu: "Отлично! 'The cat is going to jump on the table.' предсказывает немедленное действие животного.",
@@ -3344,7 +3344,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Build a sentence about group learning:",
             questionRu: "Постройте предложение о групповом обучении:",
-            words: ["My", "friends", "and", "I", "are", "going", "to", "learn", "guitar"],
+            words: ["My", "friends", "and", "I", "are", "going", "to", "learn", "guitar."],
             correctAnswer: "My friends and I are going to learn guitar.",
             correctFeedback: "Excellent! 'My friends and I are going to learn guitar.' shows collaborative learning.",
             correctFeedbackRu: "Отлично! 'My friends and I are going to learn guitar.' показывает совместное обучение.",
@@ -3354,7 +3354,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Create a sentence about technology problems:",
             questionRu: "Создайте предложение о технологических проблемах:",
-            words: ["The", "batteries", "are", "going", "to", "die", "soon"],
+            words: ["The", "batteries", "are", "going", "to", "die", "soon."],
             correctAnswer: "The batteries are going to die soon.",
             correctFeedback: "Great! 'The batteries are going to die soon.' predicts technical failure.",
             correctFeedbackRu: "Отлично! 'The batteries are going to die soon.' предсказывает техническую неисправность.",
@@ -3364,7 +3364,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Arrange words about weather forecasting:",
             questionRu: "Расположите слова о прогнозе погоды:",
-            words: ["It", "is", "going", "to", "be", "sunny", "all", "weekend"],
+            words: ["It", "is", "going", "to", "be", "sunny", "all", "weekend."],
             correctAnswer: "It is going to be sunny all weekend.",
             correctFeedback: "Perfect! 'It is going to be sunny all weekend.' expresses weather predictions.",
             correctFeedbackRu: "Отлично! 'It is going to be sunny all weekend.' выражает прогнозы погоды.",
@@ -3374,7 +3374,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Form a sentence about neighborhood changes:",
             questionRu: "Сформируйте предложение об изменениях в районе:",
-            words: ["Our", "neighbors", "are", "going", "to", "move", "next", "month"],
+            words: ["Our", "neighbors", "are", "going", "to", "move", "next", "month."],
             correctAnswer: "Our neighbors are going to move next month.",
             correctFeedback: "Correct! 'Our neighbors are going to move next month.' shows relocation plans.",
             correctFeedbackRu: "Правильно! 'Our neighbors are going to move next month.' показывает планы переезда.",
@@ -3384,7 +3384,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Build a sentence about business expansion:",
             questionRu: "Постройте предложение о расширении бизнеса:",
-            words: ["The", "company", "is", "going", "to", "hire", "new", "employees"],
+            words: ["The", "company", "is", "going", "to", "hire", "new", "employees."],
             correctAnswer: "The company is going to hire new employees.",
             correctFeedback: "Excellent! 'The company is going to hire new employees.' indicates business growth.",
             correctFeedbackRu: "Отлично! 'The company is going to hire new employees.' указывает на рост бизнеса.",
@@ -3394,7 +3394,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Create a sentence about educational tools:",
             questionRu: "Создайте предложение об образовательных инструментах:",
-            words: ["These", "books", "are", "going", "to", "help", "you", "study"],
+            words: ["These", "books", "are", "going", "to", "help", "you", "study."],
             correctAnswer: "These books are going to help you study.",
             correctFeedback: "Great! 'These books are going to help you study.' shows educational benefits.",
             correctFeedbackRu: "Отлично! 'These books are going to help you study.' показывает образовательные преимущества.",
@@ -3404,7 +3404,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Arrange words about family events:",
             questionRu: "Расположите слова о семейных событиях:",
-            words: ["My", "cousin", "is", "going", "to", "get", "married", "soon"],
+            words: ["My", "cousin", "is", "going", "to", "get", "married", "soon."],
             correctAnswer: "My cousin is going to get married soon.",
             correctFeedback: "Perfect! 'My cousin is going to get married soon.' expresses family celebrations.",
             correctFeedbackRu: "Отлично! 'My cousin is going to get married soon.' выражает семейные торжества.",
@@ -3414,7 +3414,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Form a sentence about gardening:",
             questionRu: "Сформируйте предложение о садоводстве:",
-            words: ["The", "vegetables", "are", "going", "to", "grow", "quickly"],
+            words: ["The", "vegetables", "are", "going", "to", "grow", "quickly."],
             correctAnswer: "The vegetables are going to grow quickly.",
             correctFeedback: "Correct! 'The vegetables are going to grow quickly.' predicts garden development.",
             correctFeedbackRu: "Правильно! 'The vegetables are going to grow quickly.' предсказывает развитие сада.",
@@ -3424,7 +3424,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page5'] = {
         {
             question: "Build a sentence about computer problems:",
             questionRu: "Постройте предложение о компьютерных проблемах:",
-            words: ["This", "computer", "is", "going", "to", "crash", "without", "updates"],
+            words: ["This", "computer", "is", "going", "to", "crash", "without", "updates."],
             correctAnswer: "This computer is going to crash without updates.",
             correctFeedback: "Excellent! 'This computer is going to crash without updates.' warns about maintenance.",
             correctFeedbackRu: "Отлично! 'This computer is going to crash without updates.' предупреждает об обслуживании.",
@@ -3443,7 +3443,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Form a sentence with compound subjects:",
             questionRu: "Сформируйте предложение со сложными подлежащими:",
-            words: ["The", "teachers", "and", "students", "are", "going", "to", "organize", "an", "event"],
+            words: ["The", "teachers", "and", "students", "are", "going", "to", "organize", "an", "event."],
             correctAnswer: "The teachers and students are going to organize an event.",
             correctFeedback: "Perfect! 'The teachers and students are going to organize an event.' uses compound subjects.",
             correctFeedbackRu: "Отлично! 'The teachers and students are going to organize an event.' использует сложные подлежащие.",
@@ -3453,7 +3453,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Build a sentence about project success:",
             questionRu: "Постройте предложение об успехе проекта:",
-            words: ["The", "project", "is", "going", "to", "succeed", "with", "teamwork"],
+            words: ["The", "project", "is", "going", "to", "succeed", "with", "teamwork."],
             correctAnswer: "The project is going to succeed with teamwork.",
             correctFeedback: "Excellent! 'The project is going to succeed with teamwork.' shows evidence-based prediction.",
             correctFeedbackRu: "Отлично! 'The project is going to succeed with teamwork.' показывает предсказание на основе доказательств.",
@@ -3463,7 +3463,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Create a sentence about retirement plans:",
             questionRu: "Создайте предложение о планах выхода на пенсию:",
-            words: ["Both", "my", "parents", "are", "going", "to", "retire", "next", "year"],
+            words: ["Both", "my", "parents", "are", "going", "to", "retire", "next", "year."],
             correctAnswer: "Both my parents are going to retire next year.",
             correctFeedback: "Great! 'Both my parents are going to retire next year.' indicates joint decisions.",
             correctFeedbackRu: "Отлично! 'Both my parents are going to retire next year.' указывает на совместные решения.",
@@ -3473,7 +3473,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Arrange words about safety warnings:",
             questionRu: "Расположите слова о предупреждениях безопасности:",
-            words: ["That", "glass", "is", "going", "to", "break", "if", "dropped"],
+            words: ["That", "glass", "is", "going", "to", "break", "if", "dropped."],
             correctAnswer: "That glass is going to break if dropped.",
             correctFeedback: "Perfect! 'That glass is going to break if dropped.' shows conditional prediction.",
             correctFeedbackRu: "Отлично! 'That glass is going to break if dropped.' показывает условное предсказание.",
@@ -3483,7 +3483,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Form a sentence about workplace changes:",
             questionRu: "Сформируйте предложение об изменениях на рабочем месте:",
-            words: ["All", "employees", "are", "going", "to", "receive", "new", "training"],
+            words: ["All", "employees", "are", "going", "to", "receive", "new", "training."],
             correctAnswer: "All employees are going to receive new training.",
             correctFeedback: "Correct! 'All employees are going to receive new training.' shows inclusive planning.",
             correctFeedbackRu: "Правильно! 'All employees are going to receive new training.' показывает инклюзивное планирование.",
@@ -3493,7 +3493,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Build a sentence about cultural institutions:",
             questionRu: "Постройте предложение о культурных учреждениях:",
-            words: ["The", "museum", "is", "going", "to", "close", "for", "renovation"],
+            words: ["The", "museum", "is", "going", "to", "close", "for", "renovation."],
             correctAnswer: "The museum is going to close for renovation.",
             correctFeedback: "Excellent! 'The museum is going to close for renovation.' indicates institutional changes.",
             correctFeedbackRu: "Отлично! 'The museum is going to close for renovation.' указывает на институциональные изменения.",
@@ -3503,7 +3503,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Create a sentence about weather phenomena:",
             questionRu: "Создайте предложение о погодных явлениях:",
-            words: ["Those", "clouds", "are", "going", "to", "bring", "heavy", "rain"],
+            words: ["Those", "clouds", "are", "going", "to", "bring", "heavy", "rain."],
             correctAnswer: "Those clouds are going to bring heavy rain.",
             correctFeedback: "Great! 'Those clouds are going to bring heavy rain.' predicts natural events.",
             correctFeedbackRu: "Отлично! 'Those clouds are going to bring heavy rain.' предсказывает природные явления.",
@@ -3513,7 +3513,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Arrange words about individual presentations:",
             questionRu: "Расположите слова об индивидуальных презентациях:",
-            words: ["Each", "student", "is", "going", "to", "present", "their", "research"],
+            words: ["Each", "student", "is", "going", "to", "present", "their", "research."],
             correctAnswer: "Each student is going to present their research.",
             correctFeedback: "Perfect! 'Each student is going to present their research.' uses singular with 'each'.",
             correctFeedbackRu: "Отлично! 'Each student is going to present their research.' использует единственное число с 'each'.",
@@ -3523,7 +3523,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Form a sentence about helpful information:",
             questionRu: "Сформируйте предложение о полезной информации:",
-            words: ["This", "information", "is", "going", "to", "help", "us", "decide"],
+            words: ["This", "information", "is", "going", "to", "help", "us", "decide."],
             correctAnswer: "This information is going to help us decide.",
             correctFeedback: "Correct! 'This information is going to help us decide.' treats information as singular.",
             correctFeedbackRu: "Правильно! 'This information is going to help us decide.' рассматривает информацию как единственное число.",
@@ -3533,7 +3533,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page6'] = {
         {
             question: "Build a sentence about universal enjoyment:",
             questionRu: "Постройте предложение об универсальном удовольствии:",
-            words: ["Everyone", "is", "going", "to", "love", "this", "new", "movie"],
+            words: ["Everyone", "is", "going", "to", "love", "this", "new", "movie."],
             correctAnswer: "Everyone is going to love this new movie.",
             correctFeedback: "Excellent! 'Everyone is going to love this new movie.' uses singular with indefinite pronouns.",
             correctFeedbackRu: "Отлично! 'Everyone is going to love this new movie.' использует единственное число с неопределенными местоимениями.",
@@ -3552,7 +3552,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Form a conditional prediction sentence:",
             questionRu: "Сформируйте условное предложение-предсказание:",
-            words: ["If", "you", "don't", "hurry", "you", "are", "going", "to", "miss", "the", "bus"],
+            words: ["If", "you", "don't", "hurry,", "you", "are", "going", "to", "miss", "the", "bus."],
             correctAnswer: "If you don't hurry, you are going to miss the bus.",
             correctFeedback: "Perfect! 'If you don't hurry, you are going to miss the bus.' shows conditional consequence.",
             correctFeedbackRu: "Отлично! 'If you don't hurry, you are going to miss the bus.' показывает условное следствие.",
@@ -3562,7 +3562,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Build a negative conditional sentence:",
             questionRu: "Постройте отрицательное условное предложение:",
-            words: ["Unless", "we", "save", "money", "we", "are", "not", "going", "to", "buy", "a", "house"],
+            words: ["Unless", "we", "save", "money,", "we", "are", "not", "going", "to", "buy", "a", "house."],
             correctAnswer: "Unless we save money, we are not going to buy a house.",
             correctFeedback: "Excellent! 'Unless we save money, we are not going to buy a house.' uses negative conditional.",
             correctFeedbackRu: "Отлично! 'Unless we save money, we are not going to buy a house.' использует отрицательное условие.",
@@ -3572,7 +3572,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Create a sentence about natural sequences:",
             questionRu: "Создайте предложение о естественных последовательностях:",
-            words: ["When", "the", "sun", "sets", "it", "is", "going", "to", "get", "cold"],
+            words: ["When", "the", "sun", "sets,", "it", "is", "going", "to", "get", "cold."],
             correctAnswer: "When the sun sets, it is going to get cold.",
             correctFeedback: "Great! 'When the sun sets, it is going to get cold.' predicts natural sequence.",
             correctFeedbackRu: "Отлично! 'When the sun sets, it is going to get cold.' предсказывает естественную последовательность.",
@@ -3582,7 +3582,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Arrange words for immediate consequence:",
             questionRu: "Расположите слова для немедленного следствия:",
-            words: ["As", "soon", "as", "the", "doors", "open", "customers", "are", "going", "to", "rush", "inside"],
+            words: ["As", "soon", "as", "the", "doors", "open,", "customers", "are", "going", "to", "rush", "inside."],
             correctAnswer: "As soon as the doors open, customers are going to rush inside.",
             correctFeedback: "Perfect! 'As soon as the doors open, customers are going to rush inside.' shows immediate reaction.",
             correctFeedbackRu: "Отлично! 'As soon as the doors open, customers are going to rush inside.' показывает немедленную реакцию.",
@@ -3592,7 +3592,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Form a sentence about helping arrangements:",
             questionRu: "Сформируйте предложение о договоренностях о помощи:",
-            words: ["While", "I'm", "away", "my", "neighbor", "is", "going", "to", "water", "my", "plants"],
+            words: ["While", "I'm", "away,", "my", "neighbor", "is", "going", "to", "water", "my", "plants."],
             correctAnswer: "While I'm away, my neighbor is going to water my plants.",
             correctFeedback: "Correct! 'While I'm away, my neighbor is going to water my plants.' shows planned arrangement.",
             correctFeedbackRu: "Правильно! 'While I'm away, my neighbor is going to water my plants.' показывает запланированную договоренность.",
@@ -3602,7 +3602,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Build a sentence about post-event behavior:",
             questionRu: "Постройте предложение о поведении после события:",
-            words: ["After", "the", "movie", "ends", "everyone", "is", "going", "to", "discuss", "it"],
+            words: ["After", "the", "movie", "ends,", "everyone", "is", "going", "to", "discuss", "it."],
             correctAnswer: "After the movie ends, everyone is going to discuss it.",
             correctFeedback: "Excellent! 'After the movie ends, everyone is going to discuss it.' predicts group behavior.",
             correctFeedbackRu: "Отлично! 'After the movie ends, everyone is going to discuss it.' предсказывает групповое поведение.",
@@ -3612,7 +3612,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Create a sentence about strike consequences:",
             questionRu: "Создайте предложение о последствиях забастовки:",
-            words: ["Because", "of", "the", "strike", "buses", "are", "not", "going", "to", "run", "tomorrow"],
+            words: ["Because", "of", "the", "strike,", "buses", "are", "not", "going", "to", "run", "tomorrow."],
             correctAnswer: "Because of the strike, buses are not going to run tomorrow.",
             correctFeedback: "Great! 'Because of the strike, buses are not going to run tomorrow.' shows causal relationship.",
             correctFeedbackRu: "Отлично! 'Because of the strike, buses are not going to run tomorrow.' показывает причинную связь.",
@@ -3622,7 +3622,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Arrange words about seasonal changes:",
             questionRu: "Расположите слова о сезонных изменениях:",
-            words: ["Before", "winter", "comes", "the", "leaves", "are", "going", "to", "change", "color"],
+            words: ["Before", "winter", "comes,", "the", "leaves", "are", "going", "to", "change", "color."],
             correctAnswer: "Before winter comes, the leaves are going to change color.",
             correctFeedback: "Perfect! 'Before winter comes, the leaves are going to change color.' predicts seasonal process.",
             correctFeedbackRu: "Отлично! 'Before winter comes, the leaves are going to change color.' предсказывает сезонный процесс.",
@@ -3632,7 +3632,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Form a sentence about economic consequences:",
             questionRu: "Сформируйте предложение об экономических последствиях:",
-            words: ["Since", "prices", "increased", "fewer", "people", "are", "going", "to", "shop", "here"],
+            words: ["Since", "prices", "increased,", "fewer", "people", "are", "going", "to", "shop", "here."],
             correctAnswer: "Since prices increased, fewer people are going to shop here.",
             correctFeedback: "Correct! 'Since prices increased, fewer people are going to shop here.' shows economic impact.",
             correctFeedbackRu: "Правильно! 'Since prices increased, fewer people are going to shop here.' показывает экономическое воздействие.",
@@ -3642,7 +3642,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page7'] = {
         {
             question: "Build a sentence about ongoing problems:",
             questionRu: "Постройте предложение о постоянных проблемах:",
-            words: ["Until", "they", "fix", "the", "road", "traffic", "is", "going", "to", "be", "heavy"],
+            words: ["Until", "they", "fix", "the", "road,", "traffic", "is", "going", "to", "be", "heavy."],
             correctAnswer: "Until they fix the road, traffic is going to be heavy.",
             correctFeedback: "Excellent! 'Until they fix the road, traffic is going to be heavy.' shows ongoing consequence.",
             correctFeedbackRu: "Отлично! 'Until they fix the road, traffic is going to be heavy.' показывает постоянное следствие.",
@@ -3661,7 +3661,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Form a sentence about collaborative social action:",
             questionRu: "Сформируйте предложение о совместном социальном действии:",
-            words: ["My", "friends", "and", "I", "are", "going", "to", "volunteer", "at", "the", "shelter"],
+            words: ["My", "friends", "and", "I", "are", "going", "to", "volunteer", "at", "the", "shelter."],
             correctAnswer: "My friends and I are going to volunteer at the shelter.",
             correctFeedback: "Perfect! 'My friends and I are going to volunteer at the shelter.' shows community involvement.",
             correctFeedbackRu: "Отлично! 'My friends and I are going to volunteer at the shelter.' показывает участие в жизни сообщества.",
@@ -3671,7 +3671,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Build a sentence about global environmental impact:",
             questionRu: "Постройте предложение о глобальном экологическом воздействии:",
-            words: ["If", "we", "continue", "polluting", "our", "planet", "is", "going", "to", "suffer", "damage"],
+            words: ["If", "we", "continue", "polluting,", "our", "planet", "is", "going", "to", "suffer", "damage."],
             correctAnswer: "If we continue polluting, our planet is going to suffer damage.",
             correctFeedback: "Excellent! 'If we continue polluting, our planet is going to suffer damage.' shows environmental consequence.",
             correctFeedbackRu: "Отлично! 'If we continue polluting, our planet is going to suffer damage.' показывает экологическое следствие.",
@@ -3681,7 +3681,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Create a sentence about corporate strategy:",
             questionRu: "Создайте предложение о корпоративной стратегии:",
-            words: ["The", "management", "team", "is", "going", "to", "restructure", "the", "entire", "company"],
+            words: ["The", "management", "team", "is", "going", "to", "restructure", "the", "entire", "company."],
             correctAnswer: "The management team is going to restructure the entire company.",
             correctFeedback: "Great! 'The management team is going to restructure the entire company.' shows business planning.",
             correctFeedbackRu: "Отлично! 'The management team is going to restructure the entire company.' показывает бизнес-планирование.",
@@ -3691,7 +3691,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Arrange words about lifestyle transformation:",
             questionRu: "Расположите слова о трансформации образа жизни:",
-            words: ["Exercising", "regularly", "is", "going", "to", "improve", "your", "overall", "health"],
+            words: ["Exercising", "regularly", "is", "going", "to", "improve", "your", "overall", "health."],
             correctAnswer: "Exercising regularly is going to improve your overall health.",
             correctFeedback: "Perfect! 'Exercising regularly is going to improve your overall health.' uses gerund subject.",
             correctFeedbackRu: "Отлично! 'Exercising regularly is going to improve your overall health.' использует герундиальное подлежащее.",
@@ -3701,7 +3701,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Form a sentence about family milestone celebration:",
             questionRu: "Сформируйте предложение о праздновании семейной вехи:",
-            words: ["Our", "whole", "family", "is", "going", "to", "gather", "for", "thanksgiving"],
+            words: ["Our", "whole", "family", "is", "going", "to", "gather", "for", "thanksgiving."],
             correctAnswer: "Our whole family is going to gather for thanksgiving.",
             correctFeedback: "Correct! 'Our whole family is going to gather for thanksgiving.' shows family unity.",
             correctFeedbackRu: "Правильно! 'Our whole family is going to gather for thanksgiving.' показывает семейное единство.",
@@ -3711,7 +3711,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Build a sentence about technological revolution:",
             questionRu: "Постройте предложение о технологической революции:",
-            words: ["These", "new", "innovations", "are", "going", "to", "transform", "how", "we", "work"],
+            words: ["These", "new", "innovations", "are", "going", "to", "transform", "how", "we", "work."],
             correctAnswer: "These new innovations are going to transform how we work.",
             correctFeedback: "Excellent! 'These new innovations are going to transform how we work.' predicts change.",
             correctFeedbackRu: "Отлично! 'These new innovations are going to transform how we work.' предсказывает изменения.",
@@ -3721,7 +3721,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Create a sentence about educational benefits:",
             questionRu: "Создайте предложение о образовательных преимуществах:",
-            words: ["Learning", "multiple", "languages", "is", "going", "to", "expand", "your", "opportunities"],
+            words: ["Learning", "multiple", "languages", "is", "going", "to", "expand", "your", "opportunities."],
             correctAnswer: "Learning multiple languages is going to expand your opportunities.",
             correctFeedback: "Great! 'Learning multiple languages is going to expand your opportunities.' shows educational value.",
             correctFeedbackRu: "Отлично! 'Learning multiple languages is going to expand your opportunities.' показывает образовательную ценность.",
@@ -3731,7 +3731,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Arrange words about generational change:",
             questionRu: "Расположите слова о поколенческих изменениях:",
-            words: ["Younger", "generations", "are", "going", "to", "create", "a", "more", "sustainable", "future"],
+            words: ["Younger", "generations", "are", "going", "to", "create", "a", "more", "sustainable", "future."],
             correctAnswer: "Younger generations are going to create a more sustainable future.",
             correctFeedback: "Perfect! 'Younger generations are going to create a more sustainable future.' shows social progress.",
             correctFeedbackRu: "Отлично! 'Younger generations are going to create a more sustainable future.' показывает социальный прогресс.",
@@ -3741,7 +3741,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Form a sentence about economic indicators:",
             questionRu: "Сформируйте предложение об экономических показателях:",
-            words: ["Rising", "unemployment", "is", "going", "to", "affect", "government", "policies"],
+            words: ["Rising", "unemployment", "is", "going", "to", "affect", "government", "policies."],
             correctAnswer: "Rising unemployment is going to affect government policies.",
             correctFeedback: "Correct! 'Rising unemployment is going to affect government policies.' shows economic impact.",
             correctFeedbackRu: "Правильно! 'Rising unemployment is going to affect government policies.' показывает экономическое воздействие.",
@@ -3751,7 +3751,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page8'] = {
         {
             question: "Build the ultimate achievement sentence:",
             questionRu: "Постройте предложение об окончательном достижении:",
-            words: ["With", "dedication", "and", "practice", "you", "are", "going", "to", "master", "English", "completely"],
+            words: ["With", "dedication", "and", "practice,", "you", "are", "going", "to", "master", "English", "completely."],
             correctAnswer: "With dedication and practice, you are going to master English completely.",
             correctFeedback: "Excellent! 'With dedication and practice, you are going to master English completely.' - Congratulations on completing all sentence building exercises!",
             correctFeedbackRu: "Отлично! 'With dedication and practice, you are going to master English completely.' - Поздравляем с завершением всех упражнений по построению предложений!",
@@ -3770,7 +3770,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Form a sentence about weekend shopping plans:",
             questionRu: "Сформируйте предложение о планах покупок на выходные:",
-            words: ["This", "Saturday", "I", "am", "going", "to", "buy", "groceries", "at", "the", "market"],
+            words: ["This", "Saturday", "I", "am", "going", "to", "buy", "groceries", "at", "the", "market."],
             correctAnswer: "This Saturday I am going to buy groceries at the market.",
             correctFeedback: "Perfect! 'This Saturday I am going to buy groceries at the market.' shows personal weekend plans.",
             correctFeedbackRu: "Отлично! 'This Saturday I am going to buy groceries at the market.' показывает личные планы на выходные.",
@@ -3780,7 +3780,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Build a sentence about cooking traditions:",
             questionRu: "Постройте предложение о кулинарных традициях:",
-            words: ["Tonight", "my", "mother", "is", "going", "to", "make", "her", "special", "soup"],
+            words: ["Tonight", "my", "mother", "is", "going", "to", "make", "her", "special", "soup."],
             correctAnswer: "Tonight my mother is going to make her special soup.",
             correctFeedback: "Excellent! 'Tonight my mother is going to make her special soup.' expresses family cooking.",
             correctFeedbackRu: "Отлично! 'Tonight my mother is going to make her special soup.' выражает семейную готовку.",
@@ -3790,7 +3790,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Create a sentence about fitness goals:",
             questionRu: "Создайте предложение о фитнес-целях:",
-            words: ["Starting", "Monday", "we", "are", "going", "to", "run", "every", "morning"],
+            words: ["Starting", "Monday", "we", "are", "going", "to", "run", "every", "morning."],
             correctAnswer: "Starting Monday we are going to run every morning.",
             correctFeedback: "Great! 'Starting Monday we are going to run every morning.' shows exercise commitment.",
             correctFeedbackRu: "Отлично! 'Starting Monday we are going to run every morning.' показывает приверженность упражнениям.",
@@ -3800,7 +3800,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Arrange words about household tasks:",
             questionRu: "Расположите слова о домашних делах:",
-            words: ["Look", "at", "this", "mess", "it", "is", "going", "to", "take", "hours", "to", "clean"],
+            words: ["Look", "at", "this", "mess,", "it", "is", "going", "to", "take", "hours", "to", "clean."],
             correctAnswer: "Look at this mess, it is going to take hours to clean.",
             correctFeedback: "Perfect! 'Look at this mess, it is going to take hours to clean.' predicts cleaning time.",
             correctFeedbackRu: "Отлично! 'Look at this mess, it is going to take hours to clean.' предсказывает время уборки.",
@@ -3810,7 +3810,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Form a sentence about academic pressure:",
             questionRu: "Сформируйте предложение об академическом давлении:",
-            words: ["The", "students", "are", "going", "to", "study", "all", "night", "for", "the", "exam"],
+            words: ["The", "students", "are", "going", "to", "study", "all", "night", "for", "the", "exam."],
             correctAnswer: "The students are going to study all night for the exam.",
             correctFeedback: "Correct! 'The students are going to study all night for the exam.' shows study intensity.",
             correctFeedbackRu: "Правильно! 'The students are going to study all night for the exam.' показывает интенсивность учебы.",
@@ -3820,7 +3820,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Build a sentence about vacation benefits:",
             questionRu: "Постройте предложение о преимуществах отпуска:",
-            words: ["This", "holiday", "you", "are", "going", "to", "feel", "completely", "refreshed"],
+            words: ["This", "holiday", "you", "are", "going", "to", "feel", "completely", "refreshed."],
             correctAnswer: "This holiday you are going to feel completely refreshed.",
             correctFeedback: "Excellent! 'This holiday you are going to feel completely refreshed.' predicts vacation outcome.",
             correctFeedbackRu: "Отлично! 'This holiday you are going to feel completely refreshed.' предсказывает результат отпуска.",
@@ -3830,7 +3830,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Create a sentence about appliance maintenance:",
             questionRu: "Создайте предложение об обслуживании приборов:",
-            words: ["My", "old", "refrigerator", "is", "going", "to", "break", "without", "proper", "care"],
+            words: ["My", "old", "refrigerator", "is", "going", "to", "break", "without", "proper", "care."],
             correctAnswer: "My old refrigerator is going to break without proper care.",
             correctFeedback: "Great! 'My old refrigerator is going to break without proper care.' warns about maintenance.",
             correctFeedbackRu: "Отлично! 'My old refrigerator is going to break without proper care.' предупреждает об обслуживании.",
@@ -3840,7 +3840,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Arrange words about group celebrations:",
             questionRu: "Расположите слова о групповых празднованиях:",
-            words: ["All", "my", "friends", "are", "going", "to", "join", "the", "birthday", "party"],
+            words: ["All", "my", "friends", "are", "going", "to", "join", "the", "birthday", "party."],
             correctAnswer: "All my friends are going to join the birthday party.",
             correctFeedback: "Perfect! 'All my friends are going to join the birthday party.' shows social gathering.",
             correctFeedbackRu: "Отлично! 'All my friends are going to join the birthday party.' показывает социальное собрание.",
@@ -3850,7 +3850,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Form a sentence about weather observations:",
             questionRu: "Сформируйте предложение о наблюдениях за погодой:",
-            words: ["According", "to", "the", "forecast", "it", "is", "going", "to", "be", "windy", "tomorrow"],
+            words: ["According", "to", "the", "forecast,", "it", "is", "going", "to", "be", "windy", "tomorrow."],
             correctAnswer: "According to the forecast, it is going to be windy tomorrow.",
             correctFeedback: "Correct! 'According to the forecast, it is going to be windy tomorrow.' cites weather source.",
             correctFeedbackRu: "Правильно! 'According to the forecast, it is going to be windy tomorrow.' ссылается на источник погоды.",
@@ -3860,7 +3860,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page9'] = {
         {
             question: "Build a sentence about workplace announcements:",
             questionRu: "Постройте предложение о рабочих объявлениях:",
-            words: ["Next", "Friday", "our", "manager", "is", "going", "to", "discuss", "the", "new", "policy"],
+            words: ["Next", "Friday", "our", "manager", "is", "going", "to", "discuss", "the", "new", "policy."],
             correctAnswer: "Next Friday our manager is going to discuss the new policy.",
             correctFeedback: "Excellent! 'Next Friday our manager is going to discuss the new policy.' shows work communication.",
             correctFeedbackRu: "Отлично! 'Next Friday our manager is going to discuss the new policy.' показывает рабочее общение.",
@@ -3879,7 +3879,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Form a sentence about multi-generational celebrations:",
             questionRu: "Сформируйте предложение о межпоколенческих празднованиях:",
-            words: ["My", "grandparents", "are", "going", "to", "celebrate", "their", "60th", "wedding", "anniversary"],
+            words: ["My", "grandparents", "are", "going", "to", "celebrate", "their", "60th", "wedding", "anniversary."],
             correctAnswer: "My grandparents are going to celebrate their 60th wedding anniversary.",
             correctFeedback: "Perfect! 'My grandparents are going to celebrate their 60th wedding anniversary.' shows family milestones.",
             correctFeedbackRu: "Отлично! 'My grandparents are going to celebrate their 60th wedding anniversary.' показывает семейные вехи.",
@@ -3889,7 +3889,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Build a sentence about urban development:",
             questionRu: "Постройте предложение о городском развитии:",
-            words: ["The", "local", "government", "is", "going", "to", "build", "affordable", "housing", "projects"],
+            words: ["The", "local", "government", "is", "going", "to", "build", "affordable", "housing", "projects."],
             correctAnswer: "The local government is going to build affordable housing projects.",
             correctFeedback: "Excellent! 'The local government is going to build affordable housing projects.' shows municipal planning.",
             correctFeedbackRu: "Отлично! 'The local government is going to build affordable housing projects.' показывает муниципальное планирование.",
@@ -3899,7 +3899,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Create a sentence about competitive sports:",
             questionRu: "Создайте предложение о соревновательном спорте:",
-            words: ["Our", "volleyball", "team", "is", "going", "to", "compete", "in", "the", "regional", "tournament"],
+            words: ["Our", "volleyball", "team", "is", "going", "to", "compete", "in", "the", "regional", "tournament."],
             correctAnswer: "Our volleyball team is going to compete in the regional tournament.",
             correctFeedback: "Great! 'Our volleyball team is going to compete in the regional tournament.' expresses athletic goals.",
             correctFeedbackRu: "Отлично! 'Our volleyball team is going to compete in the regional tournament.' выражает спортивные цели.",
@@ -3909,7 +3909,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Arrange words about investment strategies:",
             questionRu: "Расположите слова о инвестиционных стратегиях:",
-            words: ["After", "research", "we", "are", "going", "to", "invest", "in", "renewable", "energy", "companies"],
+            words: ["After", "research", "we", "are", "going", "to", "invest", "in", "renewable", "energy", "companies."],
             correctAnswer: "After research we are going to invest in renewable energy companies.",
             correctFeedback: "Perfect! 'After research we are going to invest in renewable energy companies.' shows financial planning.",
             correctFeedbackRu: "Отлично! 'After research we are going to invest in renewable energy companies.' показывает финансовое планирование.",
@@ -3919,7 +3919,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Form a sentence about wellness transformation:",
             questionRu: "Сформируйте предложение о трансформации здоровья:",
-            words: ["Drinking", "more", "water", "is", "going", "to", "improve", "your", "skin", "condition"],
+            words: ["Drinking", "more", "water", "is", "going", "to", "improve", "your", "skin", "condition."],
             correctAnswer: "Drinking more water is going to improve your skin condition.",
             correctFeedback: "Correct! 'Drinking more water is going to improve your skin condition.' shows health benefits.",
             correctFeedbackRu: "Правильно! 'Drinking more water is going to improve your skin condition.' показывает пользу для здоровья.",
@@ -3929,7 +3929,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Build a sentence about scientific breakthroughs:",
             questionRu: "Постройте предложение о научных прорывах:",
-            words: ["These", "research", "findings", "are", "going", "to", "revolutionize", "modern", "medicine"],
+            words: ["These", "research", "findings", "are", "going", "to", "revolutionize", "modern", "medicine."],
             correctAnswer: "These research findings are going to revolutionize modern medicine.",
             correctFeedback: "Excellent! 'These research findings are going to revolutionize modern medicine.' predicts scientific impact.",
             correctFeedbackRu: "Отлично! 'These research findings are going to revolutionize modern medicine.' предсказывает научное воздействие.",
@@ -3939,7 +3939,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Create a sentence about intellectual development:",
             questionRu: "Создайте предложение об интеллектуальном развитии:",
-            words: ["Reading", "classic", "literature", "is", "going", "to", "broaden", "your", "cultural", "understanding"],
+            words: ["Reading", "classic", "literature", "is", "going", "to", "broaden", "your", "cultural", "understanding."],
             correctAnswer: "Reading classic literature is going to broaden your cultural understanding.",
             correctFeedback: "Great! 'Reading classic literature is going to broaden your cultural understanding.' shows educational value.",
             correctFeedbackRu: "Отлично! 'Reading classic literature is going to broaden your cultural understanding.' показывает образовательную ценность.",
@@ -3949,7 +3949,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Arrange words about societal evolution:",
             questionRu: "Расположите слова об эволюции общества:",
-            words: ["Future", "generations", "are", "going", "to", "solve", "problems", "we", "cannot", "imagine"],
+            words: ["Future", "generations", "are", "going", "to", "solve", "problems", "we", "cannot", "imagine."],
             correctAnswer: "Future generations are going to solve problems we cannot imagine.",
             correctFeedback: "Perfect! 'Future generations are going to solve problems we cannot imagine.' shows optimistic vision.",
             correctFeedbackRu: "Отлично! 'Future generations are going to solve problems we cannot imagine.' показывает оптимистичное видение.",
@@ -3959,7 +3959,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Form a sentence about global economic trends:",
             questionRu: "Сформируйте предложение о глобальных экономических тенденциях:",
-            words: ["Digital", "currency", "is", "going", "to", "change", "international", "banking", "systems"],
+            words: ["Digital", "currency", "is", "going", "to", "change", "international", "banking", "systems."],
             correctAnswer: "Digital currency is going to change international banking systems.",
             correctFeedback: "Correct! 'Digital currency is going to change international banking systems.' predicts financial evolution.",
             correctFeedbackRu: "Правильно! 'Digital currency is going to change international banking systems.' предсказывает финансовую эволюцию.",
@@ -3969,7 +3969,7 @@ window.grammarExercises['future-tenses']['future-going-to-sentence-page10'] = {
         {
             question: "Build the ultimate mastery achievement sentence:",
             questionRu: "Постройте предложение об окончательном достижении мастерства:",
-            words: ["Through", "consistent", "practice", "you", "are", "going", "to", "achieve", "fluency", "in", "English"],
+            words: ["Through", "consistent", "practice", "you", "are", "going", "to", "achieve", "fluency", "in", "English."],
             correctAnswer: "Through consistent practice you are going to achieve fluency in English.",
             correctFeedback: "Excellent! 'Through consistent practice you are going to achieve fluency in English.' - Congratulations on mastering all 300 'going to' exercises!",
             correctFeedbackRu: "Отлично! 'Through consistent practice you are going to achieve fluency in English.' - Поздравляем с освоением всех 300 упражнений 'going to'!",

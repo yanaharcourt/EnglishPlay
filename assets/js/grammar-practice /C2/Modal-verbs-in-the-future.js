@@ -2953,7 +2953,7 @@ window.grammarExercises['modals']['modal-verbs-in-the-future-sentence-page1'] = 
         {
             question: "Form a grammatically correct sentence using these words:",
             questionRu: "Составьте грамматически правильное предложение, используя эти слова:",
-            words: ["you", "Once", "qualify,", "will", "be", "to", "practice", "able", "law."],
+            words: ["Once", "you", "qualify,", "you", "will", "be", "able", "to", "practice", "law."],
             correctAnswer: "Once you qualify, you will be able to practice law.",
             correctFeedback: "Correct! The subordinate time clause 'Once you qualify' sets the condition, and the main clause resolves with 'will be able to'.",
             correctFeedbackRu: "Правильно! Придаточное времени 'Once you qualify' задаёт условие, а главное предложение разрешается через 'will be able to'.",
@@ -3062,7 +3062,7 @@ window.grammarExercises['modals']['modal-verbs-in-the-future-sentence-page2'] = 
         {
             question: "Form a grammatically correct sentence using these words:",
             questionRu: "Составьте грамматически правильное предложение, используя эти слова:",
-            words: [" C-level ", "executives", "will", "have", "to", "undergo", "vetting."],
+            words: ["C-level", "executives", "will", "have", "to", "undergo", "vetting."],
             correctAnswer: "C-level executives will have to undergo vetting.",
             correctFeedback: "Perfect! 'Will have to' modifies the complex noun phrase 'C-level executives' to impose a future regulatory process.",
             correctFeedbackRu: "Прекрасно! 'Will have to' определяет сложное словосочетание 'C-level executives' для указания на будущую процедуру проверки.",

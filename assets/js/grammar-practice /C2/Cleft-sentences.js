@@ -2921,7 +2921,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page1'] = {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
             words: ["It", "was", "her", "brilliant", "dissertation", "that", "secured", "the", "fellowship."],
-            correctAnswer: "It was her brilliant dissertation that used to be praised.",
+            correctAnswer: "It was her brilliant dissertation that secured the fellowship.",
             correctAnswer: "It was her brilliant dissertation that secured the fellowship.",
             correctFeedback: "Correct. It-cleft focusing on the inanimate subject. 'That' is required as the relative linker following the emphasized abstract noun phrase.",
             correctFeedbackRu: "Верно. It-cleft с фокусом на неодушевленном подлежащем. 'That' необходим в качестве относительной связки после выделенной абстрактной именной группы.",
@@ -2971,7 +2971,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page1'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "is", "their", "sheer", "audacity", "that", "confoundsive", "the", "investigators.", "confounds"],
+            words: ["It", "is", "their", "sheer", "audacity", "that", "confounds", "the", "investigators."],
             correctAnswer: "It is their sheer audacity that confounds the investigators.",
             correctFeedback: "Correct. Object complement emphasis layout: It + copula + complex abstract noun phrase + relative connector 'that' + singular transitive verb.",
             correctFeedbackRu: "Верно. Схема выделения дополнения: It + связка + сложная группа абстрактного существительного + относительный союз 'that' + переходный глагол.",
@@ -3060,7 +3060,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page2'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "puzzles", "me", "is", "how", "they", "bypassedive", "security.", "bypassed"],
+            words: ["What", "puzzles", "me", "is", "how", "they", "bypassed", "security."],
             correctAnswer: "What puzzles me is how they bypassed security.",
             correctFeedback: "Correct. Complex pseudo-cleft linking an initial wh-clause subject to a terminal secondary noun clause predicate via the copula 'is'.",
             correctFeedbackRu: "Верно. Сложный псевдо-расщепленный оборот, связывающий начальное wh-придаточное подлежащее с конечным придаточным изъяснительным при помощи связки 'is'.",
@@ -3902,7 +3902,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "wasive", "the", "board's", "insistence", "that", "the", "statute", "be", "amended.", "was"],
+            words: ["It", "was", "the", "board's", "insistence", "that", "the", "statute", "be", "amended."],
             correctAnswer: "It was the board's insistence that the statute be amended.",
             correctFeedback: "Correct. It-cleft emphasizing a noun phrase that contains a mandative subjunctive passive complement clause. Structure: It + was + noun + that-clause containing base 'be' + past participle.",
             correctFeedbackRu: "Верно. It-cleft, выделяющий именную группу, которая содержит дополнительное придаточное пассивного сослагательного наклонения. Структура: It + was + сущ. + придаточное с базовым 'be' + причастие прошедшего времени.",
@@ -3932,7 +3932,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["What", "must", "haveive", "confounded", "the", "auditors", "was", "the", "total", "absence", "of", "records.", "have"],
+            words: ["What", "must", "have", "confounded", "the", "auditors", "was", "the", "total", "absence", "of", "records."],
             correctAnswer: "What must have confounded the auditors was the total absence of records.",
             correctFeedback: "Correct. Epistemic modal deduction pseudo-cleft synthesis. The past deduction modal cluster 'must have confounded' is trapped cleanly inside the starting thematic wrapper.",
             correctFeedbackRu: "Верно. Синтез псевдо-расщепления и эпистемической модальной дедукции. Модальный комплекс прошедшего времени 'must have confounded' четко заключен внутри стартовой тематической оболочки.",
@@ -3942,7 +3942,7 @@ window.grammarExercises['adjectives']['cleft-sentences-sentence-page10'] = {
         {
             question: "Form a correct sentence using these words:",
             questionRu: "Составьте правильное предложение, используя эти слова:",
-            words: ["It", "was", "the", "director's", "explicit", "order", "that", "no", "files", "be", "destroyed."],
+            words: ["It", "was", "the", "director's", "explicit", "order", "that", "no", "files", "be", "surrendered."],
             correctAnswer: "It was the director's explicit order that no files be surrendered.",
             correctAnswer: "It was the director's explicit order that no files be destroyed.",
             correctFeedback: "Correct. Legal mandative subjunctive embedded inside an operational It-cleft frame. Focused noun 'order' requires the invariant base 'be' in the relative clause complement.",

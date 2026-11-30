@@ -2898,7 +2898,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct Future Simple sentence using these words:",
             questionRu: "Составьте правильное предложение в Future Simple, используя эти слова:",
-            words: ["I", "will", "help", "you", "with", "your", "project", "tomorrow"],
+            words: ["I", "will", "help", "you", "with", "your", "project", "tomorrow."],
             correctAnswer: "I will help you with your project tomorrow.",
             correctFeedback: "Perfect! 'I will help you with your project tomorrow.' is correct for promises.",
             correctFeedbackRu: "Отлично! 'I will help you with your project tomorrow.' правильно для обещаний.",
@@ -2908,7 +2908,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct Future Simple question using these words:",
             questionRu: "Составьте правильный вопрос в Future Simple, используя эти слова:",
-            words: ["Will", "you", "come", "to", "my", "birthday", "party", "next", "week"],
+            words: ["Will", "you", "come", "to", "my", "birthday", "party", "next", "week?"],
             correctAnswer: "Will you come to my birthday party next week?",
             correctFeedback: "Excellent! 'Will you come to my birthday party next week?' is the correct question form.",
             correctFeedbackRu: "Отлично! 'Will you come to my birthday party next week?' - правильная форма вопроса.",
@@ -2918,7 +2918,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct negative sentence using these words:",
             questionRu: "Составьте правильное отрицательное предложение, используя эти слова:",
-            words: ["She", "will", "not", "go", "to", "school", "tomorrow", "because", "she", "is", "sick"],
+            words: ["She", "will", "not", "go", "to", "school", "tomorrow", "because", "she", "is", "sick."],
             correctAnswer: "She will not go to school tomorrow because she is sick.",
             correctFeedback: "Correct! 'She will not go to school tomorrow because she is sick.' shows the negative form.",
             correctFeedbackRu: "Правильно! 'She will not go to school tomorrow because she is sick.' показывает отрицательную форму.",
@@ -2928,7 +2928,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct prediction sentence using these words:",
             questionRu: "Составьте правильное предложение-предсказание, используя эти слова:",
-            words: ["I", "think", "it", "will", "rain", "heavily", "this", "afternoon"],
+            words: ["I", "think", "it", "will", "rain", "heavily", "this", "afternoon."],
             correctAnswer: "I think it will rain heavily this afternoon.",
             correctFeedback: "Perfect! 'I think it will rain heavily this afternoon.' expresses a weather prediction.",
             correctFeedbackRu: "Отлично! 'I think it will rain heavily this afternoon.' выражает предсказание погоды.",
@@ -2938,7 +2938,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct conditional sentence using these words:",
             questionRu: "Составьте правильное условное предложение, используя эти слова:",
-            words: ["If", "you", "study", "hard", "you", "will", "pass", "the", "exam"],
+            words: ["If", "you", "study", "hard,", "you", "will", "pass", "the", "exam."],
             correctAnswer: "If you study hard, you will pass the exam.",
             correctFeedback: "Excellent! 'If you study hard, you will pass the exam.' is a correct first conditional.",
             correctFeedbackRu: "Отлично! 'If you study hard, you will pass the exam.' - правильное условное предложение первого типа.",
@@ -2948,7 +2948,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct spontaneous decision using these words:",
             questionRu: "Составьте правильное спонтанное решение, используя эти слова:",
-            words: ["The", "phone", "is", "ringing", "I", "will", "answer", "it"],
+            words: ["The", "phone", "is", "ringing.", "I", "will", "answer", "it."],
             correctAnswer: "The phone is ringing. I will answer it.",
             correctFeedback: "Correct! 'The phone is ringing. I will answer it.' shows a spontaneous decision.",
             correctFeedbackRu: "Правильно! 'The phone is ringing. I will answer it.' показывает спонтанное решение.",
@@ -2958,7 +2958,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct offer using these words:",
             questionRu: "Составьте правильное предложение помощи, используя эти слова:",
-            words: ["Your", "bag", "looks", "heavy", "I", "will", "carry", "it", "for", "you"],
+            words: ["Your", "bag", "looks", "heavy.", "I", "will", "carry", "it", "for", "you."],
             correctAnswer: "Your bag looks heavy. I will carry it for you.",
             correctFeedback: "Perfect! 'Your bag looks heavy. I will carry it for you.' is a kind offer.",
             correctFeedbackRu: "Отлично! 'Your bag looks heavy. I will carry it for you.' - доброе предложение.",
@@ -2968,7 +2968,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct question with 'Shall' using these words:",
             questionRu: "Составьте правильный вопрос с 'Shall', используя эти слова:",
-            words: ["Shall", "we", "watch", "a", "movie", "together", "tonight"],
+            words: ["Shall", "we", "watch", "a", "movie", "together", "tonight?"],
             correctAnswer: "Shall we watch a movie together tonight?",
             correctFeedback: "Excellent! 'Shall we watch a movie together tonight?' is perfect for suggestions.",
             correctFeedbackRu: "Отлично! 'Shall we watch a movie together tonight?' идеально для предложений.",
@@ -2978,7 +2978,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct promise using these words:",
             questionRu: "Составьте правильное обещание, используя эти слова:",
-            words: ["Don't", "worry", "I", "will", "remember", "to", "call", "you", "tonight"],
+            words: ["Don't", "worry.", "I", "will", "remember", "to", "call", "you", "tonight."],
             correctAnswer: "Don't worry. I will remember to call you tonight.",
             correctFeedback: "Correct! 'Don't worry. I will remember to call you tonight.' is a reassuring promise.",
             correctFeedbackRu: "Правильно! 'Don't worry. I will remember to call you tonight.' - успокаивающее обещание.",
@@ -2988,7 +2988,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page1'] = 
         {
             question: "Form a correct future fact using these words:",
             questionRu: "Составьте правильный будущий факт, используя эти слова:",
-            words: ["The", "sun", "will", "rise", "at", "6", "AM", "tomorrow", "morning"],
+            words: ["The", "sun", "will", "rise", "at", "6", "AM", "tomorrow", "morning."],
             correctAnswer: "The sun will rise at 6 AM tomorrow morning.",
             correctFeedback: "Perfect! 'The sun will rise at 6 AM tomorrow morning.' states a natural future fact.",
             correctFeedbackRu: "Отлично! 'The sun will rise at 6 AM tomorrow morning.' утверждает естественный будущий факт.",
@@ -3007,7 +3007,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct shopping decision using these words:",
             questionRu: "Составьте правильное решение о покупках, используя эти слова:",
-            words: ["This", "dress", "is", "beautiful", "I", "will", "buy", "it", "right", "now"],
+            words: ["This", "dress", "is", "beautiful.", "I", "will", "buy", "it", "right", "now."],
             correctAnswer: "This dress is beautiful. I will buy it right now.",
             correctFeedback: "Perfect! 'This dress is beautiful. I will buy it right now.' shows spontaneous shopping.",
             correctFeedbackRu: "Отлично! 'This dress is beautiful. I will buy it right now.' показывает спонтанные покупки.",
@@ -3017,7 +3017,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct weekend plan using these words:",
             questionRu: "Составьте правильный план выходных, используя эти слова:",
-            words: ["We", "will", "visit", "our", "grandparents", "this", "weekend", "for", "lunch"],
+            words: ["We", "will", "visit", "our", "grandparents", "this", "weekend", "for", "lunch."],
             correctAnswer: "We will visit our grandparents this weekend for lunch.",
             correctFeedback: "Excellent! 'We will visit our grandparents this weekend for lunch.' describes family plans.",
             correctFeedbackRu: "Отлично! 'We will visit our grandparents this weekend for lunch.' описывает семейные планы.",
@@ -3027,7 +3027,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct dinner decision using these words:",
             questionRu: "Составьте правильное решение об ужине, используя эти слова:",
-            words: ["I", "am", "hungry", "I", "will", "cook", "pasta", "for", "dinner", "tonight"],
+            words: ["I", "am", "hungry.", "I", "will", "cook", "pasta", "for", "dinner", "tonight."],
             correctAnswer: "I am hungry. I will cook pasta for dinner tonight.",
             correctFeedback: "Correct! 'I am hungry. I will cook pasta for dinner tonight.' shows meal planning.",
             correctFeedbackRu: "Правильно! 'I am hungry. I will cook pasta for dinner tonight.' показывает планирование еды.",
@@ -3037,7 +3037,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct transportation choice using these words:",
             questionRu: "Составьте правильный выбор транспорта, используя эти слова:",
-            words: ["The", "bus", "is", "late", "so", "we", "will", "walk", "to", "school"],
+            words: ["The", "bus", "is", "late,", "so", "we", "will", "walk", "to", "school."],
             correctAnswer: "The bus is late, so we will walk to school.",
             correctFeedback: "Perfect! 'The bus is late, so we will walk to school.' shows alternative planning.",
             correctFeedbackRu: "Отлично! 'The bus is late, so we will walk to school.' показывает альтернативное планирование.",
@@ -3047,7 +3047,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct household task using these words:",
             questionRu: "Составьте правильную домашнюю задачу, используя эти слова:",
-            words: ["After", "breakfast", "I", "will", "clean", "my", "room", "and", "organize", "my", "books"],
+            words: ["After", "breakfast,", "I", "will", "clean", "my", "room", "and", "organize", "my", "books."],
             correctAnswer: "After breakfast, I will clean my room and organize my books.",
             correctFeedback: "Excellent! 'After breakfast, I will clean my room and organize my books.' shows daily planning.",
             correctFeedbackRu: "Отлично! 'After breakfast, I will clean my room and organize my books.' показывает ежедневное планирование.",
@@ -3057,7 +3057,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct study commitment using these words:",
             questionRu: "Составьте правильное учебное обязательство, используя эти слова:",
-            words: ["Tomorrow", "I", "will", "start", "studying", "for", "my", "English", "exam"],
+            words: ["Tomorrow", "I", "will", "start", "studying", "for", "my", "English", "exam."],
             correctAnswer: "Tomorrow I will start studying for my English exam.",
             correctFeedback: "Correct! 'Tomorrow I will start studying for my English exam.' shows academic planning.",
             correctFeedbackRu: "Правильно! 'Tomorrow I will start studying for my English exam.' показывает академическое планирование.",
@@ -3067,7 +3067,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct social invitation using these words:",
             questionRu: "Составьте правильное социальное приглашение, используя эти слова:",
-            words: ["Will", "you", "join", "us", "for", "coffee", "after", "class", "today"],
+            words: ["Will", "you", "join", "us", "for", "coffee", "after", "class", "today?"],
             correctAnswer: "Will you join us for coffee after class today?",
             correctFeedback: "Perfect! 'Will you join us for coffee after class today?' is a friendly invitation.",
             correctFeedbackRu: "Отлично! 'Will you join us for coffee after class today?' - дружеское приглашение.",
@@ -3077,7 +3077,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct bedtime decision using these words:",
             questionRu: "Составьте правильное решение о времени сна, используя эти слова:",
-            words: ["I", "am", "very", "tired", "I", "will", "go", "to", "bed", "early", "tonight"],
+            words: ["I", "am", "very", "tired.", "I", "will", "go", "to", "bed", "early", "tonight."],
             correctAnswer: "I am very tired. I will go to bed early tonight.",
             correctFeedback: "Excellent! 'I am very tired. I will go to bed early tonight.' shows health-conscious planning.",
             correctFeedbackRu: "Отлично! 'I am very tired. I will go to bed early tonight.' показывает планирование, заботящееся о здоровье.",
@@ -3087,7 +3087,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct gift idea using these words:",
             questionRu: "Составьте правильную идею подарка, используя эти слова:",
-            words: ["It", "is", "Mom's", "birthday", "next", "week", "I", "will", "buy", "her", "flowers"],
+            words: ["It", "is", "Mom's", "birthday", "next", "week.", "I", "will", "buy", "her", "flowers."],
             correctAnswer: "It is Mom's birthday next week. I will buy her flowers.",
             correctFeedback: "Correct! 'It is Mom's birthday next week. I will buy her flowers.' shows thoughtful planning.",
             correctFeedbackRu: "Правильно! 'It is Mom's birthday next week. I will buy her flowers.' показывает заботливое планирование.",
@@ -3097,7 +3097,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page2'] = 
         {
             question: "Form a correct evening activity using these words:",
             questionRu: "Составьте правильную вечернюю активность, используя эти слова:",
-            words: ["Tonight", "we", "will", "watch", "our", "favorite", "TV", "show", "together"],
+            words: ["Tonight", "we", "will", "watch", "our", "favorite", "TV", "show", "together."],
             correctAnswer: "Tonight we will watch our favorite TV show together.",
             correctFeedback: "Perfect! 'Tonight we will watch our favorite TV show together.' describes family time.",
             correctFeedbackRu: "Отлично! 'Tonight we will watch our favorite TV show together.' описывает семейное время.",
@@ -3116,7 +3116,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct work commitment using these words:",
             questionRu: "Составьте правильное рабочее обязательство, используя эти слова:",
-            words: ["I", "will", "finish", "the", "report", "before", "the", "deadline", "on", "Friday"],
+            words: ["I", "will", "finish", "the", "report", "before", "the", "deadline", "on", "Friday."],
             correctAnswer: "I will finish the report before the deadline on Friday.",
             correctFeedback: "Perfect! 'I will finish the report before the deadline on Friday.' shows professional commitment.",
             correctFeedbackRu: "Отлично! 'I will finish the report before the deadline on Friday.' показывает профессиональное обязательство.",
@@ -3126,7 +3126,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct meeting plan using these words:",
             questionRu: "Составьте правильный план встречи, используя эти слова:",
-            words: ["We", "will", "discuss", "the", "new", "project", "in", "tomorrow's", "team", "meeting"],
+            words: ["We", "will", "discuss", "the", "new", "project", "in", "tomorrow's", "team", "meeting."],
             correctAnswer: "We will discuss the new project in tomorrow's team meeting.",
             correctFeedback: "Excellent! 'We will discuss the new project in tomorrow's team meeting.' describes work planning.",
             correctFeedbackRu: "Отлично! 'We will discuss the new project in tomorrow's team meeting.' описывает рабочее планирование.",
@@ -3136,7 +3136,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct office help using these words:",
             questionRu: "Составьте правильную офисную помощь, используя эти слова:",
-            words: ["Your", "printer", "is", "broken", "I", "will", "help", "you", "fix", "it"],
+            words: ["Your", "printer", "is", "broken.", "I", "will", "help", "you", "fix", "it."],
             correctAnswer: "Your printer is broken. I will help you fix it.",
             correctFeedback: "Correct! 'Your printer is broken. I will help you fix it.' shows workplace cooperation.",
             correctFeedbackRu: "Правильно! 'Your printer is broken. I will help you fix it.' показывает рабочее сотрудничество.",
@@ -3146,7 +3146,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct presentation volunteer using these words:",
             questionRu: "Составьте правильное добровольное участие в презентации, используя эти слова:",
-            words: ["Nobody", "wants", "to", "present", "first", "I", "will", "volunteer", "to", "go"],
+            words: ["Nobody", "wants", "to", "present", "first.", "I", "will", "volunteer", "to", "go."],
             correctAnswer: "Nobody wants to present first. I will volunteer to go.",
             correctFeedback: "Perfect! 'Nobody wants to present first. I will volunteer to go.' shows initiative.",
             correctFeedbackRu: "Отлично! 'Nobody wants to present first. I will volunteer to go.' показывает инициативу.",
@@ -3156,7 +3156,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct study group plan using these words:",
             questionRu: "Составьте правильный план учебной группы, используя эти слова:",
-            words: ["The", "exam", "is", "difficult", "we", "will", "form", "a", "study", "group"],
+            words: ["The", "exam", "is", "difficult.", "we", "will", "form", "a", "study", "group."],
             correctAnswer: "The exam is difficult. We will form a study group.",
             correctFeedback: "Excellent! 'The exam is difficult. We will form a study group.' shows collaborative learning.",
             correctFeedbackRu: "Отлично! 'The exam is difficult. We will form a study group.' показывает совместное обучение.",
@@ -3166,7 +3166,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct career prediction using these words:",
             questionRu: "Составьте правильное карьерное предсказание, используя эти слова:",
-            words: ["After", "graduation", "I", "think", "I", "will", "work", "in", "marketing"],
+            words: ["After", "graduation,", "I", "think", "I", "will", "work", "in", "marketing."],
             correctAnswer: "After graduation, I think I will work in marketing.",
             correctFeedback: "Correct! 'After graduation, I think I will work in marketing.' expresses career hopes.",
             correctFeedbackRu: "Правильно! 'After graduation, I think I will work in marketing.' выражает карьерные надежды.",
@@ -3176,7 +3176,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct overtime decline using these words:",
             questionRu: "Составьте правильный отказ от сверхурочной работы, используя эти слова:",
-            words: ["I", "am", "sorry", "but", "I", "will", "not", "work", "late", "tonight"],
+            words: ["I", "am", "sorry,", "but", "I", "will", "not", "work", "late", "tonight."],
             correctAnswer: "I am sorry, but I will not work late tonight.",
             correctFeedback: "Perfect! 'I am sorry, but I will not work late tonight.' is a polite work decline.",
             correctFeedbackRu: "Отлично! 'I am sorry, but I will not work late tonight.' - вежливый рабочий отказ.",
@@ -3186,7 +3186,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct training announcement using these words:",
             questionRu: "Составьте правильное объявление о тренинге, используя эти слова:",
-            words: ["The", "company", "will", "provide", "training", "for", "all", "new", "employees"],
+            words: ["The", "company", "will", "provide", "training", "for", "all", "new", "employees."],
             correctAnswer: "The company will provide training for all new employees.",
             correctFeedback: "Excellent! 'The company will provide training for all new employees.' is an official announcement.",
             correctFeedbackRu: "Отлично! 'The company will provide training for all new employees.' - официальное объявление.",
@@ -3196,7 +3196,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct party organization using these words:",
             questionRu: "Составьте правильную организацию вечеринки, используя эти слова:",
-            words: ["For", "Sarah's", "birthday", "we", "will", "organize", "a", "surprise", "party"],
+            words: ["For", "Sarah's", "birthday,", "we", "will", "organize", "a", "surprise", "party."],
             correctAnswer: "For Sarah's birthday, we will organize a surprise party.",
             correctFeedback: "Correct! 'For Sarah's birthday, we will organize a surprise party.' shows social planning.",
             correctFeedbackRu: "Правильно! 'For Sarah's birthday, we will organize a surprise party.' показывает социальное планирование.",
@@ -3206,7 +3206,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page3'] = 
         {
             question: "Form a correct friendship support using these words:",
             questionRu: "Составьте правильную поддержку дружбы, используя эти слова:",
-            words: ["If", "you", "have", "problems", "I", "will", "always", "listen", "and", "help"],
+            words: ["If", "you", "have", "problems,", "I", "will", "always", "listen", "and", "help."],
             correctAnswer: "If you have problems, I will always listen and help.",
             correctFeedback: "Perfect! 'If you have problems, I will always listen and help.' shows loyal friendship.",
             correctFeedbackRu: "Отлично! 'If you have problems, I will always listen and help.' показывает верную дружбу.",
@@ -3225,7 +3225,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct family visit sentence using these words:",
             questionRu: "Составьте правильное предложение о семейном визите, используя эти слова:",
-            words: ["My", "aunt", "will", "come", "to", "visit", "us", "next", "month", "from", "London"],
+            words: ["My", "aunt", "will", "come", "to", "visit", "us", "next", "month", "from", "London."],
             correctAnswer: "My aunt will come to visit us next month from London.",
             correctFeedback: "Perfect! 'My aunt will come to visit us next month from London.' describes family travel plans.",
             correctFeedbackRu: "Отлично! 'My aunt will come to visit us next month from London.' описывает семейные планы путешествий.",
@@ -3235,7 +3235,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct wedding announcement using these words:",
             questionRu: "Составьте правильное объявление о свадьбе, используя эти слова:",
-            words: ["My", "sister", "will", "get", "married", "in", "a", "beautiful", "church", "ceremony"],
+            words: ["My", "sister", "will", "get", "married", "in", "a", "beautiful", "church", "ceremony."],
             correctAnswer: "My sister will get married in a beautiful church ceremony.",
             correctFeedback: "Excellent! 'My sister will get married in a beautiful church ceremony.' announces family news.",
             correctFeedbackRu: "Отлично! 'My sister will get married in a beautiful church ceremony.' объявляет семейные новости.",
@@ -3245,7 +3245,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct babysitting offer using these words:",
             questionRu: "Составьте правильное предложение посидеть с ребенком, используя эти слова:",
-            words: ["You", "need", "to", "work", "late", "I", "will", "take", "care", "of", "the", "children"],
+            words: ["You", "need", "to", "work", "late.", "I", "will", "take", "care", "of", "the", "children."],
             correctAnswer: "You need to work late. I will take care of the children.",
             correctFeedback: "Correct! 'You need to work late. I will take care of the children.' shows family support.",
             correctFeedbackRu: "Правильно! 'You need to work late. I will take care of the children.' показывает семейную поддержку.",
@@ -3255,7 +3255,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct birthday party plan using these words:",
             questionRu: "Составьте правильный план дня рождения, используя эти слова:",
-            words: ["For", "Dad's", "birthday", "we", "will", "bake", "his", "favorite", "chocolate", "cake"],
+            words: ["For", "Dad's", "birthday,", "we", "will", "bake", "his", "favorite", "chocolate", "cake."],
             correctAnswer: "For Dad's birthday, we will bake his favorite chocolate cake.",
             correctFeedback: "Perfect! 'For Dad's birthday, we will bake his favorite chocolate cake.' shows family love.",
             correctFeedbackRu: "Отлично! 'For Dad's birthday, we will bake his favorite chocolate cake.' показывает семейную любовь.",
@@ -3265,7 +3265,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct friendship promise using these words:",
             questionRu: "Составьте правильное обещание дружбы, используя эти слова:",
-            words: ["No", "matter", "what", "happens", "I", "will", "always", "be", "your", "friend"],
+            words: ["No", "matter", "what", "happens,", "I", "will", "always", "be", "your", "friend."],
             correctAnswer: "No matter what happens, I will always be your friend.",
             correctFeedback: "Excellent! 'No matter what happens, I will always be your friend.' is a strong friendship vow.",
             correctFeedbackRu: "Отлично! 'No matter what happens, I will always be your friend.' - сильная клятва дружбы.",
@@ -3275,7 +3275,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct moving help using these words:",
             questionRu: "Составьте правильную помощь с переездом, используя эти слова:",
-            words: ["When", "you", "move", "to", "your", "new", "house", "I", "will", "help", "you", "pack"],
+            words: ["When", "you", "move", "to", "your", "new", "house,", "I", "will", "help", "you", "pack."],
             correctAnswer: "When you move to your new house, I will help you pack.",
             correctFeedback: "Correct! 'When you move to your new house, I will help you pack.' offers practical support.",
             correctFeedbackRu: "Правильно! 'When you move to your new house, I will help you pack.' предлагает практическую поддержку.",
@@ -3285,7 +3285,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct holiday tradition using these words:",
             questionRu: "Составьте правильную праздничную традицию, используя эти слова:",
-            words: ["Every", "Christmas", "our", "family", "will", "gather", "at", "grandmother's", "house"],
+            words: ["Every", "Christmas,", "our", "family", "will", "gather", "at", "grandmother's", "house."],
             correctAnswer: "Every Christmas, our family will gather at grandmother's house.",
             correctFeedback: "Perfect! 'Every Christmas, our family will gather at grandmother's house.' describes annual traditions.",
             correctFeedbackRu: "Отлично! 'Every Christmas, our family will gather at grandmother's house.' описывает ежегодные традиции.",
@@ -3295,7 +3295,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct parenting commitment using these words:",
             questionRu: "Составьте правильное родительское обязательство, используя эти слова:",
-            words: ["We", "will", "teach", "our", "children", "to", "be", "kind", "and", "respectful"],
+            words: ["We", "will", "teach", "our", "children", "to", "be", "kind", "and", "respectful."],
             correctAnswer: "We will teach our children to be kind and respectful.",
             correctFeedback: "Excellent! 'We will teach our children to be kind and respectful.' shows parenting values.",
             correctFeedbackRu: "Отлично! 'We will teach our children to be kind and respectful.' показывает родительские ценности.",
@@ -3305,7 +3305,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct emotional support using these words:",
             questionRu: "Составьте правильную эмоциональную поддержку, используя эти слова:",
-            words: ["If", "you", "feel", "sad", "I", "will", "listen", "to", "your", "problems"],
+            words: ["If", "you", "feel", "sad,", "I", "will", "listen", "to", "your", "problems."],
             correctAnswer: "If you feel sad, I will listen to your problems.",
             correctFeedback: "Correct! 'If you feel sad, I will listen to your problems.' offers emotional comfort.",
             correctFeedbackRu: "Правильно! 'If you feel sad, I will listen to your problems.' предлагает эмоциональный комфорт.",
@@ -3315,7 +3315,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page4'] = 
         {
             question: "Form a correct anniversary celebration using these words:",
             questionRu: "Составьте правильное празднование годовщины, используя эти слова:",
-            words: ["Next", "week", "my", "parents", "will", "celebrate", "their", "25th", "wedding", "anniversary"],
+            words: ["Next", "week,", "my", "parents", "will", "celebrate", "their", "25th", "wedding", "anniversary."],
             correctAnswer: "Next week, my parents will celebrate their 25th wedding anniversary.",
             correctFeedback: "Perfect! 'Next week, my parents will celebrate their 25th wedding anniversary.' describes family milestones.",
             correctFeedbackRu: "Отлично! 'Next week, my parents will celebrate their 25th wedding anniversary.' описывает семейные вехи.",
@@ -3334,7 +3334,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct exercise commitment using these words:",
             questionRu: "Составьте правильное обязательство упражнений, используя эти слова:",
-            words: ["Starting", "Monday", "I", "will", "go", "to", "the", "gym", "three", "times", "a", "week"],
+            words: ["Starting", "Monday,", "I", "will", "go", "to", "the", "gym", "three", "times", "a", "week."],
             correctAnswer: "Starting Monday, I will go to the gym three times a week.",
             correctFeedback: "Perfect! 'Starting Monday, I will go to the gym three times a week.' shows fitness commitment.",
             correctFeedbackRu: "Отлично! 'Starting Monday, I will go to the gym three times a week.' показывает обязательство к фитнесу.",
@@ -3344,7 +3344,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct diet decision using these words:",
             questionRu: "Составьте правильное решение о диете, используя эти слова:",
-            words: ["From", "now", "on", "I", "will", "eat", "more", "fruits", "and", "vegetables", "daily"],
+            words: ["From", "now", "on,", "I", "will", "eat", "more", "fruits", "and", "vegetables", "daily."],
             correctAnswer: "From now on, I will eat more fruits and vegetables daily.",
             correctFeedback: "Excellent! 'From now on, I will eat more fruits and vegetables daily.' shows healthy eating plans.",
             correctFeedbackRu: "Отлично! 'From now on, I will eat more fruits and vegetables daily.' показывает планы здорового питания.",
@@ -3354,7 +3354,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct medical appointment using these words:",
             questionRu: "Составьте правильную медицинскую встречу, используя эти слова:",
-            words: ["I", "feel", "unwell", "so", "I", "will", "see", "the", "doctor", "tomorrow"],
+            words: ["I", "feel", "unwell,", "so", "I", "will", "see", "the", "doctor", "tomorrow."],
             correctAnswer: "I feel unwell, so I will see the doctor tomorrow.",
             correctFeedback: "Correct! 'I feel unwell, so I will see the doctor tomorrow.' shows health responsibility.",
             correctFeedbackRu: "Правильно! 'I feel unwell, so I will see the doctor tomorrow.' показывает ответственность за здоровье.",
@@ -3364,7 +3364,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct sleep improvement using these words:",
             questionRu: "Составьте правильное улучшение сна, используя эти слова:",
-            words: ["To", "feel", "better", "I", "will", "sleep", "eight", "hours", "every", "night"],
+            words: ["To", "feel", "better,", "I", "will", "sleep", "eight", "hours", "every", "night."],
             correctAnswer: "To feel better, I will sleep eight hours every night.",
             correctFeedback: "Perfect! 'To feel better, I will sleep eight hours every night.' shows sleep hygiene commitment.",
             correctFeedbackRu: "Отлично! 'To feel better, I will sleep eight hours every night.' показывает обязательство к гигиене сна.",
@@ -3374,7 +3374,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct stress management using these words:",
             questionRu: "Составьте правильное управление стрессом, используя эти слова:",
-            words: ["When", "I", "feel", "stressed", "I", "will", "practice", "deep", "breathing", "exercises"],
+            words: ["When", "I", "feel", "stressed,", "I", "will", "practice", "deep", "breathing", "exercises."],
             correctAnswer: "When I feel stressed, I will practice deep breathing exercises.",
             correctFeedback: "Excellent! 'When I feel stressed, I will practice deep breathing exercises.' shows coping strategies.",
             correctFeedbackRu: "Отлично! 'When I feel stressed, I will practice deep breathing exercises.' показывает стратегии преодоления.",
@@ -3384,7 +3384,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct bad habit change using these words:",
             questionRu: "Составьте правильное изменение плохой привычки, используя эти слова:",
-            words: ["For", "my", "health", "I", "will", "stop", "eating", "junk", "food", "completely"],
+            words: ["For", "my", "health,", "I", "will", "stop", "eating", "junk", "food", "completely."],
             correctAnswer: "For my health, I will stop eating junk food completely.",
             correctFeedback: "Correct! 'For my health, I will stop eating junk food completely.' shows lifestyle change.",
             correctFeedbackRu: "Правильно! 'For my health, I will stop eating junk food completely.' показывает изменение образа жизни.",
@@ -3394,7 +3394,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct water consumption using these words:",
             questionRu: "Составьте правильное потребление воды, используя эти слова:",
-            words: ["The", "doctor", "said", "I", "will", "drink", "more", "water", "every", "day"],
+            words: ["The", "doctor", "said", "I", "will", "drink", "more", "water", "every", "day."],
             correctAnswer: "The doctor said I will drink more water every day.",
             correctFeedback: "Perfect! 'The doctor said I will drink more water every day.' follows medical advice.",
             correctFeedbackRu: "Отлично! 'The doctor said I will drink more water every day.' следует медицинским советам.",
@@ -3404,7 +3404,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct outdoor activity using these words:",
             questionRu: "Составьте правильную активность на свежем воздухе, используя эти слова:",
-            words: ["This", "spring", "we", "will", "spend", "more", "time", "walking", "in", "nature"],
+            words: ["This", "spring,", "we", "will", "spend", "more", "time", "walking", "in", "nature."],
             correctAnswer: "This spring, we will spend more time walking in nature.",
             correctFeedback: "Excellent! 'This spring, we will spend more time walking in nature.' promotes outdoor wellness.",
             correctFeedbackRu: "Отлично! 'This spring, we will spend more time walking in nature.' способствует благополучию на свежем воздухе.",
@@ -3414,7 +3414,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct mental health decision using these words:",
             questionRu: "Составьте правильное решение о ментальном здоровье, используя эти слова:",
-            words: ["If", "I", "feel", "anxious", "I", "will", "talk", "to", "a", "counselor"],
+            words: ["If", "I", "feel", "anxious,", "I", "will", "talk", "to", "a", "counselor."],
             correctAnswer: "If I feel anxious, I will talk to a counselor.",
             correctFeedback: "Correct! 'If I feel anxious, I will talk to a counselor.' shows mental health awareness.",
             correctFeedbackRu: "Правильно! 'If I feel anxious, I will talk to a counselor.' показывает осведомленность о ментальном здоровье.",
@@ -3424,7 +3424,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page5'] = 
         {
             question: "Form a correct wellness routine using these words:",
             questionRu: "Составьте правильную рутину благополучия, используя эти слова:",
-            words: ["Every", "morning", "I", "will", "do", "yoga", "to", "start", "the", "day", "peacefully"],
+            words: ["Every", "morning,", "I", "will", "do", "yoga", "to", "start", "the", "day", "peacefully."],
             correctAnswer: "Every morning, I will do yoga to start the day peacefully.",
             correctFeedback: "Perfect! 'Every morning, I will do yoga to start the day peacefully.' creates healthy routines.",
             correctFeedbackRu: "Отлично! 'Every morning, I will do yoga to start the day peacefully.' создает здоровые рутины.",
@@ -3443,7 +3443,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct vacation plan using these words:",
             questionRu: "Составьте правильный план отпуска, используя эти слова:",
-            words: ["This", "summer", "we", "will", "travel", "to", "Italy", "for", "two", "weeks"],
+            words: ["This", "summer,", "we", "will", "travel", "to", "Italy", "for", "two", "weeks."],
             correctAnswer: "This summer, we will travel to Italy for two weeks.",
             correctFeedback: "Perfect! 'This summer, we will travel to Italy for two weeks.' describes vacation plans.",
             correctFeedbackRu: "Отлично! 'This summer, we will travel to Italy for two weeks.' описывает планы отпуска.",
@@ -3453,7 +3453,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct sightseeing plan using these words:",
             questionRu: "Составьте правильный план осмотра достопримечательностей, используя эти слова:",
-            words: ["In", "Paris", "we", "will", "visit", "the", "Eiffel", "Tower", "and", "the", "Louvre", "Museum"],
+            words: ["In", "Paris,", "we", "will", "visit", "the", "Eiffel", "Tower", "and", "the", "Louvre", "Museum."],
             correctAnswer: "In Paris, we will visit the Eiffel Tower and the Louvre Museum.",
             correctFeedback: "Excellent! 'In Paris, we will visit the Eiffel Tower and the Louvre Museum.' lists tourist activities.",
             correctFeedbackRu: "Отлично! 'In Paris, we will visit the Eiffel Tower and the Louvre Museum.' перечисляет туристические активности.",
@@ -3463,7 +3463,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct transportation choice using these words:",
             questionRu: "Составьте правильный выбор транспорта, используя эти слова:",
-            words: ["To", "save", "money", "we", "will", "take", "the", "train", "instead", "of", "flying"],
+            words: ["To", "save", "money,", "we", "will", "take", "the", "train", "instead", "of", "flying."],
             correctAnswer: "To save money, we will take the train instead of flying.",
             correctFeedback: "Correct! 'To save money, we will take the train instead of flying.' shows budget planning.",
             correctFeedbackRu: "Правильно! 'To save money, we will take the train instead of flying.' показывает бюджетное планирование.",
@@ -3473,7 +3473,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct adventure activity using these words:",
             questionRu: "Составьте правильную приключенческую активность, используя эти слова:",
-            words: ["During", "our", "mountain", "trip", "we", "will", "try", "rock", "climbing", "for", "the", "first", "time"],
+            words: ["During", "our", "mountain", "trip,", "we", "will", "try", "rock", "climbing", "for", "the", "first", "time."],
             correctAnswer: "During our mountain trip, we will try rock climbing for the first time.",
             correctFeedback: "Perfect! 'During our mountain trip, we will try rock climbing for the first time.' shows adventure spirit.",
             correctFeedbackRu: "Отлично! 'During our mountain trip, we will try rock climbing for the first time.' показывает дух приключений.",
@@ -3483,7 +3483,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct cultural experience using these words:",
             questionRu: "Составьте правильный культурный опыт, используя эти слова:",
-            words: ["In", "Japan", "we", "will", "learn", "about", "traditional", "culture", "and", "customs"],
+            words: ["In", "Japan,", "we", "will", "learn", "about", "traditional", "culture", "and", "customs."],
             correctAnswer: "In Japan, we will learn about traditional culture and customs.",
             correctFeedback: "Excellent! 'In Japan, we will learn about traditional culture and customs.' describes cultural exploration.",
             correctFeedbackRu: "Отлично! 'In Japan, we will learn about traditional culture and customs.' описывает культурное исследование.",
@@ -3493,7 +3493,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct language preparation using these words:",
             questionRu: "Составьте правильную языковую подготовку, используя эти слова:",
-            words: ["Before", "going", "to", "Spain", "I", "will", "learn", "some", "basic", "Spanish", "phrases"],
+            words: ["Before", "going", "to", "Spain,", "I", "will", "learn", "some", "basic", "Spanish", "phrases."],
             correctAnswer: "Before going to Spain, I will learn some basic Spanish phrases.",
             correctFeedback: "Correct! 'Before going to Spain, I will learn some basic Spanish phrases.' shows travel preparation.",
             correctFeedbackRu: "Правильно! 'Before going to Spain, I will learn some basic Spanish phrases.' показывает подготовку к путешествию.",
@@ -3503,7 +3503,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct weather backup plan using these words:",
             questionRu: "Составьте правильный запасной план на случай плохой погоды, используя эти слова:",
-            words: ["If", "it", "rains", "during", "camping", "we", "will", "play", "cards", "in", "the", "tent"],
+            words: ["If", "it", "rains", "during", "camping,", "we", "will", "play", "cards", "in", "the", "tent."],
             correctAnswer: "If it rains during camping, we will play cards in the tent.",
             correctFeedback: "Perfect! 'If it rains during camping, we will play cards in the tent.' shows backup planning.",
             correctFeedbackRu: "Отлично! 'If it rains during camping, we will play cards in the tent.' показывает запасное планирование.",
@@ -3513,7 +3513,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct souvenir plan using these words:",
             questionRu: "Составьте правильный план сувениров, используя эти слова:",
-            words: ["At", "the", "local", "markets", "we", "will", "buy", "gifts", "for", "our", "family"],
+            words: ["At", "the", "local", "markets,", "we", "will", "buy", "gifts", "for", "our", "family."],
             correctAnswer: "At the local markets, we will buy gifts for our family.",
             correctFeedback: "Excellent! 'At the local markets, we will buy gifts for our family.' shows thoughtful travel shopping.",
             correctFeedbackRu: "Отлично! 'At the local markets, we will buy gifts for our family.' показывает заботливые покупки в путешествии.",
@@ -3523,7 +3523,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct accommodation booking using these words:",
             questionRu: "Составьте правильное бронирование жилья, используя эти слова:",
-            words: ["For", "our", "vacation", "I", "will", "book", "a", "hotel", "room", "near", "the", "beach"],
+            words: ["For", "our", "vacation,", "I", "will", "book", "a", "hotel", "room", "near", "the", "beach."],
             correctAnswer: "For our vacation, I will book a hotel room near the beach.",
             correctFeedback: "Correct! 'For our vacation, I will book a hotel room near the beach.' shows accommodation planning.",
             correctFeedbackRu: "Правильно! 'For our vacation, I will book a hotel room near the beach.' показывает планирование размещения.",
@@ -3533,7 +3533,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page6'] = 
         {
             question: "Form a correct future travel enthusiasm using these words:",
             questionRu: "Составьте правильный энтузиазм будущего путешествия, используя эти слова:",
-            words: ["After", "this", "amazing", "trip", "we", "will", "definitely", "plan", "another", "adventure", "next", "year"],
+            words: ["After", "this", "amazing", "trip,", "we", "will", "definitely", "plan", "another", "adventure", "next", "year."],
             correctAnswer: "After this amazing trip, we will definitely plan another adventure next year.",
             correctFeedback: "Perfect! 'After this amazing trip, we will definitely plan another adventure next year.' shows travel enthusiasm.",
             correctFeedbackRu: "Отлично! 'After this amazing trip, we will definitely plan another adventure next year.' показывает энтузиазм к путешествиям.",
@@ -3552,7 +3552,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct weather forecast using these words:",
             questionRu: "Составьте правильный прогноз погоды, используя эти слова:",
-            words: ["According", "to", "the", "forecast", "it", "will", "be", "sunny", "and", "warm", "all", "week"],
+            words: ["According", "to", "the", "forecast,", "it", "will", "be", "sunny", "and", "warm", "all", "week."],
             correctAnswer: "According to the forecast, it will be sunny and warm all week.",
             correctFeedback: "Perfect! 'According to the forecast, it will be sunny and warm all week.' is a standard weather prediction.",
             correctFeedbackRu: "Отлично! 'According to the forecast, it will be sunny and warm all week.' - стандартное предсказание погоды.",
@@ -3562,7 +3562,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct seasonal activity using these words:",
             questionRu: "Составьте правильную сезонную активность, используя эти слова:",
-            words: ["When", "winter", "comes", "children", "will", "build", "snowmen", "in", "the", "park"],
+            words: ["When", "winter", "comes,", "children", "will", "build", "snowmen", "in", "the", "park."],
             correctAnswer: "When winter comes, children will build snowmen in the park.",
             correctFeedback: "Excellent! 'When winter comes, children will build snowmen in the park.' describes seasonal fun.",
             correctFeedbackRu: "Отлично! 'When winter comes, children will build snowmen in the park.' описывает сезонное веселье.",
@@ -3572,7 +3572,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct weather decision using these words:",
             questionRu: "Составьте правильное решение, связанное с погодой, используя эти слова:",
-            words: ["The", "sky", "looks", "cloudy", "I", "will", "take", "my", "umbrella", "with", "me"],
+            words: ["The", "sky", "looks", "cloudy.", "I", "will", "take", "my", "umbrella", "with", "me."],
             correctAnswer: "The sky looks cloudy. I will take my umbrella with me.",
             correctFeedback: "Correct! 'The sky looks cloudy. I will take my umbrella with me.' shows weather-based decisions.",
             correctFeedbackRu: "Правильно! 'The sky looks cloudy. I will take my umbrella with me.' показывает решения, основанные на погоде.",
@@ -3582,7 +3582,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct temperature warning using these words:",
             questionRu: "Составьте правильное предупреждение о температуре, используя эти слова:",
-            words: ["Tomorrow", "will", "be", "very", "cold", "so", "wear", "your", "warmest", "winter", "coat"],
+            words: ["Tomorrow", "will", "be", "very", "cold,", "so", "wear", "your", "warmest", "winter", "coat."],
             correctAnswer: "Tomorrow will be very cold, so wear your warmest winter coat.",
             correctFeedback: "Perfect! 'Tomorrow will be very cold, so wear your warmest winter coat.' gives weather advice.",
             correctFeedbackRu: "Отлично! 'Tomorrow will be very cold, so wear your warmest winter coat.' дает совет о погоде.",
@@ -3592,7 +3592,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct gardening plan using these words:",
             questionRu: "Составьте правильный план садоводства, используя эти слова:",
-            words: ["In", "spring", "we", "will", "plant", "colorful", "flowers", "in", "our", "garden", "again"],
+            words: ["In", "spring,", "we", "will", "plant", "colorful", "flowers", "in", "our", "garden", "again."],
             correctAnswer: "In spring, we will plant colorful flowers in our garden again.",
             correctFeedback: "Excellent! 'In spring, we will plant colorful flowers in our garden again.' describes seasonal gardening.",
             correctFeedbackRu: "Отлично! 'In spring, we will plant colorful flowers in our garden again.' описывает сезонное садоводство.",
@@ -3602,7 +3602,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct storm warning using these words:",
             questionRu: "Составьте правильное предупреждение о буре, используя эти слова:",
-            words: ["The", "weather", "service", "says", "strong", "winds", "will", "arrive", "tonight", "after", "midnight"],
+            words: ["The", "weather", "service", "says", "strong", "winds", "will", "arrive", "tonight", "after", "midnight."],
             correctAnswer: "The weather service says strong winds will arrive tonight after midnight.",
             correctFeedback: "Correct! 'The weather service says strong winds will arrive tonight after midnight.' is an official warning.",
             correctFeedbackRu: "Правильно! 'The weather service says strong winds will arrive tonight after midnight.' - официальное предупреждение.",
@@ -3612,7 +3612,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct beach hope using these words:",
             questionRu: "Составьте правильную надежду на пляж, используя эти слова:",
-            words: ["I", "hope", "it", "will", "not", "rain", "during", "our", "beach", "picnic", "this", "weekend"],
+            words: ["I", "hope", "it", "will", "not", "rain", "during", "our", "beach", "picnic", "this", "weekend."],
             correctAnswer: "I hope it will not rain during our beach picnic this weekend.",
             correctFeedback: "Perfect! 'I hope it will not rain during our beach picnic this weekend.' expresses weather wishes.",
             correctFeedbackRu: "Отлично! 'I hope it will not rain during our beach picnic this weekend.' выражает пожелания о погоде.",
@@ -3622,7 +3622,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct summer clothing using these words:",
             questionRu: "Составьте правильную летнюю одежду, используя эти слова:",
-            words: ["When", "summer", "arrives", "people", "will", "wear", "light", "clothes", "and", "sandals"],
+            words: ["When", "summer", "arrives,", "people", "will", "wear", "light", "clothes", "and", "sandals."],
             correctAnswer: "When summer arrives, people will wear light clothes and sandals.",
             correctFeedback: "Excellent! 'When summer arrives, people will wear light clothes and sandals.' describes seasonal dressing.",
             correctFeedbackRu: "Отлично! 'When summer arrives, people will wear light clothes and sandals.' описывает сезонную одежду.",
@@ -3632,7 +3632,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct autumn prediction using these words:",
             questionRu: "Составьте правильное осеннее предсказание, используя эти слова:",
-            words: ["In", "October", "the", "leaves", "will", "turn", "beautiful", "red", "and", "yellow", "colors"],
+            words: ["In", "October,", "the", "leaves", "will", "turn", "beautiful", "red", "and", "yellow", "colors."],
             correctAnswer: "In October, the leaves will turn beautiful red and yellow colors.",
             correctFeedback: "Correct! 'In October, the leaves will turn beautiful red and yellow colors.' predicts natural changes.",
             correctFeedbackRu: "Правильно! 'In October, the leaves will turn beautiful red and yellow colors.' предсказывает природные изменения.",
@@ -3642,7 +3642,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page7'] = 
         {
             question: "Form a correct winter preparation using these words:",
             questionRu: "Составьте правильную подготовку к зиме, используя эти слова:",
-            words: ["Before", "the", "snow", "starts", "we", "will", "buy", "new", "winter", "tires", "for", "our", "car"],
+            words: ["Before", "the", "snow", "starts,", "we", "will", "buy", "new", "winter", "tires", "for", "our", "car."],
             correctAnswer: "Before the snow starts, we will buy new winter tires for our car.",
             correctFeedback: "Perfect! 'Before the snow starts, we will buy new winter tires for our car.' shows seasonal preparation.",
             correctFeedbackRu: "Отлично! 'Before the snow starts, we will buy new winter tires for our car.' показывает сезонную подготовку.",
@@ -3661,7 +3661,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct phone promise using these words:",
             questionRu: "Составьте правильное телефонное обещание, используя эти слова:",
-            words: ["I", "am", "busy", "now", "but", "I", "will", "call", "you", "back", "in", "an", "hour"],
+            words: ["I", "am", "busy", "now,", "but", "I", "will", "call", "you", "back", "in", "an", "hour."],
             correctAnswer: "I am busy now, but I will call you back in an hour.",
             correctFeedback: "Perfect! 'I am busy now, but I will call you back in an hour.' is a polite phone promise.",
             correctFeedbackRu: "Отлично! 'I am busy now, but I will call you back in an hour.' - вежливое телефонное обещание.",
@@ -3671,7 +3671,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct email plan using these words:",
             questionRu: "Составьте правильный план электронной почты, используя эти слова:",
-            words: ["Tonight", "I", "will", "send", "you", "all", "the", "vacation", "photos", "by", "email"],
+            words: ["Tonight", "I", "will", "send", "you", "all", "the", "vacation", "photos", "by", "email."],
             correctAnswer: "Tonight I will send you all the vacation photos by email.",
             correctFeedback: "Excellent! 'Tonight I will send you all the vacation photos by email.' shows digital sharing plans.",
             correctFeedbackRu: "Отлично! 'Tonight I will send you all the vacation photos by email.' показывает планы цифрового обмена.",
@@ -3681,7 +3681,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct social media decision using these words:",
             questionRu: "Составьте правильное решение о социальных сетях, используя эти слова:",
-            words: ["This", "concert", "is", "amazing", "I", "will", "post", "a", "video", "on", "Instagram"],
+            words: ["This", "concert", "is", "amazing!", "I", "will", "post", "a", "video", "on", "Instagram."],
             correctAnswer: "This concert is amazing! I will post a video on Instagram.",
             correctFeedback: "Correct! 'This concert is amazing! I will post a video on Instagram.' shows spontaneous social sharing.",
             correctFeedbackRu: "Правильно! 'This concert is amazing! I will post a video on Instagram.' показывает спонтанный социальный обмен.",
@@ -3691,7 +3691,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct tech support decision using these words:",
             questionRu: "Составьте правильное решение о технической поддержке, используя эти слова:",
-            words: ["My", "computer", "is", "very", "slow", "I", "will", "ask", "my", "friend", "to", "help", "fix", "it"],
+            words: ["My", "computer", "is", "very", "slow.", "I", "will", "ask", "my", "friend", "to", "help", "fix", "it."],
             correctAnswer: "My computer is very slow. I will ask my friend to help fix it.",
             correctFeedback: "Perfect! 'My computer is very slow. I will ask my friend to help fix it.' shows tech problem solving.",
             correctFeedbackRu: "Отлично! 'My computer is very slow. I will ask my friend to help fix it.' показывает решение технических проблем.",
@@ -3701,7 +3701,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct online shopping decision using these words:",
             questionRu: "Составьте правильное решение об онлайн-покупках, используя эти слова:",
-            words: ["This", "website", "has", "good", "prices", "I", "will", "order", "my", "textbooks", "here"],
+            words: ["This", "website", "has", "good", "prices.", "I", "will", "order", "my", "textbooks", "here."],
             correctAnswer: "This website has good prices. I will order my textbooks here.",
             correctFeedback: "Excellent! 'This website has good prices. I will order my textbooks here.' shows smart online shopping.",
             correctFeedbackRu: "Отлично! 'This website has good prices. I will order my textbooks here.' показывает умные онлайн-покупки.",
@@ -3711,7 +3711,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct video call plan using these words:",
             questionRu: "Составьте правильный план видеозвонка, используя эти слова:",
-            words: ["Tomorrow", "morning", "we", "will", "have", "an", "online", "meeting", "with", "our", "team"],
+            words: ["Tomorrow", "morning,", "we", "will", "have", "an", "online", "meeting", "with", "our", "team."],
             correctAnswer: "Tomorrow morning, we will have an online meeting with our team.",
             correctFeedback: "Correct! 'Tomorrow morning, we will have an online meeting with our team.' describes digital collaboration.",
             correctFeedbackRu: "Правильно! 'Tomorrow morning, we will have an online meeting with our team.' описывает цифровое сотрудничество.",
@@ -3721,7 +3721,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct WiFi solution using these words:",
             questionRu: "Составьте правильное решение WiFi, используя эти слова:",
-            words: ["The", "internet", "is", "not", "working", "I", "will", "use", "my", "mobile", "data", "instead"],
+            words: ["The", "internet", "is", "not", "working.", "I", "will", "use", "my", "mobile", "data", "instead."],
             correctAnswer: "The internet is not working. I will use my mobile data instead.",
             correctFeedback: "Perfect! 'The internet is not working. I will use my mobile data instead.' shows tech problem solving.",
             correctFeedbackRu: "Отлично! 'The internet is not working. I will use my mobile data instead.' показывает решение технических проблем.",
@@ -3731,7 +3731,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct app download decision using these words:",
             questionRu: "Составьте правильное решение о загрузке приложения, используя эти слова:",
-            words: ["This", "language", "app", "looks", "helpful", "I", "will", "download", "it", "right", "now"],
+            words: ["This", "language", "app", "looks", "helpful.", "I", "will", "download", "it", "right", "now."],
             correctAnswer: "This language app looks helpful. I will download it right now.",
             correctFeedback: "Excellent! 'This language app looks helpful. I will download it right now.' shows immediate tech decisions.",
             correctFeedbackRu: "Отлично! 'This language app looks helpful. I will download it right now.' показывает немедленные технические решения.",
@@ -3741,7 +3741,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct message reply using these words:",
             questionRu: "Составьте правильный ответ на сообщение, используя эти слова:",
-            words: ["I", "just", "saw", "Tom's", "text", "message", "I", "will", "reply", "to", "him", "immediately"],
+            words: ["I", "just", "saw", "Tom's", "text", "message.", "I", "will", "reply", "to", "him", "immediately."],
             correctAnswer: "I just saw Tom's text message. I will reply to him immediately.",
             correctFeedback: "Correct! 'I just saw Tom's text message. I will reply to him immediately.' shows prompt communication.",
             correctFeedbackRu: "Правильно! 'I just saw Tom's text message. I will reply to him immediately.' показывает быстрое общение.",
@@ -3751,7 +3751,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page8'] = 
         {
             question: "Form a correct technology prediction using these words:",
             questionRu: "Составьте правильное технологическое предсказание, используя эти слова:",
-            words: ["I", "think", "artificial", "intelligence", "will", "change", "many", "jobs", "in", "the", "future"],
+            words: ["I", "think", "artificial", "intelligence", "will", "change", "many", "jobs", "in", "the", "future."],
             correctAnswer: "I think artificial intelligence will change many jobs in the future.",
             correctFeedback: "Perfect! 'I think artificial intelligence will change many jobs in the future.' predicts tech impact.",
             correctFeedbackRu: "Отлично! 'I think artificial intelligence will change many jobs in the future.' предсказывает влияние технологий.",
@@ -3770,7 +3770,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct shopping decision using these words:",
             questionRu: "Составьте правильное решение о покупках, используя эти слова:",
-            words: ["These", "shoes", "are", "on", "sale", "and", "perfect", "I", "will", "buy", "them", "now"],
+            words: ["These", "shoes", "are", "on", "sale", "and", "perfect.", "I", "will", "buy", "them", "now."],
             correctAnswer: "These shoes are on sale and perfect. I will buy them now.",
             correctFeedback: "Perfect! 'These shoes are on sale and perfect. I will buy them now.' shows smart shopping decisions.",
             correctFeedbackRu: "Отлично! 'These shoes are on sale and perfect. I will buy them now.' показывает умные решения о покупках.",
@@ -3780,7 +3780,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct budget commitment using these words:",
             questionRu: "Составьте правильное бюджетное обязательство, используя эти слова:",
-            words: ["I", "spent", "too", "much", "money", "this", "month", "I", "will", "be", "more", "careful", "next", "month"],
+            words: ["I", "spent", "too", "much", "money", "this", "month.", "I", "will", "be", "more", "careful", "next", "month."],
             correctAnswer: "I spent too much money this month. I will be more careful next month.",
             correctFeedback: "Excellent! 'I spent too much money this month. I will be more careful next month.' shows financial responsibility.",
             correctFeedbackRu: "Отлично! 'I spent too much money this month. I will be more careful next month.' показывает финансовую ответственность.",
@@ -3790,7 +3790,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct gift purchase using these words:",
             questionRu: "Составьте правильную покупку подарка, используя эти слова:",
-            words: ["Next", "week", "is", "Mom's", "birthday", "I", "will", "buy", "her", "something", "special"],
+            words: ["Next", "week", "is", "Mom's", "birthday.", "I", "will", "buy", "her", "something", "special."],
             correctAnswer: "Next week is Mom's birthday. I will buy her something special.",
             correctFeedback: "Correct! 'Next week is Mom's birthday. I will buy her something special.' shows thoughtful gift planning.",
             correctFeedbackRu: "Правильно! 'Next week is Mom's birthday. I will buy her something special.' показывает заботливое планирование подарков.",
@@ -3800,7 +3800,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct price comparison using these words:",
             questionRu: "Составьте правильное сравнение цен, используя эти слова:",
-            words: ["This", "store", "is", "too", "expensive", "we", "will", "shop", "at", "the", "supermarket", "instead"],
+            words: ["This", "store", "is", "too", "expensive.", "we", "will", "shop", "at", "the", "supermarket", "instead."],
             correctAnswer: "This store is too expensive. We will shop at the supermarket instead.",
             correctFeedback: "Perfect! 'This store is too expensive. We will shop at the supermarket instead.' shows price-conscious shopping.",
             correctFeedbackRu: "Отлично! 'This store is too expensive. We will shop at the supermarket instead.' показывает покупки с учетом цены.",
@@ -3810,7 +3810,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct saving goal using these words:",
             questionRu: "Составьте правильную цель сбережений, используя эти слова:",
-            words: ["I", "want", "to", "buy", "a", "new", "laptop", "I", "will", "save", "money", "every", "month"],
+            words: ["I", "want", "to", "buy", "a", "new", "laptop.", "I", "will", "save", "money", "every", "month."],
             correctAnswer: "I want to buy a new laptop. I will save money every month.",
             correctFeedback: "Excellent! 'I want to buy a new laptop. I will save money every month.' shows financial planning.",
             correctFeedbackRu: "Отлично! 'I want to buy a new laptop. I will save money every month.' показывает финансовое планирование.",
@@ -3820,7 +3820,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct payment method using these words:",
             questionRu: "Составьте правильный способ оплаты, используя эти слова:",
-            words: ["I", "forgot", "my", "credit", "card", "at", "home", "I", "will", "pay", "with", "cash"],
+            words: ["I", "forgot", "my", "credit", "card", "at", "home.", "I", "will", "pay", "with", "cash."],
             correctAnswer: "I forgot my credit card at home. I will pay with cash.",
             correctFeedback: "Correct! 'I forgot my credit card at home. I will pay with cash.' shows payment flexibility.",
             correctFeedbackRu: "Правильно! 'I forgot my credit card at home. I will pay with cash.' показывает гибкость оплаты.",
@@ -3830,7 +3830,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct return plan using these words:",
             questionRu: "Составьте правильный план возврата, используя эти слова:",
-            words: ["This", "shirt", "doesn't", "fit", "me", "properly", "I", "will", "return", "it", "to", "the", "store"],
+            words: ["This", "shirt", "doesn't", "fit", "me", "properly.", "I", "will", "return", "it", "to", "the", "store."],
             correctAnswer: "This shirt doesn't fit me properly. I will return it to the store.",
             correctFeedback: "Perfect! 'This shirt doesn't fit me properly. I will return it to the store.' uses return policy wisely.",
             correctFeedbackRu: "Отлично! 'This shirt doesn't fit me properly. I will return it to the store.' мудро использует политику возврата.",
@@ -3840,7 +3840,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct discount condition using these words:",
             questionRu: "Составьте правильное условие скидки, используя эти слова:",
-            words: ["If", "you", "buy", "two", "items", "the", "store", "will", "give", "you", "a", "discount"],
+            words: ["If", "you", "buy", "two", "items,", "the", "store", "will", "give", "you", "a", "discount."],
             correctAnswer: "If you buy two items, the store will give you a discount.",
             correctFeedback: "Excellent! 'If you buy two items, the store will give you a discount.' explains store promotions.",
             correctFeedbackRu: "Отлично! 'If you buy two items, the store will give you a discount.' объясняет акции магазина.",
@@ -3850,7 +3850,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct grocery necessity using these words:",
             questionRu: "Составьте правильную необходимость продуктов, используя эти слова:",
-            words: ["We", "have", "no", "food", "at", "home", "I", "will", "go", "grocery", "shopping", "today"],
+            words: ["We", "have", "no", "food", "at", "home.", "I", "will", "go", "grocery", "shopping", "today."],
             correctAnswer: "We have no food at home. I will go grocery shopping today.",
             correctFeedback: "Correct! 'We have no food at home. I will go grocery shopping today.' shows household responsibility.",
             correctFeedbackRu: "Правильно! 'We have no food at home. I will go grocery shopping today.' показывает домашнюю ответственность.",
@@ -3860,7 +3860,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page9'] = 
         {
             question: "Form a correct online order using these words:",
             questionRu: "Составьте правильный онлайн-заказ, используя эти слова:",
-            words: ["This", "online", "store", "offers", "free", "delivery", "I", "will", "order", "my", "books", "here"],
+            words: ["This", "online", "store", "offers", "free", "delivery.", "I", "will", "order", "my", "books", "here."],
             correctAnswer: "This online store offers free delivery. I will order my books here.",
             correctFeedback: "Perfect! 'This online store offers free delivery. I will order my books here.' shows smart online shopping.",
             correctFeedbackRu: "Отлично! 'This online store offers free delivery. I will order my books here.' показывает умные онлайн-покупки.",
@@ -3879,7 +3879,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct movie plan using these words:",
             questionRu: "Составьте правильный план кино, используя эти слова:",
-            words: ["There", "is", "a", "great", "new", "movie", "tonight", "we", "will", "go", "to", "the", "cinema"],
+            words: ["There", "is", "a", "great", "new", "movie", "tonight.", "we", "will", "go", "to", "the", "cinema."],
             correctAnswer: "There is a great new movie tonight. We will go to the cinema.",
             correctFeedback: "Perfect! 'There is a great new movie tonight. We will go to the cinema.' shows entertainment planning.",
             correctFeedbackRu: "Отлично! 'There is a great new movie tonight. We will go to the cinema.' показывает планирование развлечений.",
@@ -3889,7 +3889,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct music practice commitment using these words:",
             questionRu: "Составьте правильное обязательство музыкальной практики, используя эти слова:",
-            words: ["I", "want", "to", "learn", "guitar", "well", "I", "will", "practice", "every", "day", "for", "one", "hour"],
+            words: ["I", "want", "to", "learn", "guitar", "well.", "I", "will", "practice", "every", "day", "for", "one", "hour."],
             correctAnswer: "I want to learn guitar well. I will practice every day for one hour.",
             correctFeedback: "Excellent! 'I want to learn guitar well. I will practice every day for one hour.' shows musical dedication.",
             correctFeedbackRu: "Отлично! 'I want to learn guitar well. I will practice every day for one hour.' показывает музыкальную преданность.",
@@ -3899,7 +3899,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct reading plan using these words:",
             questionRu: "Составьте правильный план чтения, используя эти слова:",
-            words: ["This", "book", "looks", "very", "interesting", "I", "will", "read", "it", "for", "our", "book", "club"],
+            words: ["This", "book", "looks", "very", "interesting.", "I", "will", "read", "it", "for", "our", "book", "club."],
             correctAnswer: "This book looks very interesting. I will read it for our book club.",
             correctFeedback: "Correct! 'This book looks very interesting. I will read it for our book club.' shows literary engagement.",
             correctFeedbackRu: "Правильно! 'This book looks very interesting. I will read it for our book club.' показывает литературное участие.",
@@ -3909,7 +3909,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct cooking inspiration using these words:",
             questionRu: "Составьте правильное кулинарное вдохновение, используя эти слова:",
-            words: ["I", "saw", "a", "delicious", "recipe", "on", "TV", "I", "will", "try", "making", "it", "tonight"],
+            words: ["I", "saw", "a", "delicious", "recipe", "on", "TV.", "I", "will", "try", "making", "it", "tonight."],
             correctAnswer: "I saw a delicious recipe on TV. I will try making it tonight.",
             correctFeedback: "Perfect! 'I saw a delicious recipe on TV. I will try making it tonight.' shows culinary enthusiasm.",
             correctFeedbackRu: "Отлично! 'I saw a delicious recipe on TV. I will try making it tonight.' показывает кулинарный энтузиазм.",
@@ -3919,7 +3919,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct art teaching offer using these words:",
             questionRu: "Составьте правильное предложение обучения искусству, используя эти слова:",
-            words: ["You", "want", "to", "learn", "painting", "I", "will", "teach", "you", "some", "basic", "techniques"],
+            words: ["You", "want", "to", "learn", "painting?", "I", "will", "teach", "you", "some", "basic", "techniques."],
             correctAnswer: "You want to learn painting? I will teach you some basic techniques.",
             correctFeedback: "Excellent! 'You want to learn painting? I will teach you some basic techniques.' offers artistic help.",
             correctFeedbackRu: "Отлично! 'You want to learn painting? I will teach you some basic techniques.' предлагает художественную помощь.",
@@ -3929,7 +3929,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct sports activity using these words:",
             questionRu: "Составьте правильную спортивную активность, используя эти слова:",
-            words: ["The", "weather", "is", "perfect", "for", "football", "we", "will", "play", "in", "the", "park", "this", "afternoon"],
+            words: ["The", "weather", "is", "perfect", "for", "football.", "we", "will", "play", "in", "the", "park", "this", "afternoon."],
             correctAnswer: "The weather is perfect for football. We will play in the park this afternoon.",
             correctFeedback: "Correct! 'The weather is perfect for football. We will play in the park this afternoon.' uses good weather.",
             correctFeedbackRu: "Правильно! 'The weather is perfect for football. We will play in the park this afternoon.' использует хорошую погоду.",
@@ -3939,7 +3939,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct gaming excitement using these words:",
             questionRu: "Составьте правильное игровое волнение, используя эти слова:",
-            words: ["I", "just", "bought", "a", "new", "video", "game", "I", "will", "play", "it", "all", "weekend", "long"],
+            words: ["I", "just", "bought", "a", "new", "video", "game.", "I", "will", "play", "it", "all", "weekend", "long."],
             correctAnswer: "I just bought a new video game. I will play it all weekend long.",
             correctFeedback: "Perfect! 'I just bought a new video game. I will play it all weekend long.' shows gaming enthusiasm.",
             correctFeedbackRu: "Отлично! 'I just bought a new video game. I will play it all weekend long.' показывает игровой энтузиазм.",
@@ -3949,7 +3949,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct photography opportunity using these words:",
             questionRu: "Составьте правильную фотографическую возможность, используя эти слова:",
-            words: ["The", "sunset", "looks", "absolutely", "beautiful", "today", "I", "will", "take", "my", "camera", "and", "capture", "it"],
+            words: ["The", "sunset", "looks", "absolutely", "beautiful", "today.", "I", "will", "take", "my", "camera", "and", "capture", "it."],
             correctAnswer: "The sunset looks absolutely beautiful today. I will take my camera and capture it.",
             correctFeedback: "Excellent! 'The sunset looks absolutely beautiful today. I will take my camera and capture it.' seizes the moment.",
             correctFeedbackRu: "Отлично! 'The sunset looks absolutely beautiful today. I will take my camera and capture it.' ловит момент.",
@@ -3959,7 +3959,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct dance class decision using these words:",
             questionRu: "Составьте правильное решение о танцевальном классе, используя эти слова:",
-            words: ["My", "friends", "are", "taking", "salsa", "classes", "I", "will", "join", "them", "next", "week"],
+            words: ["My", "friends", "are", "taking", "salsa", "classes.", "I", "will", "join", "them", "next", "week."],
             correctAnswer: "My friends are taking salsa classes. I will join them next week.",
             correctFeedback: "Correct! 'My friends are taking salsa classes. I will join them next week.' shows social hobby participation.",
             correctFeedbackRu: "Правильно! 'My friends are taking salsa classes. I will join them next week.' показывает участие в социальном хобби.",
@@ -3969,7 +3969,7 @@ window.grammarExercises['future-tenses']['future-simple-will-sentence-page10'] =
         {
             question: "Form a correct concert excitement using these words:",
             questionRu: "Составьте правильное волнение от концерта, используя эти слова:",
-            words: ["My", "favorite", "band", "is", "performing", "next", "month", "I", "will", "definitely", "buy", "tickets", "tomorrow"],
+            words: ["My", "favorite", "band", "is", "performing", "next", "month.", "I", "will", "definitely", "buy", "tickets", "tomorrow."],
             correctAnswer: "My favorite band is performing next month. I will definitely buy tickets tomorrow.",
             correctFeedback: "Perfect! 'My favorite band is performing next month. I will definitely buy tickets tomorrow.' shows music passion.",
             correctFeedbackRu: "Отлично! 'My favorite band is performing next month. I will definitely buy tickets tomorrow.' показывает музыкальную страсть.",
